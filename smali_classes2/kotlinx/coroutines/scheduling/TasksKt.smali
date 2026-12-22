@@ -56,7 +56,7 @@
 
 .field public static final MAX_POOL_SIZE:I
 
-.field public static final NonBlockingContext:Z = false
+.field public static final NonBlockingContext:Z
 
 .field public static final WORK_STEALING_TIME_RESOLUTION_NS:J
 

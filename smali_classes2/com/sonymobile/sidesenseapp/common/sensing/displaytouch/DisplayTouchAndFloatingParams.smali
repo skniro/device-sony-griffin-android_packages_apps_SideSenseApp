@@ -186,14 +186,39 @@
 .method getRatio(III)F
     .locals 0
 
-    int-to-float p0, p1
-
     sub-int/2addr p3, p2
+
+    if-gtz p3, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    int-to-float p0, p1
 
     int-to-float p1, p3
 
     div-float/2addr p0, p1
 
+    const/4 p1, 0x0
+
+    cmpg-float p2, p0, p1
+
+    if-gez p2, :cond_1
+
+    return p1
+
+    :cond_1
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    cmpl-float p2, p0, p1
+
+    if-lez p2, :cond_2
+
+    return p1
+
+    :cond_2
     return p0
 .end method
 

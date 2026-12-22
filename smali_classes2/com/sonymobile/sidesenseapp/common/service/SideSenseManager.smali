@@ -788,6 +788,16 @@
     .line 222
     invoke-static {}, Lcom/sonymobile/sidesenseapp/common/util/DisplayUtil;->resetDisplaySize()V
 
+    iget-object v0, p0, Lcom/sonymobile/sidesenseapp/common/service/SideSenseManager;->mContext:Landroid/content/Context;
+
+    invoke-static {v0}, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->reinit(Landroid/content/Context;)V
+
+    invoke-static {v0}, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->getInstance(Landroid/content/Context;)Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->refreshParams()V
+
     :cond_6
     if-eqz v4, :cond_7
 

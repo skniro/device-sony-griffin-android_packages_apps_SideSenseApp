@@ -14,7 +14,7 @@
 # static fields
 .field private static final DEACTIVATED_DIALOG:Ljava/lang/String; = "DeactivatedDialog"
 
-.field private static sIsFromShortcut:Z = false
+.field private static sIsFromShortcut:Z
 
 
 # direct methods

@@ -364,7 +364,7 @@
     move v0, v1
 
     :goto_0
-    const-string v3, "x must be positive and finite"
+    const-string/jumbo v3, "x must be positive and finite"
 
     invoke-static {v0, v3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 
@@ -488,8 +488,6 @@
 
     :cond_5
     return v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1

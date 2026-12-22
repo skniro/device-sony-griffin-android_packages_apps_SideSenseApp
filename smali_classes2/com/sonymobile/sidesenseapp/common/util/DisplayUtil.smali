@@ -1387,5 +1387,9 @@
     .line 370
     sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/DisplayUtil;->sLandscapeSize:Landroid/graphics/Point;
 
+    sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/DisplayUtil;->sPortraitRealSize:Landroid/graphics/Point;
+
+    sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/DisplayUtil;->sLandscapeRealSize:Landroid/graphics/Point;
+
     return-void
 .end method

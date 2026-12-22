@@ -28,7 +28,7 @@
 
 .field private mContext:Landroid/content/Context;
 
-.field private final mDensity:F
+.field private mDensity:F
 
 .field private mDisplayTouchState:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/state/DisplayTouchState;
 
@@ -38,7 +38,7 @@
 
 .field private mOverlayStarted:Z
 
-.field private final mParams:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchAndFloatingParams;
+.field private mParams:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchAndFloatingParams;
 
 .field private mPositionChangeListener:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager$PositionChangeListener;
 
@@ -1244,6 +1244,32 @@
     iget-object p0, p0, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->mDisplayTouchState:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/state/DisplayTouchState;
 
     invoke-interface {p0, p1, p2}, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/state/DisplayTouchState;->onUpEvent(ILandroid/view/MotionEvent;)V
+
+    return-void
+.end method
+
+.method public refreshParams()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->mContext:Landroid/content/Context;
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v1
+
+    iget v1, v1, Landroid/util/DisplayMetrics;->density:F
+
+    iput v1, p0, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->mDensity:F
+
+    new-instance v1, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchAndFloatingParams;
+
+    invoke-direct {v1, v0}, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchAndFloatingParams;-><init>(Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchManager;->mParams:Lcom/sonymobile/sidesenseapp/common/sensing/displaytouch/DisplayTouchAndFloatingParams;
 
     return-void
 .end method

@@ -260,23 +260,7 @@
     move-result-object p1
 
     .line 103
-    const-string v0, "ro.sf.lcd_density"
-
-    const/16 v1, 0xa0
-
-    .line 104
-    invoke-static {v0, v1}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    .line 106
-    iget p1, p1, Landroid/util/DisplayMetrics;->densityDpi:I
-
-    int-to-float p1, p1
-
-    div-float/2addr v0, p1
+    const/high16 v0, 0x3f800000    # 1.0f
 
     iput v0, p0, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->mScaleFactor:F
 
@@ -724,6 +708,44 @@
     iput-object v1, p0, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->mSideTouchViewParams:Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil$TouchViewParams;
 
     return-void
+.end method
+
+.method public static declared-synchronized reinit(Landroid/content/Context;)V
+    .locals 2
+
+    const-class v0, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;
+
+    monitor-enter v0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    new-instance v1, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;
+
+    invoke-direct {v1, p0}, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;-><init>(Landroid/content/Context;)V
+
+    sput-object v1, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->sInstance:Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;
+
+    invoke-direct {v1}, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->initDisplayTouchViewParams()V
+
+    sget-object p0, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->sInstance:Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;
+
+    invoke-direct {p0}, Lcom/sonymobile/sidesenseapp/common/sensing/TouchViewUtil;->initSideTouchViewParams()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    monitor-exit v0
+
+    throw p0
 .end method
 
 

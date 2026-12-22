@@ -633,7 +633,7 @@
     .locals 3
 
     .line 64
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkPositive(Ljava/lang/String;J)J
 
@@ -1348,7 +1348,7 @@
     .locals 2
 
     .line 79
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkPositive(Ljava/lang/String;J)J
 
@@ -1682,7 +1682,7 @@
     .locals 4
 
     .line 159
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkPositive(Ljava/lang/String;J)J
 
@@ -1758,6 +1758,8 @@
 
     return v0
 
+    nop
+
     :pswitch_data_0
     .packed-switch 0x1
         :pswitch_3
@@ -1801,7 +1803,7 @@
     .locals 2
 
     .line 119
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkPositive(Ljava/lang/String;J)J
 
@@ -1877,8 +1879,6 @@
     rsub-int/lit8 p0, p0, 0x3f
 
     return p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -2902,7 +2902,7 @@
     .locals 8
 
     .line 307
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {v0, p0, p1}, Lcom/google/common/math/MathPreconditions;->checkNonNegative(Ljava/lang/String;J)J
 
@@ -3024,8 +3024,6 @@
     invoke-static {v6}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
     return-wide v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1

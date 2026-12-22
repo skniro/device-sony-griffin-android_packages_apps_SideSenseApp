@@ -138,7 +138,7 @@
 
     move-result-object p0
 
-    const-string v0, "x = %g"
+    const-string/jumbo v0, "x = %g"
 
     invoke-static {v0, p0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 

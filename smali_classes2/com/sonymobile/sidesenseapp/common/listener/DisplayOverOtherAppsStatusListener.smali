@@ -8,7 +8,7 @@
 
 .field private static final TAG:Ljava/lang/String; = "DisplayOverOtherAppsStatusListener"
 
-.field public static isRegister:Z = false
+.field public static isRegister:Z
 
 
 # instance fields

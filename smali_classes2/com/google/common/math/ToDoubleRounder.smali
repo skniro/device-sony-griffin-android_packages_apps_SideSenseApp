@@ -50,7 +50,7 @@
     .end annotation
 
     .line 47
-    const-string v0, "x"
+    const-string/jumbo v0, "x"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -447,8 +447,6 @@
     move-result-wide p0
 
     return-wide p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
