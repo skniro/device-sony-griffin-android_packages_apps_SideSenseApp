@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">ホームに戻る</string>
+    <string name="abc_action_bar_up_description">前に戻る</string>
+    <string name="abc_action_menu_overflow_description">その他のオプション</string>
+    <string name="abc_action_mode_done">完了</string>
+    <string name="abc_activity_chooser_view_see_all">すべて表示</string>
+    <string name="abc_activitychooserview_choose_application">アプリの選択</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">検索…</string>
+    <string name="abc_searchview_description_clear">検索キーワードを削除</string>
+    <string name="abc_searchview_description_query">検索キーワード</string>
+    <string name="abc_searchview_description_search">検索</string>
+    <string name="abc_searchview_description_submit">検索キーワードを送信</string>
+    <string name="abc_searchview_description_voice">音声検索</string>
+    <string name="abc_shareactionprovider_share_with">共有</string>
+    <string name="abc_shareactionprovider_share_with_application">%sと共有</string>
+    <string name="abc_toolbar_collapse_description">折りたたむ</string>
+    <string name="accessibility_work_profile_app_description">仕事用の%s</string>
+    <string name="bottomsheet_action_collapse">閉じる</string>
+    <string name="bottomsheet_action_collapse_description">ボトムシートを閉じる</string>
+    <string name="bottomsheet_action_expand">開く</string>
+    <string name="bottomsheet_action_expand_description">ボトムシートを開く</string>
+    <string name="bottomsheet_action_expand_halfway">下半分を展開</string>
+    <string name="bottomsheet_action_half_expand_description">ボトムシートを半分開く</string>
+    <string name="bottomsheet_drag_handle_content_description">ドラッグ ハンドル</string>
+    <string name="bottomsheet_state_collapsed">閉じた状態です</string>
+    <string name="bottomsheet_state_expanded">開いた状態です</string>
+    <string name="bottomsheet_state_half_expanded">半分開いた状態です</string>
+    <string name="call_notification_answer_action">応答</string>
+    <string name="call_notification_answer_video_action">ビデオ</string>
+    <string name="call_notification_decline_action">拒否</string>
+    <string name="call_notification_hang_up_action">通話終了</string>
+    <string name="call_notification_incoming_text">着信</string>
+    <string name="call_notification_ongoing_text">通話中</string>
+    <string name="call_notification_screening_text">着信をスクリーニング中</string>
+    <string name="character_counter_content_description">入力済み文字数: %1$d/%2$d</string>
+    <string name="character_counter_overflowed_content_description">文字数制限を超えています（%1$d/%2$d 文字）</string>
+    <string name="clear_text_end_icon_content_description">テキストを消去</string>
+    <string name="copy">コピー</string>
+    <string name="error_a11y_label">エラー: 無効</string>
+    <string name="error_icon_content_description">エラー</string>
+    <string name="expand_button_title">詳細設定</string>
+    <string name="exposed_dropdown_menu_content_description">プルダウン メニューを表示</string>
+    <string name="icon_content_description">ダイアログ アイコン</string>
+    <string name="item_view_role_description">タブ</string>
+    <string name="m3_loading_indicator_content_description">読み込んでいます</string>
+    <string name="m3_overflow_linear_layout_button_content_description">オーバーフロー メニュー</string>
+    <string name="material_clock_toggle_content_description">午前または午後を選択</string>
+    <string name="material_hour_24h_suffix">%1$s時</string>
+    <string name="material_hour_selection">時を選択</string>
+    <string name="material_hour_suffix">%1$s時</string>
+    <string name="material_minute_selection">分を選択</string>
+    <string name="material_minute_suffix">%1$s分</string>
+    <string name="material_slider_range_end">範囲の末尾</string>
+    <string name="material_slider_range_start">範囲の先頭</string>
+    <string name="material_slider_value">値</string>
+    <string name="material_timepicker_am">午前</string>
+    <string name="material_timepicker_clock_mode_description">時刻を時計で入力するモードに切り替えます。</string>
+    <string name="material_timepicker_hour">時</string>
+    <string name="material_timepicker_minute">分</string>
+    <string name="material_timepicker_pm">午後</string>
+    <string name="material_timepicker_select_time">時刻を選択</string>
+    <string name="material_timepicker_text_input_mode_description">時刻をテキストで入力するモードに切り替えます。</string>
+    <string name="mtrl_badge_numberless_content_description">新しい通知</string>
+    <string name="mtrl_checkbox_state_description_checked">オン</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">一部オン</string>
+    <string name="mtrl_checkbox_state_description_unchecked">オフ</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s を削除します</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d 件以上の新しい通知</string>
+    <string name="mtrl_picker_a11y_next_month">翌月に変更</string>
+    <string name="mtrl_picker_a11y_prev_month">前月に変更</string>
+    <string name="mtrl_picker_announce_current_range_selection">開始日を選択: %1$s – 終了日を選択: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">現在の選択: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">なし</string>
+    <string name="mtrl_picker_cancel">キャンセル</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">日付を選択してください</string>
+    <string name="mtrl_picker_date_header_unselected">選択した日付</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">終了日 %1$s</string>
+    <string name="mtrl_picker_invalid_format">形式が無効です。</string>
+    <string name="mtrl_picker_invalid_format_example">例: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">使用: %1$s</string>
+    <string name="mtrl_picker_invalid_range">範囲が無効です。</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">現在の年（%1$d）に移動</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d 年に移動</string>
+    <string name="mtrl_picker_out_of_range">範囲外: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">カレンダー表示</string>
+    <string name="mtrl_picker_pane_title_year_view">年表示</string>
+    <string name="mtrl_picker_range_header_only_end_selected">開始日～%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s～終了日</string>
+    <string name="mtrl_picker_range_header_selected">%1$s～%2$s</string>
+    <string name="mtrl_picker_range_header_title">期間を選択してください</string>
+    <string name="mtrl_picker_range_header_unselected">開始日～終了日</string>
+    <string name="mtrl_picker_save">保存</string>
+    <string name="mtrl_picker_start_date_description">開始日 %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">日付</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">終了日</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">開始日</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">今日（%1$s）</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">カレンダー入力モードに切り替え</string>
+    <string name="mtrl_picker_toggle_to_day_selection">カレンダー表示に切り替え</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">テキスト入力モードに切り替え</string>
+    <string name="mtrl_picker_toggle_to_year_selection">年表示に切り替え</string>
+    <string name="mtrl_timepicker_cancel">キャンセル</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">未設定</string>
+    <string name="password_toggle_content_description">パスワードを表示</string>
+    <string name="preference_copied">「%1$s」をクリップボードにコピーしました。</string>
+    <string name="search_menu_title">検索</string>
+    <string name="searchview_clear_text_content_description">テキストを消去</string>
+    <string name="searchview_navigation_content_description">戻る</string>
+    <string name="settingslib_dismiss_button_content_description">閉じる</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">閉じています</string>
+    <string name="settingslib_expressive_expanded_state_expanded">すべて開いています</string>
+    <string name="settingslib_expressive_text_collapse">閉じる</string>
+    <string name="settingslib_expressive_text_expand">開く</string>
+    <string name="settingslib_spinner_item_not_selected">未選択</string>
+    <string name="settingslib_spinner_item_selected">選択済み</string>
+    <string name="side_sheet_accessibility_pane_title">サイドシート</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">スライド操作で前の画面に戻ります</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">バーの詳細な位置、サイズ、透明度などを調整します。直接長押ししながらの移動でも、バーは画面内のお好みの位置に配置できます。</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">サイドセンスバーの詳細設定</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"画面端のバーを操作してメニューや機能を呼び出せます。初期設定ではダブルタップでサイドセンスメニュー表示、上スライドでマルチウィンドウメニュー表示、下スライドでバック操作になります。
+長押ししながらの移動で、バーの上下位置を変更したり、画面内側のお好みの位置に配置したりできます。"</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"画面端のサイドセンスバーに対して以下のジェスチャー操作を行うと、いつでもワンアクションでメニューや便利機能を呼び出せます。
+・ダブルタップ: サイドセンスメニューを開く
+・上スライド: マルチウィンドウメニューを開く
+・下スライド: 前の画面に戻る (バック操作)
+
+サイドセンスメニューでは、アプリを素早く起動したり、他のアプリの上にもう一つのアプリを小さくポップアップ起動したりできます。
+マルチウィンドウメニューでは、 1～2タップするだけで画面を上下に分割して、2つのアプリを同時に表示できます。"</string>
+    <string name="ss_sl_strings_guidance_txt">"画面端のサイドセンスバーで片手操作が簡単にできます。ダブルタップをすると使い方にあわせて予測されたアプリが表示されます。
+
+サイドセンスバー上で指を上または下にスライドすると前の画面に戻ります。"</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">画面操作中の誤操作防止のため、タッチ中のサイドセンス機能を無効にします</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">サイドセンスを一時的に無効にする</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[ジェスチャー操作の割り当て]
+サイドセンスの3つのジェスチャー(ダブルタップ、上スライド、下スライド)に好きな操作を割り当てられるようになりました。設定画面で変更できます。
+
+[マルチウィンドウ]
+分割した画面に表示する2つのアプリを簡単に選べるメニューが追加されました。サイドセンスのジェスチャーに割り当てるか、ホーム画面にショートカットを追加すると使用できます。"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[ジェスチャー操作の割り当て]
+サイドセンスの3つのジェスチャー(ダブルタップ、上スライド、下スライド)に好きな操作を割り当てられるようになりました。設定画面で変更できます。
+
+[21:9 マルチウィンドウ]
+分割した画面に表示する2つのアプリを簡単に選べるメニューが追加されました。サイドセンスのジェスチャーに割り当てるか、ホーム画面にショートカットを追加すると使用できます。"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">サイドセンスの新しい機能</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">詳細を確認するにはここをタップ</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">新しい機能が追加されました</string>
+    <string name="ss_sl_strings_parameter_title_txt">ジェスチャー操作感度</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">長い</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">短い</string>
+    <string name="ss_sl_strings_toucharea_height_txt">長さ</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">スライダーの値をリセット</string>
+    <string name="ss_sl_strings_toucharea_title_txt">有効にする側面</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">透明</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">不透明</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">透明度</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">上側</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">下側</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">"画面内側に表示される操作位置のガイドは長押ししながら上下に移動することもできます。
+さらに画面内側に移動して、お好みの位置に置くこともできます。"</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">位置</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">広い</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">狭い</string>
+    <string name="ss_sl_strings_toucharea_width_txt">幅</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">このバーをダブルタップしてみよう</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"画面を分割して、2つのアプリを同時に表示できます。上、または下に表示するアプリを選択してください。
+マルチウィンドウのメニューは、画面端のサイドセンスバーを使っても表示できます。"</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"画面を分割して2つのアプリを同時に表示できます。上または下に表示するアプリを選択してください。
+マルチウィンドウメニューは画面端のサイドセンスバーを上にスライドさせても表示できます。"</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"画面端のサイドセンスバーのダブルタップや、上下スワイプのジェスチャー操作ひとつで、便利機能を呼び出せます。
+
+バーのダブルタップで開くサイドセンスメニューでは、おすすめのアプリアイコンが並ぶので、素早くアプリを起動できます。"</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"画面端のサイドセンスバーをダブルタップすると使い方にあわせて予測されたアプリが表示されます。
+
+サイドセンスバーを上、または下にスライドすると前の画面に戻ります。"</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">マルチウィンドウの下側。マルチウィンドウの下側に表示するアプリを選択するモードになります。</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">マルチウィンドウの上側。マルチウィンドウの上側に表示するアプリを選択するモードになります。</string>
+    <string name="ss_strings_active_side_subheader_txt">操作範囲</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">アプリ/ショートカット選択</string>
+    <string name="ss_strings_add_app_txt">アプリの追加</string>
+    <string name="ss_strings_add_widget_txt">ウィジェットの追加</string>
+    <string name="ss_strings_already_launched_toast">このアプリは既に開いています</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"ジェスチャーにアプリ/ショートカットが登録されていません。
+
+次の画面でジェスチャーを設定してください。"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">アプリ/ショートカットが無効です</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">アプリランチャーメニュー設定</string>
+    <string name="ss_strings_app_launcher_menu_txt">アプリランチャーメニュー</string>
+    <string name="ss_strings_app_launcher_txt">アプリランチャー</string>
+    <string name="ss_strings_app_name_txt">サイドセンス</string>
+    <string name="ss_strings_app_not_available_txt">このアプリはご利用になれません</string>
+    <string name="ss_strings_assist_entry_txt">ここをタップしてXperiaをもっと便利に</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">操作位置を自動検出する</string>
+    <string name="ss_strings_back_operation_summary_txt">スライド操作で前の画面に戻ります</string>
+    <string name="ss_strings_back_operation_title_txt">バック操作</string>
+    <string name="ss_strings_button_activate_txt">有効にする</string>
+    <string name="ss_strings_button_later_txt">後で</string>
+    <string name="ss_strings_configure_toucharea_description_txt">持ち方に合わせて操作位置を自動的に検出します</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">サイドセンス操作の認識方法やその位置などを設定します</string>
+    <string name="ss_strings_configure_toucharea_title_txt">操作位置の設定</string>
+    <string name="ss_strings_customization_settings_txt">サイドセンスのカスタマイズ</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">自動回転</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">よく使う設定の状態確認や切り替えがいつでも素早くできます。</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">さらに輝度を下げる</string>
+    <string name="ss_strings_dashboard_flashlight_txt">ライト</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">モバイルデータ</string>
+    <string name="ss_strings_dashboard_screenshot_txt">スクリーンショット</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">バーを下フリック: 前の画面に戻る(バック操作)</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">バーを上フリック: アプリランチャーメニュー</string>
+    <string name="ss_strings_dashboard_txt">ダッシュボード</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"サイドセンスをOFFにしますか?
+
+1度OFFにしても、後から設定でONにすることもできます。"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">OFFにする</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">サイドセンスが繰り返しダブルタップされています</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">ダッシュボードを使う</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">ネットワークのON/OFFなどすぐに切り替えたいときに、サイドセンスバーを画面内側にフリックすることで、片手で素早くダッシュボードを表示できます。</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">設定から、ジェスチャー割り当ての変更が可能です。</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">ダッシュボードが使えます</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">ジェスチャーに割り当てる機能は設定から変更できます。</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">画面端のサイドセンスバーに対してジェスチャー操作(画面内側フリック/上フリック/下フリック)を行うと、いつでもワンアクションでメニューや便利機能を呼び出せます。</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">サイドセンスバーを使用できます</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"現在、サイドセンスは利用できません。
+利用するには、この設定を有効にしてください。"</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">サイドセンスが利用できるようになりました</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">この機能を使うには、次に開く画面で[サイドセンス] ＞ [他のアプリの上に重ねて表示]を有効にしてください。</string>
+    <string name="ss_strings_do_not_show_again_txt">今後表示しない</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">メニューバーをダブルタップして、ポップアップウィンドウを最大化したり元のサイズに戻したりすることができます。</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">バーを非表示にしても、ホーム画面の[アプリランチャー]などのショートカットからメニューを表示できます。</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">バーを非表示にしても、ホーム画面の[Window manager]などのショートカットからメニューを表示できます。</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">サイドセンスバーを使用する</string>
+    <string name="ss_strings_enabled_app_summary_txt">アプリごとに、サイドセンスバーの表示/非表示を選べます</string>
+    <string name="ss_strings_enabled_app_title_txt">サイドセンスバーを使用するアプリ</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">ポップアップウィンドウを閉じてから起動してください</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">操作位置の指定</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">操作位置を手動で固定する</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">未登録</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">アプリ/ショートカットを起動する</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">アプリランチャーメニューを開く</string>
+    <string name="ss_strings_gesture_category_general_txt">一般</string>
+    <string name="ss_strings_gesture_category_menu_txt">メニュー</string>
+    <string name="ss_strings_gesture_category_other_txt">その他</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">ショートカット</string>
+    <string name="ss_strings_gesture_dashboard_txt">ダッシュボードを開く</string>
+    <string name="ss_strings_gesture_double_tap_txt">ダブルタップ</string>
+    <string name="ss_strings_gesture_dualdrive_txt">マルチウィンドウスイッチを開く</string>
+    <string name="ss_strings_gesture_flick_down_txt">下方向にフリック</string>
+    <string name="ss_strings_gesture_flick_inside_txt">画面内側にフリック</string>
+    <string name="ss_strings_gesture_flick_up_txt">上方向にフリック</string>
+    <string name="ss_strings_gesture_home_txt">ホームに移動</string>
+    <string name="ss_strings_gesture_last_used_app_txt">直前に使用したアプリを開く</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">マルチウィンドウメニューを開く</string>
+    <string name="ss_strings_gesture_navigate_back_txt">前の画面に戻る (バック操作)</string>
+    <string name="ss_strings_gesture_none_txt">何もしない</string>
+    <string name="ss_strings_gesture_notification_panel_txt">通知パネルを開く</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">片手モードを起動する</string>
+    <string name="ss_strings_gesture_recent_apps_txt">最近使用したアプリのリストを開く</string>
+    <string name="ss_strings_gesture_screenshot_txt">画面を保存する(スクリーンショット)</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">サイドセンスメニューを開く</string>
+    <string name="ss_strings_gesture_slide_down_txt">下スライド</string>
+    <string name="ss_strings_gesture_slide_up_txt">上スライド</string>
+    <string name="ss_strings_gesture_summary_txt">各操作で呼び出す便利機能をカスタマイズします。スクリーンショットやアプリなどをジェスチャー操作ひとつで起動できます。</string>
+    <string name="ss_strings_gesture_title_txt">ジェスチャーに割り当てる機能</string>
+    <string name="ss_strings_guidance_desc1_txt">画面端のサイドセンスバーに対して以下のジェスチャー操作を行うと、いつでもワンアクションでメニューや便利機能を呼び出せます。</string>
+    <string name="ss_strings_guidance_desc2_txt">・画面内側にフリック: ダッシュボードを開く</string>
+    <string name="ss_strings_guidance_desc3_txt">・上方向にフリック: アプリランチャーメニューを開く</string>
+    <string name="ss_strings_guidance_desc4_txt">・下方向にフリック: 前の画面に戻る (バック操作)</string>
+    <string name="ss_strings_guidance_desc5_txt">ダッシュボードでは、よく使う設定の状態確認や切り替えがいつでも素早くできます。</string>
+    <string name="ss_strings_guidance_desc6_txt">アプリランチャーメニュー(メイン画面/ポップアップ)では、アプリを素早く起動したり、他のアプリの上にもう一つのアプリを小さくポップアップ起動したりできます。また、画面を上下に分割できるマルチウィンドウメニューも開けます。</string>
+    <string name="ss_strings_guidance_desc_txt">画面端のサイドセンスバーに対してジェスチャー操作を行うと、アプリの起動やナビゲーションバーの操作などができます。</string>
+    <string name="ss_strings_guidance_entry_txt">ここをタップしてサイドセンスをもっと知ろう</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">画面外側の縁で片手操作が簡単にできます。初期設定ではダブルタップで使い方にあったアプリを予測して表示、上にスライドするとマルチウィンドウに切り替え、下にスライドするとバック操作になります。</string>
+    <string name="ss_strings_guidance_txt">画面外側の縁で片手操作が簡単にできます。ダブルタップをすると使い方にあわせて予測されたアプリが表示されます。上または下に指をスライドするとバック操作になります。</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">この活用ガイドは、[設定] > [操作と表示] > [マルチ画面と操作の活用ガイド]からいつでも確認できます</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">この活用ガイドは、[設定] > [外観] > [マルチ画面と操作の活用ガイド]からいつでも確認できます</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">分割画面や、サイドセンスの便利機能を確認できます</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">分割画面、ポップアップウィンドウ、サイドセンスの便利機能を確認できます</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">マルチ画面と操作の活用ガイド</string>
+    <string name="ss_strings_guide_top_title_txt">活用ガイド</string>
+    <string name="ss_strings_hpc_desc_txt">ダッシュボード上で直接ヘッドホンの設定変更ができます</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">サイドセンスメニュー上で直接ヘッドホンの設定変更ができます</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">ヘッドホン調整パネルを表示</string>
+    <string name="ss_strings_hpc_notification_content_txt">サイドセンスメニュー上で直接ヘッドホンの設定変更ができます</string>
+    <string name="ss_strings_hpc_notification_title_txt">ヘッドホンを手軽に調整</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">次の画面で、サイドセンスをONにしてください</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">表示</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">ここにヘッドホンの調整パネルを表示しますか?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">カバーで機器の側面が覆われているなどの場合、画面の内側で操作をできるようにします</string>
+    <string name="ss_strings_inside_toucharea_title_txt">画面の内側を操作する</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">ここをタップしてアプリの予測精度を高める</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">サイドセンス機能のアプリ予測の精度を高めるために位置情報へのアクセスを許可します</string>
+    <string name="ss_strings_intelligence_engine_title_txt">アプリの予測精度を高める</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">通知から起動</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">ロック画面でサイドセンスを使用する</string>
+    <string name="ss_strings_lockscreen_txt">ロック画面にサイドセンスメニューを表示する</string>
+    <string name="ss_strings_longtouch_timer_long_txt">ゆっくり</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">もっとゆっくり</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">標準</string>
+    <string name="ss_strings_longtouch_timer_short_txt">速く</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">速く設定するほど、バーやフローティングアイコンを移動させる際の長押し時間も短くなります</string>
+    <string name="ss_strings_longtouch_timer_title_txt">スライドの速さ</string>
+    <string name="ss_strings_main_and_popup_tab_txt">メイン画面/ポップアップ</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"一時的な割り込み作業に適しています。
+通知から最大サイズでポップアップウィンドウを起動できます。たとえば以下のように使用できます。
+1. メイン画面でブラウザ操作中に、Eメール着信の通知が届く
+2. その通知からEメールアプリのポップアップウィンドウを起動する
+3. Eメールを閲覧して返信する
+4. Eメールのポップアップウィンドウを閉じると、メイン画面で操作中だったブラウザに戻る
+
+※Step 1で「動画とブラウザ」をそれぞれ分割画面で使っていても、Step 4で元の「動画とブラウザ」の状態に戻れます"</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">最大化</string>
+    <string name="ss_strings_menu_all_apps_txt">すべてのアプリ</string>
+    <string name="ss_strings_menu_more_apps_txt">もっと見る</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">マルチウィンドウ</string>
+    <string name="ss_strings_menu_not_available_txt">サイドセンスメニューは現在使用できません</string>
+    <string name="ss_strings_menu_notification_txt">通知</string>
+    <string name="ss_strings_menu_onehand_txt">片手モード</string>
+    <string name="ss_strings_menu_screenshot_txt">スクリーンショット</string>
+    <string name="ss_strings_menu_settings_txt">詳細設定</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">最小化ボタンをタップするとポップアップウィンドウの最小化ができます。履歴画面からポップアップウィンドウをタップすると再度表示できます。</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">最小化</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">メニューバーをドラッグしてポップアップウィンドウを移動します。</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">移動</string>
+    <string name="ss_strings_multi_window_add_pair_txt">ペアを追加</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">アプリが選択されていません</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">画面下側のアプリ</string>
+    <string name="ss_strings_multi_window_cancel_txt">マルチウィンドウ終了</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">マルチウィンドウメニューには、使用状況からの予測に基づいたアプリのペアが自動的に3つ表示されます。ペアを自分で指定することもできます。指定のペアが3つに満たない場合、残りの分には予測されたペアが表示されます。</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">よく使うアプリのペアをショートカットにしてマルチウィンドウメニューに表示できます</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">ペア設定</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">マルチウィンドウメニューを表示するためのショートカットです。マルチウィンドウメニューはサイドセンス機能の1つであるため、設定でサイドセンスをONにする必要があります。</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">設定に移動</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">マルチウィンドウ</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 マルチウィンドウ</string>
+    <string name="ss_strings_multi_window_done_txt">保存</string>
+    <string name="ss_strings_multi_window_launcher_txt">マルチウィンドウ</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 マルチウィンドウ</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">変更する</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">アプリを選択</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">お好みのアプリ2つをペア設定しておくと、その組み合わせを1タップで表示できます</string>
+    <string name="ss_strings_multi_window_menu_title_txt">マルチウィンドウメニュー設定</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s中は本機能を使用できません</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">選択したペアをマルチウィンドウメニューから削除しますか?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">ペアを削除</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">サイドセンスメニュー</string>
+    <string name="ss_strings_multi_window_summary1_txt">画面を分割して2つのアプリを同時に表示できます。上または下に表示するアプリを選択してください。</string>
+    <string name="ss_strings_multi_window_summary2_txt">マルチウィンドウメニューはアプリランチャーメニューからも切り替えが可能です。</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">下側に表示するアプリを選択します</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">上側に表示するアプリを選択します</string>
+    <string name="ss_strings_multi_window_swap_land_txt">アプリの左右入れ替え</string>
+    <string name="ss_strings_multi_window_swap_txt">アプリの上下入れ替え</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 マルチウィンドウ</string>
+    <string name="ss_strings_multi_window_top_app_txt">画面上側のアプリ</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">マルチ画面と操作の活用ガイドを表示</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"画面を上下に分割して、2つのアプリを同時に表示して操作できます。
+縦に長い画面を活かして、たとえば画面上側では横長の動画を表示再生しながら、画面下側では一般的な縦長のサイズでブラウザを表示してWebページを閲覧することもできます。
+
+※一部分割画面に対応しないアプリがあります"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">分割画面(マルチウィンドウ)の詳細を確認する</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">縦に長い画面を活かして上下に分割し、2つのアプリを同時に表示して操作できます</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">分割画面(マルチウィンドウ)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"アプリランチャーメニューと同様におすすめのアプリアイコンが並ぶので、分割画面の上下に表示する2つのアプリを素早く起動できます。
+上下どちらのウィンドウに起動するかを指定するには、メニュー横に表示される上下2つの箱から目的の起動先をタップしてからアプリアイコンを選択します。"</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"サイドセンスメニューと同様におすすめのアプリアイコンが並ぶので、分割画面の上下に表示する2つのアプリを素早く起動できます。
+上下どちらのウィンドウに起動するかを指定するには、メニュー横に表示される上下2つの箱から目的の起動先をタップしてからアプリアイコンを選択します。"</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">サイドセンスやマルチウィンドウメニューの詳細を確認する</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">マルチウィンドウメニュー</string>
+    <string name="ss_strings_mute_dialog_title_txt">サイドセンスバーを消す</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"アプリの表示や操作に集中しやすいよう、アプリごとにサイドセンスバーを非表示にできます。
+
+次の画面で、サイドセンスを非表示にするアプリのスイッチをOFFにしてください。"</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">この設定は、[設定] > [システム] > [ジェスチャー] > [サイドセンス] > [サイドセンスのカスタマイズ] > [サイドセンスバーを使用するアプリ] からいつでも変更できます</string>
+    <string name="ss_strings_mute_title_txt">サイドセンスを消す</string>
+    <string name="ss_strings_not_available_landscape_txt">本機能は、まず縦画面で開くと横画面でも使用できます</string>
+    <string name="ss_strings_notification_content_txt">操作方法はここをタップ</string>
+    <string name="ss_strings_notification_entry_txt">操作方法の紹介</string>
+    <string name="ss_strings_notification_title_txt">簡単に片手操作をしよう</string>
+    <string name="ss_strings_onehand_not_available_txt">片手モードは現在無効です</string>
+    <string name="ss_strings_onehand_off_toast_txt">画面設定から片手モードを有効にすると使用できます</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">標準</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">ゆっくり</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">もっとゆっくり</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">ダブルタップの速さを調整します</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">ダブルタップの速さ</string>
+    <string name="ss_strings_parameter_slide_default_txt">標準</string>
+    <string name="ss_strings_parameter_slide_long_txt">長く</string>
+    <string name="ss_strings_parameter_slide_short_txt">短く</string>
+    <string name="ss_strings_parameter_slide_summary_txt">上、または下へのスライド操作の長さを調整します</string>
+    <string name="ss_strings_parameter_slide_title_txt">スライドの長さ</string>
+    <string name="ss_strings_parameter_summary_txt">操作の速さや、スライド操作する長さを調整します</string>
+    <string name="ss_strings_parameter_title_txt">操作性</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">アプリ情報</string>
+    <string name="ss_strings_permission_dialog_message1_txt">アプリがこの操作を実行するには、次の権限の許可が必要です。</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">権限を許可するには、[アプリ情報]>[許可]に移動してください。</string>
+    <string name="ss_strings_permission_dialog_title_txt">実行できませんでした</string>
+    <string name="ss_strings_permission_rationale_location_txt">Bluetooth機能をコントロールするため</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Android 17からこの画面は新しくなりました。履歴画面から、ポップアップウィンドウを指定してアプリを起動できます。</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"メイン画面の上に別のアプリを重ねて表示し、操作できます。
+分割画面と組み合わせると、複数のアプリを同時に表示できます。
+ポップアップウィンドウは、「最大サイズ起動」と「自由サイズ起動」の2通りの起動方法があります。
+
+※ポップアップウィンドウに対応しないアプリがあります。
+※メイン画面に表示しているアプリなどの条件によって、ポップアップウィンドウが表示できない場合があります。"</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">ポップアップウィンドウの詳細を確認する</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">メイン画面の上に別のアプリを重ねて表示し、操作できます</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">ポップアップウィンドウ</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY(未インストール)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">選択したアプリをサイドセンスメニューから削除しますか？</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">アプリの削除</string>
+    <string name="ss_strings_remove_txt">削除</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">選択したウィジェットを%sメニューから削除しますか?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">ウィジェットの削除</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">ポップアップウィンドウの四隅をドラッグするとサイズの変更ができます。</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">サイズ変更</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"アプリランチャーメニュー(メイン画面/ポップアップ)は、機器の使用状況から予測したアプリリストの上位8件を表示します。
+お好みのアプリやショートカットを以下のリストに追加すると、優先表示することもできます。12件まで登録できますが、おすすめ登録によってさらに数件追加できる場合があります。"</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"サイドセンスメニューは、機器の使用状況から予測したアプリリストの上位8件を表示します。
+お好みのアプリやショートカットを以下のリストに追加すると、優先表示することもできます。12件まで登録できますが、おすすめ登録によってさらに数件追加できる場合があります。"</string>
+    <string name="ss_strings_select_app_description_txt">サイドセンスメニューは、機器の使用状況から予測したアプリを自動的に8個表示します。表示するアプリを自分で選ぶこともできます。選んだアプリが8個に満たない場合、不足分には予測されたアプリが表示されます。</string>
+    <string name="ss_strings_select_app_txt">表示するアプリの選択</string>
+    <string name="ss_strings_select_widget_description_txt">サイドセンスメニューに表示するウィジェットの追加と削除ができます。また、すべてのウィジェットの表示順を並べ替えることもできます。</string>
+    <string name="ss_strings_select_widget_txt">ウィジェットの選択</string>
+    <string name="ss_strings_settings_off_txt">OFF</string>
+    <string name="ss_strings_settings_on_txt">ON</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">サイドセンスメニューに表示するショートカットを選択してください</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">おすすめ登録</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">サイドセンスメニューを表示するためのショートカットです。サイドセンスメニューを利用するためには、設定でサイドセンスをONにする必要があります。</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">サイドセンス</string>
+    <string name="ss_strings_side_sense_menu_header_txt">サイドセンス</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">メイン画面(全画面)起動用に表示するアプリをカスタマイズします</string>
+    <string name="ss_strings_side_sense_menu_title_txt">サイドセンスメニュー設定</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%sはマルチウィンドウでは使用できません</string>
+    <string name="ss_strings_side_sense_not_available_txt">この機能は現在使用できません</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">箱をタップして起動先ウィンドウを選択します</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">ポップアップウィンドウでアプリを起動します</string>
+    <string name="ss_strings_side_sense_turned_off_txt">サイドセンスをOFFにしました</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">画面端のサイドセンスバーを画面内側にフリックしたり、上や下にフリックしたりすることで、メニューや機能を呼び出せます</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">アプリ使用中でも操作できるので、ホーム画面に戻らなくても片手で素早く使えます。</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">これら3通りの操作に割り当てられている機能はカスタマイズできます。</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">画面端のサイドセンスバーを画面内側にフリックしたり、上や下にフリックしたりすることで、メニューや機能を呼び出せます</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"画面外側の縁をダブルタップしたり、上や下にスライドしたりすることで、メニューや機能を呼び出せます。
+アプリ使用中でも操作できるので、ホーム画面に戻らなくても片手で素早く使えます。
+
+・ダブルタップ: サイドセンスメニューを開く
+・上スライド: マルチウィンドウメニューを開く
+・下スライド: 前の画面に戻る (バック操作)
+これら3通りの操作に割り当てられている機能はカスタマイズできます。"</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"画面端のサイドセンスバーをダブルタップしたり、上や下にスライドしたりすることで、メニューや機能を呼び出せます。
+アプリ使用中でも操作できるので、ホーム画面に戻らなくても片手で素早く使えます。
+
+・ダブルタップ: サイドセンスメニューを開く
+・上スライド: マルチウィンドウメニューを開く
+・下スライド: 前の画面に戻る (バック操作)
+これら3通りの操作に割り当てられている機能はカスタマイズできます。
+
+※バーは長押ししながら上下に位置を動かせます。さらに画面内側に移動させると、丸い形状に変化して、お好きな場所に配置できます。丸い形状でも3通りの操作と割り当て機能は共通です。"</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">サイドセンスの活用ガイドを見る</string>
+    <string name="ss_strings_sidesense_guide_link_txt">サイドセンスの詳細を確認する</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">画面外側の縁をダブルタップしたり、上や下にスライドしたりすることで、メニューや機能を呼び出せます</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">画面端のサイドセンスバーをダブルタップしたり、上や下にスライドしたりすることで、メニューや機能を呼び出せます</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">使用履歴に基づいたおすすめのアプリアイコンが並ぶので、素早くアプリを起動できます。また、通知を表示したり片手モードなどを開始したりもできます。</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">使用履歴に基づいたおすすめのアプリアイコンが並ぶので、素早くアプリを起動できます。</string>
+    <string name="ss_strings_sidesense_settings_link_txt">サイドセンスの設定を変更する</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">いつでもワンアクションでメニューや便利機能を呼び出せます</string>
+    <string name="ss_strings_subheader_custom_menus_txt">メニューの管理</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Window manager (メニュー)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">メニュー設定</string>
+    <string name="ss_strings_subheader_settings_txt">設定</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">サイドセンスバー設定</string>
+    <string name="ss_strings_subheader_txt">ジェスチャー操作</string>
+    <string name="ss_strings_toucharea_height_max_txt">長い</string>
+    <string name="ss_strings_toucharea_height_min_txt">短い</string>
+    <string name="ss_strings_toucharea_height_txt">長さ</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">スライダーの値をリセット</string>
+    <string name="ss_strings_toucharea_summary_both_txt">両側</string>
+    <string name="ss_strings_toucharea_summary_left_txt">左側</string>
+    <string name="ss_strings_toucharea_summary_right_txt">右側</string>
+    <string name="ss_strings_toucharea_title_txt">有効にする側面</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">透明</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">不透明</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">サイドセンスの操作位置を示すガイドの透明度を調整できます</string>
+    <string name="ss_strings_toucharea_transparency_txt">透明度</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">上側</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">下側</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">位置</string>
+    <string name="ss_strings_transform_popup_title_txt">ポップアップ</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">もう少しゆっくりダブルタップしてください</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">もう少し速くダブルタップしてください</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">同じ位置でタップを繰り返してください</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">ダブルタップを練習する</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"次のページでダブルタップを練習します。
+ダブルタップで表示されるサイドセンスメニューはサイドセンスを使ってどの画面にも表示できるため、ホームに戻らずにアプリの切り替えなどができます。"</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">ダブルタップ</string>
+    <string name="ss_strings_tutorial_finish_button_txt">練習画面を閉じる</string>
+    <string name="ss_strings_tutorial_finish_text_txt">ダブルタップの速さやスライドの長さを設定で変更することもできます</string>
+    <string name="ss_strings_tutorial_finish_title_txt">すべての練習が完了しました</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"サイドセンスのダブルタップやスライド操作を練習できます。操作する位置は画面外側の縁で、左右のどちらでも使用できます。
+※この練習中はサイドセンスメニューなどは表示されず、練習のみを行います。"</string>
+    <string name="ss_strings_tutorial_learn_title_txt">サイドセンスを操作してみよう</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">終了</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">機器の真横ではなく画面の内側寄りを操作してください</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">もう少し機器の端側を操作してください</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">引き続きこの操作を練習する場合は、画面を一度閉じてから再度表示してください</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">3回成功しました!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">次の練習</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"サイドセンスの操作が認識された位置が表示されます。
+操作する位置は画面の外側の縁です。"</string>
+    <string name="ss_strings_tutorial_next_txt">次へ</string>
+    <string name="ss_strings_tutorial_previous_txt">前に戻る</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">この画面ではダブルタップをしてください</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">この画面では下スライドをしてください</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">この画面では上スライドをしてください</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">下スライドを練習する</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"最後に下スライドを練習します。
+下スライドでは、前の画面に戻るバック操作ができます。画面下の[戻る]ボタンに届かなくても、サイドセンスを使って簡単にバック操作ができます。"</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">下スライド</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">もう少し長くスライドしてください</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">もう少しゆっくりスライドしてください</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">上スライドを練習する</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"次は上スライドを練習します。
+上スライドで表示されるマルチウィンドウメニューはサイドセンスを使ってどの画面でも操作できるため、使用中のアプリ上で簡単にマルチウィンドウ表示ができます。"</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">上スライド</string>
+    <string name="ss_strings_tutorial_start_txt">サイドセンスを練習する</string>
+    <string name="ss_strings_tutorial_try_now_txt">試してみる</string>
+    <string name="ss_strings_usage_guides_txt">サイドセンス、分割画面、ポップアップウィンドウの便利機能を確認できます。</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">アプリランチャーメニューから、ポップアップウィンドウを指定してアプリを自由サイズで起動できます。</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">アプリランチャーメニューからの起動</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">ゲーム中には、Game enhancerメニューからもポップアップウィンドウを起動して、チャットしたりSNSを見たりできます。Game enhancer独自の機能が追加されます。</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Game enhancerメニューからの起動</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">アプリランチャーメニューからタブ切り替えで表示できるマルチウィンドウメニューでは、たった2回のタップ操作で、分割画面の上下2つのアプリを素早く起動できます。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">画面外側の縁を上スライドすると表示されるマルチウィンドウメニューでは、たった2回のタップ操作で、分割画面の上下2つのアプリを素早く起動できます。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">画面端のサイドセンスバーを上スライドすると表示されるマルチウィンドウメニューでは、たった2回のタップ操作で、分割画面の上下2つのアプリを素早く起動できます。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">マルチウィンドウメニューから分割画面を表示</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">分割画面の上側と下側それぞれの候補カードから、直観的に2つのアプリを選べます。候補カードは使用履歴に基づいておすすめされます。</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">マルチウィンドウスイッチを表示するには履歴画面下部にあるマルチウィンドウスイッチアイコンをタップしてください。</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"分割画面の上側と下側それぞれの候補カードから、直観的に2つのアプリを選べます。候補カードは使用履歴に基づいておすすめされます。
+
+マルチウィンドウスイッチを表示するには以下の方法があります。
+・履歴画面下部にあるマルチウィンドウスイッチアイコンをタップする
+・分割画面の上下境界をタップすると表示される、マルチウィンドウスイッチアイコンをタップする"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">マルチウィンドウスイッチから分割画面を表示</string>
+    <string name="ss_strings_via_recents_guide_description_txt">履歴画面に表示されたアプリに対して、ポップアップウィンドウを指定して自由サイズで起動できます。</string>
+    <string name="ss_strings_via_recents_guide_title_txt">履歴画面からの起動</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">サイドセンスメニューから、ポップアップウィンドウを指定してアプリを自由サイズで起動できます。</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">サイドセンスメニューからの起動</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">画面端のサイドセンスバーの上フリックで開くアプリランチャーメニューでは、おすすめのアプリアイコンが並ぶので、素早くアプリを起動できます。</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">メイン画面の上に別のアプリをポップアップウィンドウで起動したい場合もここから起動できます。</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">アプリランチャー</string>
+    <string name="ss_strings_welcome_button_txt">始める</string>
+    <string name="ss_strings_welcome_intro_txt">バーを画面内側にフリックしてみよう</string>
+    <string name="ss_strings_welcome_introduction_txt">画面外側の縁をダブルタップしてみよう</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"画面を分割して2つのアプリを同時に表示できます。上または下に表示するアプリを選択してください。
+マルチウィンドウメニューは画面外側の縁のサイドセンスを使っても表示できます。"</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"画面を分割して2つのアプリを同時に表示できます。上または下に表示するアプリを選択してください。
+マルチウィンドウメニューは画面外側の縁を上にスライドさせても表示できます。"</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">マルチウィンドウ</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 マルチウィンドウ</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"画面外側の縁(サイドセンス)で片手操作が簡単にできます。
+
+ダブルタップでサイドセンスメニューを表示、下スライドでバック操作、上スライドでマルチウィンドウメニューの表示、のようなさまざまな操作ができます。"</string>
+    <string name="ss_strings_welcome_summary_txt">"画面外側の縁をダブルタップすると使い方にあわせて予測されたアプリが表示されます。
+
+上または下に指をスライドするとバック操作になります。"</string>
+    <string name="ss_strings_welcome_title_txt">サイドセンス</string>
+    <string name="ss_strings_window_manager_launcher_txt">Window manager</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s、%2$s</string>
+    <string name="v7_preference_off">OFF</string>
+    <string name="v7_preference_on">ON</string>
+</resources>

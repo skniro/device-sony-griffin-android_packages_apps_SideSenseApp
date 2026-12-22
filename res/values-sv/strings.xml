@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Navigera hem</string>
+    <string name="abc_action_bar_up_description">Navigera uppåt</string>
+    <string name="abc_action_menu_overflow_description">Fler alternativ</string>
+    <string name="abc_action_mode_done">Klar</string>
+    <string name="abc_activity_chooser_view_see_all">Se alla</string>
+    <string name="abc_activitychooserview_choose_application">Välj en app</string>
+    <string name="abc_capital_off">AV</string>
+    <string name="abc_capital_on">PÅ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt + </string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl + </string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">retur</string>
+    <string name="abc_menu_function_shortcut_label">Funktion + </string>
+    <string name="abc_menu_meta_shortcut_label">Meta + </string>
+    <string name="abc_menu_shift_shortcut_label">Skift + </string>
+    <string name="abc_menu_space_shortcut_label">blanksteg</string>
+    <string name="abc_menu_sym_shortcut_label">Symbol + </string>
+    <string name="abc_prepend_shortcut_label">Meny + </string>
+    <string name="abc_search_hint">Sök …</string>
+    <string name="abc_searchview_description_clear">Ta bort frågan</string>
+    <string name="abc_searchview_description_query">Sökfråga</string>
+    <string name="abc_searchview_description_search">Sök</string>
+    <string name="abc_searchview_description_submit">Skicka fråga</string>
+    <string name="abc_searchview_description_voice">Röstsökning</string>
+    <string name="abc_shareactionprovider_share_with">Dela med</string>
+    <string name="abc_shareactionprovider_share_with_application">Dela med %s</string>
+    <string name="abc_toolbar_collapse_description">Komprimera</string>
+    <string name="accessibility_work_profile_app_description">%s för arbetet</string>
+    <string name="bottomsheet_action_collapse">Komprimera</string>
+    <string name="bottomsheet_action_collapse_description">Komprimera arket på nedre delen av skärmen</string>
+    <string name="bottomsheet_action_expand">Utöka</string>
+    <string name="bottomsheet_action_expand_description">Utöka arket på nedre delen av skärmen</string>
+    <string name="bottomsheet_action_expand_halfway">Utöka till hälften</string>
+    <string name="bottomsheet_action_half_expand_description">Utöka arket på nedre delen av skärmen halvvägs</string>
+    <string name="bottomsheet_drag_handle_content_description">Handtag</string>
+    <string name="bottomsheet_state_collapsed">Komprimerat</string>
+    <string name="bottomsheet_state_expanded">Utökat</string>
+    <string name="bottomsheet_state_half_expanded">Halvvägs utökat</string>
+    <string name="call_notification_answer_action">Svara</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Avvisa</string>
+    <string name="call_notification_hang_up_action">Lägg på</string>
+    <string name="call_notification_incoming_text">Inkommande samtal</string>
+    <string name="call_notification_ongoing_text">Pågående samtal</string>
+    <string name="call_notification_screening_text">Ett inkommande samtal filtreras</string>
+    <string name="character_counter_content_description">%1$d av %2$d tecken har angetts</string>
+    <string name="character_counter_overflowed_content_description">Teckengränsen har överskridits: %1$d av %2$d</string>
+    <string name="clear_text_end_icon_content_description">Rensa text</string>
+    <string name="copy">Kopiera</string>
+    <string name="error_a11y_label">Fel: ogiltigt</string>
+    <string name="error_icon_content_description">Fel</string>
+    <string name="expand_button_title">Avancerat</string>
+    <string name="exposed_dropdown_menu_content_description">Visa rullgardinsmenyn</string>
+    <string name="icon_content_description">Dialogikon</string>
+    <string name="item_view_role_description">Flik</string>
+    <string name="m3_loading_indicator_content_description">Läser in</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Fler menyalternativ</string>
+    <string name="material_clock_toggle_content_description">Välj mellan FM och EM</string>
+    <string name="material_hour_24h_suffix">%1$s timmar</string>
+    <string name="material_hour_selection">Ange timme</string>
+    <string name="material_hour_suffix">Klockan %1$s</string>
+    <string name="material_minute_selection">Välj minuter</string>
+    <string name="material_minute_suffix">%1$s minuter</string>
+    <string name="material_slider_range_end">Intervallets slut</string>
+    <string name="material_slider_range_start">Intervallets början</string>
+    <string name="material_slider_value">Värde</string>
+    <string name="material_timepicker_am">FM</string>
+    <string name="material_timepicker_clock_mode_description">Byt till klockläget och ange tid.</string>
+    <string name="material_timepicker_hour">Timme</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_pm">EM</string>
+    <string name="material_timepicker_select_time">Välj tid</string>
+    <string name="material_timepicker_text_input_mode_description">Byt till textinmatningsläget och ange tid.</string>
+    <string name="mtrl_badge_numberless_content_description">Ny avisering</string>
+    <string name="mtrl_checkbox_state_description_checked">Markerad</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Delvis markerad</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Inte markerad</string>
+    <string name="mtrl_chip_close_icon_content_description">Ta bort (%1$s)</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Fler än %1$d nya aviseringar</string>
+    <string name="mtrl_picker_a11y_next_month">Ändra till nästa månad</string>
+    <string name="mtrl_picker_a11y_prev_month">Ändra till föregående månad</string>
+    <string name="mtrl_picker_announce_current_range_selection">Val av startdatum: %1$s – val av slutdatum: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuellt val: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">inget</string>
+    <string name="mtrl_picker_cancel">Avbryt</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Välj datum</string>
+    <string name="mtrl_picker_date_header_unselected">Valt datum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Slutdatum %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ogiltigt format.</string>
+    <string name="mtrl_picker_invalid_format_example">Exempel: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Använd %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ogiltigt intervall.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigera till innevarande år %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigera till år %1$d</string>
+    <string name="mtrl_picker_out_of_range">Utanför intervallet: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendervy</string>
+    <string name="mtrl_picker_pane_title_year_view">Årsvy</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Startdatum–%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–slutdatum</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Välj intervall</string>
+    <string name="mtrl_picker_range_header_unselected">Startdatum–slutdatum</string>
+    <string name="mtrl_picker_save">Spara</string>
+    <string name="mtrl_picker_start_date_description">Startdatum %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Slutdatum</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Startdatum</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">å</string>
+    <string name="mtrl_picker_today_description">Idag %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Byt till kalender som inmatningsläge</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Byt till kalendervy</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Byt till text som inmatningsläge</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Byt till årsvy</string>
+    <string name="mtrl_timepicker_cancel">Avbryt</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Inte angett</string>
+    <string name="password_toggle_content_description">Visa lösenord</string>
+    <string name="preference_copied">%1$s har kopierats till Urklipp.</string>
+    <string name="search_menu_title">Sök</string>
+    <string name="searchview_clear_text_content_description">Rensa text</string>
+    <string name="searchview_navigation_content_description">Tillbaka</string>
+    <string name="settingslib_dismiss_button_content_description">Stäng</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">komprimerades</string>
+    <string name="settingslib_expressive_expanded_state_expanded">helt utökad</string>
+    <string name="settingslib_expressive_text_collapse">Komprimera</string>
+    <string name="settingslib_expressive_text_expand">Utöka</string>
+    <string name="settingslib_spinner_item_not_selected">avmarkerad</string>
+    <string name="settingslib_spinner_item_selected">markerad</string>
+    <string name="side_sheet_accessibility_pane_title">Ark på sidan av skärmen</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Dra med fingret för att återgå till föregående skärm</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Här kan du finjustera plats, storlek och opacitet för fältet. Du kan även flytta fältet direkt genom att trycka på och hålla det.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Ställ in Side sense-fältet</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Visa menyer eller funktioner med Side sense-fältet. Som standard visas Side sense-menyn om du trycker två gånger, om du drar uppåt aktiveras Flerfönstermeny och om du drar nedåt återgår du till föregående skärm. 
+Genom att trycka på och hålla ned fältet kan du flytta det uppåt eller nedåt, eller dit du vill på skärmen."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Du kan enkelt få tillgång till praktiska funktioner med gesterna nedan på Side sense-fältet i kanten på skärmen.
+– Dubbeltryck: Öppna Side sense-menyn
+– Dra uppåt: Öppna Flerfönstermenyn
+– Dra neråt: Föregående skärm (Gå tillbaka)
+
+Med Side sense-menyn kan du snabbt öppna appar samt visa en annan app i ett pop-up-fönster ovanför huvudskärmen.
+Du kan dela skärmen och visa två appar samtidigt med bara en eller två tryckningar från Flerfönstermenyn."</string>
+    <string name="ss_sl_strings_guidance_txt">"Side sense-fältet på sidan av skärmen gör det lätt att använda enheten med en hand. Tryck två gånger om du vill visa appar som föreslås baserat på din enhetsanvändning.
+
+Dra fingret på Side sense-fältet för att återgå till föregående skärm."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Dölj listen och inaktivera Side sense för att förhindra oavsiktiga åtgärder när du interagerar med pekskärmen</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Inaktivera Side sense tillfälligt</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gester]
+Du kan tilldela åtgärder till de tre Side sense-gesterna (trycka två gånger, dra uppåt och dra nedåt). Om du vill göra det öppnar du inställningsskärmen.
+
+[Flerfönster]
+På den här nya menyn kan du välja två appar som ska visas på en delad skärm. Du kan tilldela den här funktionen till en Side sense-gest eller lägga till en genväg till den på startskärmen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gester]
+Du kan tilldela åtgärder till de tre Side sense-gesterna (trycka två gånger, dra uppåt och dra nedåt). Om du vill göra det öppnar du inställningsskärmen.
+
+[21:9 Flerfönster]
+På den här nya menyn kan du välja två appar som ska visas på en delad skärm. Du kan tilldela den här funktionen till en Side sense-gest eller lägga till en genväg till den på startskärmen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nya funktioner i Side sense</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tryck här för mer information</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Nya funktioner tillagda</string>
+    <string name="ss_sl_strings_parameter_title_txt">Känslighet för gester</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Långt</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Längd</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Återställ skjutreglagen</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Visa Side sense-fält</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Hög</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Låg</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Genomskinlighet</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Hög</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Låg</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Du kan även justera guiden för beröringsposition genom att trycka och hålla ned den, sedan dra den uppåt eller nedåt, eller flytta den dit du vill ha den på skärmen.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Bredd</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Smal</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Bredd</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Prova att trycka två gånger på den här listen</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Du kan visa två appar samtidigt genom att dela skärmen. Välj de appar du vill ska visas på skärmens övre och nedre halva.
+Du kan öppna en meny för Flerfönster genom att använda Side sense-fältet på sidan av skärmen."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Du kan visa två appar samtidigt genom att dela skärmen. Välj de appar du vill ska visas på skärmens övre och nedre halva. 
+Dra med fingret på Side sense-fältet för att öppna flerfönstermenyn."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Du kan enkelt få tillgång till praktiska funktioner genom att dubbeltrycka eller dra upp/ner i Side sense-fältet i kanten på skärmen.
+
+Side sense-menyn som öppnas när du dubbeltrycker i fältet innehåller en lista med ikoner för rekommenderade appar så att du snabbt kan öppna appar."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Tryck två gånger på Side sense-fältet på skärmens sida för att visa appar som föreslås baserat på enhetsanvändningen.
+
+Dra med fingret på fältet för att återgå till föregående skärm."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Nedre delen av Flerfönster. Nu kan du välja en app som ska visas i den nedre delen av Flerfönster.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Övre delen av Flerfönster. Nu kan du välja en app som ska visas i den övre delen av Flerfönster.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktiv sida</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Välj app/genväg</string>
+    <string name="ss_strings_add_app_txt">Lägg till en app</string>
+    <string name="ss_strings_add_widget_txt">Lägg till en widget</string>
+    <string name="ss_strings_already_launched_toast">Appen redan öppen</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Ingen app/genväg har tilldelats den här gesten.
+
+Välj en app/genväg att tilldela den här gesten på nästa skärm."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">App/genväg är inte tillgänglig</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Startappmeny</string>
+    <string name="ss_strings_app_launcher_menu_txt">Startappmeny</string>
+    <string name="ss_strings_app_launcher_txt">Startapp</string>
+    <string name="ss_strings_app_name_txt">Side sense</string>
+    <string name="ss_strings_app_not_available_txt">Appen är inte tillgänglig</string>
+    <string name="ss_strings_assist_entry_txt">Tryck här för att få ut det mesta av din Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatiskt</string>
+    <string name="ss_strings_back_operation_summary_txt">Dra fingret längs sensorn på sidan av skärmen för att återgå till föregående panel</string>
+    <string name="ss_strings_back_operation_title_txt">Tillbaka</string>
+    <string name="ss_strings_button_activate_txt">Aktivera</string>
+    <string name="ss_strings_button_later_txt">Senare</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Side sense detekterar automatiskt positioner som berörs av användaren</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Ställ in en position där Side sense fungerar och hur din beröring detekteras</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurera beröringsposition</string>
+    <string name="ss_strings_customization_settings_txt">Anpassning av Side sense</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Rotera automatiskt</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Med instrumentpanelen kan du snabbt ändra eller kontrollera status för dina mest använda inställningar.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Extradimmat</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Ficklampa</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobildata</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Skärmbild</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Dra nedåt på listen: Gå tillbaka</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Dra uppåt på listen: Öppna startappmenyn</string>
+    <string name="ss_strings_dashboard_txt">Instrumentpanel</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wifi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Vill du stänga av Side sense?
+
+Du kan aktivera det igen i inställningarna senare."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Inaktivera</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Side sense har upptäckt upprepad dubbeltryckning</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Använd Instr.panel</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">När du snabbt vill aktivera eller inaktivera nätverket kan du, med en hand, dra Side Sense-fältet inåt mot skärmen för att snabbt visa Instrumentpanelen.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Du kan ändra tilldelningar av gestfunktion från inställningar.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Instrumentpanel är tillgänglig</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Du kan anpassa åtgärden som är tilldelad respektive gest från inställningar.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Du kan komma åt menyer och praktiska funktioner när som helst med en enkel åtgärd genom gester (Dra inåt mot skärmen/Dra uppåt/Dra nedåt) på Side sense-fältet vid skärmens kant.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Side sense-fält tillgängligt</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Side sense är inte tillgänglig för tillfället.
+Aktivera denna inställning för att använda Side sense igen."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Du kan nu använda Side sense</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">För att använda denna funktionen aktiverar du \"Side sense\" > \"Visa ovanpå andra appar\" på den efterföljande skärmen.</string>
+    <string name="ss_strings_do_not_show_again_txt">Visa inte igen</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">En dubbeltryckning på menylisten maximerar pop-up-fönstret eller återställer till den ursprungliga storleken.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Även när listen är doltdkan du visa menyn från genvägar som startappen på startskärmen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Även om fältet är dolt kan du visa menyn från genvägar som Fönsterhanterare på startskärmen.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Använda Side sense-fält</string>
+    <string name="ss_strings_enabled_app_summary_txt">Du kan välja att visa eller dölja Side sense-fält för respektive app</string>
+    <string name="ss_strings_enabled_app_title_txt">Välj appar som använder Side sense-fält</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Stäng pop-up-fönstret och försök igen</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Beröringsposition</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuellt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Inget valt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Öppna app/genväg</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Öppna startappmeny</string>
+    <string name="ss_strings_gesture_category_general_txt">Allmänt</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meny</string>
+    <string name="ss_strings_gesture_category_other_txt">Övrigt</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Genväg</string>
+    <string name="ss_strings_gesture_dashboard_txt">Öppna instrumentpanel</string>
+    <string name="ss_strings_gesture_double_tap_txt">Trycka till två gånger på</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Öppna Flerfönsterväxling</string>
+    <string name="ss_strings_gesture_flick_down_txt">Dra nedåt</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Dra inåt mot skärmen</string>
+    <string name="ss_strings_gesture_flick_up_txt">Dra uppåt</string>
+    <string name="ss_strings_gesture_home_txt">Öppna startskärmen</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Öppna senast använda app</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Öppna flerfönstermeny</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Återgå till föregående skärm</string>
+    <string name="ss_strings_gesture_none_txt">Gör inget</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Öppna aviseringspanelen</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktivera enhandsläge</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Öppna senast använda appar</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ta skärmdump</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Öppna meny för Side sense</string>
+    <string name="ss_strings_gesture_slide_down_txt">Dra nedåt</string>
+    <string name="ss_strings_gesture_slide_up_txt">Dra uppåt</string>
+    <string name="ss_strings_gesture_summary_txt">Anpassa praktiska funktioner som kan aktiveras med gester. Exempelvis kan du ta skärmbilder eller öppna appar med en enda åtgärd.</string>
+    <string name="ss_strings_gesture_title_txt">Tilldelningar av gestfunktion</string>
+    <string name="ss_strings_guidance_desc1_txt">Du kan enkelt få tillgång till praktiska funktioner med gesterna nedan på Side sense-fältet i kanten på skärmen.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Dra inåt mot skärmen: Öppna instrumentpanelen</string>
+    <string name="ss_strings_guidance_desc3_txt">- Dra uppåt: Öppna startappmenyn</string>
+    <string name="ss_strings_guidance_desc4_txt">- Dra neråt: Föregående skärm (Gå tillbaka)</string>
+    <string name="ss_strings_guidance_desc5_txt">Du kan snabbt ändra eller kontrollera status för dina mest använda inställningar från instrumentpanelen.</string>
+    <string name="ss_strings_guidance_desc6_txt">Med startappmenyn kan du snabbt öppna appar och visa en annan app i ett popup-fönster ovanför huvudskärmen. Du kan öppna flerfönstermenyn som delar upp skärmen och visar två appar samtidigt.</string>
+    <string name="ss_strings_guidance_desc_txt">Du kan starta appar, styra navigeringsfältet och mycket mer genom att utföra gester på Side Sense-fältet i skärmens kant.</string>
+    <string name="ss_strings_guidance_entry_txt">Tryck här om du vill läsa mer om Side sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensorer på sidan av skärmen gör det enkelt att använda enheten med en hand. Som standard visas förutsedda appar baserat på din enhetsanvändning om du trycker två gånger, om du drar uppåt aktiveras läget för flera fönster och om du drar nedåt återgår du till föregående skärm.</string>
+    <string name="ss_strings_guidance_txt">"Sensorer på sidan av skärmen gör det lätt att använda enheten med en hand. Tryck två gånger om du vill visa appar som föreslås baserat på din enhetsanvändning.
+
+Dra uppåt eller nedåt med fingret för att återgå till föregående skärm."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Du kan när som helst gå tillbaka till guiden från Inställningar > Användning och visning > Multikörningsguider</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Du kan när som helst gå tillbaka till guiden från Inställningar > Utseende > Multikörningsguider</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Se beskrivningar för delad skärm och Side sense-funktioner</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Beskrivningar för delad skärm, pop-up-fönster och Side sense-funktioner</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Multikörningsguider</string>
+    <string name="ss_strings_guide_top_title_txt">Multikörningsguider</string>
+    <string name="ss_strings_hpc_desc_txt">Du kan styra hörlursinställningarna direkt från instrumentpanelen</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Du kan styra inställningarna för hörlurar direkt från Side sense-menyn</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Lägg till hörlurskontroller</string>
+    <string name="ss_strings_hpc_notification_content_txt">Du kan styra inställningarna för hörlurar direkt från Side sense-menyn</string>
+    <string name="ss_strings_hpc_notification_title_txt">Justera enkelt inställningarna för hörlurar</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Slå på Side sense på nästa skärm</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">LÄGG TILL</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Vill du lägga till en kontrollpanel för hörlurar här?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Det här alternativet möjliggör användning av Side sense på skärmen till exempel när enhetens kant täcks av ett fodral</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Använd på skärmens innerkant</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tryck här för att förutse appar bättre</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Tillåt åtkomst till platsdata för att få bättre förslag på appar för menyn på Side sense</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Få bättre förslag</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Starta från aviseringar</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktivera Side sense på låsskärm</string>
+    <string name="ss_strings_lockscreen_txt">Visa menyn för Side sense på låsskärmen</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Långsamt</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Mycket långsamt</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Standard</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Snabbt</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Välj ett snabbare alternativ för att korta tiden för att trycka länge innan listen eller den flytande ikonen kan flyttas.</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Hastighet för att dra</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Huvud- och pop-up-fönster</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Passar för snabba, tillfälliga åtgärder.
+Du kan öppna ett maximerat pop-up-fönster från en avisering, som i exemplet nedan:
+1. När du visar en webbläsare på huvudskärmen får du en avisering.
+2. Du öppnar e-postappen i ett pop-up-fönster.
+3. Du läser och besvarar mejlet.
+4. Du stänger pop-up-fönstret varpå huvudskärmen återgår till sitt ursprungliga läge.
+
+* Om du, i steg 1, använder två appar på delad skärm, som video och webbläsare, kommer läget för dessa två appar att bevaras tills du återgår till huvudskärmen i steg 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximera</string>
+    <string name="ss_strings_menu_all_apps_txt">Alla appar</string>
+    <string name="ss_strings_menu_more_apps_txt">Fler appar</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Flerfönster</string>
+    <string name="ss_strings_menu_not_available_txt">Menyn för Side sense kan inte användas nu</string>
+    <string name="ss_strings_menu_notification_txt">Avisering</string>
+    <string name="ss_strings_menu_onehand_txt">Enhandsläge</string>
+    <string name="ss_strings_menu_screenshot_txt">Ta skärmbild</string>
+    <string name="ss_strings_menu_settings_txt">Avancerat</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Tryck på knappen minimera för att minimera pop-up-fönstret. Visa pop-up-fönstret igen genom att trycka på det i skärmen Senaste appar.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimera</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Dra menylisten för att flytta pop-up-fönstret.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Flytta</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Lägg till ett par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Ingen app vald</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Nedre</string>
+    <string name="ss_strings_multi_window_cancel_txt">Avsluta flerfönster</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Tre par appar visas på flerfönstermenyn. Du kan skapa dessa par själv, annars rekommenderas par av Flerfönster baserat på din appanvändning.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Du kan skapa genvägar för par med appar du använder ofta. De visas på flerfönstermenyn.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Parinställningar</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Det här är en genväg till flerfönstermenyn. Eftersom menyn tillhör funktionerna i Sidosensor måste Sidosensor vara aktiverad i inställningarna för att den ska kunna användas.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Gå till Inställningar</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Flerfönster</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Flerfönster</string>
+    <string name="ss_strings_multi_window_done_txt">Spara</string>
+    <string name="ss_strings_multi_window_launcher_txt">Flerfönster</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Flerfönster</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Ändra</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Välj app</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Du kan ställa in två av dina favoritappar som par så att du öppnar båda med en enda tryckning</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Flerfönstermeny</string>
+    <string name="ss_strings_multi_window_not_available_txt">Funktionen kan inte användas när %s används</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Vill du ta bort det valda paret eller paren från flerfönstermenyn?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Ta bort par</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Meny för Side sense</string>
+    <string name="ss_strings_multi_window_summary1_txt">Du kan visa två appar samtidigt genom att dela skärmen. Välj de appar du vill ska visas på skärmens övre och nedre halva.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Du kan också växla till flerfönstermenyn från menyn startapp.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Välj app som ska visas i det nedre fönstret</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Välj app som ska visas i det övre fönstret</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Växla fönster</string>
+    <string name="ss_strings_multi_window_swap_txt">Växla fönster</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Flerfönster</string>
+    <string name="ss_strings_multi_window_top_app_txt">Övre</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Visa Multikörningsguider</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Du kan dela skärmen för att visa och kontrollera två appar samtidigt.
+Exempelvis kan du utnyttja den höga skärmen för att visa en horisontell video på skärmens övre del medan du skrollar på en fullstorleks webbsida på nedre delen.
+
+* Vissa appar har inte stöd för delad skärm"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Mer om delad skärm (Flerfönster)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Utnyttja skärmens höjd och visa två appar samtidigt</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Delad skärm (flera fönster)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Rekommenderade appar visas, liknande startappmenyn så att du snabbt kan öppna två appar på delad skärm.
+Klicka på rutan bredvid menyn och klicka sedan på en appikon för att specificera vilka appar du vill visa uppe och nere."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Rekommenderade appar visas, liknande din Side sense-meny, så att du snabbt kan öppna två appar på delad skärm.
+Klicka på rutan bredvid menyn och klicka sedan på en appikon för att specificera vilka appar du vill visa uppe och nere."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Mer om Side sense och Flerfönstermenyn</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Flerfönstermeny</string>
+    <string name="ss_strings_mute_dialog_title_txt">Tysta Side sense-fält</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Du kan välja att dölja Side-sense-fältet i vissa appar för att göra det enklare att fokusera på eller navigera i den appen.
+
+För att dölja Side sense-fältet när du använder en app ska du stänga av den appens reglage i listan på nästa skärm."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Du kan när som helst ändra dessa inställningar i Inställningar > System > Rörelser > Side sense > Anpassning av Side sense > Välj appar som använder Side sense-fältet</string>
+    <string name="ss_strings_mute_title_txt">Tysta Side sense</string>
+    <string name="ss_strings_not_available_landscape_txt">För att använda funktionen i Liggande läge ska du först starta den i Stående läge</string>
+    <string name="ss_strings_notification_content_txt">Tryck här om du vill läsa mer</string>
+    <string name="ss_strings_notification_entry_txt">Så fungerar Side sense</string>
+    <string name="ss_strings_notification_title_txt">Använd enheten med en hand</string>
+    <string name="ss_strings_onehand_not_available_txt">Enhandsläge är inte tillgängligt nu</string>
+    <string name="ss_strings_onehand_off_toast_txt">Enhandsläge kan aktiveras i Skärm</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Standard</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Långsamt</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Mycket långsamt</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Justera hastigheten för att trycka till två gånger</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Hastighet för att trycka två gånger</string>
+    <string name="ss_strings_parameter_slide_default_txt">Standard</string>
+    <string name="ss_strings_parameter_slide_long_txt">Långt</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kort</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Justera rörelselängden för att dra uppåt/nedåt</string>
+    <string name="ss_strings_parameter_slide_title_txt">Längd för att dra</string>
+    <string name="ss_strings_parameter_summary_txt">Justera hastigheten för gestinmatning och längden för att dra</string>
+    <string name="ss_strings_parameter_title_txt">Känslighet</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Appinfo</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Appen kräver följande behörigheter för att utföra åtgärden.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Om du vill bevilja behörigheter går du till Info om appen > Behörigheter.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Det gick inte att fortsätta</string>
+    <string name="ss_strings_permission_rationale_location_txt">För att kontrollera Bluetooth-funktionerna</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Denna skärm har förändrats i Android 17. Du kan öppna en app i ett pop-up-fönster från skärmen med senaste appar.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Visa och använd en andra appar i ett överläggsfönster ovanpå huvudskärmen.
+Kombinera med delad skärm för att visa flera appar samtidigt.
+Pop-up-fönster kan öppnas som antingen maximerat eller möjligt att ändra storlek.
+
+*Pop-up-fönster kanske inte är tillgängligt i vissa appar.
+*Pop-up-fönster kanske inte är tillgängligt beroende på inställda villkor i apparna på huvudskärmen."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Mer om pop-up-fönster</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Visa och använd en annan app i ett överläggsfönster ovanpå huvudskärmen</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Pop-up-fönster</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (inte installerat)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Vill du ta bort den eller de valda apparna från menyn för Side sense?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Ta bort app(ar)</string>
+    <string name="ss_strings_remove_txt">Radera</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Vill du ta bort den eller de valda widgetarna från menyn för %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Ta bort widget(ar)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Ändra storlek på Pop-up-fönstret genom att dra i ett av de fyra hörnen.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Ändra storlek</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"De 8 bästa apparna/genvägarna som förutspås baserat på din enhetsanvändning visas i startappmenyn (huvudmeny och popup-meny).
+Om du vill visa dina favoritappar/genvägar kan du lägga till dem manuellt i listan nedan. Det maximala antalet objekt är 12, men fler objekt kan läggas till med funktionen Rekommenderad."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"I menyn för Side sense visas dina åtta vanligaste appar/genvägar baserat på din enhetsanvändning.
+Om du vill visa dina föredragna appar/genvägar kan du lägga till dem manuellt i listan nedan. Max antal objekt är tolv men du kan lägga till fler med funktionen Rekommenderade."</string>
+    <string name="ss_strings_select_app_description_txt">På menyn för Side sense visas automatiskt 8 appar som föreslås baserat på din appanvändning. Du kan även välja önskade appar. Om antalet valda appar understiger 8 läggs resten till av Side sense.</string>
+    <string name="ss_strings_select_app_txt">Välj appar som ska visas</string>
+    <string name="ss_strings_select_widget_description_txt">Du kan lägga till, ta bort eller ändra ordningen för alla widgetar som ska visas på menyn för Side sense.</string>
+    <string name="ss_strings_select_widget_txt">Välj widgetar</string>
+    <string name="ss_strings_settings_off_txt">Av</string>
+    <string name="ss_strings_settings_on_txt">På</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Välj genvägar som ska visas i menyn för Side sense</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Rekommenderade</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Det här är en genväg till menyn för Side sense. Side sense måste vara aktiverat i inställningarna för att den ska kunna användas.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Anpassa vilka appar som ska visas i huvudfönstret (helskärm)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Meny för Side sense</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s kan inte användas med flera fönster</string>
+    <string name="ss_strings_side_sense_not_available_txt">Funktionen kan inte användas nu</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tryck på rutan för att välja en app att öppna</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Välj en app att öppna i ett pop-up-fönster</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Side sense har stängts av</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Öppna menyer och funktioner genom att dra inåt mot skärmen eller dra uppåt eller nedåt på listen på sidan av skärmen.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Även när du använder en app kan du snabbt och enkelt använda dessa gester med en hand och utan att behöva gå tillbaka till startskärmen.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Du kan anpassa åtgärden som är tilldelad respektive gest.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Öppna menyer och funktioner genom att dra inåt mot skärmen eller dra uppåt eller nedåt på listen på sidan av skärmen</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Dubbelklicka eller dra fingret uppåt eller neråt längs skärmens kant för att öppna menyer och funktioner.
+Även när du använder en app kan du snabbt och enkelt använda dessa gester med en hand och utan att behöva gå tillbaka till startskärmen.
+
+– Dubbeltryck: Öppna Side sense-menyn
+– Dra uppåt: Öppna Flerfönstermenyn
+– Dra neråt: Föregående skärm (Gå tillbaka)
+Du kan anpassa åtgärden som är tilldelad respektive gest."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Kom åt menyer och funktioner genom att dubbelklicka eller dra reglaget på skärmens sida uppåt eller neråt.
+Även när du använder en app kan du snabbt och enkelt använda dessa gester med en hand och utan att behöva gå tillbaka till startskärmen.
+
+– Dubbeltryck: Öppna Side sense-menyn
+– Dra uppåt: Öppna Flerfönstermenyn
+– Dra neråt: Föregående skärm (Gå tillbaka)
+Du kan anpassa åtgärden för varje gest.
+
+* Ändra plats för fältet genom att trycka och hålla för att sedan flytta det. Dessutom kan du, om du flyttar fältet mot skärmens mitt, ändra det till en cirkel som du kan placera var du vill. Med gesterna ovan, som utför de åtgärder du tilldelat dem, kan du interagera med cirkeln."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Visa Side sense-guide</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Mer info om Side sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Dubbelklicka eller dra fingret uppåt eller neråt längs skärmens kant för att öppna menyer och funktioner</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Kom åt menyer och funktioner med dubbelklick eller dra reglaget på skärmens sida uppåt eller neråt</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Rekommenderade appar visas baserat på din användningshistorik så att du snabbt kan öppna en app. Du kan även visa aviseringar och öppna funktioner som Enhandsläge.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Rekommenderade appar visas baserat på din användningshistorik så att du snabbt kan öppna en app.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Ändra Side sense-inställningar</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Du kan komma åt menyer och praktiska funktioner när som helst med en enda åtgärd</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Anpassning av menyer</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Fönsterhanterare (menyer)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menyinställningar</string>
+    <string name="ss_strings_subheader_settings_txt">Inställningar</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Inställningar för Side sense-fältet</string>
+    <string name="ss_strings_subheader_txt">Gester</string>
+    <string name="ss_strings_toucharea_height_max_txt">Långt</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_strings_toucharea_height_txt">Längd</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Återställ skjutreglagen</string>
+    <string name="ss_strings_toucharea_summary_both_txt">på båda sidor</string>
+    <string name="ss_strings_toucharea_summary_left_txt">på vänster sida</string>
+    <string name="ss_strings_toucharea_summary_right_txt">på höger sida</string>
+    <string name="ss_strings_toucharea_title_txt">Aktiverad sida</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Hög</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Låg</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Justera transparensen för en guide som indikerar Side senses beröringsposition</string>
+    <string name="ss_strings_toucharea_transparency_txt">Genomskinlighet</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Hög</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Låg</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_strings_transform_popup_title_txt">Pop-up-fönster</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tryck två gånger lite långsammare</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tryck två gånger lite snabbare</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tryck på samma ställe två gånger</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Prova att trycka två gånger</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"På nästa sida kan du öva på att trycka två gånger.
+Du kan öppna menyn för Side sense från alla skärmar genom att trycka två gånger på skärmens kant och växla mellan appar utan att återgå till startskärmen med mera."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Trycka till två gånger på</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Avsluta självstudie</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Du kan även ändra hastighet för att trycka två gånger och längd för att dra i inställningarna.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Du har slutfört alla lektioner</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Du kan öva på att använda Side sense genom att trycka två gånger eller dra fingret längs skärmens vänstra eller högra kant.
+Obs! Det här är en självstudie och menyn för Side sense och andra funktioner aktiveras inte."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Låt oss prova att använda Side sense</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Avsluta lektion</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Tryck på skärmens kant, inte på enhetens kant.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Tryck lite närmare enhetens kant</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Om du vill öva igen stänger du och öppnar skärmen igen.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Lyckades!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Nästa lektion</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Du ser var Side sense har upptäckt din tryckning.
+Använd skärmens kant."</string>
+    <string name="ss_strings_tutorial_next_txt">Nästa</string>
+    <string name="ss_strings_tutorial_previous_txt">Föregående</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">I den här lektionen får du öva på att trycka två gånger</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">I den här lektionen får du öva på att dra nedåt</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">I den här lektionen får du öva på att dra uppåt</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Prova att dra nedåt</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Prova till sist att dra nedåt.
+Genom att göra det kan du enkelt återgå till föregående skärm med Side sense, även när du inte kan nå bakåtknappen med fingret."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Dra nedåt</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Dra fingret lite längre</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Dra fingret lite långsammare</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Prova att dra uppåt</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"På nästa sida kan du öva på att dra uppåt.
+Med den här funktionen visas flerfönstermenyn, som kan öppnas från alla skärmar med Side sense."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Dra uppåt</string>
+    <string name="ss_strings_tutorial_start_txt">LÄR KÄNNA Side sense</string>
+    <string name="ss_strings_tutorial_try_now_txt">Prova nu</string>
+    <string name="ss_strings_usage_guides_txt">Du kan testa praktiska funktioner med Side Sense, delad skärm och pop-up-fönster.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Du kan starta en app i ett pop-up-fönster som kan ändras i storlek från startappmenyn.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Öppna från startappmeny</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Du kan chatta med vänner eller kolla sociala medier medan du spelar genom att öppna ett pop-up-fönster från Spelförbättraremenyn. Funktioner som är unika för Spelförbättrare blir tillgängliga.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Öppna från Spelförbättrare</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">I flerfönstermenyn som visas när du väljer fliken i startappmenyn kan du snabbt starta två appar i delad skärm med bara två tryckningar.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">I Flerfönstermenyn, som visas när du drar uppåt på skärmens kant, kan du snabbt öppna två appar på delad skärm med bara två tryck.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">I Flerfönstermenyn, som visas när du drar uppåt i Side sense-fältet, kan du snabbt öppna två appar på delad skärm med bara två klickningar.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivera delad skärm från din Flerfönstermeny</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Du kan intuitivt välja appar för övre och nedre fönster från kort med rekommenderade appar. Apparna som visas rekommenderas baserat på din användningshistorik.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Tryck på ikonen för Flerfönsterväxling som finns längst ner på skärmen med senaste appar för att visa Flerfönsterväxling.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Du kan intuitivt välja appar för övre och nedre fönster från kort med rekommenderade appar. Apparna som visas rekommenderas baserat på din användningshistorik.
+
+Använd följande metoder för att visa Flerfönsterväxling:
+– Tryck på ikonen för Flerfönsterväxling som finns längst ner på skärmen med senaste appar
+– Tryck på ikonen för Flerfönsterväxling som visas efter du trycker på gränsen mellan övre och nedre fönster på delad skärm"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivera delad skärm från Flerfönsterväxling</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Du kan specificera en app på skärmen med senaste appar att öppnas i ett pop-up-fönster som det är möjligt att ändra storlek på.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Öppna från skärmen med senaste appar</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Du kan öppna en app i ett pop-up-fönster som det är möjligt att ändra storlek på från Side sense-menyn.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Öppna från Side sense-menyn</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Startappmenyn som öppnas när du drar uppåt på Side sense-fältet i kanten av skärmen innehåller en lista med rekommenderade appikoner så att du snabbt kan öppna appar.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Du kan också starta appar härifrån när du vill använda dem i ett pop-up-fönster ovanpå huvudskärmen.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Startapp</string>
+    <string name="ss_strings_welcome_button_txt">Starta</string>
+    <string name="ss_strings_welcome_intro_txt">Försök att dra listen inåt mot skärmen</string>
+    <string name="ss_strings_welcome_introduction_txt">Prova att trycka två gånger på sensorn på sidan av skärmen</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Du kan visa två appar samtidigt genom att dela skärmen. Välj en app som ska visas upptill och nedtill.
+Du kan även öppna en meny för Flerfönster med hjälp av Side sense vid skärmens kant."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Du kan dela skärmen och visa två appar samtidigt. Välj de appar som ska visas överst och nederst.
+Dra fingret uppåt längs skärmens kant för att öppna flerfönstermenyn."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Flerfönster</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Flerfönster</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensorer på skärmens sida gör det enkelt att använda enheten med en hand.
+Du kan t.ex. trycka två gånger för att visa Side sense-menyn, dra nedåt för att återgå till föregående skärm eller uppåt för att visa flerfönstermenyn."</string>
+    <string name="ss_strings_welcome_summary_txt">"Tryck två gånger på sensorn på sidan av skärmen för att visa appar som föreslås baserat på din enhetsanvändning.
+
+Dra uppåt eller nedåt med fingret för att återgå till föregående skärm."</string>
+    <string name="ss_strings_welcome_title_txt">Side sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">Fönsterhanterare</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">AV</string>
+    <string name="v7_preference_on">PÅ</string>
+</resources>

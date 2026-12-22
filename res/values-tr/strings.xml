@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Eve gidiş yolunu göster</string>
+    <string name="abc_action_bar_up_description">Yukarı git</string>
+    <string name="abc_action_menu_overflow_description">Diğer seçenekler</string>
+    <string name="abc_action_mode_done">Bitti</string>
+    <string name="abc_activity_chooser_view_see_all">Tümünü göster</string>
+    <string name="abc_activitychooserview_choose_application">Bir uygulama seçin</string>
+    <string name="abc_capital_off">KAPAT</string>
+    <string name="abc_capital_on">AÇ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">sil</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Üst Karakter+</string>
+    <string name="abc_menu_space_shortcut_label">boşluk</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menü+</string>
+    <string name="abc_search_hint">Ara…</string>
+    <string name="abc_searchview_description_clear">Sorguyu temizle</string>
+    <string name="abc_searchview_description_query">Arama sorgusu</string>
+    <string name="abc_searchview_description_search">Ara</string>
+    <string name="abc_searchview_description_submit">Sorguyu gönder</string>
+    <string name="abc_searchview_description_voice">Sesli arama</string>
+    <string name="abc_shareactionprovider_share_with">Şununla paylaş:</string>
+    <string name="abc_shareactionprovider_share_with_application">%s ile paylaş</string>
+    <string name="abc_toolbar_collapse_description">Daralt</string>
+    <string name="accessibility_work_profile_app_description">%s (İş)</string>
+    <string name="bottomsheet_action_collapse">Daralt</string>
+    <string name="bottomsheet_action_collapse_description">Alt sayfayı daralt</string>
+    <string name="bottomsheet_action_expand">Genişlet</string>
+    <string name="bottomsheet_action_expand_description">Alt sayfayı genişlet</string>
+    <string name="bottomsheet_action_expand_halfway">Yarım genişlet</string>
+    <string name="bottomsheet_action_half_expand_description">Alt sayfayı yarım genişlet</string>
+    <string name="bottomsheet_drag_handle_content_description">Sürükleme tutamacı</string>
+    <string name="bottomsheet_state_collapsed">Daraltıldı</string>
+    <string name="bottomsheet_state_expanded">Genişletildi</string>
+    <string name="bottomsheet_state_half_expanded">Yarım genişletildi</string>
+    <string name="call_notification_answer_action">Yanıtla</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Reddet</string>
+    <string name="call_notification_hang_up_action">Kapat</string>
+    <string name="call_notification_incoming_text">Gelen arama</string>
+    <string name="call_notification_ongoing_text">Devam eden arama</string>
+    <string name="call_notification_screening_text">Gelen arama süzülüyor</string>
+    <string name="character_counter_content_description">Girilen karakter: %1$d / %2$d</string>
+    <string name="character_counter_overflowed_content_description">Karakter sınırı aşıldı %1$d / %2$d</string>
+    <string name="clear_text_end_icon_content_description">Metni temizle</string>
+    <string name="copy">Kopyala</string>
+    <string name="error_a11y_label">Hata: geçersiz</string>
+    <string name="error_icon_content_description">Hata</string>
+    <string name="expand_button_title">Gelişmiş</string>
+    <string name="exposed_dropdown_menu_content_description">Açılır menüyü göster</string>
+    <string name="icon_content_description">İletişim kutusu simgesi</string>
+    <string name="item_view_role_description">Sekme</string>
+    <string name="m3_loading_indicator_content_description">Yükleniyor</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Taşma menüsü</string>
+    <string name="material_clock_toggle_content_description">"ÖÖ veya ÖS'yi seçin"</string>
+    <string name="material_hour_24h_suffix">%1$s saat</string>
+    <string name="material_hour_selection">Saat seçin</string>
+    <string name="material_hour_suffix">Saat %1$s</string>
+    <string name="material_minute_selection">Dakikayı seçin</string>
+    <string name="material_minute_suffix">%1$s dakika</string>
+    <string name="material_slider_range_end">Aralık sonu</string>
+    <string name="material_slider_range_start">Aralık başlangıcı</string>
+    <string name="material_slider_value">Değer</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Zaman girişi için saat moduna geçin.</string>
+    <string name="material_timepicker_hour">Saat</string>
+    <string name="material_timepicker_minute">Dakika</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Zamanı seçin</string>
+    <string name="material_timepicker_text_input_mode_description">Zaman girişi için metin girişi moduna geçin.</string>
+    <string name="mtrl_badge_numberless_content_description">Yeni bildirim</string>
+    <string name="mtrl_checkbox_state_description_checked">İşaretlendi</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Kısmi olarak işaretlendi</string>
+    <string name="mtrl_checkbox_state_description_unchecked">İşaretlenmedi</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s içeriğini kaldır</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d adetten fazla yeni bildirim</string>
+    <string name="mtrl_picker_a11y_next_month">Sonraki aya değiştir</string>
+    <string name="mtrl_picker_a11y_prev_month">Önceki aya değiştir</string>
+    <string name="mtrl_picker_announce_current_range_selection">Başlangıç tarihi seçimi: %1$s – Bitiş tarihi seçimi: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Geçerli seçim: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">yok</string>
+    <string name="mtrl_picker_cancel">İptal</string>
+    <string name="mtrl_picker_confirm">Tamam</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Tarih Seçin</string>
+    <string name="mtrl_picker_date_header_unselected">Seçilen tarih</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Bitiş tarihi: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Geçersiz biçim.</string>
+    <string name="mtrl_picker_invalid_format_example">Örnek: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Tarih biçimi: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Geçersiz aralık.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Geçerli yıla (%1$d) git</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d yılına git</string>
+    <string name="mtrl_picker_out_of_range">İzin verilen aralığın dışında: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Takvim görünümü</string>
+    <string name="mtrl_picker_pane_title_year_view">Yıl görünümü</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Başlangıç tarihi – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Bitiş tarihi</string>
+    <string name="mtrl_picker_range_header_selected">%1$s-%2$s</string>
+    <string name="mtrl_picker_range_header_title">Aralık Seçin</string>
+    <string name="mtrl_picker_range_header_unselected">Başlangıç tarihi - Bitiş tarihi</string>
+    <string name="mtrl_picker_save">Kaydet</string>
+    <string name="mtrl_picker_start_date_description">Başlangıç tarihi: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tarih</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Bitiş tarihi</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Başlangıç tarihi</string>
+    <string name="mtrl_picker_text_input_day_abbr">g</string>
+    <string name="mtrl_picker_text_input_month_abbr">a</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Bugün, %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Takvim giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Takvim görünümüne geç</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Metin giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Yıl görünümüne geç</string>
+    <string name="mtrl_timepicker_cancel">İptal</string>
+    <string name="mtrl_timepicker_confirm">Tamam</string>
+    <string name="not_set">Ayarlanmadı</string>
+    <string name="password_toggle_content_description">Şifreyi göster</string>
+    <string name="preference_copied">\"%1$s\" panoya kopyalandı.</string>
+    <string name="search_menu_title">Ara</string>
+    <string name="searchview_clear_text_content_description">Metni temizle</string>
+    <string name="searchview_navigation_content_description">Geri</string>
+    <string name="settingslib_dismiss_button_content_description">Kapat</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">daraltıldı</string>
+    <string name="settingslib_expressive_expanded_state_expanded">tamamen genişletildi</string>
+    <string name="settingslib_expressive_text_collapse">Daralt</string>
+    <string name="settingslib_expressive_text_expand">Genişlet</string>
+    <string name="settingslib_spinner_item_not_selected">seçilmedi</string>
+    <string name="settingslib_spinner_item_selected">seçildi</string>
+    <string name="side_sheet_accessibility_pane_title">Yan Sayfa</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Önceki ekrana dönmek için parmağınızla kaydırın</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Buradan çubuk konumunda, boyutunda ve opaklığında hassas ayarlamalar yapabilirsiniz. Ayrıca, doğrudan üzerine basılı tutarak çubuğu kaldırabilirsiniz.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Yn sensör çubğnu yapılndr</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Yan sensör çubuğunu kullanarak menüleri veya fonksiyonları görüntüleyin. Varsayılan olarak, iki kez dokunmak Yan sensör menüsünü gösterir, yukarı kaydırmak Çoklu pencere menüsünü gösterir ve aşağı kaydırmak önceki ekrana döndürür. 
+Çubuğa dokunup basılı tuttuktan sonra sürükleyebilir, aşağı ve yukarı veya ekranda dilediğiniz yere taşıyabilirsiniz."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Ekranın kenar kısmında bulunan Yan sensör çubuğunda aşağıdaki hareketleri gerçekleştirerek yararlı fonksiyonlara kolayca erişin.
+- İki kez dokunma: Yan sensör menüsünü açar
+- Yukarı kaydırma: Çoklu pencere menüsünü açar
+- Aşağı kaydırma: Önceki ekran (Geri dönme)
+
+Yan sensör menüsü uygulamaları hızlıca açmanızı ve başka bir uygulamayı ana ekranın üstünde, bir açılır pencere içinde görüntülemenizi de sağlar.
+Çoklu pencere menüsünde gerçekleştirebileceğiniz sadece bir veya iki dokunuşla ekranı bölebilir ve iki uygulamayı aynı anda görüntüleyebilirsiniz."</string>
+    <string name="ss_sl_strings_guidance_txt">"Ekranın kenarındaki Yan sensör, cihazı tek elle kullanmanızı kolaylaştırır. Cihaz kullanımınıza göre tahmin edilen uygulamaları görmek için iki kez dokunun.
+
+Önceki ekrana dönmek için Yan sensör çubuğunu parmağınızla kaydırın."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Çubuğu gizleyin ve dokunmatik ekranla etkileşim kurarken istenmeyen işlemleri önlemek için Yan sensörü devre dışı bırakın.</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Yan snsörü geçici dvre dş bırkn</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Hareketler]
+Üç Yan sensör hareketinden herhangi biri için (iki kez dokunma, yukarı kaydırma, aşağı kaydırma) işlem atayabilirsiniz. Bunu değiştirmek için ayarlar ekranına gidin.
+
+[Çoklu pencere]
+Bu yeni menü, bölünmüş ekranda görüntülemek üzere iki uygulama seçmenize olanak tanır. Bu özelliği bir Yan sensör hareketine atayabilir veya kısayolunu Ana ekrana ekleyebilirsiniz."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Hareketler]
+Üç Yan sensör hareketinden herhangi biri için (iki kez dokunma, yukarı kaydırma, aşağı kaydırma) işlem atayabilirsiniz. Bunu değiştirmek için ayarlar ekranına gidin.
+
+[21:9 Çoklu pencere]
+Bu yeni menü, bölünmüş ekranda görüntülemek üzere iki uygulama seçmenize olanak tanır. Bu özelliği bir Yan sensör hareketine atayabilir veya kısayolunu Ana ekrana ekleyebilirsiniz."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Yan sensörün yeni özellikleri</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Ayrıntıları görmek için buraya dokunun</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Yeni özellikler eklendi</string>
+    <string name="ss_sl_strings_parameter_title_txt">Hareket hassasiyeti</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Uzun</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kısa</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Uzunluk</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Kaydırıcıları sıfırla</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Yan sensör çubuğunu göster</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Yüksek</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Alçak</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Şeffaflık</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Yüksek</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Alçak</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Ayrıca dokunma konumu kılavuzunu, dokunup basılı tuttuktan sonra aşağı ve yukarı sürükleyerek veya ekranda dilediğiniz yere taşıyarak da ayarlayabilirsiniz.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Konum</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Geniş</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Dar</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Genişlik</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Bu çubuğa iki kez dokunmayı deneyin</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Ekranı bölerek iki uygulamayı aynı anda görüntüleyebilirsiniz. Ekranın üst ve alt yarısında gösterilmesini istediğiniz uygulamaları seçin.
+Ekranın kenarındaki Yan sensör çubuğunu kullanarak Çoklu pencere modu için bir menü seçebilirsiniz."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Ekranı bölerek iki uygulamayı aynı anda görüntüleyebilirsiniz. Ekranın üst ve alt yarısında gösterilmesini istediğiniz uygulamaları seçin. 
+Çoklu pencere menüsünü açmak için parmağınızla Yan sensör çubuğunu yukarı kaydırın."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Ekranın kenar kısmında bulunan Yan sensör çubuğunu yukarı/aşağı kaydırarak ya da bu çubuğa iki kez dokunarak yararlı fonksiyonlara kolayca erişebilirsiniz.
+
+Çubuğa iki kez dokunduğunuzda açılan Yan sensör menüsü, uygulamaları hızlıca açmanızı sağlamak için önerilen uygulama simgelerinin bir listesini içerir."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Cihaz kullanımına göre tahmin edilen uygulamaları görmek için ekranın kenarındaki Yan sensör çubuğuna iki kez dokunun.
+
+Önceki ekrana geri dönmek için Yan sensör çubuğunu kaydırın."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Çoklu pencere modunun alt kısmı. Şimdi, çoklu pencere modunun alt kısmında gösterilmek üzere bir uygulama seçebilirsiniz.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Çoklu pencere modunun üst kısmı. Şimdi, çoklu pencere modunun üst kısmında gösterilmek üzere bir uygulama seçebilirsiniz.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktif kenar</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Uygulama/kısayol seçimi</string>
+    <string name="ss_strings_add_app_txt">Uygulama ekle</string>
+    <string name="ss_strings_add_widget_txt">Widget seçin</string>
+    <string name="ss_strings_already_launched_toast">Uygulama zaten açık</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Bu harekete uygulama/kısayol atanmadı.
+
+Bu hareketi sonraki ekranda atamak için bir uygulama/kısayol seçin."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Uygulama/kısayol kullanılamaz</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Uygulama başlatıcı menüsü</string>
+    <string name="ss_strings_app_launcher_menu_txt">Uygulama başlatıcı menüsü</string>
+    <string name="ss_strings_app_launcher_txt">Uygulama başlatıcı</string>
+    <string name="ss_strings_app_name_txt">Yan sensör</string>
+    <string name="ss_strings_app_not_available_txt">Bu uygulama kullanılamıyor</string>
+    <string name="ss_strings_assist_entry_txt">"Xperia'yı en iyi şekilde kullanmak için dokunun"</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Otomatik</string>
+    <string name="ss_strings_back_operation_summary_txt">Önceki bölmeye dönmek için ekranın yan tarafındaki sensör boyunca parmağınızı kaydırın</string>
+    <string name="ss_strings_back_operation_title_txt">Geri dön</string>
+    <string name="ss_strings_button_activate_txt">Etkinleştir</string>
+    <string name="ss_strings_button_later_txt">Daha sonra</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Yan sensör kullanıcı tarafından dokunulan konumları otomatik olarak algılar.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Yan sensörün nerede çalışacağı ve dokunuşunuzun nasıl algılanacağıyla ilgili bir konum ayarlayın</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Dokunma konumunu yapılandır</string>
+    <string name="ss_strings_customization_settings_txt">Yan sensör özelleştirmesi</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Otomatik döndür</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Gösterge panosu, en çok kullandığınız ayarları hızla değiştirebilmenizi veya ayarların durumunu kontrol edebilmenizi sağlar.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Ekstra loş</string>
+    <string name="ss_strings_dashboard_flashlight_txt">El feneri</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobil veri</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Ekran görüntüsü</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Çubukta aşağı hafifçe kaydırma: Geri dönme</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Çubukta yukarı hafifçe kaydırma: Uyg. başl. açar</string>
+    <string name="ss_strings_dashboard_txt">Gösterge Panosu</string>
+    <string name="ss_strings_dashboard_wifi_txt">Kablosuz</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Yan sensörü kapatmak istiyor musunuz?
+
+Daha sonra ayarlar bölümünden tekrar açabilirsiniz."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Kapat</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Yan sensör tekrarlanan iki kez dokunma algıladı</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">G. Panosunu Kullanma</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Ağı hızla açmak veya kapatmak istediğinizde tek elle Gösterge panosunu kolayca görüntülemek üzere Yan sensör çubuğunu ekrana doğru içe hafifçe kaydırabilirsiniz.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Hareket fonksiyonu atamalarını ayarlardan değiştirebilirsiniz.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Gösterge panosu kullanılabilir</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">İşlemlere atanan hareketleri ayarlardan değiştirebilirsiniz.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Ekranın kenarındaki Yan sensör çubuğu üzerinde hareketler yaparak (Ekrana doğru hafifçe içeri kaydırma/Yukarı hafifçe kaydırma/Aşağı hafifçe kaydırma) sadece bir hareketle menülere ve kullanışlı işlevlere istediğiniz zaman erişebilirsiniz.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Yan sensör çubuğu kullanılabilir</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Yan sensör şu anda mevcut değil.
+Yan sensörü tekrar kullanmak için bu ayarı etkinleştirin."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Artık Yan sensörü kullanabilirsiniz</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Bu fonksiyonu kullanmak için sonraki ekranda \"Yan sensör\" > \"Diğer uygulamaların üzerinde göster\" özelliğini etkinleştirin.</string>
+    <string name="ss_strings_do_not_show_again_txt">Tekrar gösterme</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Açılır pencereyi tam ekran olarak büyütmek veya orijinal boyutuna küçültmek için menü çubuğuna iki kez dokunun.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Çubuk gizli durumda olsa bile, ana ekrandaki Uygulama başlatıcı gibi kısayolları kullanarak menüyü görüntüleyebilirsiniz.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Çubuk gizli durumda olsa bile, ana ekrandaki Pencere yöneticisi gibi kısayolları kullanarak menüyü görüntüleyebilirsiniz.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Yan sensör çubuğu kullanımı</string>
+    <string name="ss_strings_enabled_app_summary_txt">Her uygulama için Yan sensör çubuğunu gösterme veya gizleme durumunu seçebilirsiniz</string>
+    <string name="ss_strings_enabled_app_title_txt">Yan sensör çubuğunu kullanan uyg. seçin</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Açılır pencereyi kapatın ve tekrar deneyin</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Dokunma konumu</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuel</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Seçim yapılmadı</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Uygulamayı/kısayolu başlat</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Uygulama başlatıcı menüsünü açma</string>
+    <string name="ss_strings_gesture_category_general_txt">Genel</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menü</string>
+    <string name="ss_strings_gesture_category_other_txt">Diğer</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Kısayol</string>
+    <string name="ss_strings_gesture_dashboard_txt">Gösterge panosunu açma</string>
+    <string name="ss_strings_gesture_double_tap_txt">Iki kez hafifçe vur</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Çoklu pencere geçişini aç</string>
+    <string name="ss_strings_gesture_flick_down_txt">Aşağı hafifçe kaydırma</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Ekrana doğru hafifçe içeri kaydırma</string>
+    <string name="ss_strings_gesture_flick_up_txt">Yukarı hafifçe kaydırma</string>
+    <string name="ss_strings_gesture_home_txt">Ana ekrana git</string>
+    <string name="ss_strings_gesture_last_used_app_txt">En son kullanılan uygulamayı aç</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Çoklu pencere menüsünü açın</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Önceki ekrana dön</string>
+    <string name="ss_strings_gesture_none_txt">Hiçbir şey yapma</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Bildirim panelini aç</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Tek el modunu etkinleştir</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Yakın zamanda kullanılan uygulamaları aç</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ekran görüntüsü al</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Yan sensör menüsünü aç</string>
+    <string name="ss_strings_gesture_slide_down_txt">Aşağı kaydırma</string>
+    <string name="ss_strings_gesture_slide_up_txt">Yukarı kaydırma</string>
+    <string name="ss_strings_gesture_summary_txt">Hareketlerle etkinleştirilebilecek yararlı fonksiyonları özelleştirin. Örneğin, tek işlemle ekran görüntüsü alabilir veya uygulamaları açabilirsiniz.</string>
+    <string name="ss_strings_gesture_title_txt">Hareket fonksiyonu ataması</string>
+    <string name="ss_strings_guidance_desc1_txt">Ekranın kenar kısmında bulunan Yan sensör çubuğunda aşağıdaki hareketleri gerçekleştirerek yararlı fonksiyonlara kolayca erişin.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Ekrana doğru içeri hafifçe kaydırma: Gösterge panosunu açar</string>
+    <string name="ss_strings_guidance_desc3_txt">- Yukarı hafifçe kaydırma: Uygulama başlatıcı menüsünü açar</string>
+    <string name="ss_strings_guidance_desc4_txt">- Aşağı hafifçe kaydırma: Önceki ekran (Geri dönme)</string>
+    <string name="ss_strings_guidance_desc5_txt">Gösterge panosundan en çok kullandığınız ayarları hızla değiştirebilir veya ayarların durumunu kontrol edebilirsiniz.</string>
+    <string name="ss_strings_guidance_desc6_txt">Uygulama başlatıcı menüsü uygulamaları hızlıca açmanızı ve başka bir uygulamayı ana ekranın üstünde, bir açılır pencere içinde görüntülemenizi de sağlar. Ekranı bölen Çoklu pencere menüsünü açabilir ve aynı anda iki uygulamayı görüntüleyebilirsiniz.</string>
+    <string name="ss_strings_guidance_desc_txt">Ekranın kenarındaki Yan sensör çubuğu üzerinde hareketler yaparak uygulamaları başlatabilir, gezinme çubuğunu kontrol edebilir ve daha fazlasını yapabilirsiniz.</string>
+    <string name="ss_strings_guidance_entry_txt">Yan sensör hakkında bilgi için dokunun</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Ekranın yan tarafındaki sensörler cihazınızı tek elle kullanmayı kolaylaştırır. Varsayılan olarak, iki kez dokunmak cihazınızın kullanımına göre tahmin edilen uygulamaları gösterir, yukarı kaydırmak Çoklu pencere moduna geçiş yapılmasını sağlarken aşağı kaydırmak önceki ekrana döndürür.</string>
+    <string name="ss_strings_guidance_txt">"Ekranın kenarındaki sensörler, cihazınızı tek elle kullanmanızı kolaylaştırır. Cihaz kullanımınıza göre tahmin edilen uygulamaları göstermek için iki kez dokunun.
+
+Önceki ekrana dönmek için parmağınızla yukarı veya aşağı kaydırın."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Bu kılavuzu Ayarlar > İşlem ve Görünüm > Çoklu Görev kullanım kılavuzları bölümünden dilediğiniz zaman yeniden ziyaret edebilirsiniz</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Bu kılavuzu Ayarlar > Görünüm > Çoklu Görev kullanım kılavuzları bölümünden dilediğiniz zaman yeniden ziyaret edebilirsiniz</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Bölünmüş ekran ve Yan sensör fonksiyonlarının açıklamalarını görün</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Bölünmüş ekran, açılır pencere ve Yan sensör fonksiyonlarının açıklamalarını görün</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Çoklu Görev kullanım kılavuzları</string>
+    <string name="ss_strings_guide_top_title_txt">Çoklu Görev kılavuzları</string>
+    <string name="ss_strings_hpc_desc_txt">Kulaklık ayarlarınızı doğrudan Gösterge panosu üzerinden kontrol edebilirsiniz</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Kulaklık ayarlarınızı doğrudan Yan sensör menüsü üzerinden kontrol edebilirsiniz</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Kulaklık kontrolleri ekle</string>
+    <string name="ss_strings_hpc_notification_content_txt">Kulaklık ayarlarınızı doğrudan Yan sensör menüsü üzerinden kontrol edebilirsiniz</string>
+    <string name="ss_strings_hpc_notification_title_txt">Kulaklık ayarlarınızı kolayca yapın</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Sonraki ekranda Yan sensörü açın</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">EKLE</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Buraya bir kulaklık denetim masası eklensin mi?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Cihazın kenarının kılıfla kapanması gibi durumlarda Yan sensörün ekranda çalışmasına olanak tanır.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Ekranın iç kenarında işlem</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tahmin doğruluğunu iyileştirmek için dokun</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Yan sensör menüsünde gösterilecek olan uygulamalar için tahmin doğruluğunu iyileştirmek üzere konum verilerine erişime izin verin</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Tahmin doğruluğunu iyileştir</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Bildirimlerden başlatma</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Kilit ekranında Yan sensörü etkinleştir</string>
+    <string name="ss_strings_lockscreen_txt">Yan sensör menüsünü kilit ekranında göster</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Yavaş</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Çok yavaş</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Varsayılan</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Hızlı</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Çubuğu ve yüzen simgeyi taşımadan önce basılı tutmak için gerekli olan zamanı azaltmak üzere daha hızlı bir seçenek seçin</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Slayt hızı</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Ana ve açılır pencere</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Hızlı ve geçici işlemler için uygundur.
+Örneğin aşağıdaki gibi bir durumda, bir bildirimden tam ekran açılır pencere başlatabilirsiniz:
+1. Ana ekranda bir tarayıcı görüntülerken e-posta bildirimi aldınız.
+2. Bir açılır pencerede e-posta uygulamasını başlatırsınız.
+3. E-postayı okursunuz ve yanıtlarsınız.
+4. Açılır pencereyi kapatırsınız ve ana ekran ilk haline geri döner.
+
+*1. adımda, video ve tarayıcı gibi iki uygulama bölünmüş ekranda kullanılıyorsa, bu iki uygulamanın durumları 4. adımda ana ekrana döndüğünüzde korunur."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Tam ekran olarak büyütme</string>
+    <string name="ss_strings_menu_all_apps_txt">Tüm uygulamalar</string>
+    <string name="ss_strings_menu_more_apps_txt">Diğer uyg</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Çoklu pencere</string>
+    <string name="ss_strings_menu_not_available_txt">Yan sensör menüsü şu anda kullanılamıyor</string>
+    <string name="ss_strings_menu_notification_txt">Bildirim</string>
+    <string name="ss_strings_menu_onehand_txt">Tek el modu</string>
+    <string name="ss_strings_menu_screenshot_txt">Ekran gör. al</string>
+    <string name="ss_strings_menu_settings_txt">İleri düzey</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Açılır pencereyi simge boyutuna küçültmek için simge boyutuna küçült düğmesine dokunun. Açılır pencereyi tekrar görüntülemek için Son uygulamalar ekranından pencerenin üzerine dokunun.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Küçültme</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Açılır pencereyi taşımak için menü çubuğunu sürükleyin.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Taşıma</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Bir çift ekleyin</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Uygulama seçilmedi</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Aşağı</string>
+    <string name="ss_strings_multi_window_cancel_txt">Çoklu pencrdn çık</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Çoklu pencere menüsünde, üç uygulama çifti gösterilir. Bu çiftleri kendiniz oluşturabilirsiniz. Bu üçü arasından, sizin tarafınızdan oluşturulmayan çiftler, uygulama kullanımınıza göre Çoklu pencere tarafından önerilir.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Sık kullandığınız uygulamaları eşleştirmek için kısayollar oluşturabilirsiniz. Bu uygulamalar Çoklu pencere menüsünde gösterilir.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Eşleme ayarları</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Bu, Çoklu pencere menüsünün kısayoludur. Bu menü Yan sensör işlevlerinden biri olduğu için kullanılabilmesi için Yan sensör etkinleştirilmelidir.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">"Ayarlar'a git"</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Çoklu pencere</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Çoklu pencere</string>
+    <string name="ss_strings_multi_window_done_txt">Kaydet</string>
+    <string name="ss_strings_multi_window_launcher_txt">Çoklu pencere</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Çoklu pencere modu</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Değiştir</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Uygulama Seç</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Tek dokunuşla ikisini de aynı anda açabilmeniz için favori uygulamalarınızın iki tanesini bir çift olarak ayarlayabilirsiniz</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Çoklu pencere menüsü</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s kullanımdayken bu işlev kullanılamaz</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Seçili çiftler Çoklu pencere menüsünden silinsin mi?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Çiftleri sil</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Yan sensör menüsü</string>
+    <string name="ss_strings_multi_window_summary1_txt">Ekranı bölerek iki uygulamayı aynı anda görüntüleyebilirsiniz. Ekranın üst ve alt yarısında gösterilmesini istediğiniz uygulamaları seçin.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Ayrıca Uygulama başlatıcı menüsünden Çoklu pencere menüsüne geçiş yapabilirsiniz.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Alt pencerede gösterilecek uyg. seçin</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Üst pencerede gösterilecek uyg. seçin</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Pencereleri değiştir</string>
+    <string name="ss_strings_multi_window_swap_txt">Pencereleri değiştir</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Çoklu pencere</string>
+    <string name="ss_strings_multi_window_top_app_txt">Yukarı</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Çoklu Görev kullanım kılavuzlarını gör.</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"İki uygulamayı aynı anda görüntülemek ve kontrol etmek için ekranı bölebilirsiniz.
+Örneğin, ekranın üst kısmında yatay bir video izlerken, alt kısmında da tam boyutlu bir web sayfasını kaydırarak görüntülemek suretiyle uzun ekranın avantajlarından yararlanabilirsiniz.
+
+*Bazı uygulamalar bölünmüş ekranı desteklemeyebilir"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Bölünmüş ekran hakkında daha fazla bilgi (Çoklu pencere)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">İki uygulamayı aynı zamanda görüntüleyerek uzun ekranın avantajlarından yararlanın</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Bölünmüş ekran (Çoklu pencere)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Önerilen uygulamalar, Uygulama başlatıcı menüsüne benzer olarak gösterilir. Böylece, iki uygulamayı bölünmüş ekranda hızlıca başlatabilirsiniz.
+Menünün yanında bulunan kutuya, ardından da bir uygulama simgesine dokunarak altta ve üstte gösterilmesini istediğiniz uygulamaları belirleyebilirsiniz."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Önerilen uygulamalar, Yan sensör menüsüne benzer olarak gösterilir. Böylece, iki uygulamayı bölünmüş ekranda hızlıca başlatabilirsiniz.
+Menünün yanında bulunan kutuya, ardından da bir uygulama simgesine dokunarak altta ve üstte gösterilmesini istediğiniz uygulamaları belirleyebilirsiniz."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Yan sensör ve Çoklu pencere menüsü hakkında daha fazla bilgi</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Çoklu pencere menüsü</string>
+    <string name="ss_strings_mute_dialog_title_txt">Yan sensör çubuğunu sessize al</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Uygulamaya odaklanmayı veya uygulamada gezintiyi kolaylaştırmayı sağlamak için belirli uygulamalardaki Yan sensör çubuğunu gizleyip gizlemeyeceğinizi seçebilirsiniz.
+
+Bir uygulama kullanırken Yan sensörü gizlemek için söz konusu uygulamanın düğmesini sonraki ekranda bulunan listeden kapatın."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Bu ayarları; Ayarlar > Sistem > Hareketler > Yan sensör > Yan sensör özelleştirmesi > Yan sensör çubuğunu kullanan uyg. seçin bölümünden dilediğiniz zaman değiştirebilirsiniz</string>
+    <string name="ss_strings_mute_title_txt">Yan sensör sessiz</string>
+    <string name="ss_strings_not_available_landscape_txt">Bu fonksiyonu Yatay modda kullanmak için önce Dikey modda başlatın</string>
+    <string name="ss_strings_notification_content_txt">Daha fazla bilgi için buraya dokunun</string>
+    <string name="ss_strings_notification_entry_txt">Yan sensör nasıl kullanılır?</string>
+    <string name="ss_strings_notification_title_txt">Cihazınızı tek elle kullanın</string>
+    <string name="ss_strings_onehand_not_available_txt">Tek el modu şu anda kullanılamıyor</string>
+    <string name="ss_strings_onehand_off_toast_txt">Tek el modu, Ekranda açık duruma getirilerek kullanılabilir</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Varsayılan</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Yavaş</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Çok yavaş</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">İki kez dokunma hızını ayarlayın</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Çift dokunma hızı</string>
+    <string name="ss_strings_parameter_slide_default_txt">Varsayılan</string>
+    <string name="ss_strings_parameter_slide_long_txt">Uzun</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kısa</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Yukarı /aşağı kaydırma hareketinin uzunluğunu ayarlayın</string>
+    <string name="ss_strings_parameter_slide_title_txt">Slayt uzunluğu</string>
+    <string name="ss_strings_parameter_summary_txt">Hareketle giriş hızını ve slayt uzunluğunu ayarlayın</string>
+    <string name="ss_strings_parameter_title_txt">Hassasiyet</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Uygulama bilgileri</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Uygulama, bu işlemi gerçekleştirmek için şu izinlere ihtiyaç duyuyor.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">"İzinleri vermek için Uygulama bilgileri > İzinler'e gidin."</string>
+    <string name="ss_strings_permission_dialog_title_txt">Devam edilemedi</string>
+    <string name="ss_strings_permission_rationale_location_txt">Bluetooth işlevine erişimi denetlemek için</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">"Bu ekran Android 17'de değiştirilmiştir. Son uygulamalar ekranından, bir açılır pencere içinde bir uygulama başlatabilirsiniz."</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Ana ekranın üzerini kaplayan pencerelerde diğer uygulamaları görüntüleyebilir ve kullanabilirsiniz.
+Bölünmüş ekran ile birleştirerek tek seferde birden çok uygulamayı görüntüleyebilirsiniz.
+Açılır pencere, tam ekran olarak veya yeniden boyutlandırılabilecek şekilde başlatılabilir.
+
+*Açılır pencere bazı uygulamalarla kullanılamayabilir.
+*Açılır pencere, uygulamalar tarafından ana ekranda belirlenen koşullara bağlı olarak kullanılamayabilir."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Açılır pencereler hakkında daha fazla bilgi</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Ana ekranın üzerini kaplayan bir pencere içinde başka bir uygulama görüntüleyebilir ve kullanabilirsiniz</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Açılır pencere</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (yüklü değil)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Yan sensör menüsünde seçilen uygulamalar silinsin mi?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Uygulamaları sil</string>
+    <string name="ss_strings_remove_txt">Sil</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">"%s menüsünde seçilen widget'ler silinsin mi?"</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">"Widget'leri silin"</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Dört köşesinden birini sürükleyerek açılır pencereyi yeniden boyutlandırın.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Yeniden boyutlandırma</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Cihaz kullanımınıza bağlı olarak tahmin edilen en iyi 8 uygulama/kısayol Uygulama başlatıcı menüsünde görüntülenir (Ana sayfa ve açılır pencere).
+Tercih ettiğiniz uygulamalar/kısayolları görüntülemek istiyorsanız bunları manuel olarak aşağıdaki listeye ekleyebilirsiniz. En fazla 12 öğe görüntülenebilir ancak Önerilen fonksiyonu kullanılarak daha fazla öğe eklenebilir."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Cihaz kullanımınıza bağlı olarak tahmin edilen en iyi 8 uygulama/kısayol, Yan sensör menüsünde gösterilir.
+Tercih ettiğiniz uygulamaları/kısayolları göstermek istiyorsanız, aşağıdaki listeye kendiniz ekleyebilirsiniz. Eklenebilir maksimum öğe sayısı 12'dir. Ancak, Önerilen fonksiyonunu kullanarak daha fazla öğe eklenebilir."</string>
+    <string name="ss_strings_select_app_description_txt">"Yan sensör menüsü, uygulama kullanımınıza bağlı olarak tahmin edilen 8 uygulamayı otomatik olarak gösterir. Ayrıca tercihinize bağlı olarak siz de uygulama seçebilirsiniz. Seçilen uygulamaların sayısı 8'den azsa, geri kalanlar Yan sensör tarafından eklenir."</string>
+    <string name="ss_strings_select_app_txt">Gösterilecek uygulamaları seçin</string>
+    <string name="ss_strings_select_widget_description_txt">"Yan sensör menüsünde gösterilmesini istediğiniz widget'leri ekleyebilir veya silebilirsiniz. Tüm widget'lerin sırasını da değiştirebilirsiniz."</string>
+    <string name="ss_strings_select_widget_txt">Widget seçin</string>
+    <string name="ss_strings_settings_off_txt">Kapalı</string>
+    <string name="ss_strings_settings_on_txt">Açık</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Yan sensör menüsünde gösterilecek kısayolları seçin</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Önerilen</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Bu, Yan sensör menüsüne kısayoldur. Yan sensörü kullanmak için ayarlarda etkinleştirmek gerekir.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Yan sensör</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Yan sensör</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Ana pencere (tam ekran) için hangi ayarların gösterileceğini özelleştirin</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Yan sensör menüsü</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s, Çoklu pencere ile birlikte kullanılamaz</string>
+    <string name="ss_strings_side_sense_not_available_txt">Bu özellik şu anda kullanılamıyor</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Başlatılacak uyg. seçmek için kutuya dokunun</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Açılır pencerede başlatılacak bir uyg. seçin</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Yan sensör kapatıldı</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Ekrana doğru hafifçe kaydırarak veya ekranın yanındaki çubuğun üzerinde yukarı veya aşağı hafifçe kaydırarak menüler ve fonksiyonlara erişebilirsiniz.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Bu hareketleri, Ana ekrana dönmenize gerek kalmadan, uygulamayı kullanırken bile tek elle hızlıca ve kolayca gerçekleştirebilirsiniz.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Her harekete atanan işlemi özelleştirebilirsiniz.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Ekrana doğru hafifçe kaydırarak veya ekranın yanındaki çubuğun üzerinde yukarı veya aşağı hafifçe kaydırarak menüler ve fonksiyonlara erişebilirsiniz</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Ekranın kenarında yukarı veya aşağı kaydırarak ya da buraya iki kez dokunarak menülere ve fonksiyonlara erişin.
+Bu hareketleri, Ana ekrana dönmenize gerek kalmadan, uygulamayı kullanırken bile tek elle hızlıca ve kolayca gerçekleştirebilirsiniz.
+
+- İki kez dokunma: Yan sensör menüsünü açar
+- Yukarı kaydırma: Çoklu pencere menüsünü açar
+- Aşağı kaydırma: Önceki ekran (Geri dönme)
+Her harekete atanan işlemi özelleştirebilirsiniz."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Ekranın yan tarafında bulunan çubuğu yukarı veya aşağı kaydırarak ya da bu çubuğa iki kez dokunarak menülere ve fonksiyonlara erişin.
+Bu hareketleri, Ana ekrana dönmenize gerek kalmadan, uygulamayı kullanırken bile tek elle hızlıca ve kolayca gerçekleştirebilirsiniz.
+
+- İki kez dokunma: Yan sensör menüsünü açar
+- Yukarı kaydırma: Çoklu pencere menüsünü açar
+- Aşağı kaydırma: Önceki ekran (Geri dönme)
+Her harekete atanan işlemi özelleştirebilirsiniz.
+
+*Çubuğun konumunu, çubuğa basılı tutup hareket ettirerek değiştirin. Ayrıca, çubuğu ekranın ortasına doğru hareket ettirmeniz durumunda, çubuk dilediğiniz yere yerleştirebileceğiniz bir daireye dönüşecektir. Yukarıdaki hareketleri kullanarak daire ile etkileşimde bulunabilirsiniz. Bu hareketler, daha önceden atadığınız işlemlerin aynısına sahip olacaktır."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Yan sensör kul. kılavuzunu görüntüle</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Yan sensör hakkında daha fazla bilgi</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Ekranın kenarında yukarı veya aşağı kaydırarak ya da buraya iki kez dokunarak menülere ve fonksiyonlara erişin</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Ekranın yan tarafında bulunan çubuğu yukarı veya aşağı kaydırarak ya da bu çubuğa iki kez dokunarak menülere ve fonksiyonlara erişin</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Önerilen uygulamalar kullanım geçmişinize göre gösterilir. Böylece, bir uygulamayı hızlıca başlatabilirsiniz. Ayrıca bildirimleri görüntüleyebilir ve Tek el modu gibi özellikleri açabilirsiniz.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Önerilen uygulamalar kullanım geçmişinize göre gösterilir. Böylece, bir uygulamayı hızlıca başlatabilirsiniz.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Yan sensör ayarlarını değiştirin</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Tek bir işlemle dilediğiniz zaman menülere ve kullanışlı fonksiyonlara erişebilirsiniz</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menü özelleştirmesi</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Pencere yöneticisi (menüler)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menü ayarları</string>
+    <string name="ss_strings_subheader_settings_txt">Ayarlar</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Yan sensör çubuğu ayarları</string>
+    <string name="ss_strings_subheader_txt">Hareketler</string>
+    <string name="ss_strings_toucharea_height_max_txt">Uzun</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kısa</string>
+    <string name="ss_strings_toucharea_height_txt">Uzunluk</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Kaydırıcıları sıfırla</string>
+    <string name="ss_strings_toucharea_summary_both_txt">her iki tarafta</string>
+    <string name="ss_strings_toucharea_summary_left_txt">sol tarafta</string>
+    <string name="ss_strings_toucharea_summary_right_txt">sağ tarafta</string>
+    <string name="ss_strings_toucharea_title_txt">Etkin taraf</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Yüksek</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Alçak</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Yan sensör dokunmatik konumunu gösteren kılavuzun şeffaflığını ayarlayın</string>
+    <string name="ss_strings_toucharea_transparency_txt">Şeffaflık</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Yüksek</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Alçak</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Konum</string>
+    <string name="ss_strings_transform_popup_title_txt">Açılır pencere</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Biraz daha yavaş bir şekilde iki kez dokunun</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Biraz daha hızlı bir şekilde iki kez dokunun</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Aynı yere iki kez dokunun</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">İki kez dokunmayı deneyin</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Sonraki sayfada iki kez dokunma alıştırması yapabilirsiniz.
+Ekranın kenarına iki kez dokunarak Yan sensör menüsünü açabilirsiniz. Bu işlem, Ana ekrana dönmeden uygulamalar arasında geçiş yapmanıza ve diğer işlemlere olanak tanır."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Iki kez hafifçe vur</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Eğitimden çık</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Ayrıca ayarlarda iki kez dokunma hızını ve kaydırma uzunluğunu da değiştirebilirsiniz.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Tüm dersleri tamamladınız</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Ekrana iki kez dokunarak veya parmağınızla ekranın sol ya da sağ kenarından kaydırarak Yan sensörü kullanma pratiği yapabilirsiniz.
+Not: Bu bir eğitimdir ve Yan sensör menüsü ile diğer özellikleri etkinleştirmez."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Yan sensörü kullanarak deneyelim</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Dersi sonlandır</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Cihazın değil, ekranın kenarına dokunun.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Cihazın kenarına daha yakın bir yere dokunun</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Tekrar denemek için bu ekranı kapatıp yeniden açın.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Başarılı!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Sonraki ders</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Yan sensörün, dokunuşunuzu algıladığı yeri göreceksiniz.
+Ekranın kenarını kullanın."</string>
+    <string name="ss_strings_tutorial_next_txt">Sonraki̇</string>
+    <string name="ss_strings_tutorial_previous_txt">Önceki</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Bu derste iki kez dokunma alıştırması yapın</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Bu derste aşağı kaydırma alıştırması yapın</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Bu derste yukarı kaydırma alıştırması yapın</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Aşağı kaydırmayı deneyin</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Son olarak, aşağı kaydırmayı deneyin.
+Bunu yaparak, parmağınızla geri tuşuna ulaşamadığınızda bile, Yan sensörle kolayca önceki ekrana dönebilirsiniz."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Aşağı kaydırma</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Parmağınızı biraz daha uzağa kaydırın</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Parmağınızı biraz daha yavaş kaydırın</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Yukarı kaydırmayı deneyin</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Sonraki sayfada yukarı kaydırma alıştırması yapabilirsiniz.
+Bu işlev Çoklu pencere menüsünü gösterir ve bu menü, Yan sensör kullanılarak herhangi bir ekrandan açılabilir."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Yukarı kaydırma</string>
+    <string name="ss_strings_tutorial_start_txt">YAN SENSÖR EĞİTİMİ DENE</string>
+    <string name="ss_strings_tutorial_try_now_txt">Hemen deneyin</string>
+    <string name="ss_strings_usage_guides_txt">Yan sensör, bölünmüş ekran ve açılır pencerenin kullanışlı özelliklerine göz atabilirsiniz.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Uygulama başlatıcı menüsünden, yeniden boyutlandırılabilir bir açılır pencere içinde bir uygulama başlatabilirsiniz.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Uygulama başlatıcı menüsünden başlatma</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Oyun geliştirici menüsünden bir açılır pencere başlatarak oyundayken arkadaşlarınızla sohbet edebilir veya sosyal medya hesaplarınıza bakabilirsiniz. Oyun geliştiriciye özel özellikler kullanılabilecek.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Oyun geliştiriciden başlatma</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Uygulama başlatıcı menüsünde sekmeyi seçtiğinizde görüntülenen Çoklu pencere menüsünde, iki uygulamayı sadece iki dokunuşla bölünmüş ekranda hızlıca başlatabilirsiniz.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Ekranın kenarında yukarı kaydırdığınızda gösterilen çoklu pencere menüsünde, iki uygulamayı sadece iki dokunuşla bölünmüş ekranda hızlıca başlatabilirsiniz.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Yan sensör çubuğunda yukarı kaydırdığınızda gösterilen çoklu pencere menüsünde, iki uygulamayı sadece iki dokunuşla bölünmüş ekranda hızlıca başlatabilirsiniz.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Çoklu pencere menüsünden bölünmüş ekranı etkinleştirme</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Alt ve üst pencereler için uygulamaları önerilen uygulama kartlarından sezgisel olarak seçebilirsiniz. Gösterilen uygulamalar kullanım geçmişinize göre önerilmektedir.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Çoklu pencere geçişini görüntülemek için Son uygulamalar ekranının altındaki Çoklu pencere geçiş simgesine dokunun.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Alt ve üst pencereler için uygulamaları önerilen uygulama kartlarından sezgisel olarak seçebilirsiniz. Gösterilen uygulamalar kullanım geçmişinize göre önerilmektedir.
+
+Çoklu pencere geçişini görüntülemek için aşağıdaki yöntemleri kullanın:
+- Son uygulamalar ekranının alt tarafındaki Çoklu pencere geçişi simgesine dokunun
+- Bölünmüş ekrandaki alt ve üst pencereler arasında bulunan kenarlığa dokunmanızın ardından görünen Çoklu pencere geçişi simgesine dokunun"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Bölünmüş ekranı, Çoklu pencere geçişinden etkinleştirme</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Son uygulamalar ekranından, yeniden boyutlandırılabilir bir açılır pencere içinde başlatılacak bir uygulama belirleyebilirsiniz.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Son uygulamalar ekranından başlatma</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Yan sensör menüsünden, yeniden boyutlandırılabilir bir açılır pencere içinde bir uygulama başlatabilirsiniz.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Yan sensör menüsünden başlatma</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Ekranın ucundaki Yan sensör çubuğu üzerinde yukarı hafifçe kaydırdığınızda, uygulamaları hızla açabilmeniz için önerilen uygulama simgeleri listesinin yer aldığı Uygulama başlatıcı menüsü açılır.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Ayrıca uygulamaları ana ekranın üzerini kaplayan bir açılır pencere içinde kullanmak istediğinizde, uygulamaları buradan başlatabilirsiniz.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Uygulama başlatıcı</string>
+    <string name="ss_strings_welcome_button_txt">Başlat</string>
+    <string name="ss_strings_welcome_intro_txt">Çubuğu ekrana doğru hafifçe içeri kaydırmayı deneyin</string>
+    <string name="ss_strings_welcome_introduction_txt">Ekranın yan tarafındaki sensöre iki kez dokunmayı deneyin</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Aynı anda iki uygulama görüntülemek için ekranı bölebilirsiniz. Üst ve alt tarafta görüntülenecek bir uygulama seçin.
+Ayrıca Çoklu pencere menüsünü açmak için ekran kenarındaki Yan sensörü de kullanabilirsiniz."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Ekranı bölebilir ve iki uygulamayı aynı anda görebilirsiniz. Üst ve alt tarafta gösterilecek uygulamaları seçin.
+Çoklu pencere menüsünü açmak için parmağınızla ekran kenarından yukarı doğru kaydırın."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Çoklu pencere</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Çoklu pencere modu</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Ekranın yan tarafındaki sensörler cihazı tek elle kullanmayı kolaylaştırır.
+Bu birçok şekilde işler, örneğin Yan sensör menüsü için iki kez dokunma, önceki ekrana dönmek için aşağı, Çoklu pencere menüsü için yukarı kaydırma."</string>
+    <string name="ss_strings_welcome_summary_txt">"Cihaz kullanımına göre tahmini uygulamaları görmek için ekran kenarındaki sensöre iki kez dokunun.
+
+Önceki ekrana gitmek için aşağı veya yukarı kaydırın."</string>
+    <string name="ss_strings_welcome_title_txt">Yan sensör</string>
+    <string name="ss_strings_window_manager_launcher_txt">Pencere yöneticisi</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">KAPALI</string>
+    <string name="v7_preference_on">AÇIK</string>
+</resources>

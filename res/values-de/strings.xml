@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Zur Startseite</string>
+    <string name="abc_action_bar_up_description">Nach oben</string>
+    <string name="abc_action_menu_overflow_description">Weitere Optionen</string>
+    <string name="abc_action_mode_done">Fertig</string>
+    <string name="abc_activity_chooser_view_see_all">Alle anzeigen</string>
+    <string name="abc_activitychooserview_choose_application">App auswählen</string>
+    <string name="abc_capital_off">AUS</string>
+    <string name="abc_capital_on">AN</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Strg +</string>
+    <string name="abc_menu_delete_shortcut_label">Löschen</string>
+    <string name="abc_menu_enter_shortcut_label">Eingabetaste</string>
+    <string name="abc_menu_function_shortcut_label">Funktionstaste +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta-Taste +</string>
+    <string name="abc_menu_shift_shortcut_label">Umschalttaste +</string>
+    <string name="abc_menu_space_shortcut_label">Leertaste</string>
+    <string name="abc_menu_sym_shortcut_label">Sym-Taste +</string>
+    <string name="abc_prepend_shortcut_label">Menütaste +</string>
+    <string name="abc_search_hint">Suchen…</string>
+    <string name="abc_searchview_description_clear">Suchanfrage löschen</string>
+    <string name="abc_searchview_description_query">Suchanfrage</string>
+    <string name="abc_searchview_description_search">Suche</string>
+    <string name="abc_searchview_description_submit">Anfrage senden</string>
+    <string name="abc_searchview_description_voice">Sprachsuche</string>
+    <string name="abc_shareactionprovider_share_with">Teilen mit</string>
+    <string name="abc_shareactionprovider_share_with_application">Mit %s teilen</string>
+    <string name="abc_toolbar_collapse_description">Minimieren</string>
+    <string name="accessibility_work_profile_app_description">%s (geschäftlich)</string>
+    <string name="bottomsheet_action_collapse">Minimieren</string>
+    <string name="bottomsheet_action_collapse_description">Ansicht am unteren Rand minimieren</string>
+    <string name="bottomsheet_action_expand">Maximieren</string>
+    <string name="bottomsheet_action_expand_description">Ansicht am unteren Rand maximieren</string>
+    <string name="bottomsheet_action_expand_halfway">Zur Hälfte maximieren</string>
+    <string name="bottomsheet_action_half_expand_description">Ansicht am unteren Rand zur Hälfte maximieren</string>
+    <string name="bottomsheet_drag_handle_content_description">Ziehpunkt</string>
+    <string name="bottomsheet_state_collapsed">Minimiert</string>
+    <string name="bottomsheet_state_expanded">Maximiert</string>
+    <string name="bottomsheet_state_half_expanded">Zur Hälfte maximiert</string>
+    <string name="call_notification_answer_action">Annehmen</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Ablehnen</string>
+    <string name="call_notification_hang_up_action">Auflegen</string>
+    <string name="call_notification_incoming_text">Eingehender Anruf</string>
+    <string name="call_notification_ongoing_text">Aktueller Anruf</string>
+    <string name="call_notification_screening_text">Filter für eingehenden Anruf</string>
+    <string name="character_counter_content_description">Eingegebene Zeichen: %1$d von %2$d</string>
+    <string name="character_counter_overflowed_content_description">Zeichenbeschränkung überschritten: %1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Text löschen</string>
+    <string name="copy">Kopieren</string>
+    <string name="error_a11y_label">Fehler: ungültig</string>
+    <string name="error_icon_content_description">Fehler</string>
+    <string name="expand_button_title">Erweitert</string>
+    <string name="exposed_dropdown_menu_content_description">Drop-down-Menü anzeigen</string>
+    <string name="icon_content_description">Dialogfeldsymbol</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_loading_indicator_content_description">Wird geladen</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Dreipunkt-Menü</string>
+    <string name="material_clock_toggle_content_description">Vormittags oder Nachmittags auswählen</string>
+    <string name="material_hour_24h_suffix">%1$s Stunden</string>
+    <string name="material_hour_selection">Stunde auswählen</string>
+    <string name="material_hour_suffix">%1$s Uhr</string>
+    <string name="material_minute_selection">Minuten auswählen</string>
+    <string name="material_minute_suffix">%1$s Minuten</string>
+    <string name="material_slider_range_end">Bereichsende</string>
+    <string name="material_slider_range_start">Bereichsstart</string>
+    <string name="material_slider_value">Wert</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">In den Uhrzeitmodus wechseln, um die Uhrzeit einzugeben.</string>
+    <string name="material_timepicker_hour">Stunde</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Uhrzeit auswählen</string>
+    <string name="material_timepicker_text_input_mode_description">In den Texteingabemodus wechseln, um die Uhrzeit einzugeben.</string>
+    <string name="mtrl_badge_numberless_content_description">Neue Benachrichtigung</string>
+    <string name="mtrl_checkbox_state_description_checked">Aktiviert</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Teilweise aktiviert</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nicht aktiviert</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s entfernen</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Mehr als %1$d neue Benachrichtigungen</string>
+    <string name="mtrl_picker_a11y_next_month">Zum nächsten Monat wechseln</string>
+    <string name="mtrl_picker_a11y_prev_month">Zum vorherigen Monat wechseln</string>
+    <string name="mtrl_picker_announce_current_range_selection">Ausgewähltes Startdatum: %1$s – Ausgewähltes Enddatum: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuelle Auswahl: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">Keines</string>
+    <string name="mtrl_picker_cancel">Abbrechen</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Datum auswählen</string>
+    <string name="mtrl_picker_date_header_unselected">Ausgewähltes Datum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Enddatum %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ungültiges Format.</string>
+    <string name="mtrl_picker_invalid_format_example">Beispiel: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Format: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ungültiger Bereich.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Zum aktuellen Jahr %1$d wechseln</string>
+    <string name="mtrl_picker_navigate_to_year_description">Zum Jahr %1$d wechseln</string>
+    <string name="mtrl_picker_out_of_range">Außerhalb des Bereichs: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalenderansicht</string>
+    <string name="mtrl_picker_pane_title_year_view">Jahresansicht</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Startdatum – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Enddatum</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Zeitraum auswählen</string>
+    <string name="mtrl_picker_range_header_unselected">Startdatum – Enddatum</string>
+    <string name="mtrl_picker_save">Speichern</string>
+    <string name="mtrl_picker_start_date_description">Startdatum %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Enddatum</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Startdatum</string>
+    <string name="mtrl_picker_text_input_day_abbr">T</string>
+    <string name="mtrl_picker_text_input_month_abbr">M</string>
+    <string name="mtrl_picker_text_input_year_abbr">J</string>
+    <string name="mtrl_picker_today_description">Heute %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">In den Kalendereingabemodus wechseln</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Zur Kalenderansicht wechseln</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">In den Texteingabemodus wechseln</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Zur Jahresansicht wechseln</string>
+    <string name="mtrl_timepicker_cancel">Abbrechen</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Nicht festgelegt</string>
+    <string name="password_toggle_content_description">Passwort anzeigen</string>
+    <string name="preference_copied">\"%1$s\" in Zwischenablage kopiert.</string>
+    <string name="search_menu_title">Suche</string>
+    <string name="searchview_clear_text_content_description">Text löschen</string>
+    <string name="searchview_navigation_content_description">Zurück</string>
+    <string name="settingslib_dismiss_button_content_description">Schließen</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">minimiert</string>
+    <string name="settingslib_expressive_expanded_state_expanded">vollständig maximiert</string>
+    <string name="settingslib_expressive_text_collapse">Minimieren</string>
+    <string name="settingslib_expressive_text_expand">Maximieren</string>
+    <string name="settingslib_spinner_item_not_selected">nicht ausgewählt</string>
+    <string name="settingslib_spinner_item_selected">ausgewählt</string>
+    <string name="side_sheet_accessibility_pane_title">Seitenblatt</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Bewegen Sie den Finger, um zum vorherigen Bildschirm zurückzukehren</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Hier können Sie die Position, Größe und Deckkraft der Leiste festlegen. Sie können auch die Leiste direkt verschieben, indem Sie sie gedrückt halten.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Side Sense-Leiste konfig.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Zeigen Sie Menüs oder Funktionen unter Verwendung der Side Sense-Leiste an. Standardmäßig wird beim Doppeltippen das Side Sense-Menü angezeigt, beim Hochschieben wird das Multi-Fenster-Menü angezeigt und beim Herunterschieben kehren Sie zum vorherigen Bildschirm zurück.
+Durch Berühren und Halten der Leiste und dem anschließenden Ziehen können Sie sie nach oben und unten bzw. an die gewünschte Position auf dem Bildschirm bewegen."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Auf hilfreiche Funktionen können Sie einfach durch Ausführen der nachfolgenden Gesten auf der Side Sense-Leiste am Bildschirmrand zugreifen.
+- Doppeltippen: Das Side Sense-Menü wird geöffnet
+- Nach-oben-Wischen: Das Multi-Fenster-Menü wird geöffnet
+- Nach-unten-Wischen: Vorheriger Bildschirm (Zurück)
+
+Über das Side Sense-Menü können Sie schnell Apps öffnen sowie eine weitere App in einem Popup-Fenster über dem Hauptfenster anzeigen.
+Über das Multi-Fenster-Menü können Sie mit nur ein oder zwei Tippbewegungen den Bildschirm teilen und zwei Apps gleichzeitig anzeigen."</string>
+    <string name="ss_sl_strings_guidance_txt">"Mithilfe der Side Sense-Leiste an der Seite des Displays können Sie Ihr Gerät ganz einfach mit einer Hand bedienen. Doppeltippen Sie, um empfohlene Apps basierend auf Ihrer Gerätenutzung anzuzeigen.
+
+Bewegen Sie Ihren Finger auf der Side Sense-Leiste, um zum vorherigen Bildschirm zurückzukehren."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Blenden Sie die Leiste aus und deaktivieren Sie Side Sense, um unerwünschte Aktionen während der Interaktion mit dem Touchscreen zu verhindern</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Side Sense temporär deaktivieren</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gesten]
+Sie können den drei Side Sense-Gesten jeweils Aktionen zuweisen (zweimal tippen, nach oben bzw. nach unten wischen). Rufen Sie die Einstellungen auf, um Änderungen vorzunehmen.
+
+[Multi-Fenster]
+Über dieses neue Menü können Sie zwei Apps auswählen, die auf dem geteilten Bildschirm angezeigt werden sollen. Sie können diese Funktion einer Side Sense-Geste zuweisen oder auf dem Startbildschirm eine Verknüpfung zu dieser Funktion erstellen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gesten]
+Sie können den drei Side Sense-Gesten jeweils Aktionen zuweisen (zweimal tippen, nach oben bzw. nach unten wischen). Rufen Sie die Einstellungen auf, um Änderungen vorzunehmen.
+
+[21:9 Multi-Fenster]
+Über dieses neue Menü können Sie zwei Apps auswählen, die auf dem geteilten Bildschirm angezeigt werden sollen. Sie können diese Funktion einer Side Sense-Geste zuweisen oder auf dem Startbildschirm eine Verknüpfung zu dieser Funktion erstellen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Neue Side Sense-Funktionen</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Hier tippen, um Details anzuzeigen</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Neue Funktionen hinzugefügt</string>
+    <string name="ss_sl_strings_parameter_title_txt">Gestenempfindlichkeit</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kurz</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Länge</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Schieber zurücksetzen</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Side Sense-Leiste anzeigen</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Hoch</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Niedrig</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparenz</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Hoch</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Niedrig</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Sie können die Berührungsposition auch anpassen, indem Sie sie berühren und halten und dann nach oben und unten ziehen oder sie an die gewünschte Position auf dem Bildschirm bewegen.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Breit</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Schmal</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Breite</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Zweimal auf diese Leiste tippen</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Sie können zwei Apps auf einmal anzeigen, indem Sie den Bildschirm teilen. Wählen Sie die Apps aus, die oben/unten angezeigt werden sollen.
+Mit der Side Sense-Leiste an der Seite des Bildschirms können Sie das Multi-Fenster-Menü öffnen."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Durch Teilen des Bildschirms können Sie zwei Apps gleichzeitig anzeigen. Wählen Sie die Apps aus, die oben und unten angezeigt werden sollen. 
+Bewegen Sie den Finger über die Side Sense-Leiste, um das Multi-Fenster-Menü zu öffnen."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Sie können ganz einfach auf nützliche Funktionen zugreifen, indem Sie auf der Side Sense-Leiste am Bildschirmrand doppelt tippen oder nach oben/unten wischen.
+
+Das Side Sense-Menü, das geöffnet wird, wenn Sie auf die Leiste doppeltippen, enthält eine Liste mit Symbolen empfohlener Apps, sodass Sie diese Apps schnell öffnen können."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Auf Side Sense-Leiste doppeltippen, um empfohlene Apps basierend auf Gerätenutzung anzuzeigen.
+
+Rückkehr zum vorherigen Bildschirm: Finger auf Side Sense-Leiste hoch/runter bewegen."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Unterer Teil des Multi-Fensters. Jetzt können Sie eine App auswählen, die im unteren Teil des Multi-Fensters angezeigt werden soll.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Oberer Teil des Multi-Fensters. Jetzt können Sie eine App auswählen, die im oberen Teil des Multi-Fensters angezeigt werden soll.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktivierte Seite</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">App/Verknüpfung auswählen</string>
+    <string name="ss_strings_add_app_txt">App hinzufügen</string>
+    <string name="ss_strings_add_widget_txt">Widget hinzufügen</string>
+    <string name="ss_strings_already_launched_toast">App bereits geöffnet</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Dieser Geste wurde keine App/Verknüpfung zugewiesen.
+
+Wählen Sie eine App/Verknüpfung aus, die dieser Geste im nächsten Bildschirm zugewiesen werden soll."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">App/Verknüpfung nicht verfügbar</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Menü App-Übersicht</string>
+    <string name="ss_strings_app_launcher_menu_txt">Menü App-Übersicht</string>
+    <string name="ss_strings_app_launcher_txt">App-Übersicht</string>
+    <string name="ss_strings_app_name_txt">Side Sense</string>
+    <string name="ss_strings_app_not_available_txt">Diese App ist nicht verfügbar</string>
+    <string name="ss_strings_assist_entry_txt">Hier tippen, um Xperia Gerät optimal zu nutzen</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatisch</string>
+    <string name="ss_strings_back_operation_summary_txt">Bewegen Sie Ihren Finger auf dem Sensor an der Seite des Displays entlang, um zum vorherigen Fenster zurückzukehren</string>
+    <string name="ss_strings_back_operation_title_txt">Zurück</string>
+    <string name="ss_strings_button_activate_txt">Aktivieren</string>
+    <string name="ss_strings_button_later_txt">Später</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Side Sense erkennt automatisch Positionen, die von einem Benutzer berührt werden</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Legen Sie eine Position fest, in der Side Sense funktioniert, und auch, wie Ihre Berührung erkannt wird</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Berührungsposition konfigurieren</string>
+    <string name="ss_strings_customization_settings_txt">Benutzerdefinierte Side Sense-Anpassung</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Autom. drehen</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Über das Dashboard können Sie den Status Ihrer am häufigsten verwendeten Einstellungen schnell ändern oder überprüfen.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Extradunkel</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Taschenlampe</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobile Daten-übertragung</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Screenshot</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Auf der Leiste nach unten streichen: Zurück</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Auf d. Leiste n. o. streichen: App-Übersicht</string>
+    <string name="ss_strings_dashboard_txt">Dashboard</string>
+    <string name="ss_strings_dashboard_wifi_txt">WLAN</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Möchten Sie Side Sense ausschalten?
+
+Sie können die Funktion später in den Einstellungen wieder einschalten"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Deaktivieren</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Side Sense hat wiederholtes Doppeltippen erkannt</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Dashboard verwenden</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Um das Netzwerk schnell ein- oder auszuschalten, können Sie die Side Sense-Leiste nach innen zum Bildschirm schieben, um das Dashboard leicht mit einer Hand anzuzeigen.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Sie können in den Einstellungen die Gestenfunktionszuweisungen ändern.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Dashboard ist verfügbar</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Sie können in den Einstellungen die Zuordnung von Aktionen zu Gesten ändern.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Sie können jederzeit mit einer einzigen Aktion auf Menüs und praktische Funktionen zugreifen, indem Sie Gesten (nach innen zum Bildschirm streichen/nach oben/nach unten streichen) auf der seitlichen Side Sense-Leiste am Bildschirmrand ausführen.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Side Sense-Leiste verfügbar</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Side Sense ist derzeit nicht verfügbar.
+Aktivieren Sie diese Einstellung, um Side Sense wieder zu verwenden."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Sie können Side Sense jetzt verwenden</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Um diese Funktion zu nutzen, aktivieren Sie „Side Sense“ > „Über anderen Apps einblenden“ auf dem nächsten Display.</string>
+    <string name="ss_strings_do_not_show_again_txt">Nicht wieder anzeigen</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Doppeltippen Sie auf die Menüleiste, um das Popup-Fenster zu maximieren oder auf seine ursprüngliche Größe zurückzusetzen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Selbst wenn die Leiste ausgeblendet ist, können Sie das Menü über Verknüpfungen wie etwa die App-Übersicht im Startbildschirm anzeigen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Selbst wenn die Leiste ausgeblendet ist, können Sie das Menü über Verknüpfungen wie etwa den Fenstermanager im Startbildschirm anzeigen.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Side Sense-Leiste verwenden</string>
+    <string name="ss_strings_enabled_app_summary_txt">Sie können festlegen, ob die Side Sense-Leiste für jede App angezeigt oder ausgeblendet werden soll</string>
+    <string name="ss_strings_enabled_app_title_txt">Apps ausw., die die Side Sense-Leiste verw.</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Schließen Sie das Popup-Fenster und versuchen Sie es erneut</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Berührungsposition</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuell</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nichts ausgewählt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">App/Verknüpfung starten</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Menü App-Übersicht öffnen</string>
+    <string name="ss_strings_gesture_category_general_txt">Allgemein</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menü</string>
+    <string name="ss_strings_gesture_category_other_txt">Weitere</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Verknüpfung</string>
+    <string name="ss_strings_gesture_dashboard_txt">Dashboard öffnen</string>
+    <string name="ss_strings_gesture_double_tap_txt">Zweimal tippen</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Multi-Fenster-Wechsel öffnen</string>
+    <string name="ss_strings_gesture_flick_down_txt">Nach unten streichen</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Nach innen zum Bildschirm streichen</string>
+    <string name="ss_strings_gesture_flick_up_txt">Nach oben streichen</string>
+    <string name="ss_strings_gesture_home_txt">Zum Startbildschirm</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Zuletzt verwendete App öffnen</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Multi-Fenster-Menü öffnen</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Zum vorherigen Bildschirm zurückkehren</string>
+    <string name="ss_strings_gesture_none_txt">Nichts tun</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Benachrichtigungsfeld öffnen</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Einhändigen Modus aktivieren</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Kürzlich verwendete Apps öffnen</string>
+    <string name="ss_strings_gesture_screenshot_txt">Screenshot erstellen</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Side Sense-Menü öffnen</string>
+    <string name="ss_strings_gesture_slide_down_txt">Nach unten wischen</string>
+    <string name="ss_strings_gesture_slide_up_txt">Nach oben wischen</string>
+    <string name="ss_strings_gesture_summary_txt">Passen Sie hilfreiche Funktionen an, die mit Gesten aktiviert werden können. Beispielsweise können Sie mit einer einzigen Aktion Screenshots erstellen oder Apps öffnen.</string>
+    <string name="ss_strings_gesture_title_txt">Gestenfunktionszuweisungen</string>
+    <string name="ss_strings_guidance_desc1_txt">Auf hilfreiche Funktionen können Sie einfach durch Ausführen der nachfolgenden Gesten auf der Side Sense-Leiste am Bildschirmrand zugreifen.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Nach innen zum Bildschirm streichen: Dashboard öffnen</string>
+    <string name="ss_strings_guidance_desc3_txt">- Nach oben streichen: Menü App-Übersicht öffnen</string>
+    <string name="ss_strings_guidance_desc4_txt">- Nach unten streichen: Vorheriger Bildschirm (Zurück)</string>
+    <string name="ss_strings_guidance_desc5_txt">Sie können den Status Ihrer am häufigsten verwendeten Einstellungen schnell über das Dashboard ändern oder überprüfen.</string>
+    <string name="ss_strings_guidance_desc6_txt">Über das Menü App-Übersicht können Sie schnell Apps öffnen sowie eine weitere App in einem Popup-Fenster über dem Hauptfenster anzeigen. Über das Multi-Fenster-Menü können Sie den Bildschirm teilen und zwei Apps gleichzeitig anzeigen.</string>
+    <string name="ss_strings_guidance_desc_txt">Sie können Apps starten, die Navigationsleiste steuern und vieles mehr, indem Sie Gesten auf der seitlichen Side Sense-Leiste am Bildschirmrand ausführen.</string>
+    <string name="ss_strings_guidance_entry_txt">Hier tippen für mehr Infos zu Side Sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensoren an der Seite des Geräts erleichtern die Bedienung mit einer Hand. Standardmäßig werden bei zweimal Tippen empfohlene Apps basierend auf Ihrer Gerätenutzung angezeigt, beim Hochschieben wird der Multi-Fenster-Modus aktiviert und beim Herunterschieben kehren Sie zum vorherigen Bildschirm zurück.</string>
+    <string name="ss_strings_guidance_txt">"Mithilfe von Sensoren an der Seite des Displays können Sie Ihr Gerät ganz einfach mit einer Hand bedienen. Tippen Sie zweimal, um empfohlene Apps basierend auf Ihrer Gerätenutzung anzuzeigen.
+
+Bewegen Sie Ihren Finger nach oben oder unten, um zum vorherigen Bildschirm zurückzukehren."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Sie können diesen Leitfaden jederzeit über „Einstellungen > Bedienung &amp; Ansicht > Multitasking-Benutzerleitfäden“ erneut aufrufen</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Sie können diesen Leitfaden jederzeit über Einstellungen > Darstellung > Multitasking-Benutzerleitfäden erneut aufrufen</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Siehe Erläuterungen zum geteilten Bildschirm und zu Side Sense-Funktionen</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Siehe Erläuterungen zum geteilten Bildschirm, zum Popup-Fenster und zu Side Sense-Funktionen</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Multitasking-Benutzerleitfäden</string>
+    <string name="ss_strings_guide_top_title_txt">Multitasking-Leitfäden</string>
+    <string name="ss_strings_hpc_desc_txt">Sie können die Kopfhörereinstellungen direkt über das Dashboard steuern</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Sie können die Kopfhörereinstellungen direkt über das Side Sense-Menü steuern</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Kopfh.-Steuerelem. hinz.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Sie können die Kopfhörereinstellungen direkt über das Side Sense-Menü steuern</string>
+    <string name="ss_strings_hpc_notification_title_txt">Kopfhörereinstellungen anpassen</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Side Sense auf dem nächsten Bildschirm aktivieren</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">HINZUFÜGEN</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Kopfhörer-Bedienfeld hier hinzufügen?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Dies ermöglicht in Situationen, in denen z. B. der Rand des Geräts durch eine Hülle verdeckt ist, die Bedienung von Side Sense auf dem Bildschirm</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Bedienung am Bildschirminnenrand</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tippen: Genauigk. App-Vorhersagen verbessern</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Zugriff auf Standortdaten erlauben, um Vorhersagegenauigkeit für Apps zu verbessern, die im Side Sense-Menü angezeigt werden</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Vorhersagegenauigkeit priorisieren</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Aus Benachrichtigungen starten</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Side Sense auf Sperrbildschirm aktivieren</string>
+    <string name="ss_strings_lockscreen_txt">Side Sense-Menü auf Sperrbildschirm anzeigen</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Langsam</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Sehr langsam</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Standard</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Schnell</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Wählen Sie eine schnellere Option aus, um die Zeit zu reduzieren, die zum Tippen und Halten erforderlich ist, bevor die Leiste oder das schwebende Symbol bewegt werden kann</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Geschwindigkeit der Wischbewegung</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Haupt und Popup</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Geeignet für kurze vorübergehende Vorgänge.
+Sie können ein maximiertes Popup-Fenster über eine Benachrichtigung wie im unten stehenden Fall öffnen:
+1. Während der Nutzung eines Browsers auf dem Hauptbildschirm erhalten Sie eine E-Mail-Benachrichtigung.
+2. Sie starten die E-Mail-App in einem Popup-Fenster.
+3. Sie lesen die E-Mail und antworten darauf.
+4. Sie schließen das Popup-Fenster, und der Hauptbildschirm kehrt in seinen Originalzustand zurück.
+
+*In Schritt 1 wird bei Verwendung von zwei Apps im geteilten Bildschirm wie beispielsweise einem Video und einem Browser der Zustand dieser beiden Apps beibehalten, wenn Sie in Schritt 4 zum Hauptbildschirm zurückkehren."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximieren</string>
+    <string name="ss_strings_menu_all_apps_txt">Alle Apps</string>
+    <string name="ss_strings_menu_more_apps_txt">Mehr Apps</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Multi-Fenster</string>
+    <string name="ss_strings_menu_not_available_txt">Das Side Sense-Menü ist zurzeit nicht verfügbar</string>
+    <string name="ss_strings_menu_notification_txt">Benachrichtig.</string>
+    <string name="ss_strings_menu_onehand_txt">Einhändiger Modus</string>
+    <string name="ss_strings_menu_screenshot_txt">Screenshot erstellen</string>
+    <string name="ss_strings_menu_settings_txt">Erweitert</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Tippen Sie auf die Schaltfläche Minimieren, um das Popup-Fenster zu minimieren. Zeigen Sie das Popup-Fenster erneut an, indem Sie auf dem Bildschirm für kürzlich verwendete Apps darauf tippen.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimieren</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Ziehen Sie die Menüleiste, um das Popup-Fenster zu verschieben.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Verschieben</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Paar hinzufügen</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Keine App ausgewählt</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Unten</string>
+    <string name="ss_strings_multi_window_cancel_txt">Multi-Fenst. beenden</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Im Multi-Fenster-Menü werden drei App-Paare angezeigt. Sie können diese Paare selbst erstellen. Von diesen drei werden die Paare, die Sie nicht erstellen, vom Multi-Fenster-Modus basierend auf Ihrer App-Nutzung empfohlen.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Sie können Verknüpfungen zu App-Paaren erstellen, die Sie häufig verwenden. Sie werden im Multi-Fenster-Menü angezeigt.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Paar-Einstellungen</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Dies ist eine Verknüpfung zum Multi-Fenster-Menü. Da das Menü eine der Funktionen von Side Sense ist, muss Side Sense in den Einstellungen aktiviert sein, damit Sie das Menü nutzen können.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Einstell. aufrufen</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Multi-Fenster</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9-Multi-Fenster</string>
+    <string name="ss_strings_multi_window_done_txt">Speichern</string>
+    <string name="ss_strings_multi_window_launcher_txt">Multi-Fenster</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9-Multi-Fenster</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Ändern</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">App auswählen</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Sie können zwei bevorzugte Apps als Paar festlegen, sodass Sie beide mit einmal Tippen öffnen können</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Multi-Fenster-Menü</string>
+    <string name="ss_strings_multi_window_not_available_txt">Diese Funktion ist nicht verfügbar, wenn %s verwendet wird</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Ausgewählte Paare aus dem Multi-Fenster-Menü löschen?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Paar(e) löschen</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Side Sense-Menü</string>
+    <string name="ss_strings_multi_window_summary1_txt">Durch Teilen des Bildschirms können Sie zwei Apps gleichzeitig anzeigen. Wählen Sie die Apps aus, die oben und unten angezeigt werden sollen.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Sie können zum Multi-Fenster-Menü auch aus dem Menü App-Übersicht wechseln.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">App wählen, die unten angezeigt werden soll</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">App auswählen, die oben angezeigt werden soll</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Fenster tauschen</string>
+    <string name="ss_strings_multi_window_swap_txt">Fenster tauschen</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9-Multi-Fenster</string>
+    <string name="ss_strings_multi_window_top_app_txt">Oben</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Multitasking-Benutzerleitfäden</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Sie können den Bildschirm teilen, um zwei Apps gleichzeitig anzuzeigen und zu steuern.
+Beispielsweise können Sie den großen Bildschirm nutzen, um ein horizontales Video im oberen Teil des Bildschirms anzusehen und im unteren Teil durch eine Webseite in Originalgröße zu navigieren.
+
+*Einige Apps unterstützen möglicherweise nicht den geteilten Bildschirm."</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Mehr zum geteilten Bildschirm (Multi-Fenster)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Nutzen Sie den großen Bildschirm durch gleichzeitiges Anzeigen von zwei Apps</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Geteilter Bildschirm (Multi-Fenster)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Empfohlene Apps werden ähnlich wie das Menü App-Übersicht angezeigt, sodass Sie zwei Apps schnell im geteilten Bildschirm starten können.
+Durch Tippen auf das Feld neben dem Menü und anschließendes Tippen auf das App-Symbol können Sie angeben, welche Apps oben und unten angezeigt werden sollen."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Empfohlene Apps werden ähnlich wie das Side Sense-Menü angezeigt, sodass Sie zwei Apps schnell im geteilten Bildschirm starten können.
+Durch Tippen auf das Feld neben dem Menü und anschließendes Tippen auf das App-Symbol können Sie angeben, welche Apps oben und unten angezeigt werden sollen."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Mehr zu Side Sense und dem Multi-Fenster-Menü</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Multi-Fenster-Menü</string>
+    <string name="ss_strings_mute_dialog_title_txt">Side Sense-Leiste st. schalten</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Sie können entscheiden, ob die Side Sense-Leiste in bestimmten Apps ausgeblendet werden soll, um die Konzentration auf oder die Navigation in dieser App zu erleichtern.
+
+Um Side Sense bei der Verwendung einer App auszublenden, deaktivieren Sie die Umschaltfläche dieser App in der Liste auf dem nächsten Bildschirm."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Sie können diese Einstellungen jederzeit über „Einstellungen > System > Touch-Gesten &amp; Bewegungen > Side Sense > Benutzerdefinierte Side Sense-Anpassung > Apps ausw., die die Side Sense-Leiste verw.“ ändern</string>
+    <string name="ss_strings_mute_title_txt">Side Sense st. schalten</string>
+    <string name="ss_strings_not_available_landscape_txt">Zur Verwendung der Funktion im Querformat diese im Hochformat starten</string>
+    <string name="ss_strings_notification_content_txt">Für weitere Informationen hier tippen</string>
+    <string name="ss_strings_notification_entry_txt">So verwenden Sie Side Sense</string>
+    <string name="ss_strings_notification_title_txt">Gerät mit einer Hand benutzen</string>
+    <string name="ss_strings_onehand_not_available_txt">Einhändiger Modus zurzeit nicht verfügbar</string>
+    <string name="ss_strings_onehand_off_toast_txt">Einhändiger Modus kann nach der Aktivierung im Display verwendet werden</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Standard</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Langsam</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Sehr langsam</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Tipp-Geschwindigkeit anpassen</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Doppeltipp-Geschwindigkeit</string>
+    <string name="ss_strings_parameter_slide_default_txt">Standard</string>
+    <string name="ss_strings_parameter_slide_long_txt">Lang</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kurz</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Länge der Wischbewegung nach oben/unten anpassen</string>
+    <string name="ss_strings_parameter_slide_title_txt">Länge der Wischbewegung</string>
+    <string name="ss_strings_parameter_summary_txt">Geschwindigkeit der Gesteneingabe und Länge der Wischbewegung anpassen</string>
+    <string name="ss_strings_parameter_title_txt">Empfindlichkeit</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">App-Info</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Die App benötigt die folgenden Berechtigungen, um diese Aktion durchzuführen.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Um Berechtigungen zu erteilen, gehen Sie zu App-Info > Berechtigungen.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Fortfahren nicht möglich</string>
+    <string name="ss_strings_permission_rationale_location_txt">Zur Steuerung der Bluetooth-Funktionen</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Dieser Bildschirm wurde in Android 17 geändert. Sie können eine App in einem Popup-Fenster über den Bildschirm für kürzlich verwendete Apps starten.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Sie können andere Apps in einem überlappten Fenster über dem Haupt-Display anzeigen und nutzen.
+Durch die Kombination mit dem geteilten Display können Sie mehrere Apps gleichzeitig anzeigen.
+Das Popup-Fenster kann entweder maximiert oder mit änderbarer Größe angezeigt werden.
+
+*Das Popup-Fenster ist bei einigen Apps möglicherweise nicht verfügbar.
+*Das Popup-Fenster ist je nach den von den Apps festgelegten Bedingungen auf dem Haupt-Display möglicherweise nicht verfügbar."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Mehr zu Popup-Fenstern</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Sie können eine weitere App in einem überlappten Fenster über dem Hauptbildschirm anzeigen und nutzen</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Popup-Fenster</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nicht installiert)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Ausgewählte App(s) aus Side Sense-Menü löschen?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">App(s) löschen</string>
+    <string name="ss_strings_remove_txt">Löschen</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Ausgewählte Widget(s) aus %s-Menü löschen?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Widget(s) löschen</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Ändern Sie die Größe des Popup-Fensters, indem Sie an einer der vier Ecken ziehen.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Größe ändern</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Die wichtigsten 8 Apps/Verknüpfungen, die basierend auf Ihrer Gerätenutzung vorhergesagt wurden, werden im Menü App-Übersicht (Haupt- und Popup-Menü) angezeigt.
+Wenn Sie Ihre bevorzugten Apps/Verknüpfungen anzeigen möchten, können Sie sie manuell der Liste unten hinzufügen. Die maximale Anzahl der Elemente ist 12, aber über die Funktion „Empfohlen“ können mehr Elemente hinzugefügt werden."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Die wichtigsten 8 Apps/Verknüpfungen, die basierend auf Ihrer Gerätenutzung vorhergesagt wurden, werden im Side Sense-Menü angezeigt.
+Wenn Sie Ihre bevorzugten Apps/Verknüpfungen anzeigen möchten, können Sie sie manuell der Liste unten hinzufügen. Die maximale Anzahl der Elemente ist 12, aber über die Funktion „Empfohlen“ können mehr Elemente hinzugefügt werden."</string>
+    <string name="ss_strings_select_app_description_txt">Das Side Sense-Menü zeigt automatisch 8 Apps an, die basierend auf Ihrer Gerätenutzung vorhergesagt werden. Sie können auch andere Apps auswählen. Wenn Sie weniger als 8 Apps auswählen, empfiehlt Side Sense restlichen.</string>
+    <string name="ss_strings_select_app_txt">Apps zur Anzeige auswählen</string>
+    <string name="ss_strings_select_widget_description_txt">Sie können die Reihenfolge aller Widgets, die Sie im Side Sense-Menü anzeigen möchten, hinzufügen, löschen oder ändern.</string>
+    <string name="ss_strings_select_widget_txt">Widgets auswählen</string>
+    <string name="ss_strings_settings_off_txt">Aus</string>
+    <string name="ss_strings_settings_on_txt">An</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Wählen Sie Verknüpfungen aus, die im Side Sense-Menü angezeigt werden sollen</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Empfohlen</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Diese ist eine Verknüpfung zum Side Sense-Menü. Side Sense muss in den Einstellungen aktiviert sein, damit es verwendet werden kann.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side Sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side Sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Festlegen, welche Apps für das Hauptfenster (Vollbild) angezeigt werden</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Side Sense-Menü</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s wird vom Multi-Fenster-Modus nicht unterstützt</string>
+    <string name="ss_strings_side_sense_not_available_txt">Diese Funktion ist jetzt nicht verfügbar</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tippen, um eine App auszuwählen</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">App wählen, die in einem Fenster gestartet wird</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Side Sense wurde ausgeschaltet</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Rufen Sie Menüs und Funktionen auf, indem Sie nach innen zum Bildschirm oder nach oben bzw. unten auf der Leiste auf der Seite des Bildschirms streichen.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Auch während der Nutzung einer App können Sie diese Gesten einfach und schnell mit einer Hand durchführen, ohne dabei zum Startbildschirm zurückkehren zu müssen.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Sie können die Aktion anpassen, die jeder Geste zugewiesen ist.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Rufen Sie Menüs und Funktionen auf, indem Sie nach innen zum Bildschirm oder nach oben bzw. unten auf der Leiste auf der Seite des Bildschirms streichen</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Rufen Sie Menüs und Funktionen durch Doppeltippen oder Nach-oben- bzw. Nach-unten-Wischen über den Rand des Bildschirms auf.
+Auch während der Nutzung einer App können Sie diese Gesten einfach und schnell mit einer Hand durchführen, ohne dabei zum Startbildschirm zurückkehren zu müssen.
+
+- Doppeltippen: Das Side Sense-Menü wird geöffnet.
+- Nach-oben-Wischen: Das Multi-Fenster-Menü wird geöffnet.
+- Nach-unten-Wischen: Vorheriger Bildschirm (Zurück)
+Sie können die Aktion anpassen, die jeder Geste zugewiesen ist."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Rufen Sie Menüs und Funktionen durch Doppeltippen oder Nach-oben- bzw. Nach-unten-Wischen der Leiste auf der Seite des Bildschirms auf.
+Auch während der Nutzung einer App können Sie diese Gesten einfach und schnell mit einer Hand durchführen, ohne dabei zum Startbildschirm zurückkehren zu müssen.
+
+- Doppeltippen: Das Side Sense-Menü wird geöffnet.
+- Nach-oben-Wischen: Das Multi-Fenster-Menü wird geöffnet.
+- Nach-unten-Wischen: Vorheriger Bildschirm (Zurück)
+Sie können die der jeweiligen Geste zugewiesene Aktion anpassen.
+
+*Ändern Sie die Position der Leiste, indem Sie sie gedrückt halten und dann verschieben. Wenn Sie die Leiste in die Mitte des Bildschirms verschieben, wird sie außerdem zu einem Kreis, den Sie an einer beliebigen Stelle ablegen können. Sie können mit dem Kreis über die oben erwähnten Gesten interagieren. Dabei bleiben die ihnen zugewiesenen Aktionen erhalten."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Benutzerleitfaden für Side Sense</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Mehr Infos zu Side Sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Rufen Sie Menüs und Funktionen durch Doppeltippen oder Nach-oben- bzw. Nach-unten-Wischen über den Rand des Bildschirms auf</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Rufen Sie Menüs und Funktionen durch Doppeltippen oder Nach-oben- bzw. Nach-unten-Wischen der Leiste auf der Seite des Bildschirms auf</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Empfohlene Apps werden anhand Ihres Nutzungsverlaufs angezeigt, sodass Sie eine App rasch starten können. Sie können auch Benachrichtigungen anzeigen und Funktionen wie den einhändigen Modus öffnen.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Empfohlene Apps werden anhand Ihres Nutzungsverlaufs angezeigt, sodass Sie eine App rasch starten können.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Side Sense-Einstellungen ändern</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Sie können jederzeit in einem Schritt auf Menüs und praktische Funktionen zugreifen</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menüanpassung</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Fenstermanager (Menüs)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menüeinstellungen</string>
+    <string name="ss_strings_subheader_settings_txt">Einstellungen</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Einstellungen der Side Sense-Leiste</string>
+    <string name="ss_strings_subheader_txt">Gesten</string>
+    <string name="ss_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kurz</string>
+    <string name="ss_strings_toucharea_height_txt">Länge</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Schieber zurücksetzen</string>
+    <string name="ss_strings_toucharea_summary_both_txt">auf beiden Seiten</string>
+    <string name="ss_strings_toucharea_summary_left_txt">links</string>
+    <string name="ss_strings_toucharea_summary_right_txt">rechts</string>
+    <string name="ss_strings_toucharea_title_txt">Aktivierte Seite</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Hoch</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Niedrig</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Transparenz einer Anleitung anpassen, die die Berührungsposition von Side Sense anzeigt</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparenz</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Hoch</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Niedrig</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_strings_transform_popup_title_txt">Popup-Fenster</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Doppeltippen langsamer ausführen</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Doppeltippen schneller ausführen</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tippen Sie zweimal auf dieselbe Stelle</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Doppeltippen ausprobieren</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Auf der nächsten Seite können Sie das Doppeltippen üben.
+Sie können Side Sense von jedem Bildschirm aus durch zweimal Tippen auf den Rand des Displays öffnen und dann Apps wechseln, ohne zum Startbildschirm zurückzukehren."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Zweimal tippen</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Anleitung beenden</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Sie können auch die Doppeltippgeschwindigkeit und die Länge der Wischbewegung in den Einstellungen ändern.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Sie haben alle Übungen abgeschlossen</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Üben Sie die Bedienung von Side Sense: Tippen Sie 2x oder bewegen Sie den Finger links oder rechts am Display entlang.
+Hinweis: Dies ist eine Anleitung, das Side Sense-Menü und andere Funktionen werden nicht aktiviert."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Side Sense verwenden</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Lektion beenden</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Berühren Sie den Rand des Displays, nicht den Rand des Geräts.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Berühren Sie den Bildschirm etwas näher am Rand des Geräts</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Schließen Sie das Fenster und öffnen Sie es erneut, um nochmal zu üben.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Erfolgreich durchgeführt!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Nächste Lektion</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Sie werden sehen, wo Side Sense Ihre Berührung erkannt hat.
+Verwenden Sie den Rand des Displays."</string>
+    <string name="ss_strings_tutorial_next_txt">Weiter</string>
+    <string name="ss_strings_tutorial_previous_txt">Zurück</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Üben Sie in dieser Lektion das Zweimalltippen</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Üben Sie in dieser Lektion das Runterwischen</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Üben Sie in dieser Lektion das Hochwischen</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Nach unten bewegen ausprobieren</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Versuchen Sie zum Schluss, nach unten zu wischen.
+So können Sie mit Side Sense ganz einfach zum vorherigen Bildschirm zurückkehren, auch wenn Sie mit dem Finger die Zurück-Taste nicht erreichen."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Nach unten wischen</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Finger etwas weiter bewegen</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Finger etwas langsamer bewegen</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Nach oben bewegen ausprobieren</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Auf der nächsten Seite können Sie das Hochwischen üben.
+Diese Funktion zeigt das Multi-Fenster-Menü an, das von jedem Bildschirm aus mit Side Sense geöffnet werden kann."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Nach oben wischen</string>
+    <string name="ss_strings_tutorial_start_txt">SIDE SENSE-ANLEI. AUSPROB</string>
+    <string name="ss_strings_tutorial_try_now_txt">Jetzt ausprobieren</string>
+    <string name="ss_strings_usage_guides_txt">Sie können die praktischen Funktionen von Side Sense, geteiltem Bildschirm und Popup-Fenster ausprobieren.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Sie können eine App in einem Popup-Fenster mit änderbarer Größe über das Menü App-Übersicht starten.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Aus dem Menü App-Übersicht starten</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Sie können während eines Spiels mit Freunden chatten oder in sozialen Medien stöbern, indem Sie ein Popup-Fenster über das Spieloptimierermenü öffnen. Dann sind spezielle Funktionen des Spieloptimierers verfügbar.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Über Spieloptimierer starten</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Im Multi-Fenster-Menü, welches angezeigt wird, wenn Sie die Registerkarte im Menü App-Übersicht auswählen, können Sie zwei Apps im geteilten Bildschirm mit nur zwei Tippbewegungen schnell starten.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Im Multi-Fenster-Menü, welches angezeigt wird, wenn Sie über den Rand des Bildschirms nach oben wischen, können Sie zwei Apps im geteilten Bildschirm mit nur zwei Tippbewegungen schnell starten.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Im Multi-Fenster-Menü, welches angezeigt wird, wenn Sie auf der Side Sense-Leiste nach oben wischen, können Sie zwei Apps im geteilten Bildschirm mit nur zwei Tippbewegungen schnell starten.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Geteilten Bildschirm über das Multi-Fenster-Menü aktivieren</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Sie können Apps intuitiv für das obere und untere Fenster über die Karten für die empfohlenen Apps auswählen. Diese Apps werden anhand Ihres Nutzungsverlaufs vorgeschlagen.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Tippen Sie auf das Multi-Fenster-Wechsel-Symbol unten auf dem Bildschirm für kürzlich verwendete Apps, um Multi-Fenster-Wechsel anzuzeigen.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Sie können Apps intuitiv für das obere und untere Fenster über die Karten für die empfohlenen Apps auswählen. Diese Apps werden anhand Ihres Nutzungsverlaufs vorgeschlagen.
+
+Verwenden Sie die folgenden Methoden zur Anzeige des Multi-Fenster-Wechsels:
+- Tippen Sie auf das Multi-Fenster-Wechsel-Symbol unten auf dem Bildschirm für kürzlich verwendete Apps.
+- Tippen Sie auf das Multi-Fenster-Wechsel-Symbol, das nach dem Tippen auf den Rahmen zwischen dem oberen und unteren Fenster im geteilten Bildschirm angezeigt wird."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Geteilten Bildschirm über Multi-Fenster-Wechsel aktivieren</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Sie können angeben, dass eine App auf dem Bildschirm für kürzlich verwendete Apps in einem Popup-Fenster mit änderbarer Größe geöffnet werden soll.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Über den Bildschirm für kürzlich verwendete Apps starten</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Sie können eine App in einem Popup-Fenster mit änderbarer Größe über das Side Sense-Menü starten.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Über das Side Sense-Menü starten</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Das Menü App-Übersicht, das geöffnet wird, wenn Sie auf der Side Sense-Leiste auf der Seite des Bildschirms nach oben streichen, enthält eine Liste mit Symbolen empfohlener Apps, sodass Sie diese Apps schnell öffnen können.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Von hier aus können Sie auch Apps starten, um sie in einem Popup-Fenster über dem Hauptfenster anzeigen zu lassen.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">App-Übersicht</string>
+    <string name="ss_strings_welcome_button_txt">Starten</string>
+    <string name="ss_strings_welcome_intro_txt">Versuchen Sie, auf der Leiste nach innen zum Display zu streichen</string>
+    <string name="ss_strings_welcome_introduction_txt">Doppeltippen Sie auf den Sensor an der Seite des Displays</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Sie können den Bildschirm teilen und zwei Apps auf einmal anzeigen. Wählen Sie die Apps aus, die oben und unten angezeigt werden sollen.
+Sie können auch ein Menü für Multi-Fenster öffnen, indem Sie Side Sense am Bildschirmrand verwenden."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Sie können den Bildschirm teilen und zwei Apps auf einmal anzeigen. Wählen Sie die Apps aus, die oben und unten angezeigt werden sollen.
+Bewegen Sie den Finger über den Rand des Displays, um das Multi-Fenster-Menü zu öffnen."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Multi-Fenster</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9-Multi-Fenster</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensoren an der Seite des Geräts erleichtern Bedienung mit einer Hand.
+Zweimal tippen, um Side Sense-Menü anzuzeigen, Finger nach unten bewegen, um zum vorherigen Bildschirm zurückzukehren, oder nach oben, um Multi-Fenster anzuzeigen."</string>
+    <string name="ss_strings_welcome_summary_txt">"2x auf den Seitensensor tippen, um empfohlene Apps basierend auf Ihrer Gerätenutzung anzuzeigen.
+
+Finger hoch/runter bewegen, um zum vorherigen Bildschirm zurückzukehren."</string>
+    <string name="ss_strings_welcome_title_txt">Side Sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">Fenstermanager</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">AUS</string>
+    <string name="v7_preference_on">AN</string>
+</resources>

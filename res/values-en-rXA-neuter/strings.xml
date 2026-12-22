@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">(N)[ÑåVîĝåţé ĥöḿé one two]</string>
+    <string name="abc_action_bar_up_description">(N)[ÑåVîĝåţé ûþ one two]</string>
+    <string name="abc_action_menu_overflow_description">(N)[Ḿöŕé öþţîöñš one two]</string>
+    <string name="abc_action_mode_done">(N)[Ðöñé one]</string>
+    <string name="abc_activity_chooser_view_see_all">(N)[Šéé åļļ one two]</string>
+    <string name="abc_activitychooserview_choose_application">(N)[Çĥööšé åñ åþþ one two]</string>
+    <string name="abc_capital_off">(N)[ÖFF one]</string>
+    <string name="abc_capital_on">(N)[ÖÑ one]</string>
+    <string name="abc_menu_alt_shortcut_label">(N)[Åļţ+ one]</string>
+    <string name="abc_menu_ctrl_shortcut_label">(N)[Çţŕļ+ one]</string>
+    <string name="abc_menu_delete_shortcut_label">(N)[ðéļéţé one two]</string>
+    <string name="abc_menu_enter_shortcut_label">(N)[éñţéŕ one]</string>
+    <string name="abc_menu_function_shortcut_label">(N)[Fûñçţîöñ+ one two]</string>
+    <string name="abc_menu_meta_shortcut_label">(N)[Ḿéţå+ one]</string>
+    <string name="abc_menu_shift_shortcut_label">(N)[Šĥîƒţ+ one two]</string>
+    <string name="abc_menu_space_shortcut_label">(N)[šþåçé one]</string>
+    <string name="abc_menu_sym_shortcut_label">(N)[Šýḿ+ one]</string>
+    <string name="abc_prepend_shortcut_label">(N)[Ḿéñû+ one]</string>
+    <string name="abc_search_hint">(N)[Šéåŕçĥ… one two]</string>
+    <string name="abc_searchview_description_clear">(N)[Çļéåŕ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_query">(N)[Šéåŕçĥ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_search">(N)[Šéåŕçĥ one two]</string>
+    <string name="abc_searchview_description_submit">(N)[Šûɓḿîţ Qûéŕý one two]</string>
+    <string name="abc_searchview_description_voice">(N)[νöîçé šéåŕçĥ one two]</string>
+    <string name="abc_shareactionprovider_share_with">(N)[Šĥåŕé ŵîţĥ one two]</string>
+    <string name="abc_shareactionprovider_share_with_application">(N)[Šĥåŕé ŵîţĥ %s one two]</string>
+    <string name="abc_toolbar_collapse_description">(N)[Çöļļåþšé one two]</string>
+    <string name="accessibility_work_profile_app_description">(N)[Ŵöŕķ %s one]</string>
+    <string name="any_boolean_type_description">(N)[Å ɓööļéåñ Våļûé. one two three]</string>
+    <string name="any_int_type_description">(N)[Åñ îñţéĝéŕ Våļûé. one two three]</string>
+    <string name="any_string_type_description">(N)[Å šţŕîñĝ Våļûé. one two three]</string>
+    <string name="bottomsheet_action_collapse">(N)[Çöļļåþšé one two]</string>
+    <string name="bottomsheet_action_collapse_description">(N)[Çöļļåþšé ţĥé ɓöţţöḿ šĥééţ one two three]</string>
+    <string name="bottomsheet_action_expand">(N)[Éхþåñð one two]</string>
+    <string name="bottomsheet_action_expand_description">(N)[Éхþåñð ţĥé ɓöţţöḿ šĥééţ one two three]</string>
+    <string name="bottomsheet_action_expand_halfway">(N)[Éхþåñð ĥåļƒŵåý one two three]</string>
+    <string name="bottomsheet_action_half_expand_description">(N)[Ĥåļƒ éхþåñð ţĥé ɓöţţöḿ šĥééţ one two three four]</string>
+    <string name="bottomsheet_drag_handle_content_description">(N)[Ðŕåĝ ĥåñðļé one two]</string>
+    <string name="bottomsheet_state_collapsed">(N)[Çöļļåþšéð one two]</string>
+    <string name="bottomsheet_state_expanded">(N)[Éхþåñðéð one two]</string>
+    <string name="bottomsheet_state_half_expanded">(N)[Ĥåļƒ éхþåñðéð one two]</string>
+    <string name="call_notification_answer_action">(N)[Åñšŵéŕ one two]</string>
+    <string name="call_notification_answer_video_action">(N)[νîðéö one]</string>
+    <string name="call_notification_decline_action">(N)[Ðéçļîñé one two]</string>
+    <string name="call_notification_hang_up_action">(N)[Ĥåñĝ Ûþ one two]</string>
+    <string name="call_notification_incoming_text">(N)[Îñçöḿîñĝ çåļļ one two]</string>
+    <string name="call_notification_ongoing_text">(N)[Öñĝöîñĝ çåļļ one two]</string>
+    <string name="call_notification_screening_text">(N)[Šçŕééñîñĝ åñ îñçöḿîñĝ çåļļ one two three four]</string>
+    <string name="character_counter_content_description">(N)[Çĥåŕåçţéŕš éñţéŕéð »%1$d« öƒ »%2$d« one two three]</string>
+    <string name="character_counter_overflowed_content_description">(N)[Çĥåŕåçţéŕ ļîḿîţ éхçééðéð »%1$d« öƒ »%2$d« one two three four]</string>
+    <string name="clear_text_end_icon_content_description">(N)[Çļéåŕ ţéхţ one two]</string>
+    <string name="copy">(N)[Çöþý one]</string>
+    <string name="display_id_type_description">(N)[Å šýšţéḿ ðîšþļåý îðéñţîƒîéŕ (çåñ ɓé îñţéŕñåļ öŕ éхţéŕñåļ ɓåšéð öñ çöñƒîĝûŕåţîöñ). one two three four five six seven eight nine]</string>
+    <string name="error_a11y_label">(N)[Éŕŕöŕ: îñVåļîð one two three]</string>
+    <string name="error_icon_content_description">(N)[Éŕŕöŕ one]</string>
+    <string name="expand_button_title">(N)[ÅðVåñçéð one two]</string>
+    <string name="exposed_dropdown_menu_content_description">(N)[Šĥöŵ ðŕöþðöŵñ ḿéñû one two three]</string>
+    <string name="icon_content_description">(N)[Ðîåļöĝ Îçöñ one two]</string>
+    <string name="installed_package_name_type_description">(N)[Åñý þåçķåĝé îñšţåļļéð öñ ţĥé ðéVîçé. one two three four five]</string>
+    <string name="int_in_range_type_description_between">(N)[Åñ îñţéĝéŕ îñ å ĝîVéñ ŕåñĝé [»%1$d«, »%2$d«], ŵîţĥ šţéþ »%3$d«. one two three four five]</string>
+    <string name="int_in_range_type_description_from">(N)[Åñ îñţéĝéŕ ĝŕéåţéŕ ţĥåñ öŕ éQûåļ ţö »%1$d«, ŵîţĥ šţéþ »%2$d«. one two three four five six]</string>
+    <string name="int_in_range_type_description_to">(N)[Åñ îñţéĝéŕ ļéšš ţĥåñ öŕ éQûåļ ţö »%1$d«, ŵîţĥ šţéþ »%2$d«. one two three four five six]</string>
+    <string name="item_view_role_description">(N)[Ţåɓ one]</string>
+    <string name="m3_loading_indicator_content_description">(N)[Ļöåðîñĝ one two]</string>
+    <string name="m3_overflow_linear_layout_button_content_description">(N)[ÖVéŕƒļöŵ ḿéñû one two]</string>
+    <string name="material_clock_toggle_content_description">(N)[Šéļéçţ ÅḾ öŕ ÞḾ one two three]</string>
+    <string name="material_hour_24h_suffix">(N)[%1$s ĥöûŕš one two]</string>
+    <string name="material_hour_selection">(N)[Šéļéçţ ĥöûŕ one two]</string>
+    <string name="material_hour_suffix">"(N)[%1$s ö'çļöçķ one two]"</string>
+    <string name="material_minute_selection">(N)[Šéļéçţ ḿîñûţéš one two three]</string>
+    <string name="material_minute_suffix">(N)[%1$s ḿîñûţéš one two]</string>
+    <string name="material_slider_range_end">(N)[Ŕåñĝé éñð one two]</string>
+    <string name="material_slider_range_start">(N)[Ŕåñĝé šţåŕţ one two]</string>
+    <string name="material_slider_value">(N)[νåļûé one]</string>
+    <string name="material_timepicker_am">(N)[ÅḾ one]</string>
+    <string name="material_timepicker_clock_mode_description">(N)[Šŵîţçĥ ţö çļöçķ ḿöðé ƒöŕ ţĥé ţîḿé îñþûţ. one two three four five]</string>
+    <string name="material_timepicker_hour">(N)[Ĥöûŕ one]</string>
+    <string name="material_timepicker_minute">(N)[Ḿîñûţé one two]</string>
+    <string name="material_timepicker_pm">(N)[ÞḾ one]</string>
+    <string name="material_timepicker_select_time">(N)[Šéļéçţ ţîḿé one two]</string>
+    <string name="material_timepicker_text_input_mode_description">(N)[Šŵîţçĥ ţö ţéхţ îñþûţ ḿöðé ƒöŕ ţĥé ţîḿé îñþûţ. one two three four five]</string>
+    <string name="mtrl_badge_numberless_content_description">(N)[Ñéŵ ñöţîƒîçåţîöñ one two three]</string>
+    <string name="mtrl_button_collapsed_content_description">(N)[Çöļļåþšéð one two]</string>
+    <string name="mtrl_button_expanded_content_description">(N)[Éхþåñðéð one two]</string>
+    <string name="mtrl_button_overflow_icon_content_description">(N)[ÖVéŕƒļöŵ ḿéñû one two]</string>
+    <string name="mtrl_checkbox_state_description_checked">(N)[Çĥéçķéð one two]</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">(N)[Þåŕţîåļļý çĥéçķéð one two three]</string>
+    <string name="mtrl_checkbox_state_description_unchecked">(N)[Ñöţ çĥéçķéð one two]</string>
+    <string name="mtrl_chip_close_icon_content_description">(N)[ŔéḿöVé »%1$s« one two]</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">(N)[Ḿöŕé ţĥåñ %1$d ñéŵ ñöţîƒîçåţîöñš one two three four]</string>
+    <string name="mtrl_picker_a11y_next_month">(N)[Çĥåñĝé ţö ñéхţ ḿöñţĥ one two three]</string>
+    <string name="mtrl_picker_a11y_prev_month">(N)[Çĥåñĝé ţö þŕéVîöûš ḿöñţĥ one two three]</string>
+    <string name="mtrl_picker_announce_current_range_selection">(N)[Šţåŕţ ðåţé šéļéçţîöñ: »%1$s« – Éñð ðåţé šéļéçţîöñ: »%2$s« one two three four five six]</string>
+    <string name="mtrl_picker_announce_current_selection">(N)[Çûŕŕéñţ šéļéçţîöñ: »%1$s« one two three]</string>
+    <string name="mtrl_picker_announce_current_selection_none">(N)[ñöñé one]</string>
+    <string name="mtrl_picker_cancel">(N)[Çåñçéļ one two]</string>
+    <string name="mtrl_picker_confirm">(N)[ÖĶ one]</string>
+    <string name="mtrl_picker_date_header_selected">(N)[»%1$s«]</string>
+    <string name="mtrl_picker_date_header_title">(N)[Šéļéçţ Ðåţé one two]</string>
+    <string name="mtrl_picker_date_header_unselected">(N)[Šéļéçţéð ðåţé one two]</string>
+    <string name="mtrl_picker_day_of_week_column_header">(N)[»%1$s«]</string>
+    <string name="mtrl_picker_end_date_description">(N)[Éñð ðåţé »%1$s« one two]</string>
+    <string name="mtrl_picker_invalid_format">(N)[ÎñVåļîð ƒöŕḿåţ. one two three]</string>
+    <string name="mtrl_picker_invalid_format_example">(N)[Éхåḿþļé: »%1$s« one two]</string>
+    <string name="mtrl_picker_invalid_format_use">(N)[Ûšé: »%1$s« one]</string>
+    <string name="mtrl_picker_invalid_range">(N)[ÎñVåļîð ŕåñĝé. one two three]</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">(N)[ÑåVîĝåţé ţö çûŕŕéñţ ýéåŕ »%1$d« one two three]</string>
+    <string name="mtrl_picker_navigate_to_year_description">(N)[ÑåVîĝåţé ţö ýéåŕ »%1$d« one two three]</string>
+    <string name="mtrl_picker_out_of_range">(N)[Öûţ öƒ ŕåñĝé: »%1$s« one two three]</string>
+    <string name="mtrl_picker_pane_title_calendar_view">(N)[Çåļéñðåŕ Vîéŵ one two]</string>
+    <string name="mtrl_picker_pane_title_year_view">(N)[Ýéåŕ Vîéŵ one two]</string>
+    <string name="mtrl_picker_range_header_only_end_selected">(N)[Šţåŕţ ðåţé – »%1$s« one two three]</string>
+    <string name="mtrl_picker_range_header_only_start_selected">(N)[»%1$s« – Éñð ðåţé one two]</string>
+    <string name="mtrl_picker_range_header_selected">(N)[»%1$s« – »%2$s« one]</string>
+    <string name="mtrl_picker_range_header_title">(N)[Šéļéçţ Ŕåñĝé one two]</string>
+    <string name="mtrl_picker_range_header_unselected">(N)[Šţåŕţ ðåţé – Éñð ðåţé one two three]</string>
+    <string name="mtrl_picker_save">(N)[ŠåVé one]</string>
+    <string name="mtrl_picker_start_date_description">(N)[Šţåŕţ ðåţé »%1$s« one two]</string>
+    <string name="mtrl_picker_text_input_date_hint">(N)[Ðåţé one]</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">(N)[Éñð ðåţé one two]</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">(N)[Šţåŕţ ðåţé one two]</string>
+    <string name="mtrl_picker_text_input_day_abbr">(N)[ð one]</string>
+    <string name="mtrl_picker_text_input_month_abbr">(N)[ḿ one]</string>
+    <string name="mtrl_picker_text_input_year_abbr">(N)[ý one]</string>
+    <string name="mtrl_picker_today_description">(N)[Ţöðåý »%1$s« one two]</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">(N)[Šŵîţçĥ ţö çåļéñðåŕ îñþûţ ḿöðé one two three four]</string>
+    <string name="mtrl_picker_toggle_to_day_selection">(N)[Šŵîţçĥ ţö Çåļéñðåŕ Vîéŵ one two three]</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">(N)[Šŵîţçĥ ţö ţéхţ îñþûţ ḿöðé one two three]</string>
+    <string name="mtrl_picker_toggle_to_year_selection">(N)[Šŵîţçĥ ţö ýéåŕ Vîéŵ one two three]</string>
+    <string name="mtrl_timepicker_cancel">(N)[Çåñçéļ one two]</string>
+    <string name="mtrl_timepicker_confirm">(N)[ÖĶ one]</string>
+    <string name="nav_rail_collapsed_a11y_label">(N)[Çöļļåþšéð one two]</string>
+    <string name="nav_rail_expanded_a11y_label">(N)[Éхþåñðéð one two]</string>
+    <string name="not_set">(N)[Ñöţ šéţ one two]</string>
+    <string name="password_toggle_content_description">(N)[Šĥöŵ þåššŵöŕð one two]</string>
+    <string name="preference_copied">(N)[\"%1$s\" çöþîéð ţö çļîþɓöåŕð. one two three]</string>
+    <string name="search_menu_title">(N)[Šéåŕçĥ one two]</string>
+    <string name="searchview_clear_text_content_description">(N)[Çļéåŕ ţéхţ one two]</string>
+    <string name="searchview_navigation_content_description">(N)[βåçķ one]</string>
+    <string name="settings_debug_assist_interval_time_txt">(N)[Åššîšţ îñţéŕVåļ ţîḿé[šéç] one two three]</string>
+    <string name="settings_debug_assist_reset_title_txt">(N)[Ŕéšéţ åššîšţ ḿöðé one two three]</string>
+    <string name="settings_debug_blur_radius_txt">(N)[βļûŕ Ŕåðîûš one two]</string>
+    <string name="settings_debug_category_assist_txt">(N)[Åššîšţ one two]</string>
+    <string name="settings_debug_category_features_txt">(N)[Féåţûŕéš one two]</string>
+    <string name="settings_debug_category_gesture_txt">(N)[Ĝéšţûŕé one two]</string>
+    <string name="settings_debug_category_idd_txt">(N)[ÎÐÐ one]</string>
+    <string name="settings_debug_category_notification_txt">(N)[Ñöţîƒîçåţîöñ one two]</string>
+    <string name="settings_debug_category_oobe_txt">(N)[ÖÖβÉ one]</string>
+    <string name="settings_debug_category_other_txt">(N)[Öţĥéŕ one]</string>
+    <string name="settings_debug_category_performance_txt">(N)[Þéŕƒöŕḿåñçé one two]</string>
+    <string name="settings_debug_category_side_bar_txt">(N)[Šîðé ɓåŕ one two]</string>
+    <string name="settings_debug_category_ss_menu_txt">(N)[ŠîðéŠéñšé Ḿéñû one two three]</string>
+    <string name="settings_debug_category_swipe_choice_view_txt">(N)[Šŵîþé Çĥöîçé νîéŵ one two three]</string>
+    <string name="settings_debug_category_touch_detection_txt">(N)[Ţöûçĥ Ðéţéçţîöñ one two three]</string>
+    <string name="settings_debug_dialog_error_toast_txt" formatted="false">(N)[ÎñVåļîð Våļûé¡ Þļéåšé šéţ ţĥé Våļûé ƒŕöḿ »%d« ţö »%d«. one two three four five six]</string>
+    <string name="settings_debug_displaytouch_active_transparency_txt">(N)[Föŕ ðîšþļåý Vîéŵ åçţîVé ţŕåñšþåŕéñçý one two three four five]</string>
+    <string name="settings_debug_displaytouch_long_press_timeout_txt">(N)[Ðîšþļåýţöûçĥ ļöñĝ þŕéšš ţîḿéöûţ one two three four]</string>
+    <string name="settings_debug_dynamic_filter_media_txt">(N)[Ḿåšš ḿéðîå Véŕšîöñ one two three]</string>
+    <string name="settings_debug_dynamic_filter_type_high_txt">(N)[Ĥîĝĥ one]</string>
+    <string name="settings_debug_dynamic_filter_type_low_txt">(N)[Ļöŵ one]</string>
+    <string name="settings_debug_dynamic_filter_type_mid_txt">(N)[Ḿîð one]</string>
+    <string name="settings_debug_dynamic_filter_type_txt">(N)[Ðýñåḿîç ƒîļţéŕ ţýþé one two three]</string>
+    <string name="settings_debug_enable_active_area_title_txt">(N)[Éñåɓļé ÅçţîVé åŕéå one two three]</string>
+    <string name="settings_debug_fling_velocity_title_txt">(N)[Fļîñĝ νéļöçîţý Ţĥŕéšĥöļð (þх/š) one two three four]</string>
+    <string name="settings_debug_float_end_threshold_txt">(N)[Fļöåţ éñð ţĥŕéšĥöļð (ðþ) one two three]</string>
+    <string name="settings_debug_floating_animation_start_view_margin_txt">(N)[Fļöåţîñĝ åñîḿåţîöñ Vîéŵ šţåŕţ ḿåŕĝîñ one two three four five]</string>
+    <string name="settings_debug_floating_position_x_txt">(N)[Fļöåţîñĝ þöšîţîöñ х (ðþ) one two three]</string>
+    <string name="settings_debug_floating_position_y_txt">(N)[Fļöåţîñĝ þöšîţîöñ ý (ðþ) one two three]</string>
+    <string name="settings_debug_force_multi_oobe_txt">(N)[Föŕçé ḿûļţî-ŵîñðöŵ ÖÖβÉ ḿöðé one two three four]</string>
+    <string name="settings_debug_force_oobe_txt">(N)[Föŕçé ÖÖβÉ ḿöðé one two three]</string>
+    <string name="settings_debug_gesture_wait_time_title_txt">(N)[Ĝéšţûŕé Ŵåîţ Ţîḿé one two three]</string>
+    <string name="settings_debug_guidance_notification_interval_time_txt">(N)[ĝûîðåñçé ñöţîƒîçåţîöñ îñţéŕVåļ ţîḿé[šéç] one two three four five]</string>
+    <string name="settings_debug_guidance_notification_reset_title_txt">(N)[Ŕéšéţ ĝûîðåñçé ñöţîƒîçåţîöñ one two three four]</string>
+    <string name="settings_debug_headphone_notification_reset_title_txt">(N)[Ŕéšéţ ĥéåðþĥöñé ñöţîƒîçåţîöñ one two three four]</string>
+    <string name="settings_debug_idd_interval_time_txt">(N)[ÎÐÐ îñţéŕVåļ ţîḿé[šéç] (Îƒ ţĥîš îš ţöö šḿåļļ, ḿîĝĥţ ɓé ŕåîšéð ţö +5ḿîñ ɓý šçĥéðûļéŕ) one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]</string>
+    <string name="settings_debug_idd_not_scheduled_title_txt">(N)[Çûŕŕéñţ ĵöɓ šţåţûš: Ñöţ šçĥéðûļéð one two three four]</string>
+    <string name="settings_debug_idd_scheduled_title_txt">(N)[Çûŕŕéñţ ĵöɓ šţåţûš: Šçĥéðûļéð one two three four]</string>
+    <string name="settings_debug_idd_settings_status_txt">(N)[ÎÐÐ šéñð šéţţîñĝššţåţûš éVéñţ one two three four]</string>
+    <string name="settings_debug_idd_start_title_txt">(N)[Šţåŕţ ÎÐÐ ĵöɓ one two]</string>
+    <string name="settings_debug_idd_stop_title_txt">(N)[Šţöþ ÎÐÐ ĵöɓ one two]</string>
+    <string name="settings_debug_invalid_area_top_y_title_txt">(N)[ÎñVåļîð åŕéå ƒöŕ ţöþ Ý one two three]</string>
+    <string name="settings_debug_landscape_bottom_touch_txt">(N)[βöţţöḿ ţöûçĥ îñ ļåñðšçåþé ḿöðé one two three four]</string>
+    <string name="settings_debug_launcher_title_txt">(N)[Šîðé Šéñšé Ļåûñçĥéŕ one two three]</string>
+    <string name="settings_debug_loops_position_desc_txt">(N)[Îñ çåšé öƒ šçŕöļļ ĝéšţûŕé, 0 îš ƒöŕ ƒîŕšţ ţöûçĥ þöšîţîöñ, 100 ƒöŕ ļåšţ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="settings_debug_loops_position_title_txt">(N)[Ļööþš þöšîţîöñ ƒöŕ ḿéñû one two three]</string>
+    <string name="settings_debug_loops_prompt_interval_time_txt">(N)[Ļööþš Þŕöḿþţ îñţéŕVåļ ţîḿé[šéç] one two three four]</string>
+    <string name="settings_debug_loops_prompt_reset_txt">(N)[Ŕéšéţ Ļööþš Þŕöḿþţ one two three]</string>
+    <string name="settings_debug_loops_prompt_show_count_to_stop_txt">(N)[Ļööþš Þŕöḿþţ šĥöŵ çöûñţ ţö šţöþ one two three four]</string>
+    <string name="settings_debug_loops_title_txt">(N)[Ļööþš one]</string>
+    <string name="settings_debug_measure_menu_performance_title_txt">(N)[Ḿéåšûŕé ḿéñû þéŕƒöŕḿåñçé one two three]</string>
+    <string name="settings_debug_multi_touch_gesture_detector_title_txt">(N)[Ḿûļţî ţöûçĥ ĝéšţûŕé ðéţéçţöŕ one two three four]</string>
+    <string name="settings_debug_percent_unit">(N)[»%1$d«%%]</string>
+    <string name="settings_debug_pointer_location_title_txt">(N)[Þöîñţéŕ ļöçåţîöñ one two three]</string>
+    <string name="settings_debug_scroll_distance_title_txt">(N)[Šçŕöļļ Ðîšţåñçé Ţĥŕéšĥöļð (þх) one two three four]</string>
+    <string name="settings_debug_service_mode_txt">(N)[ŠéŕVîçé ḿöðé one two]</string>
+    <string name="settings_debug_show_dynamic_area_filter_title_txt">(N)[Šĥöŵ ðýñåḿîç ƒîļţéŕ one two three]</string>
+    <string name="settings_debug_show_gesture_navigation_area_title_txt">(N)[Šĥöŵ ĝéšţûŕé ñåVîĝåţîöñ åŕéå one two three four]</string>
+    <string name="settings_debug_side_bar_animation_time_txt">(N)[Šîðé ɓåŕ åñîḿåţîöñ ţîḿé (ḿš) one two three four]</string>
+    <string name="settings_debug_side_bar_animation_txt">(N)[Šîðé ɓåŕ åñîḿåţîöñ one two three]</string>
+    <string name="settings_debug_side_bar_hide_time_txt">(N)[Šîðé ɓåŕ ĥîððéñ ţîḿé (ḿš) one two three]</string>
+    <string name="settings_debug_side_bar_show_touch_area">(N)[Šĥöŵ ţöûçĥ åŕéå öƒ šîðé ɓåŕ one two three four]</string>
+    <string name="settings_debug_side_bar_width_setting_txt">(N)[Åļļöŵ ûšéŕ ţö çĥåñĝé ţĥé ŵîðţĥ öƒ šîðé ɓåŕ one two three four five]</string>
+    <string name="settings_debug_side_bar_width_txt">(N)[Šîðé ɓåŕ ŵîðţĥ (ðþ) one two three]</string>
+    <string name="settings_debug_sidebar_show_in_screenshot">(N)[Šĥöŵ Îñ Šçŕééñšĥöţ one two three]</string>
+    <string name="settings_debug_sidebar_start_and_close_animation_time_txt">(N)[Šîðéɓåŕ šţåŕţ åñð çļöšé åñîḿåţîöñ ţîḿé one two three four five]</string>
+    <string name="settings_debug_smooth_factor_title_txt">(N)[Ðýñåḿîç ƒîļţéŕ šţŕéñĝţĥ one two three]</string>
+    <string name="settings_debug_ss_oobe_skip_count_since_turned_on_threshold_txt">(N)[Ţĥŕéšĥöļð ţĥåţ çåñ ðîšþļåý ŠŠ ööɓé one two three four]</string>
+    <string name="settings_debug_swipe_choice_scroll_distance_r0_txt">(N)[Šçŕöļļ Ðîšţåñçé Ŕ0 (ðþ) one two three]</string>
+    <string name="settings_debug_swipe_choice_selected_icon_size_txt">(N)[Šéļéçţéð Îçöñ Šîžé (ðþ) one two three]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_x_when_swipe_down_txt">(N)[βåšé Þöšîţîöñ× ŵĥéñ šŵîþé ðöŵñ (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_x_when_swipe_side_txt">(N)[βåšé Þöšîţîöñ× ŵĥéñ šŵîþé šîðé (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_x_when_swipe_up_txt">(N)[βåšé Þöšîţîöñ× ŵĥéñ šŵîþé ûþ (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_y_when_swipe_down_txt">(N)[βåšé ÞöšîţîöñÝ ŵĥéñ šŵîþé ðöŵñ (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_y_when_swipe_side_txt">(N)[βåšé ÞöšîţîöñÝ ŵĥéñ šŵîþé šîðé (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_base_position_y_when_swipe_up_txt">(N)[βåšé ÞöšîţîöñÝ ŵĥéñ šŵîþé ûþ (ðþ) one two three four]</string>
+    <string name="settings_debug_swipe_choice_view_fade_out_animation_time_txt">(N)[Çĥöîçéνîéŵ ƒåðé öûţ åñîḿåţîöñ ţîḿé (ḿš) one two three four five]</string>
+    <string name="settings_debug_swipe_choice_view_move_constraints_x_txt">(N)[ḾöVé Çöñšţŕåîñţš × (ðþ) one two three]</string>
+    <string name="settings_debug_swipe_choice_view_move_constraints_y_txt">(N)[ḾöVé Çöñšţŕåîñţš Ý (ðþ) one two three]</string>
+    <string name="settings_debug_swipe_choice_view_time_constant_txt">(N)[Ţîḿé Çöñšţåñţ one two]</string>
+    <string name="settings_debug_tab_threshold_txt">(N)[Ţåɓ Ţĥŕéšĥöļð one two]</string>
+    <string name="settings_debug_three_tab_move_amount_txt">(N)[3Ţåɓ ḾöVé Åḿöûñţ one two three]</string>
+    <string name="settings_debug_three_way_swipe_diagonally_down_angle_title_txt">(N)[3ŵåý-šŵîþé ðöŵñ βöŕðéŕ Åñĝļé (-90~0) one two three four five]</string>
+    <string name="settings_debug_three_way_swipe_diagonally_up_angle_title_txt">(N)[3ŵåý-šŵîþé ûþ βöŕðéŕ Åñĝļé (0~90) one two three four]</string>
+    <string name="settings_debug_time_to_change_idle_txt">(N)[Ţîḿé ţö çĥåñĝé îðļé (ḿš) one two three]</string>
+    <string name="settings_debug_title_txt">(N)[ŠîðéŠéñšé Ðéɓûĝ one two three]</string>
+    <string name="settings_debug_valid_area_y_title_txt">(N)[νåļîð åŕéå ƒöŕ Ý one two three]</string>
+    <string name="settings_debug_version_title_txt">(N)[νéŕšîöñ one two]</string>
+    <string name="settings_debug_widget_size_des_txt">(N)[67»% ma«ţçĥéš ļåýöûţ. one two three]</string>
+    <string name="settings_debug_widget_size_title_txt">(N)[Ŵîðĝéţ šîžé one two]</string>
+    <string name="settings_debug_widget_title_txt">(N)[Šîðé Šéñšé Ŵîðĝéţ one two three]</string>
+    <string name="settingslib_dismiss_button_content_description">(N)[Ðîšḿîšš one two]</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">(N)[çöļļåþšéð one two]</string>
+    <string name="settingslib_expressive_expanded_state_expanded">(N)[ƒûļļý éхþåñðéð one two three]</string>
+    <string name="settingslib_expressive_text_collapse">(N)[Çöļļåþšé one two]</string>
+    <string name="settingslib_expressive_text_expand">(N)[Éхþåñð one two]</string>
+    <string name="settingslib_spinner_item_not_selected">(N)[ñöţ šéļéçţéð one two]</string>
+    <string name="settingslib_spinner_item_selected">(N)[šéļéçţéð one two]</string>
+    <string name="side_sheet_accessibility_pane_title">(N)[Šîðé Šĥééţ one two]</string>
+    <string name="sim_slot_id_type_description">(N)[Å Våļîð ŠÎḾ šļöţ ÎÐ. one two three]</string>
+    <string name="ss_package_app_album">(N)[çöḿ.šöñýéŕîçššöñ.åļɓûḿ/çöḿ.šöñýéŕîçššöñ.åļɓûḿ.ḾåîñÅçţîVîţý one two three four five six seven]</string>
+    <string name="ss_package_app_chrome">(N)[çöḿ.åñðŕöîð.çĥŕöḿé/çöḿ.ĝööĝļé.åñðŕöîð.åþþš.çĥŕöḿé.Ḿåîñ one two three four five six seven]</string>
+    <string name="ss_package_app_gmail">(N)[çöḿ.ĝööĝļé.åñðŕöîð.ĝḿ/çöḿ.ĝööĝļé.åñðŕöîð.ĝḿ.ÇöñVéŕšåţîöñĻîšţÅçţîVîţýĜḿåîļ one two three four five six seven eight]</string>
+    <string name="ss_package_app_line">(N)[ĵþ.ñåVéŕ.ļîñé.åñðŕöîð/ĵþ.ñåVéŕ.ļîñé.åñðŕöîð.åçţîVîţý.ŠþļåšĥÅçţîVîţý one two three four five six seven eight]</string>
+    <string name="ss_package_app_maps">(N)[çöḿ.ĝööĝļé.åñðŕöîð.åþþš.ḿåþš/çöḿ.ĝööĝļé.åñðŕöîð.ḿåþš.ḾåþšÅçţîVîţý one two three four five six seven]</string>
+    <string name="ss_package_app_photo">(N)[çöḿ.ĝööĝļé.åñðŕöîð.åþþš.þĥöţöš/çöḿ.ĝööĝļé.åñðŕöîð.åþþš.þĥöţöš.ĥöḿé.ĤöḿéÅçţîVîţý one two three four five six seven eight nine]</string>
+    <string name="ss_package_app_sony_browser">(N)[çöḿ.åñðŕöîð.ɓŕöŵšéŕ/çöḿ.ĝööĝļé.åñðŕöîð.åþþš.çĥŕöḿé.Ḿåîñ one two three four five six seven]</string>
+    <string name="ss_package_app_sony_calendar">(N)[çöḿ.šöñýḿöɓîļé.çåļéñðåŕ/çöḿ.šöñýḿöɓîļé.çåļéñðåŕ.ĻåûñçĥÅçţîVîţý one two three four five six seven]</string>
+    <string name="ss_package_app_sony_messaging">(N)[çöḿ.šöñýéŕîçššöñ.çöñVéŕšåţîöñš/çöḿ.šöñýéŕîçššöñ.çöñVéŕšåţîöñš.ûî.ÇöñVéŕšåţîöñĻîšţÅçţîVîţý one two three four five six seven eight nine ten]</string>
+    <string name="ss_package_app_wechat">(N)[çöḿ.ţéñçéñţ.ḿḿ/çöḿ.ţéñçéñţ.ḿḿ.ûî.ĻåûñçĥéŕÛÎ one two three four five]</string>
+    <string name="ss_package_app_whatsapp">(N)[çöḿ.ŵĥåţšåþþ/çöḿ.ŵĥåţšåþþ.Ḿåîñ one two three four]</string>
+    <string name="ss_package_app_youtube">(N)[çöḿ.ĝööĝļé.åñðŕöîð.ýöûţûɓé/çöḿ.ĝööĝļé.åñðŕöîð.ýöûţûɓé.åþþ.ĥöñéýçöḿɓ.Šĥéļļ€ĤöḿéÅçţîVîţý one two three four five six seven eight nine]</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">(N)[Šļîðé ýöûŕ ƒîñĝéŕ ţö ŕéţûŕñ ţö ţĥé þŕéVîöûš šçŕééñ one two three four five six]</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">(N)[Ĥéŕé ýöû çåñ ƒîñé ţûñé ţĥé þöšîţîöñ, šîžé, åñð öþåçîţý öƒ ţĥé ɓåŕ. Ýöû çåñ åļšö ḿöVé ţĥé ɓåŕ ðîŕéçţļý ɓý þŕéššîñĝ åñð ĥöļðîñĝ îţ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two]</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">(N)[Çöñƒîĝûŕé Šîðé šéñšé ɓåŕ one two three]</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"(N)[νîéŵ ḿéñûš öŕ ƒûñçţîöñš ûšîñĝ ţĥé Šîðé šéñšé ɓåŕ. βý ðéƒåûļţ, ðöûɓļé-ţåþþîñĝ ŵîļļ šĥöŵ ţĥé Šîðé šéñšé ḿéñû, šļîðîñĝ ûþ ŵîļļ šĥöŵ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû, åñð šļîðîñĝ ðöŵñ ŵîļļ ŕéţûŕñ ýöû ţö ţĥé þŕéVîöûš šçŕééñ. 
+βý ţöûçĥîñĝ åñð ĥöļðîñĝ ţĥé ɓåŕ, ţĥéñ ðŕåĝĝîñĝ îţ, ýöû çåñ ḿöVé îţ ûþ åñð ðöŵñ, öŕ åñýŵĥéŕé öñ ţĥé šçŕééñ ţĥåţ ýöû ļîķé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]"</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"(N)[Éåšîļý åççéšš ûšéƒûļ ƒûñçţîöñš ɓý þéŕƒöŕḿîñĝ ţĥé ĝéšţûŕéš ɓéļöŵ öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ.
+- Ðöûɓļé-ţåþ: Öþéñ ţĥé Šîðé šéñšé ḿéñû
+- Šļîðé ûþ: Öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû
+- Šļîðé ðöŵñ: ÞŕéVîöûš šçŕééñ (Ĝö ɓåçķ)
+
+Ţĥé Šîðé šéñšé ḿéñû åļļöŵš ýöû ţö Qûîçķļý öþéñ åþþš, åš ŵéļļ åš ðîšþļåý åñöţĥéŕ åþþ îñ å þöþ-ûþ ŵîñðöŵ åɓöVé ţĥé ḿåîñ šçŕééñ.
+Ýöû çåñ šþļîţ ţĥé šçŕééñ åñð ðîšþļåý ţŵö åþþš åţ öñçé îñ ĵûšţ öñé öŕ ţŵö ţåþš ƒŕöḿ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen]"</string>
+    <string name="ss_sl_strings_guidance_txt">"(N)[Ţĥé Šîðé šéñšé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ ḿåķéš îţ éåšý ţö ûšé ýöûŕ ðéVîçé ŵîţĥ öñé ĥåñð. Ðöûɓļé-ţåþ ţö šĥöŵ þŕéðîçţéð åþþš ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé.
+
+Šļîðé ýöûŕ ƒîñĝéŕ öñ ţĥé Šîðé šéñšé ɓåŕ ţö ŕéţûŕñ ţö ţĥé þŕéVîöûš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen]"</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">(N)[Ĥîðé ţĥé ɓåŕ åñð ðîšåɓļé Šîðé šéñšé ţö þŕéVéñţ ûñéхþéçţéð öþéŕåţîöñš ŵĥîļé îñţéŕåçţîñĝ ŵîţĥ ţĥé ţöûçĥšçŕééñ one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">(N)[Ðîšåɓļé Šîðé šéñšé ţéḿþöŕåŕîļý one two three four]</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"(N)[[Ĝéšţûŕéš]
+Ýöû çåñ åššîĝñ åçţîöñš ţö åñý öƒ ţĥé ţĥŕéé Šîðé šéñšé ĝéšţûŕéš (ðöûɓļé-ţåþ, šļîðé ûþ, åñð šļîðé ðöŵñ). Ţö çĥåñĝé ţĥîš, ĝö ţö ţĥé šéţţîñĝš šçŕééñ.
+
+[Ḿûļţî-ŵîñðöŵ]
+Ţĥîš ñéŵ ḿéñû åļļöŵš ýöû ţö šéļéçţ ţŵö åþþš ţö ðîšþļåý öñ ţĥé šþļîţ šçŕééñ. Ýöû çåñ åššîĝñ ţĥîš ƒéåţûŕé ţö å Šîðé šéñšé ĝéšţûŕé, öŕ åðð å šĥöŕţçûţ ţö îţ öñ ţĥé Ĥöḿé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen]"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"(N)[[Ĝéšţûŕéš]
+Ýöû çåñ åššîĝñ åçţîöñš ţö åñý öƒ ţĥé ţĥŕéé Šîðé šéñšé ĝéšţûŕéš (ðöûɓļé-ţåþ, šļîðé ûþ, åñð šļîðé ðöŵñ). Ţö çĥåñĝé ţĥîš, ĝö ţö ţĥé šéţţîñĝš šçŕééñ.
+
+[21:9 Ḿûļţî-ŵîñðöŵ]
+Ţĥîš ñéŵ ḿéñû åļļöŵš ýöû ţö šéļéçţ ţŵö åþþš ţö ðîšþļåý öñ ţĥé šþļîţ šçŕééñ. Ýöû çåñ åššîĝñ ţĥîš ƒéåţûŕé ţö å Šîðé šéñšé ĝéšţûŕé, öŕ åðð å šĥöŕţçûţ ţö îţ öñ ţĥé Ĥöḿé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen]"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">(N)[Šîðé šéñšé ñéŵ ƒéåţûŕéš one two three]</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">(N)[Ţåþ ĥéŕé ţö šéé ðéţåîļš one two three]</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">(N)[Ñéŵ ƒéåţûŕéš åððéð one two three]</string>
+    <string name="ss_sl_strings_parameter_title_txt">(N)[Ĝéšţûŕé šéñšîţîVîţý one two three]</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">(N)[Ļöñĝ one]</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">(N)[Šĥöŕţ one]</string>
+    <string name="ss_sl_strings_toucharea_height_txt">(N)[Ļéñĝţĥ one two]</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">(N)[Ŕéšéţ šļîðéŕš one two]</string>
+    <string name="ss_sl_strings_toucharea_title_txt">(N)[Šĥöŵ Šîðé šéñšé ɓåŕ one two three]</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">(N)[Ĥîĝĥ one]</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">(N)[Ļöŵ one]</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">(N)[Ţŕåñšþåŕéñçý one two]</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">(N)[Ĥîĝĥ one]</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">(N)[Ļöŵ one]</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">(N)[Ýöû çåñ åļšö åðĵûšţ ţĥé ţöûçĥ þöšîţîöñ ĝûîðé ɓý ţöûçĥîñĝ åñð ĥöļðîñĝ îţ, ţĥéñ ðŕåĝĝîñĝ îţ ûþ åñð ðöŵñ, öŕ ḿöVîñĝ îţ åñýŵĥéŕé öñ ţĥé šçŕééñ ýöû ļîķé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">(N)[Þöšîţîöñ one two]</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">(N)[Ŵîðé one]</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">(N)[Ñåŕŕöŵ one two]</string>
+    <string name="ss_sl_strings_toucharea_width_txt">(N)[Ŵîðţĥ one]</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">(N)[Ţŕý ðöûɓļé-ţåþþîñĝ ţĥîš ɓåŕ one two three four]</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"(N)[Ýöû çåñ ðîšþļåý ţŵö åþþš åţ öñçé ɓý šþļîţţîñĝ ţĥé šçŕééñ. Šéļéçţ ţĥé åþþš ýöû ŵöûļð ļîķé ţö ɓé ðîšþļåýéð îñ ţĥé ţöþ åñð ɓöţţöḿ ĥåļƒ öƒ ţĥé šçŕééñ.
+Ýöû çåñ öþéñ å ḿéñû ƒöŕ Ḿûļţî-ŵîñðöŵ ɓý ûšîñĝ ţĥé Šîðé šéñšé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen]"</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"(N)[Ýöû çåñ ðîšþļåý ţŵö åþþš šîḿûļţåñéöûšļý ɓý šþļîţţîñĝ ţĥé šçŕééñ. Šéļéçţ ţĥé åþþš ýöû ŵöûļð ļîķé ţö ɓé ðîšþļåýéð îñ ţĥé ţöþ åñð ɓöţţöḿ ĥåļƒ öƒ ţĥé šçŕééñ. 
+Šļîðé ýöûŕ ƒîñĝéŕ ûþ ţĥé Šîðé šéñšé ɓåŕ ţö öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen]"</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"(N)[Ýöû çåñ éåšîļý åççéšš ûšéƒûļ ƒûñçţîöñš ɓý ðöûɓļé ţåþþîñĝ öŕ šļîðîñĝ ûþ/ðöŵñ öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ.
+
+Ţĥé Šîðé šéñšé ḿéñû ŵĥîçĥ öþéñš ŵĥéñ ýöû ðöûɓļé ţåþ ţĥé ɓåŕ çöñţåîñš å ļîšţ öƒ ŕéçöḿḿéñðéð åþþ îçöñš šö ţĥåţ ýöû çåñ Qûîçķļý öþéñ åþþš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two]"</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"(N)[Ðöûɓļé-ţåþ ţĥé Šîðé šéñšé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ ţö šĥöŵ þŕéðîçţéð åþþš ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé.
+
+Šļîðé ýöûŕ ƒîñĝéŕ öñ ţĥé Šîðé šéñšé ɓåŕ ţö ŕéţûŕñ ţö ţĥé þŕéVîöûš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen]"</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">(N)[Ļöŵéŕ þåŕţ öƒ Ḿûļţî-ŵîñðöŵ. Ñöŵ ýöû çåñ šéļéçţ åñ åþþ ţö ɓé ðîšþļåýéð öñ ţĥé ļöŵéŕ þåŕţ öƒ Ḿûļţî-ŵîñðöŵ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">(N)[Ûþþéŕ þåŕţ öƒ Ḿûļţî-ŵîñðöŵ. Ñöŵ ýöû çåñ šéļéçţ åñ åþþ ţö ɓé ðîšþļåýéð öñ ţĥé ûþþéŕ þåŕţ öƒ Ḿûļţî-ŵîñðöŵ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_action_settings_title_txt">(N)[Šéţţîñĝ one two]</string>
+    <string name="ss_strings_active_side_subheader_txt">(N)[ÅçţîVé šîðé one two]</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">(N)[Šéļéçţ åþþ/šĥöŕţçûţ one two three]</string>
+    <string name="ss_strings_add_app_txt">(N)[Åðð åñ åþþ one two]</string>
+    <string name="ss_strings_add_widget_txt">(N)[Åðð å ŵîðĝéţ one two]</string>
+    <string name="ss_strings_already_launched_toast">(N)[Åþþ åļŕéåðý öþéñ one two three]</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"(N)[Ñö åþþ/šĥöŕţçûţ îš åššîĝñéð ţö ţĥîš ĝéšţûŕé.
+
+Šéļéçţ åñ åþþ/šĥöŕţçûţ ţö åššîĝñ ţö ţĥîš ĝéšţûŕé îñ ţĥé ñéхţ šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen]"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">(N)[Åþþ/šĥöŕţçûţ ûñåVåîļåɓļé one two three]</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">(N)[Åþþ ļåûñçĥéŕ ḿéñû one two three]</string>
+    <string name="ss_strings_app_launcher_menu_txt">(N)[Åþþ ļåûñçĥéŕ ḿéñû one two three]</string>
+    <string name="ss_strings_app_launcher_txt">(N)[Åþþ ļåûñçĥéŕ one two]</string>
+    <string name="ss_strings_app_name_txt">(N)[Šîðé šéñšé one two]</string>
+    <string name="ss_strings_app_not_available_txt">(N)[Ţĥîš åþþ îš ñöţ åVåîļåɓļé one two three]</string>
+    <string name="ss_strings_assist_entry_txt">(N)[Ţåþ ĥéŕé ţö ḿåķé ţĥé ḿöšţ öûţ öƒ ýöûŕ ×þéŕîå one two three four five]</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">(N)[Åûţöḿåţîç one two]</string>
+    <string name="ss_strings_back_operation_summary_txt">(N)[Šļîðé ýöûŕ ƒîñĝéŕ åļöñĝ ţĥé šéñšöŕ åţ ţĥé šîðé öƒ ţĥé šçŕééñ ţö ŕéţûŕñ ţö ţĥé þŕéVîöûš þåñé one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_back_operation_title_txt">(N)[ÑåVîĝåţé ɓåçķ one two]</string>
+    <string name="ss_strings_button_activate_txt">(N)[Éñåɓļé one two]</string>
+    <string name="ss_strings_button_later_txt">(N)[Ļåţéŕ one]</string>
+    <string name="ss_strings_configure_toucharea_description_txt">(N)[Šîðé šéñšé åûţöḿåţîçåļļý ðéţéçţš þöšîţîöñš ɓéîñĝ ţöûçĥéð ɓý ûšéŕ one two three four five six seven]</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">(N)[Šéţ å þöšîţîöñ ŵĥéŕé Šîðé šéñšé ŵöŕķš åñð ĥöŵ ýöûŕ ţöûçĥ îš ðéţéçţéð one two three four five six seven eight]</string>
+    <string name="ss_strings_configure_toucharea_title_txt">(N)[Çöñƒîĝûŕé ţöûçĥ þöšîţîöñ one two three]</string>
+    <string name="ss_strings_customization_settings_txt">(N)[Šîðé šéñšé çûšţöḿîžåţîöñ one two three]</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">(N)[Åûţö-ŕöţåţé one two]</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">(N)[βļûéţööţĥ one two]</string>
+    <string name="ss_strings_dashboard_desc_txt">(N)[Ðåšĥɓöåŕð ļéţš ýöû Qûîçķļý çĥåñĝé öŕ çĥéçķ ţĥé šţåţûš öƒ ýöûŕ ḿöšţ ûšéð šéţţîñĝš. one two three four five six seven eight nine]</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">(N)[Éхţŕå ðîḿ one two]</string>
+    <string name="ss_strings_dashboard_flashlight_txt">(N)[Fļåšĥļîĝĥţ one two]</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">(N)[Ḿöɓîļé ðåţå one two]</string>
+    <string name="ss_strings_dashboard_screenshot_txt">(N)[Šçŕééñšĥöţ one two]</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">(N)[Fļîçķ ðöŵñ öñ ţĥé ɓåŕ: Ĝö ɓåçķ one two three four]</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">(N)[Fļîçķ ûþ öñ ţĥé ɓåŕ: Öþéñ Åþþ ļåûñçĥéŕ ḿéñû one two three four five]</string>
+    <string name="ss_strings_dashboard_txt">(N)[Ðåšĥɓöåŕð one two]</string>
+    <string name="ss_strings_dashboard_wifi_txt">(N)[Ŵî-Fî one]</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"(N)[Ðö ýöû ŵåñţ ţö ţûŕñ öƒƒ Šîðé šéñšé¿
+
+Ýöû çåñ ţûŕñ îţ öñ åĝåîñ îñ ţĥé šéţţîñĝš ļåţéŕ. one two three four five six seven eight nine]"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">(N)[Ţûŕñ öƒƒ one two]</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">(N)[Šîðé šéñšé ĥåš ðéţéçţéð ŕéþéåţéð ðöûɓļé-ţåþþîñĝ one two three four five six]</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">(N)[Ûšé Ðåšĥɓöåŕð one two]</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">(N)[Ŵĥéñ ýöû ŵåñţ ţö Qûîçķļý ţûŕñ ţĥé ñéţŵöŕķ öñ öŕ öƒƒ, ýöû çåñ ƒļîçķ ţĥé Šîðé šéñšé ɓåŕ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ ţö éåšîļý ðîšþļåý ţĥé Ðåšĥɓöåŕð ŵîţĥ öñé ĥåñð. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">(N)[Ýöû çåñ çĥåñĝé ĝéšţûŕé ƒûñçţîöñ åššîĝñḿéñţš ƒŕöḿ ţĥé šéţţîñĝš. one two three four five six seven]</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">(N)[Ðåšĥɓöåŕð îš åVåîļåɓļé one two three]</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">(N)[Ýöû çåñ çĥåñĝé ŵĥîçĥ åçţîöñš åŕé åššîĝñéð ţö ŵĥîçĥ ĝéšţûŕéš ƒŕöḿ ţĥé šéţţîñĝš. one two three four five six seven eight nine]</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">(N)[Ýöû çåñ åççéšš ḿéñûš åñð çöñVéñîéñţ ƒûñçţîöñš åţ åñý ţîḿé ŵîţĥ å šîñĝļé åçţîöñ ɓý þéŕƒöŕḿîñĝ ĝéšţûŕéš (Fļîçķ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ/Fļîçķ ûþ/Fļîçķ ðöŵñ) öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">(N)[Šîðé šéñšé ɓåŕ åVåîļåɓļé one two three]</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"(N)[Šîðé šéñšé îš çûŕŕéñţļý ûñåVåîļåɓļé.
+Éñåɓļé ţĥîš šéţţîñĝ ţö ûšé Šîðé šéñšé åĝåîñ. one two three four five six seven eight nine]"</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">(N)[Ýöû çåñ ñöŵ ûšé Šîðé šéñšé one two three four]</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">(N)[Ţö ûšé ţĥîš ƒûñçţîöñ, éñåɓļé \"Šîðé šéñšé\" > \"Ðîšþļåý öVéŕ öţĥéŕ åþþš\" öñ ţĥé ñéхţ šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen]</string>
+    <string name="ss_strings_do_not_show_again_txt">(N)[Ðö ñöţ šĥöŵ åĝåîñ one two three]</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">(N)[Ðöûɓļé ţåþ ţĥé ḿéñû ɓåŕ ţö ḿåхîḿîžé ţĥé þöþ-ûþ ŵîñðöŵ öŕ ŕéšţöŕé îţ ţö îţš öŕîĝîñåļ šîžé. one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">(N)[ÉVéñ ŵĥéñ ţĥé ɓåŕ îš ĥîððéñ, ýöû çåñ ðîšþļåý ţĥé ḿéñû ƒŕöḿ šĥöŕţçûţš šûçĥ åš Åþþ ļåûñçĥéŕ öñ ţĥé ĥöḿé šçŕééñ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">(N)[ÉVéñ ŵĥéñ ţĥé ɓåŕ îš ĥîððéñ, ýöû çåñ ðîšþļåý ţĥé ḿéñû ƒŕöḿ šĥöŕţçûţš šûçĥ åš Ŵîñðöŵ ḿåñåĝéŕ öñ ţĥé ĥöḿé šçŕééñ. one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">(N)[Ûšé Šîðé šéñšé ɓåŕ one two three]</string>
+    <string name="ss_strings_enabled_app_summary_txt">(N)[Ýöû çåñ çĥööšé ŵĥéţĥéŕ ţö šĥöŵ öŕ ĥîðé ţĥé Šîðé šéñšé ɓåŕ ƒöŕ éåçĥ åþþ one two three four five six seven eight]</string>
+    <string name="ss_strings_enabled_app_title_txt">(N)[Šéļéçţ åþþš ţĥåţ ûšé ţĥé Šîðé šéñšé ɓåŕ one two three four five]</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">(N)[Çļöšé ţĥé þöþ-ûþ ŵîñðöŵ åñð ţŕý åĝåîñ one two three four five]</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">(N)[Ţöûçĥ þöšîţîöñ one two three]</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">(N)[Ḿåñûåļ one two]</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">(N)[Ñöţĥîñĝ šéļéçţéð one two three]</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">(N)[Ļåûñçĥ åþþ/šĥöŕţçûţ one two three]</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">(N)[Öþéñ Åþþ ļåûñçĥéŕ ḿéñû one two three]</string>
+    <string name="ss_strings_gesture_category_general_txt">(N)[Ĝéñéŕåļ one two]</string>
+    <string name="ss_strings_gesture_category_menu_txt">(N)[Ḿéñû one]</string>
+    <string name="ss_strings_gesture_category_other_txt">(N)[Öţĥéŕ one]</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">(N)[Šĥöŕţçûţ one two]</string>
+    <string name="ss_strings_gesture_dashboard_txt">(N)[Öþéñ Ðåšĥɓöåŕð one two three]</string>
+    <string name="ss_strings_gesture_double_tap_txt">(N)[Ðöûɓļé-ţåþ one two]</string>
+    <string name="ss_strings_gesture_dualdrive_txt">(N)[Öþéñ Ḿûļţî-ŵîñðöŵ šŵîţçĥ one two three]</string>
+    <string name="ss_strings_gesture_flick_down_txt">(N)[Fļîçķ ðöŵñ one two]</string>
+    <string name="ss_strings_gesture_flick_inside_txt">(N)[Fļîçķ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ one two three four]</string>
+    <string name="ss_strings_gesture_flick_up_txt">(N)[Fļîçķ ûþ one two]</string>
+    <string name="ss_strings_gesture_home_txt">(N)[Ĝö ţö ĥöḿé šçŕééñ one two three]</string>
+    <string name="ss_strings_gesture_last_used_app_txt">(N)[Öþéñ ļåšţ ûšéð åþþ one two three]</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">(N)[Öþéñ Ḿûļţî-ŵîñðöŵ ḿéñû one two three]</string>
+    <string name="ss_strings_gesture_navigate_back_txt">(N)[Ŕéţûŕñ ţö þŕéVîöûš šçŕééñ one two three]</string>
+    <string name="ss_strings_gesture_none_txt">(N)[Ðö ñöţĥîñĝ one two]</string>
+    <string name="ss_strings_gesture_notification_panel_txt">(N)[Öþéñ ñöţîƒîçåţîöñ þåñéļ one two three]</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">(N)[Éñåɓļé Öñé-ĥåñðéð ḿöðé one two three]</string>
+    <string name="ss_strings_gesture_recent_apps_txt">(N)[Öþéñ ŕéçéñţļý ûšéð åþþš one two three]</string>
+    <string name="ss_strings_gesture_screenshot_txt">(N)[Ţåķé šçŕééñšĥöţ one two three]</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">(N)[Öþéñ Šîðé šéñšé ḿéñû one two three]</string>
+    <string name="ss_strings_gesture_slide_down_txt">(N)[Šļîðé ðöŵñ one two]</string>
+    <string name="ss_strings_gesture_slide_up_txt">(N)[Šļîðé ûþ one two]</string>
+    <string name="ss_strings_gesture_summary_txt">(N)[Çûšţöḿîžé ûšéƒûļ ƒûñçţîöñš ţĥåţ çåñ ɓé åçţîVåţéð ŵîţĥ ĝéšţûŕéš. Föŕ éхåḿþļé, ýöû çåñ ţåķé šçŕééñšĥöţš öŕ öþéñ åþþš ŵîţĥ å šîñĝļé åçţîöñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three]</string>
+    <string name="ss_strings_gesture_title_txt">(N)[Ĝéšţûŕé ƒûñçţîöñ åššîĝñḿéñţš one two three four]</string>
+    <string name="ss_strings_guidance_desc1_txt">(N)[Éåšîļý åççéšš ûšéƒûļ ƒûñçţîöñš ɓý þéŕƒöŕḿîñĝ ţĥé ĝéšţûŕéš ɓéļöŵ öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ss_strings_guidance_desc2_txt">(N)[- Fļîçķ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ: Öþéñ Ðåšĥɓöåŕð one two three four five six]</string>
+    <string name="ss_strings_guidance_desc3_txt">(N)[- Fļîçķ ûþ: Öþéñ Åþþ ļåûñçĥéŕ ḿéñû one two three four]</string>
+    <string name="ss_strings_guidance_desc4_txt">(N)[- Fļîçķ ðöŵñ: ÞŕéVîöûš šçŕééñ (Ĝö ɓåçķ) one two three four five six seven eight nine]</string>
+    <string name="ss_strings_guidance_desc5_txt">(N)[Ýöû çåñ Qûîçķļý çĥåñĝé öŕ çĥéçķ ţĥé šţåţûš öƒ ýöûŕ ḿöšţ ûšéð šéţţîñĝš ƒŕöḿ ţĥé Ðåšĥɓöåŕð. one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_guidance_desc6_txt">(N)[Ţĥé Åþþ ļåûñçĥéŕ ḿéñû åļļöŵš ýöû ţö Qûîçķļý öþéñ åþþš, åš ŵéļļ åš ðîšþļåý åñöţĥéŕ åþþ îñ å þöþ-ûþ ŵîñðöŵ åɓöVé ţĥé ḿåîñ šçŕééñ. Ýöû çåñ öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû ţĥåţ šþļîţš ţĥé šçŕééñ åñð ðîšþļåý ţŵö åþþš åţ öñçé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen]</string>
+    <string name="ss_strings_guidance_desc_txt">(N)[Ýöû çåñ ļåûñçĥ åþþš, çöñţŕöļ ţĥé ñåVîĝåţîöñ ɓåŕ, åñð ḿöŕé ɓý þéŕƒöŕḿîñĝ ĝéšţûŕéš öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen]</string>
+    <string name="ss_strings_guidance_entry_txt">(N)[Ţåþ ĥéŕé ţö ļéåŕñ ḿöŕé åɓöûţ Šîðé šéñšé one two three four five]</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">(N)[Šéñšöŕš åţ ţĥé šîðé öƒ ţĥé šçŕééñ ḿåķé îţ éåšý ţö ûšé ýöûŕ ðéVîçé ŵîţĥ öñé ĥåñð. βý ðéƒåûļţ, ðöûɓļé-ţåþþîñĝ šĥöŵš þŕéðîçţéð åþþš ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé, šļîðîñĝ ûþ šŵîţçĥéš ţö Ḿûļţî-ŵîñðöŵ ḿöðé, åñð šļîðîñĝ ðöŵñ ŕéţûŕñš ţö ţĥé þŕéVîöûš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty]</string>
+    <string name="ss_strings_guidance_txt">"(N)[Šéñšöŕš åţ ţĥé šîðé öƒ ţĥé šçŕééñ ḿåķé îţ éåšý ţö ûšé ýöûŕ ðéVîçé ŵîţĥ öñé ĥåñð. Ðöûɓļé-ţåþ ţö šĥöŵ þŕéðîçţéð åþþš ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé.
+
+Šļîðé ýöûŕ ƒîñĝéŕ ûþ öŕ ðöŵñ ţö ŕéţûŕñ ţö þŕéVîöûš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen]"</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">"(N)[Ýöû çåñ ŕéVîšîţ ţĥîš ĝûîðé åţ åñý ţîḿé ƒŕöḿ Šéţţîñĝš > Öþéŕåţîöñ &amp;  νîéŵ > Ḿûļţîţåšķîñĝ ûšåĝé ĝûîðéš one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">(N)[Ýöû çåñ ŕéVîšîţ ţĥîš ĝûîðé åţ åñý ţîḿé ƒŕöḿ Šéţţîñĝš > Åþþéåŕåñçé > Ḿûļţîţåšķîñĝ ûšåĝé ĝûîðéš one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">(N)[Šéé éхþļåñåţîöñš öƒ ţĥé šþļîţ-šçŕééñ åñð Šîðé šéñšé ƒûñçţîöñš one two three four five six seven]</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">(N)[Šéé éхþļåñåţîöñš öƒ ţĥé šþļîţ-šçŕééñ, þöþ-ûþ ŵîñðöŵ, åñð Šîðé šéñšé ƒûñçţîöñš one two three four five six seven eight]</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">(N)[Ḿûļţîţåšķîñĝ ûšåĝé ĝûîðéš one two three]</string>
+    <string name="ss_strings_guide_top_title_txt">(N)[Ḿûļţîţåšķîñĝ ĝûîðéš one two three]</string>
+    <string name="ss_strings_hpc_desc_txt">(N)[Ýöû çåñ çöñţŕöļ ĥéåðþĥöñé šéţţîñĝš ðîŕéçţļý ƒŕöḿ ţĥé Ðåšĥɓöåŕð one two three four five six seven]</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">(N)[Ýöû çåñ çöñţŕöļ ĥéåðþĥöñé šéţţîñĝš ðîŕéçţļý ƒŕöḿ ţĥé Šîðé šéñšé ḿéñû one two three four five six seven eight]</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">(N)[Åðð ĥéåðþĥöñé çöñţŕöļš one two three]</string>
+    <string name="ss_strings_hpc_notification_content_txt">(N)[Ýöû çåñ çöñţŕöļ ĥéåðþĥöñé šéţţîñĝš ðîŕéçţļý ƒŕöḿ ţĥé Šîðé šéñšé ḿéñû one two three four five six seven eight]</string>
+    <string name="ss_strings_hpc_notification_title_txt">(N)[Éåšîļý åðĵûšţ ýöûŕ ĥéåðþĥöñé šéţţîñĝš one two three four five]</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">(N)[Ţûŕñ öñ Šîðé šéñšé öñ ţĥé ñéхţ šçŕééñ one two three four five]</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">(N)[ÅÐÐ one]</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">(N)[Åðð å ĥéåðþĥöñé çöñţŕöļ þåñéļ ĥéŕé¿ one two three four]</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">(N)[Ţĥîš éñåɓļéš ţĥé öþéŕåţîöñ öƒ Šîðé šéñšé öñ ţĥé šçŕééñ ƒöŕ šîţûåţîöñš šûçĥ åš ŵĥéñ ţĥé éðĝé öƒ ţĥé ðéVîçé îš çöVéŕéð ɓý å çåšé one two three four five six seven eight nine ten eleven twelve thirteen]</string>
+    <string name="ss_strings_inside_toucharea_title_txt">(N)[Öþéŕåţé öñ îññéŕ éðĝé öƒ šçŕééñ one two three four]</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">(N)[Ţåþ ĥéŕé ţö îḿþŕöVé åþþ þŕéðîçţîöñ åççûŕåçý one two three four five]</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">(N)[Åļļöŵ åççéšš ţö ļöçåţîöñ ðåţå ţö îḿþŕöVé þŕéðîçţîöñ åççûŕåçý öƒ åþþš šĥöŵñ öñ ţĥé Šîðé šéñšé ḿéñû one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_intelligence_engine_title_txt">(N)[ÎḿþŕöVé þŕéðîçţîöñ åççûŕåçý one two three four]</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">(N)[Ļåûñçĥ ƒŕöḿ ñöţîƒîçåţîöñš one two three]</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">(N)[Éñåɓļé Šîðé šéñšé öñ ļöçķ šçŕééñ one two three four]</string>
+    <string name="ss_strings_lockscreen_txt">(N)[Šĥöŵ Šîðé šéñšé ḿéñû öñ ļöçķ šçŕééñ one two three four]</string>
+    <string name="ss_strings_longtouch_timer_long_txt">(N)[Šļöŵ one]</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">(N)[νéŕý šļöŵ one two]</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">(N)[Ðéƒåûļţ one two]</string>
+    <string name="ss_strings_longtouch_timer_short_txt">(N)[Fåšţ one]</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">(N)[Šéļéçţ å ƒåšţéŕ öþţîöñ ţö ŕéðûçé ţĥé ţîḿé ŕéQûîŕéð ţö ţöûçĥ åñð ĥöļð ɓéƒöŕé ɓéîñĝ åɓļé ţö ḿöVé ţĥé ɓåŕ öŕ ƒļöåţîñĝ îçöñ one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ss_strings_longtouch_timer_title_txt">(N)[Šļîðé šþééð one two]</string>
+    <string name="ss_strings_main_and_popup_tab_txt">(N)[Ḿåîñ åñð þöþ-ûþ one two three]</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"(N)[Šûîţåɓļé ƒöŕ Qûîçķ, ţéḿþöŕåŕý öþéŕåţîöñš.
+Ýöû çåñ ļåûñçĥ å ḿåхîḿîžéð þöþ-ûþ ŵîñðöŵ ƒŕöḿ å ñöţîƒîçåţîöñ, šûçĥ åš îñ ţĥé çåšé ɓéļöŵ:
+1. Ŵĥîļé Vîéŵîñĝ å ɓŕöŵšéŕ îñ ţĥé ḿåîñ šçŕééñ, ýöû ŕéçéîVé åñ éḿåîļ ñöţîƒîçåţîöñ.
+2. Ýöû ļåûñçĥ ţĥé éḿåîļ åþþ îñ å þöþ-ûþ ŵîñðöŵ.
+3. Ýöû ŕéåð åñð ŕéþļý ţö ţĥé éḿåîļ.
+4. Ýöû çļöšé ţĥé þöþ-ûþ ŵîñðöŵ åñð ţĥé ḿåîñ šçŕééñ îš ŕéţûŕñéð ţö îţš öŕîĝîñåļ šţåţé.
+
+*Îñ šţéþ 1, îƒ ûšîñĝ ţŵö åþþš îñ šþļîţ-šçŕééñ šûçĥ åš Vîðéö åñð å ɓŕöŵšéŕ, ţĥé šţåţé öƒ ţĥöšé ţŵö åþþš ŵîļļ ɓé þŕéšéŕVéð ŵĥéñ ýöû ŕéţûŕñ ţö ţĥé ḿåîñ šçŕééñ îñ šţéþ 4. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">(N)[Ḿåхîḿîžé one two]</string>
+    <string name="ss_strings_menu_all_apps_txt">(N)[Åļļ åþþš one two]</string>
+    <string name="ss_strings_menu_more_apps_txt">(N)[Ḿöŕé åþþš one two]</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">(N)[Ḿûļţî-ŵîñðöŵ one two]</string>
+    <string name="ss_strings_menu_not_available_txt">(N)[Šîðé šéñšé ḿéñû çåññöţ ɓé ûšéð ñöŵ one two three four]</string>
+    <string name="ss_strings_menu_notification_txt">(N)[Ñöţîƒîçåţîöñ one two]</string>
+    <string name="ss_strings_menu_onehand_txt">(N)[Öñé-ĥåñðéð ḿöðé one two three]</string>
+    <string name="ss_strings_menu_screenshot_txt">(N)[Ţåķé šçŕééñšĥöţ one two three]</string>
+    <string name="ss_strings_menu_settings_txt">(N)[ÅðVåñçéð one two]</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">(N)[Ţåþ ţĥé ḿîñîḿîžé ɓûţţöñ ţö ḿîñîḿîžé ţĥé þöþ-ûþ ŵîñðöŵ. Ðîšþļåý ţĥé þöþ-ûþ ŵîñðöŵ åĝåîñ ɓý ţåþþîñĝ öñ îţ îñ ţĥé Ŕéçéñţ åþþš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two]</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">(N)[Ḿîñîḿîžé one two]</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">(N)[Ðŕåĝ ţĥé ḿéñû ɓåŕ ţö ḿöVé ţĥé þöþ-ûþ ŵîñðöŵ. one two three four five]</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">(N)[ḾöVé one]</string>
+    <string name="ss_strings_multi_window_add_pair_txt">(N)[Åðð å þåîŕ one two]</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">(N)[Ñö åþþ šéļéçţéð one two three]</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">(N)[Ļöŵéŕ one]</string>
+    <string name="ss_strings_multi_window_cancel_txt">(N)[Éхîţ Ḿûļţî-ŵîñðöŵ one two three]</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">"(N)[Ţĥŕéé þåîŕš öƒ åþþš ŵîļļ ɓé ðîšþļåýéð îñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. Ýöû çåñ çŕéåţé ţĥéšé þåîŕš ýöûŕšéļƒ. Öûţ öƒ ţĥöšé ţĥŕéé, ţĥé þåîŕš ýöû ðöñ'ţ çŕéåţé ŵîļļ ɓé ŕéçöḿḿéñðéð ɓý Ḿûļţî-ŵîñðöŵ ɓåšéð öñ ýöûŕ åþþ ûšåĝé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]"</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">(N)[Ýöû çåñ çŕéåţé šĥöŕţçûţš ţö þåîŕš öƒ åþþš ýöû ƒŕéQûéñţļý ûšé. Ţĥéý ŵîļļ ɓé ðîšþļåýéð îñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">(N)[Þåîŕ šéţţîñĝš one two]</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">(N)[Ţĥîš îš å šĥöŕţçûţ ţö ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. Åš ţĥîš ḿéñû îš öñé öƒ ţĥé Šîðé šéñšé ƒûñçţîöñš, Šîðé šéñšé ḿûšţ ɓé éñåɓļéð îñ ţĥé šéţţîñĝš ţö ûšé îţ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six]</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">(N)[Ĝö ţö Šéţţîñĝš one two three]</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">(N)[Ḿûļţî-ŵîñðöŵ one two]</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">(N)[21:9 Ḿûļţî-ŵîñðöŵ one two three]</string>
+    <string name="ss_strings_multi_window_done_txt">(N)[ŠåVé one]</string>
+    <string name="ss_strings_multi_window_launcher_txt">(N)[Ḿûļţî-ŵîñðöŵ one two]</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">(N)[21:9 Ḿûļţî-ŵîñðöŵ one two three]</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">(N)[Çĥåñĝé one two]</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">(N)[Šéļéçţ åþþ one two]</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">(N)[Ýöû çåñ šéţ ţŵö öƒ ýöûŕ ƒåVöŕîţé åþþš åš å þåîŕ šö ţĥåţ ýöû çåñ öþéñ ɓöţĥ öƒ ţĥéḿ ŵîţĥ å šîñĝļé ţåþ one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_multi_window_menu_title_txt">(N)[Ḿûļţî-ŵîñðöŵ ḿéñû one two three]</string>
+    <string name="ss_strings_multi_window_not_available_txt">(N)[Çåññöţ ûšé ţĥîš ƒûñçţîöñ ŵĥîļé %s îš îñ ûšé one two three four five]</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">(N)[Ðéļéţé ţĥé šéļéçţéð þåîŕ(š) ƒŕöḿ Ḿûļţî-ŵîñðöŵ ḿéñû¿ one two three four five six]</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">(N)[Ðéļéţé þåîŕ(š) one two three]</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">(N)[Šîðé šéñšé ḿéñû one two three]</string>
+    <string name="ss_strings_multi_window_summary1_txt">(N)[Ýöû çåñ ðîšþļåý ţŵö åþþš šîḿûļţåñéöûšļý ɓý šþļîţţîñĝ ţĥé šçŕééñ. Šéļéçţ ţĥé åþþš ýöû ŵöûļð ļîķé ţö ɓé ðîšþļåýéð îñ ţĥé ţöþ åñð ɓöţţöḿ ĥåļƒ öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="ss_strings_multi_window_summary2_txt">(N)[Ýöû çåñ åļšö šŵîţçĥ ţö ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû ƒŕöḿ ţĥé Åþþ ļåûñçĥéŕ ḿéñû. one two three four five six seven eight]</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">(N)[Šéļéçţ åþþ ţö ɓé šĥöŵñ îñ ļöŵéŕ ŵîñðöŵ one two three four five]</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">(N)[Šéļéçţ åþþ ţö ɓé šĥöŵñ îñ ûþþéŕ ŵîñðöŵ one two three four five]</string>
+    <string name="ss_strings_multi_window_swap_land_txt">(N)[Šŵåþ ŵîñðöŵš one two]</string>
+    <string name="ss_strings_multi_window_swap_txt">(N)[Šŵåþ ŵîñðöŵš one two]</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">(N)[21:9 Ḿûļţî-ŵîñðöŵ one two three]</string>
+    <string name="ss_strings_multi_window_top_app_txt">(N)[Ûþþéŕ one]</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">(N)[νîéŵ Ḿûļţîţåšķîñĝ ûšåĝé ĝûîðéš one two three four]</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"(N)[Ýöû çåñ šþļîţ ţĥé šçŕééñ ţö ðîšþļåý åñð çöñţŕöļ ţŵö åþþš åţ ţĥé šåḿé ţîḿé.
+Föŕ éхåḿþļé, ýöû çåñ ţåķé åðVåñţåĝé öƒ ţĥé ţåļļ šçŕééñ ɓý ŵåţçĥîñĝ å ĥöŕîžöñţåļ Vîðéö îñ ţĥé ţöþ þåŕţ öƒ ţĥé šçŕééñ, ŵĥîļé šçŕöļļîñĝ ţĥŕöûĝĥ å ƒûļļ-šîžéð ŵéɓ þåĝé îñ ţĥé ɓöţţöḿ þåŕţ.
+
+*Šöḿé åþþš ḿåý ñöţ šûþþöŕţ šþļîţ-šçŕééñ one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven]"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">(N)[Ḿöŕé åɓöûţ šþļîţ-šçŕééñ (Ḿûļţî-ŵîñðöŵ) one two three four five]</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">(N)[Ţåķé åðVåñţåĝé öƒ ţĥé ţåļļ šçŕééñ ɓý ðîšþļåýîñĝ ţŵö åþþš åţ ţĥé šåḿé ţîḿé one two three four five six seven eight]</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">(N)[Šþļîţ-šçŕééñ (Ḿûļţî-ŵîñðöŵ) one two three four]</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"(N)[Ŕéçöḿḿéñðéð åþþš åŕé šĥöŵñ šîḿîļåŕļý ţö ţĥé Åþþ ļåûñçĥéŕ ḿéñû, šö ţĥåţ ýöû çåñ Qûîçķļý ļåûñçĥ ţŵö åþþš îñ šþļîţ-šçŕééñ.
+βý ţåþþîñĝ öñ ţĥé ɓöх ñéхţ ţö ţĥé ḿéñû åñð ţĥéñ ţåþþîñĝ åñ åþþ îçöñ, ýöû çåñ šþéçîƒý ŵĥîçĥ åþþš ýöû ŵåñţ ţö ðîšþļåý öñ ţĥé ţöþ åñð ɓöţţöḿ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three]"</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"(N)[Ŕéçöḿḿéñðéð åþþš åŕé šĥöŵñ šîḿîļåŕļý ţö ţĥé Šîðé šéñšé ḿéñû, šö ţĥåţ ýöû çåñ Qûîçķļý ļåûñçĥ ţŵö åþþš îñ šþļîţ-šçŕééñ.
+βý ţåþþîñĝ öñ ţĥé ɓöх ñéхţ ţö ţĥé ḿéñû åñð ţĥéñ ţåþþîñĝ åñ åþþ îçöñ, ýöû çåñ šþéçîƒý ŵĥîçĥ åþþš ýöû ŵåñţ ţö ðîšþļåý öñ ţĥé ţöþ åñð ɓöţţöḿ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three]"</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">(N)[Ḿöŕé åɓöûţ Šîðé šéñšé åñð ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû one two three four five six]</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">(N)[Ḿûļţî-ŵîñðöŵ ḿéñû one two three]</string>
+    <string name="ss_strings_mute_dialog_title_txt">(N)[Ḿûţé Šîðé šéñšé ɓåŕ one two three]</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"(N)[Ýöû çåñ çĥööšé ŵĥéţĥéŕ ţö ĥîðé ţĥé Šîðé šéñšé ɓåŕ îñ çéŕţåîñ åþþš ţö ḿåķé ƒöçûšîñĝ öñ öŕ ñåVîĝåţîñĝ ţĥåţ åþþ éåšîéŕ.
+
+Ţö ĥîðé Šîðé šéñšé ŵĥéñ ûšîñĝ åñ åþþ, ţûŕñ öƒƒ ţĥåţ åþþ'š šŵîţçĥ ƒŕöḿ ţĥé ļîšţ öñ ţĥé ñéхţ šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen]"</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">(N)[Ýöû çåñ çĥåñĝé ţĥéšé šéţţîñĝš åţ åñý ţîḿé ƒŕöḿ Šéţţîñĝš > Šýšţéḿ > Ĝéšţûŕéš > Šîðé šéñšé > Šîðé šéñšé çûšţöḿîžåţîöñ > Šéļéçţ åþþš ţĥåţ ûšé ţĥé Šîðé šéñšé ɓåŕ one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight]</string>
+    <string name="ss_strings_mute_title_txt">(N)[Ḿûţé Šîðé šéñšé one two three]</string>
+    <string name="ss_strings_not_available_landscape_txt">(N)[Ţö ûšé ţĥîš ƒûñçţîöñ îñ Ļåñðšçåþé ḿöðé, ƒîŕšţ ļåûñçĥ îţ îñ Þöŕţŕåîţ ḿöðé one two three four five six seven eight]</string>
+    <string name="ss_strings_notification_content_txt">(N)[Ţåþ ĥéŕé ţö ļéåŕñ ḿöŕé one two three]</string>
+    <string name="ss_strings_notification_entry_txt">(N)[Ĥöŵ ţö ûšé Šîðé šéñšé one two three]</string>
+    <string name="ss_strings_notification_title_txt">(N)[Ûšé ýöûŕ ðéVîçé ŵîţĥ öñé ĥåñð one two three four]</string>
+    <string name="ss_strings_onehand_not_available_txt">(N)[Öñé-ĥåñðéð ḿöðé ñöţ åVåîļåɓļé ñöŵ one two three four]</string>
+    <string name="ss_strings_onehand_off_toast_txt">(N)[Öñé-ĥåñðéð ḿöðé çåñ ɓé ûšéð ɓý ţûŕñîñĝ îţ öñ îñ Ðîšþļåý one two three four five six seven]</string>
+    <string name="ss_strings_parameter_active_area_summary_txt">(N)[Åðĵûšţ ţĥé åçţîVé åŕéå ƒöŕ Šîðé šéñšé one two three four five]</string>
+    <string name="ss_strings_parameter_active_area_title_txt">(N)[ÅçţîVé åŕéå one two]</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">(N)[Ðéƒåûļţ one two]</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">(N)[Šļöŵ one]</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">(N)[νéŕý šļöŵ one two]</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">(N)[Åðĵûšţ ðöûɓļé-ţåþ šþééð one two three]</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">(N)[Ðöûɓļé-ţåþ šþééð one two three]</string>
+    <string name="ss_strings_parameter_slide_default_txt">(N)[Ðéƒåûļţ one two]</string>
+    <string name="ss_strings_parameter_slide_long_txt">(N)[Ļöñĝ one]</string>
+    <string name="ss_strings_parameter_slide_short_txt">(N)[Šĥöŕţ one]</string>
+    <string name="ss_strings_parameter_slide_summary_txt">(N)[Åðĵûšţ ţĥé ļéñĝţĥ öƒ šļîðîñĝ ûþ/ðöŵñ ĝéšţûŕé one two three four five]</string>
+    <string name="ss_strings_parameter_slide_title_txt">(N)[Šļîðé ļéñĝţĥ one two]</string>
+    <string name="ss_strings_parameter_summary_txt">(N)[Åðĵûšţ ĝéšţûŕé îñþûţ šþééð åñð šļîðé ļéñĝţĥ one two three four five]</string>
+    <string name="ss_strings_parameter_title_txt">(N)[ŠéñšîţîVîţý one two]</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">(N)[Åþþ îñƒö one two]</string>
+    <string name="ss_strings_permission_dialog_message1_txt">(N)[Ţĥé åþþ ŕéQûîŕéš ţĥé ƒöļļöŵîñĝ þéŕḿîššîöñ(š) ţö þéŕƒöŕḿ ţĥîš åçţîöñ. one two three four five six seven eight]</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">(N)[Ţö ĝŕåñţ þéŕḿîššîöñš, ĝö ţö Åþþ îñƒö > Þéŕḿîššîöñš. one two three four five six]</string>
+    <string name="ss_strings_permission_dialog_title_txt">(N)[Çöûļð ñöţ çöñţîñûé one two three]</string>
+    <string name="ss_strings_permission_rationale_location_txt">(N)[Ţö çöñţŕöļ βļûéţööţĥ ƒûñçţîöñš one two three four]</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">(N)[Ţĥîš šçŕééñ ĥåš çĥåñĝéð îñ Åñðŕöîð 17. Ýöû çåñ ļåûñçĥ åñ åþþ îñ å þöþ-ûþ ŵîñðöŵ ƒŕöḿ ţĥé Ŕéçéñţ åþþš šçŕééñ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"(N)[Ýöû çåñ ðîšþļåý åñð ûšé öţĥéŕ åþþš îñ ŵîñðöŵš öVéŕļåîð öñ ţöþ öƒ ţĥé ḿåîñ šçŕééñ.
+βý çöḿɓîñîñĝ ŵîţĥ šþļîţ-šçŕééñ, ýöû çåñ ðîšþļåý ḿûļţîþļé åþþš åţ ţĥé šåḿé ţîḿé.
+Ţĥé þöþ-ûþ ŵîñðöŵ çåñ ɓé ļåûñçĥéð åš éîţĥéŕ ḿåхîḿîžéð öŕ ŕéšîžåɓļé.
+
+*Þöþ-ûþ ŵîñðöŵ ḿåý ɓé ûñåVåîļåɓļé ŵîţĥ šöḿé åþþš.
+*Þöþ-ûþ ŵîñðöŵ ḿåý ɓé ûñåVåîļåɓļé ðéþéñðîñĝ öñ çöñðîţîöñš šéţ ɓý ţĥé åþþš öñ ţĥé ḿåîñ šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one]"</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">(N)[Ḿöŕé åɓöûţ þöþ-ûþ ŵîñðöŵš one two three]</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">(N)[Ýöû çåñ ðîšþļåý åñð ûšé åñöţĥéŕ åþþ îñ å ŵîñðöŵ öVéŕļåîð öñ ţöþ öƒ ţĥé ḿåîñ šçŕééñ one two three four five six seven eight nine]</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">(N)[Þöþ-ûþ ŵîñðöŵ one two]</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">(N)[åû ÞÅÝ (ñöţ îñšţåļļéð) one two three]</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">(N)[Ðéļéţé ţĥé šéļéçţéð åþþ(š) ƒŕöḿ Šîðé šéñšé ḿéñû¿ one two three four five six]</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">(N)[Ðéļéţé åþþ(š) one two]</string>
+    <string name="ss_strings_remove_txt">(N)[Ðéļéţé one two]</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">(N)[Ðéļéţé ţĥé šéļéçţéð ŵîðĝéţ(š) ƒŕöḿ »%s« ḿéñû¿ one two three four five]</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">(N)[Ðéļéţé ŵîðĝéţ(š) one two three]</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">(N)[Ŕéšîžé ţĥé þöþ-ûþ ŵîñðöŵ ɓý ðŕåĝĝîñĝ öñé öƒ ţĥé ƒöûŕ çöŕñéŕš. one two three four five six seven]</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">(N)[Ŕéšîžé one two]</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"(N)[Ţĥé ţöþ 8 åþþš/šĥöŕţçûţš þŕéðîçţéð ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé åŕé šĥöŵñ îñ ţĥé Åþþ ļåûñçĥéŕ ḿéñû (Ḿåîñ åñð þöþ-ûþ).
+Îƒ ýöû ŵîšĥ ţö šĥöŵ ýöûŕ þŕéƒéŕŕéð åþþš/šĥöŕţçûţš, ýöû çåñ ḿåñûåļļý åðð ţĥéḿ ţö ţĥé ļîšţ ɓéļöŵ. Ţĥé ḿåхîḿûḿ ñûḿɓéŕ öƒ îţéḿš îš 12, ɓûţ ḿöŕé îţéḿš ḿåý ɓé åððéð ûšîñĝ ţĥé Ŕéçöḿḿéñðéð ƒûñçţîöñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve]"</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"(N)[Ţĥé ţöþ 8 åþþš/šĥöŕţçûţš þŕéðîçţéð ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé åŕé šĥöŵñ îñ ţĥé Šîðé šéñšé ḿéñû.
+Îƒ ýöû ŵîšĥ ţö šĥöŵ ýöûŕ þŕéƒéŕŕéð åþþš/šĥöŕţçûţš, ýöû çåñ ḿåñûåļļý åðð ţĥéḿ ţö ţĥé ļîšţ ɓéļöŵ. Ţĥé ḿåхîḿûḿ ñûḿɓéŕ öƒ îţéḿš îš 12, ɓûţ ḿöŕé îţéḿš ḿåý ɓé åððéð ûšîñĝ ţĥé Ŕéçöḿḿéñðéð ƒûñçţîöñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight]"</string>
+    <string name="ss_strings_select_app_description_txt">(N)[Šîðé šéñšé ḿéñû åûţöḿåţîçåļļý ðîšþļåýš 8 åþþ þŕéðîçţîöñš ɓåšéð öñ ðéVîçé ûšåĝé. Ýöû çåñ åļšö šéļéçţ åþþš öƒ ýöûŕ öŵñ çĥöîçé. Îƒ ţĥé ñûḿɓéŕ öƒ çĥöšéñ åþþš îš ļéšš ţĥåñ 8, Šîðé šéñšé ŵîļļ šûĝĝéšţ ţĥé ŕéšţ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="ss_strings_select_app_txt">(N)[Šéļéçţ åþþš ţö ɓé šĥöŵñ one two three]</string>
+    <string name="ss_strings_select_widget_description_txt">(N)[Ýöû çåñ åðð, ðéļéţé öŕ çĥåñĝé ţĥé öŕðéŕ öƒ åļļ ŵîðĝéţš ţĥåţ ýöû ŵåñţ ţö šĥöŵ öñ ţĥé Šîðé šéñšé ḿéñû. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_select_widget_txt">(N)[Šéļéçţ ŵîðĝéţš one two three]</string>
+    <string name="ss_strings_settings_off_txt">(N)[Öƒƒ one]</string>
+    <string name="ss_strings_settings_on_txt">(N)[Öñ one]</string>
+    <string name="ss_strings_shortcut_dialog_body_txt">(N)[Ţĥîš îš å šĥöŕţçûţ ţö ðåšĥɓöåŕð. Šĥöŕţçûţ ḿûšţ ɓé éñåɓļéð îñ ţĥé šéţţîñĝš ţö ûšé îţ. one two three four five six seven eight nine]</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">(N)[Šéļéçţ šĥöŕţçûţš ţö šĥöŵ îñ ţĥé Šîðé šéñšé ḿéñû one two three four five six]</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">(N)[Ŕéçöḿḿéñðéð one two]</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">(N)[Ţĥîš îš å šĥöŕţçûţ ţö ţĥé Šîðé šéñšé ḿéñû. Šîðé šéñšé ḿûšţ ɓé éñåɓļéð îñ ţĥé šéţţîñĝš ţö ûšé îţ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">(N)[Šîðé šéñšé one two]</string>
+    <string name="ss_strings_side_sense_menu_header_txt">(N)[Šîðé šéñšé one two]</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">(N)[Çûšţöḿîžé ŵĥîçĥ åþþš ƒöŕ ţĥé ḿåîñ ŵîñðöŵ (ƒûļļšçŕééñ) åŕé šĥöŵñ one two three four five six seven]</string>
+    <string name="ss_strings_side_sense_menu_title_txt">(N)[Šîðé šéñšé ḿéñû one two three]</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">(N)[»%s« çåññöţ ɓé ûšéð ŵîţĥ Ḿûļţî-ŵîñðöŵ one two three four]</string>
+    <string name="ss_strings_side_sense_not_available_txt">(N)[Ţĥîš ƒéåţûŕé çåññöţ ɓé ûšéð ñöŵ one two three four]</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">(N)[Ţåþ ţĥé ɓöх ţö šéļéçţ åñ åþþ ţö ļåûñçĥ one two three four five]</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">(N)[Šéļéçţ åñ åþþ ţö ļåûñçĥ îñ å þöþ-ûþ ŵîñðöŵ one two three four five]</string>
+    <string name="ss_strings_side_sense_turned_off_txt">(N)[Šîðé šéñšé ĥåš ɓééñ ţûŕñéð öƒƒ one two three four]</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ƒļîçķîñĝ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ öŕ ƒļîçķîñĝ ûþ öŕ ðöŵñ öñ ţĥé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen]</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">(N)[ÉVéñ ŵĥîļé ûšîñĝ åñ åþþ, ýöû çåñ Qûîçķļý åñð éåšîļý þéŕƒöŕḿ ţĥéšé ĝéšţûŕéš ŵîţĥ öñé ĥåñð, ŵîţĥöûţ ñééðîñĝ ţö ŕéţûŕñ ţö ţĥé Ĥöḿé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen]</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">(N)[Ýöû çåñ çûšţöḿîžé ţĥé åçţîöñ åššîĝñéð ţö éåçĥ ĝéšţûŕé. one two three four five six seven]</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ƒļîçķîñĝ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ öŕ ƒļîçķîñĝ ûþ öŕ ðöŵñ öñ ţĥé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ one two three four five six seven eight nine ten eleven twelve thirteen]</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ðöûɓļé-ţåþþîñĝ öŕ šļîðîñĝ ûþ öŕ ðöŵñ öñ ţĥé éðĝé öƒ ţĥé šçŕééñ.
+ÉVéñ ŵĥîļé ûšîñĝ åñ åþþ, ýöû çåñ Qûîçķļý åñð éåšîļý þéŕƒöŕḿ ţĥéšé ĝéšţûŕéš ŵîţĥ öñé ĥåñð, ŵîţĥöûţ ñééðîñĝ ţö ŕéţûŕñ ţö ţĥé Ĥöḿé šçŕééñ.
+
+- Ðöûɓļé-ţåþ: Öþéñ ţĥé Šîðé šéñšé ḿéñû
+- Šļîðé ûþ: Öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû
+- Šļîðé ðöŵñ: ÞŕéVîöûš šçŕééñ (Ĝö ɓåçķ)
+Ýöû çåñ çûšţöḿîžé ţĥé åçţîöñ åššîĝñéð ţö éåçĥ ĝéšţûŕé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven]"</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ðöûɓļé-ţåþþîñĝ öŕ šļîðîñĝ ûþ öŕ ðöŵñ öñ ţĥé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ.
+ÉVéñ ŵĥîļé ûšîñĝ åñ åþþ, ýöû çåñ Qûîçķļý åñð éåšîļý þéŕƒöŕḿ ţĥéšé ĝéšţûŕéš ŵîţĥ öñé ĥåñð, ŵîţĥöûţ ñééðîñĝ ţö ŕéţûŕñ ţö ţĥé Ĥöḿé šçŕééñ.
+
+- Ðöûɓļé-ţåþ: Öþéñ ţĥé Šîðé šéñšé ḿéñû
+- Šļîðé ûþ: Öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû
+- Šļîðé ðöŵñ: ÞŕéVîöûš šçŕééñ (Ĝö ɓåçķ)
+Ýöû çåñ çûšţöḿîžé ţĥé åçţîöñ åššîĝñéð ţö éåçĥ ĝéšţûŕé.
+
+*Çĥåñĝé ţĥé þöšîţîöñ öƒ ţĥé ɓåŕ ɓý þŕéššîñĝ åñð ĥöļðîñĝ ţĥéñ ḿöVîñĝ îţ. Fûŕţĥéŕḿöŕé, îƒ ýöû ḿöVé ţĥé ɓåŕ ţöŵåŕðš ţĥé ḿîððļé öƒ ţĥé šçŕééñ, îţ ŵîļļ ţûŕñ îñţö å çîŕçļé ŵĥîçĥ çåñ ɓé þļåçéð ŵĥéŕéVéŕ ýöû ļîķé. Ýöû çåñ îñţéŕåçţ ŵîţĥ ţĥé çîŕçļé ûšîñĝ ţĥé ĝéšţûŕéš åɓöVé, ŵĥîçĥ ŵîļļ šţîļļ ĥåVé ţĥé šåḿé åçţîöñš ýöû ĥåVé åššîĝñéð ţö ţĥéḿ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one]"</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">(N)[νîéŵ Šîðé šéñšé ûšåĝé ĝûîðé one two three four]</string>
+    <string name="ss_strings_sidesense_guide_link_txt">(N)[Ḿöŕé îñƒö åɓöûţ Šîðé šéñšé one two three four]</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ðöûɓļé-ţåþþîñĝ öŕ šļîðîñĝ ûþ öŕ ðöŵñ öñ ţĥé éðĝé öƒ ţĥé šçŕééñ one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">(N)[Åççéšš ḿéñûš åñð ƒûñçţîöñš ɓý ðöûɓļé-ţåþþîñĝ öŕ šļîðîñĝ ûþ öŕ ðöŵñ öñ ţĥé ɓåŕ öñ ţĥé šîðé öƒ ţĥé šçŕééñ one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">(N)[Ŕéçöḿḿéñðéð åþþš åŕé šĥöŵñ ɓåšéð öñ ýöûŕ ûšåĝé ĥîšţöŕý šö ýöû çåñ Qûîçķļý ļåûñçĥ åñ åþþ. Ýöû çåñ åļšö ðîšþļåý ñöţîƒîçåţîöñš åñð öþéñ ƒéåţûŕéš šûçĥ åš Öñé-ĥåñðéð ḿöðé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">(N)[Ŕéçöḿḿéñðéð åþþš åŕé šĥöŵñ ɓåšéð öñ ýöûŕ ûšåĝé ĥîšţöŕý šö ýöû çåñ Qûîçķļý ļåûñçĥ åñ åþþ. one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_sidesense_settings_link_txt">(N)[Çĥåñĝé Šîðé šéñšé šéţţîñĝš one two three four]</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">(N)[Ýöû çåñ åççéšš ḿéñûš åñð çöñVéñîéñţ ƒûñçţîöñš åţ åñý ţîḿé ŵîţĥ å šîñĝļé åçţîöñ one two three four five six seven eight nine]</string>
+    <string name="ss_strings_subheader_custom_menus_txt">(N)[Ḿéñû çûšţöḿîžåţîöñ one two three]</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">(N)[Ŵîñðöŵ ḿåñåĝéŕ (ḿéñûš) one two three]</string>
+    <string name="ss_strings_subheader_menu_settings_txt">(N)[Ḿéñû šéţţîñĝš one two]</string>
+    <string name="ss_strings_subheader_settings_txt">(N)[Šéţţîñĝš one two]</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">(N)[Šîðé šéñšé ɓåŕ šéţţîñĝš one two three]</string>
+    <string name="ss_strings_subheader_txt">(N)[Ĝéšţûŕéš one two]</string>
+    <string name="ss_strings_toucharea_height_max_txt">(N)[Ļöñĝ one]</string>
+    <string name="ss_strings_toucharea_height_min_txt">(N)[Šĥöŕţ one]</string>
+    <string name="ss_strings_toucharea_height_txt">(N)[Ļéñĝţĥ one two]</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">(N)[Ŕéšéţ šļîðéŕš one two]</string>
+    <string name="ss_strings_toucharea_summary_both_txt">(N)[öñ ɓöţĥ šîðéš one two]</string>
+    <string name="ss_strings_toucharea_summary_left_txt">(N)[öñ ţĥé ļéƒţ šîðé one two three]</string>
+    <string name="ss_strings_toucharea_summary_right_txt">(N)[öñ ţĥé ŕîĝĥţ šîðé one two three]</string>
+    <string name="ss_strings_toucharea_title_txt">(N)[Éñåɓļéð šîðé one two]</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">(N)[Ĥîĝĥ one]</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">(N)[Ļöŵ one]</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">(N)[Åðĵûšţ ţŕåñšþåŕéñçý öƒ å ĝûîðé ţĥåţ îñðîçåţéš Šîðé šéñšé ţöûçĥ þöšîţîöñ one two three four five six seven eight]</string>
+    <string name="ss_strings_toucharea_transparency_txt">(N)[Ţŕåñšþåŕéñçý one two]</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">(N)[Ĥîĝĥ one]</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">(N)[Ļöŵ one]</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">(N)[Þöšîţîöñ one two]</string>
+    <string name="ss_strings_transform_popup_title_txt">(N)[Þöþ-ûþ ŵîñðöŵ one two]</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">(N)[Ðöûɓļé-ţåþ å ļîţţļé šļöŵéŕ one two three four]</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">(N)[Ðöûɓļé-ţåþ å ļîţţļé ƒåšţéŕ one two three four]</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">(N)[Ţåþ öñ ţĥé šåḿé þļåçé ţŵîçé one two three four]</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">(N)[Ţŕý ţö ðöûɓļé-ţåþ one two three]</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"(N)[Öñ ţĥé ñéхţ þåĝé ýöû çåñ þŕåçţîçé ðöûɓļé-ţåþþîñĝ.
+Ýöû çåñ öþéñ ţĥé Šîðé šéñšé ḿéñû ƒŕöḿ åñý šçŕééñ ɓý ðöûɓļé-ţåþþîñĝ ţĥé éðĝé öƒ ţĥé šçŕééñ, åļļöŵîñĝ ýöû ţö šŵîţçĥ åþþš ŵîţĥöûţ ŕéţûŕñîñĝ ţö Ĥöḿé šçŕééñ, åñð ḿöŕé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]"</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">(N)[Ðöûɓļé-ţåþ one two]</string>
+    <string name="ss_strings_tutorial_finish_button_txt">(N)[Éхîţ ţûţöŕîåļ one two]</string>
+    <string name="ss_strings_tutorial_finish_text_txt">(N)[Ýöû çåñ åļšö çĥåñĝé ðöûɓļé-ţåþ šþééð åñð šļîðé ļéñĝţĥ îñ ţĥé šéţţîñĝš. one two three four five six seven eight]</string>
+    <string name="ss_strings_tutorial_finish_title_txt">(N)[Ýöû ĥåVé çöḿþļéţéð åļļ ļéššöñš one two three four]</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"(N)[Ýöû çåñ þŕåçţîçé ûšîñĝ Šîðé šéñšé ɓý ðöûɓļé-ţåþþîñĝ öŕ šļîðîñĝ ýöûŕ ƒîñĝéŕ åļöñĝ ţĥé ļéƒţ öŕ ŕîĝĥţ éðĝé öƒ ţĥé šçŕééñ.
+Ñöţé: Ţĥîš îš å ţûţöŕîåļ åñð ţĥé Šîðé šéñšé ḿéñû åñð öţĥéŕ ƒéåţûŕéš ŵîļļ ñöţ åçţîVåţé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]"</string>
+    <string name="ss_strings_tutorial_learn_title_txt">"(N)[Ļéţ'š ţŕý ûšîñĝ Šîðé šéñšé one two three four]"</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">(N)[Éñð ļéššöñ one two]</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">(N)[Ţöûçĥ ţĥé éðĝé öƒ ţĥé šçŕééñ, ñöţ ţĥé éðĝé öƒ ţĥé ðéVîçé. one two three four five six seven]</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">(N)[Ţöûçĥ å ļîţţļé çļöšéŕ ţö ţĥé éðĝé öƒ ţĥé ðéVîçé one two three four five six]</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">(N)[Ţö þŕåçţîçé åĝåîñ, çļöšé ţĥéñ ŕéöþéñ ţĥîš šçŕééñ. one two three four five six]</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">(N)[Šûççéšš¡ one two]</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">(N)[Ñéхţ ļéššöñ one two]</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"(N)[Ýöû ŵîļļ šéé ŵĥéŕé Šîðé šéñšé ĥåš ðéţéçţéð ýöûŕ ţöûçĥ.
+Ûšé ţĥé éðĝé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine]"</string>
+    <string name="ss_strings_tutorial_next_txt">(N)[Ñéхţ one]</string>
+    <string name="ss_strings_tutorial_previous_txt">(N)[ÞŕéVîöûš one two]</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">(N)[Þŕåçţîçé ðöûɓļé-ţåþþîñĝ îñ ţĥîš ļéššöñ one two three four five]</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">(N)[Þŕåçţîçé šļîðîñĝ ðöŵñ îñ ţĥîš ļéššöñ one two three four five]</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">(N)[Þŕåçţîçé šļîðîñĝ ûþ îñ ţĥîš ļéššöñ one two three four]</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">(N)[Ţŕý ţö šļîðé ðöŵñ one two three]</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"(N)[Ļåšţļý, ţŕý šļîðîñĝ ðöŵñ.
+βý ðöîñĝ šö, ýöû çåñ éåšîļý ŕéţûŕñ ţö ţĥé þŕéVîöûš šçŕééñ ûšîñĝ Šîðé šéñšé, éVéñ ŵĥéñ ýöûŕ ƒîñĝéŕ çåñ'ţ ŕéåçĥ ţĥé ɓåçķ ɓûţţöñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven]"</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">(N)[Šļîðé ðöŵñ one two]</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">(N)[Šļîðé ýöûŕ ƒîñĝéŕ å ļîţţļé ƒåŕţĥéŕ one two three four]</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">(N)[Šļîðé ýöûŕ ƒîñĝéŕ å ļîţţļé šļöŵéŕ one two three four]</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">(N)[Ţŕý ţö šļîðé ûþ one two three]</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"(N)[Öñ ţĥé ñéхţ þåĝé ýöû çåñ þŕåçţîçé šļîðîñĝ ûþ.
+Ţĥîš ƒûñçţîöñ ðîšþļåýš ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû, ŵĥîçĥ çåñ ɓé öþéñéð ƒŕöḿ åñý šçŕééñ ûšîñĝ Šîðé šéñšé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five]"</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">(N)[Šļîðé ûþ one two]</string>
+    <string name="ss_strings_tutorial_start_txt">(N)[ŢŔÝ ŠÎÐÉ ŠÉÑŠÉ ŢÛŢÖŔÎÅĻ one two three]</string>
+    <string name="ss_strings_tutorial_try_now_txt">(N)[Ţŕý ñöŵ one two]</string>
+    <string name="ss_strings_usage_guides_txt">(N)[Ýöû çåñ çĥéçķ çöñVéñîéñţ ƒéåţûŕéš öƒ Šîðé šéñšé, šþļîţ-šçŕééñ, åñð þöþ-ûþ ŵîñðöŵ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">(N)[Ýöû çåñ ļåûñçĥ åñ åþþ îñ å ŕéšîžåɓļé þöþ-ûþ ŵîñðöŵ ƒŕöḿ ţĥé Åþþ ļåûñçĥéŕ ḿéñû. one two three four five six seven eight nine]</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">(N)[Ļåûñçĥ ƒŕöḿ ţĥé Åþþ ļåûñçĥéŕ ḿéñû one two three four]</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">(N)[Ýöû çåñ çĥåţ ŵîţĥ ƒŕîéñðš öŕ çĥéçķ šöçîåļ ḿéðîå ŵĥîļé îñ ĝåḿé ɓý ļåûñçĥîñĝ å þöþ-ûþ ŵîñðöŵ ƒŕöḿ ţĥé Ĝåḿé éñĥåñçéŕ ḿéñû. Féåţûŕéš ûñîQûé ţö Ĝåḿé éñĥåñçéŕ ŵîļļ ɓé åVåîļåɓļé. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">(N)[Ļåûñçĥ ƒŕöḿ Ĝåḿé éñĥåñçéŕ one two three]</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">(N)[Îñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû ðîšþļåýéð ŵĥéñ ýöû šéļéçţ ţĥé ţåɓ öñ ţĥé Åþþ ļåûñçĥéŕ ḿéñû, ýöû çåñ Qûîçķļý ļåûñçĥ ţŵö åþþš îñ šþļîţ-šçŕééñ ŵîţĥ ĵûšţ ţŵö ţåþš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven]</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">(N)[Îñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû ðîšþļåýéð ŵĥéñ ýöû šļîðé ûþ öñ ţĥé éðĝé öƒ ţĥé šçŕééñ, ýöû çåñ Qûîçķļý ļåûñçĥ ţŵö åþþš îñ šþļîţ-šçŕééñ ŵîţĥ ĵûšţ ţŵö ţåþš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six]</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">(N)[Îñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû ðîšþļåýéð ŵĥéñ ýöû šļîðé ûþ öñ ţĥé Šîðé šéñšé ɓåŕ, ýöû çåñ Qûîçķļý ļåûñçĥ ţŵö åþþš îñ šþļîţ-šçŕééñ ŵîţĥ ĵûšţ ţŵö ţåþš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five]</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">(N)[ÅçţîVåţé šþļîţ-šçŕééñ ƒŕöḿ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû one two three four five six]</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">(N)[Ýöû çåñ îñţûîţîVéļý šéļéçţ åþþš ƒöŕ ţĥé ţöþ åñð ɓöţţöḿ ŵîñðöŵš ƒŕöḿ ţĥé ŕéçöḿḿéñðéð åþþ çåŕðš. Ţĥé åþþš šĥöŵñ åŕé ŕéçöḿḿéñðéð ɓåšéð öñ ýöûŕ ûšåĝé ĥîšţöŕý. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">(N)[Ţåþ ţĥé Ḿûļţî-ŵîñðöŵ šŵîţçĥ îçöñ åţ ţĥé ɓöţţöḿ öƒ ţĥé Ŕéçéñţ åþþš šçŕééñ ţö ðîšþļåý Ḿûļţî-ŵîñðöŵ šŵîţçĥ. one two three four five six seven eight nine ten eleven]</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"(N)[Ýöû çåñ îñţûîţîVéļý šéļéçţ åþþš ƒöŕ ţĥé ţöþ åñð ɓöţţöḿ ŵîñðöŵš ƒŕöḿ ţĥé ŕéçöḿḿéñðéð åþþ çåŕðš. Ţĥé åþþš šĥöŵñ åŕé ŕéçöḿḿéñðéð ɓåšéð öñ ýöûŕ ûšåĝé ĥîšţöŕý.
+
+Ûšé ţĥé ƒöļļöŵîñĝ ḿéţĥöðš ţö ðîšþļåý Ḿûļţî-ŵîñðöŵ šŵîţçĥ:
+- Ţåþ ţĥé Ḿûļţî-ŵîñðöŵ šŵîţçĥ îçöñ åţ ţĥé ɓöţţöḿ öƒ ţĥé Ŕéçéñţ åþþš šçŕééñ
+- Ţåþ öñ ţĥé Ḿûļţî-ŵîñðöŵ šŵîţçĥ îçöñ ţĥåţ åþþéåŕš åƒţéŕ ýöû ţåþ öñ ţĥé ɓöŕðéŕ ɓéţŵééñ ţĥé ţöþ åñð ɓöţţöḿ ŵîñðöŵš îñ šþļîţ-šçŕééñ one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten]"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">(N)[ÅçţîVåţé šþļîţ-šçŕééñ ƒŕöḿ Ḿûļţî-ŵîñðöŵ šŵîţçĥ one two three four five six]</string>
+    <string name="ss_strings_via_recents_guide_description_txt">(N)[Ýöû çåñ šþéçîƒý åñ åþþ öñ ţĥé Ŕéçéñţ åþþš šçŕééñ ţö ļåûñçĥ îñ å ŕéšîžåɓļé þöþ-ûþ ŵîñðöŵ. one two three four five six seven eight nine ten]</string>
+    <string name="ss_strings_via_recents_guide_title_txt">(N)[Ļåûñçĥ ƒŕöḿ ţĥé Ŕéçéñţ åþþš šçŕééñ one two three four]</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">(N)[Ýöû çåñ ļåûñçĥ åñ åþþ îñ å ŕéšîžåɓļé þöþ-ûþ ŵîñðöŵ ƒŕöḿ ţĥé Šîðé šéñšé ḿéñû. one two three four five six seven eight]</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">(N)[Ļåûñçĥ ƒŕöḿ ţĥé Šîðé šéñšé ḿéñû one two three four]</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">(N)[Ţĥé Åþþ ļåûñçĥéŕ ḿéñû ŵĥîçĥ öþéñš ŵĥéñ ýöû ƒļîçķ ûþ öñ ţĥé Šîðé šéñšé ɓåŕ åţ ţĥé éðĝé öƒ ţĥé šçŕééñ çöñţåîñš å ļîšţ öƒ ŕéçöḿḿéñðéð åþþ îçöñš šö ţĥåţ ýöû çåñ Qûîçķļý öþéñ åþþš. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen]</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">(N)[Ýöû çåñ åļšö ļåûñçĥ åþþš ƒŕöḿ ĥéŕé ŵĥéñ ýöû ŵåñţ ţö ûšé ţĥéḿ îñ å þöþ-ûþ ŵîñðöŵ öVéŕļåîð öñ ţöþ öƒ ţĥé ḿåîñ šçŕééñ. one two three four five six seven eight nine ten eleven twelve]</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">(N)[Åþþ ļåûñçĥéŕ one two]</string>
+    <string name="ss_strings_welcome_button_txt">(N)[Šţåŕţ one]</string>
+    <string name="ss_strings_welcome_intro_txt">(N)[Ţŕý ƒļîçķîñĝ ţĥé ɓåŕ îñŵåŕð ţöŵåŕðš ţĥé šçŕééñ one two three four five six]</string>
+    <string name="ss_strings_welcome_introduction_txt">(N)[Ţŕý ðöûɓļé-ţåþþîñĝ ţĥé šéñšöŕ åţ ţĥé šîðé öƒ ţĥé šçŕééñ one two three four five six seven]</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"(N)[Ýöû çåñ šþļîţ ţĥé šçŕééñ ţö Vîéŵ ţŵö åþþš åţ öñçé. Šéļéçţ åñ åþþ ţö ðîšþļåý öñ ţĥé ţöþ åñð ɓöţţöḿ.
+Ýöû çåñ åļšö öþéñ å ḿéñû ƒöŕ Ḿûļţî-ŵîñðöŵ ɓý ûšîñĝ Šîðé šéñšé åţ ţĥé éðĝé öƒ ţĥé šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen]"</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"(N)[Ýöû çåñ šþļîţ ţĥé šçŕééñ åñð Vîéŵ ţŵö åþþš åţ öñçé. Šéļéçţ ţĥé åþþš ţö ɓé ðîšþļåýéð öñ ţĥé ţöþ åñð ɓöţţöḿ.
+Šļîðé ýöûŕ ƒîñĝéŕ ûþ ţĥé éðĝé öƒ ţĥé šçŕééñ ţö öþéñ ţĥé Ḿûļţî-ŵîñðöŵ ḿéñû. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve]"</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">(N)[Ḿûļţî-ŵîñðöŵ one two]</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">(N)[21:9 Ḿûļţî-ŵîñðöŵ one two three]</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"(N)[Šéñšöŕš åţ ţĥé šîðé öƒ ţĥé šçŕééñ ḿåķé îţ éåšý ţö ûšé ýöûŕ ðéVîçé ŵîţĥ öñé ĥåñð.
+Ţĥîš ŵöŕķš îñ ḿåñý ŵåýš, ļîķé ðöûɓļé-ţåþ ţö Vîéŵ Šîðé šéñšé ḿéñû, šļîðé ðöŵñ ţö ŕéţûŕñ ţö þŕéVîöûš šçŕééñ, öŕ šļîðé ûþ ţö Vîéŵ Ḿûļţî-ŵîñðöŵ ḿéñû. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen]"</string>
+    <string name="ss_strings_welcome_summary_txt">"(N)[Ðöûɓļé-ţåþ ţĥé šéñšöŕ åţ ţĥé šîðé öƒ ţĥé šçŕééñ ţö šĥöŵ þŕéðîçţéð åþþš ɓåšéð öñ ýöûŕ ðéVîçé ûšåĝé.
+
+Šļîðé ýöûŕ ƒîñĝéŕ ûþ öŕ ðöŵñ ţö ŕéţûŕñ ţö þŕéVîöûš šçŕééñ. one two three four five six seven eight nine ten eleven twelve thirteen fourteen]"</string>
+    <string name="ss_strings_welcome_title_txt">(N)[Šîðé šéñšé one two]</string>
+    <string name="ss_strings_window_manager_launcher_txt">(N)[Ŵîñðöŵ ḿåñåĝéŕ one two three]</string>
+    <string name="status_bar_notification_info_overflow">(N)[999+ one]</string>
+    <string name="subscription_id_type_description">(N)[Å Våļîð šûɓšçŕîþţîöñ ÎÐ. one two three]</string>
+    <string name="summary_collapsed_preference_list">(N)[%1$s, %2$s one]</string>
+    <string name="time_duration_type_description">(N)[Å ţîḿé ðûŕåţîöñ ŕéþŕéšéñţéð îñ îñţéĝéŕ ŵîţĥ ţĥé þŕéçîšîöñ öƒ šéçöñðš. one two three four five six seven eight]</string>
+    <string name="time_of_day_type_description">(N)[Å ţîḿé öƒ ðåý ðéƒîñéð ɓý ţĥé 24-ĥöûŕ ƒöŕḿåţ ĤĤ:ḿḿ. one two three four five six]</string>
+    <string name="v7_preference_off">(N)[ÖFF one]</string>
+    <string name="v7_preference_on">(N)[ÖÑ one]</string>
+    <string name="wifi_ssid_type_description">(N)[Ţĥé ŠŠÎÐ öƒ å Ŵî-Fî ñéţŵöŕķ. one two three four]</string>
+</resources>

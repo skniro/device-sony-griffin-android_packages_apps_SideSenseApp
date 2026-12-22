@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">"Revenir à l'accueil"</string>
+    <string name="abc_action_bar_up_description">Revenir en haut de la page</string>
+    <string name="abc_action_menu_overflow_description">Autres options</string>
+    <string name="abc_action_mode_done">OK</string>
+    <string name="abc_activity_chooser_view_see_all">Tout afficher</string>
+    <string name="abc_activitychooserview_choose_application">Sélectionner une application</string>
+    <string name="abc_capital_off">NON</string>
+    <string name="abc_capital_on">OUI</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">supprimer</string>
+    <string name="abc_menu_enter_shortcut_label">entrée</string>
+    <string name="abc_menu_function_shortcut_label">Fonction+</string>
+    <string name="abc_menu_meta_shortcut_label">Méta+</string>
+    <string name="abc_menu_shift_shortcut_label">Maj+</string>
+    <string name="abc_menu_space_shortcut_label">espace</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Rechercher…</string>
+    <string name="abc_searchview_description_clear">Effacer la requête</string>
+    <string name="abc_searchview_description_query">Requête de recherche</string>
+    <string name="abc_searchview_description_search">Rechercher</string>
+    <string name="abc_searchview_description_submit">Envoyer la requête</string>
+    <string name="abc_searchview_description_voice">Recherche vocale</string>
+    <string name="abc_shareactionprovider_share_with">Partager avec</string>
+    <string name="abc_shareactionprovider_share_with_application">Partager avec %s</string>
+    <string name="abc_toolbar_collapse_description">Réduire</string>
+    <string name="accessibility_work_profile_app_description">%s (pro)</string>
+    <string name="bottomsheet_action_collapse">Réduire</string>
+    <string name="bottomsheet_action_collapse_description">Réduire la bottom sheet</string>
+    <string name="bottomsheet_action_expand">Développer</string>
+    <string name="bottomsheet_action_expand_description">Développer la bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">Développer en entier</string>
+    <string name="bottomsheet_action_half_expand_description">Développer la bottom sheet à moitié</string>
+    <string name="bottomsheet_drag_handle_content_description">Poignée de déplacement</string>
+    <string name="bottomsheet_state_collapsed">Réduite</string>
+    <string name="bottomsheet_state_expanded">Développée</string>
+    <string name="bottomsheet_state_half_expanded">Développée à moitié</string>
+    <string name="call_notification_answer_action">Répondre</string>
+    <string name="call_notification_answer_video_action">Vidéo</string>
+    <string name="call_notification_decline_action">Refuser</string>
+    <string name="call_notification_hang_up_action">Raccrocher</string>
+    <string name="call_notification_incoming_text">Appel entrant</string>
+    <string name="call_notification_ongoing_text">Appel en cours</string>
+    <string name="call_notification_screening_text">"Filtrage d'un appel entrant"</string>
+    <string name="character_counter_content_description">Caractères saisis %1$d sur %2$d</string>
+    <string name="character_counter_overflowed_content_description">Nombre maximal de caractères dépassé : %1$d sur %2$d</string>
+    <string name="clear_text_end_icon_content_description">Effacer le texte</string>
+    <string name="copy">Copier</string>
+    <string name="error_a11y_label">Erreur : Non valide</string>
+    <string name="error_icon_content_description">Erreur</string>
+    <string name="expand_button_title">Avancé</string>
+    <string name="exposed_dropdown_menu_content_description">Afficher le menu déroulant</string>
+    <string name="icon_content_description">Icône de la boîte de dialogue</string>
+    <string name="item_view_role_description">Onglet</string>
+    <string name="m3_loading_indicator_content_description">Chargement…</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menu à développer</string>
+    <string name="material_clock_toggle_content_description">Sélectionner le format AM ou PM</string>
+    <string name="material_hour_24h_suffix">%1$s heures</string>
+    <string name="material_hour_selection">Sélectionnez une heure</string>
+    <string name="material_hour_suffix">%1$s h</string>
+    <string name="material_minute_selection">Sélectionner des minutes</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Fin de plage</string>
+    <string name="material_slider_range_start">Début de plage</string>
+    <string name="material_slider_value">Valeur</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">"Passer en mode horloge pour la saisie de l'heure."</string>
+    <string name="material_timepicker_hour">Heure</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">"Sélectionner l'heure"</string>
+    <string name="material_timepicker_text_input_mode_description">"Passer en mode saisie de texte pour la saisie de l'heure."</string>
+    <string name="mtrl_badge_numberless_content_description">Nouvelle notification</string>
+    <string name="mtrl_checkbox_state_description_checked">Cochée</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partiellement cochée</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Non cochée</string>
+    <string name="mtrl_chip_close_icon_content_description">Supprimer %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Plus de %1$d nouvelles notifications</string>
+    <string name="mtrl_picker_a11y_next_month">Passer au mois suivant</string>
+    <string name="mtrl_picker_a11y_prev_month">Passer au mois précédent</string>
+    <string name="mtrl_picker_announce_current_range_selection">Date de début sélectionnée : %1$s – Date de fin sélectionnée : %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Sélection actuelle : %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">aucune</string>
+    <string name="mtrl_picker_cancel">Annuler</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Sélectionnez une date</string>
+    <string name="mtrl_picker_date_header_unselected">Date sélectionnée</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Date de fin : %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format incorrect.</string>
+    <string name="mtrl_picker_invalid_format_example">Exemple : %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Utiliser %1$s</string>
+    <string name="mtrl_picker_invalid_range">Plage non valide.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">"Accéder à l'année en cours : %1$d"</string>
+    <string name="mtrl_picker_navigate_to_year_description">"Accéder à l'année %1$d"</string>
+    <string name="mtrl_picker_out_of_range">Hors limite : %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Vue Calendrier</string>
+    <string name="mtrl_picker_pane_title_year_view">Vue Année</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Date de début – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Date de fin</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">Sélectionnez une période</string>
+    <string name="mtrl_picker_range_header_unselected">Date de début – Date de fin</string>
+    <string name="mtrl_picker_save">Enregistrer</string>
+    <string name="mtrl_picker_start_date_description">Date de début : %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Date de fin</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Date de début</string>
+    <string name="mtrl_picker_text_input_day_abbr">j</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">"Aujourd'hui : %1$s"</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Passer au mode de saisie Agenda</string>
+    <string name="mtrl_picker_toggle_to_day_selection">"Passer à la vue d'agenda"</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Passer au mode de saisie Texte</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Passer à la vue des années</string>
+    <string name="mtrl_timepicker_cancel">Annuler</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Non définie</string>
+    <string name="password_toggle_content_description">Afficher le mot de passe</string>
+    <string name="preference_copied">\"%1$s\" copié dans le presse-papier.</string>
+    <string name="search_menu_title">Rechercher</string>
+    <string name="searchview_clear_text_content_description">Effacer le texte</string>
+    <string name="searchview_navigation_content_description">Retour</string>
+    <string name="settingslib_dismiss_button_content_description">Fermer</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">réduit</string>
+    <string name="settingslib_expressive_expanded_state_expanded">entièrement développé</string>
+    <string name="settingslib_expressive_text_collapse">Réduire</string>
+    <string name="settingslib_expressive_text_expand">Développer</string>
+    <string name="settingslib_spinner_item_not_selected">non sélectionné</string>
+    <string name="settingslib_spinner_item_selected">sélectionné</string>
+    <string name="side_sheet_accessibility_pane_title">Feuille latérale</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">"Faites glisser votre doigt pour revenir à l'écran précédent"</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">"Vous pouvez régler ici avec précision la position, la taille et l'opacité de la barre. Vous pouvez également déplacer la barre en gardant votre doigt appuyé dessus."</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Config barre Détection lat</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Afficher des menus ou fonctions à l'aide de la barre Détection latérale. Par défaut, si vous appuyez deux fois, le menu Détection latérale apparaîtra, si vous faites glisser l'écran vers le haut, le menu Multi-fenêtre apparaîtra et si vous le faites glisser vers le bas vous retournerez vers l'écran précédent. 
+Appuyez longtemps sur la barre, et faites-la glisser pour la déplacer vers le haut et vers le bas, ou n'importe où vous le souhaitez sur l'écran."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Accédez facilement aux fonctions utiles en effectuant les gestes ci-dessous sur la barre Détection latérale située au bord de l'écran.
+- Taper deux fois : ouvrir le menu Détection latérale
+- Glisser vers le haut : ouvrir le menu Multi-fenêtre
+- Glisser vers le bas : écran précédent (retour)
+
+Le menu Détection latérale vous permet d'ouvrir rapidement des applications, ainsi que d'afficher une autre appli dans une fenêtre contextuelle superposée sur l'écran principal.
+Vous pouvez diviser l'écran et afficher deux applis à la fois en tapant une ou deux fois à partir du menu Multi-fenêtre."</string>
+    <string name="ss_sl_strings_guidance_txt">"La barre Détection latérale située sur le côté de l'écran facilite l'utilisation de l'appareil d'une seule main. Touchez-la deux fois pour afficher les prédictions d'applis en fonction de votre utilisation de l'appareil.
+
+Faites glisser votre doigt sur cette barre pour revenir à l'écran précédent."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">"Masquer la barre et désactiver Détection latérale pour éviter toute opération accidentelle lors des interactions avec l'écran tactile"</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Suspension détection latérale</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestes]
+Vous pouvez associer des actions aux trois gestes de détection latérale (toucher deux fois, faire glisser vers le haut et vers le bas). Pour changer de paramétrage, accédez à l'onglet des réglages.
+
+[Mode multi-fenêtre]
+Ce nouveau menu vous permet de sélectionner les deux applis à afficher sur l'écran partagé. Vous pouvez associer cette fonction à un geste de détection latérale ou bien ajouter sur l'écran d'accueil un raccourci qui y mène."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestes]
+Vous pouvez associer des actions aux trois gestes de détection latérale (toucher deux fois, faire glisser vers le haut et vers le bas). Pour changer de paramétrage, accédez à l'onglet des réglages.
+
+[Mode multi-fenêtre 21:9]
+Ce nouveau menu vous permet de sélectionner les deux applis à afficher sur l'écran partagé. Vous pouvez associer cette fonction à un geste de détection latérale ou bien ajouter sur l'écran d'accueil un raccourci qui y mène."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nouvelles fonctions de détection latérale</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Touchez ici pour voir les détails</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Ajout de nouvelles fonctions</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensibilité des gestes</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Long</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Court</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Longueur</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Réinitialiser les curseurs</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Afficher la barre Détection latérale</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Max</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Min</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparence</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Max</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Min</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">"Vous pouvez également régler le guide d'emplacement tactile en appuyant dessus pendant longtemps, ou en le déplaçant n'importe où vous le souhaitez sur l'écran."</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Large</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Étroit</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Largeur</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Essayez de toucher deux fois cette barre</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Pour afficher deux applis simultanément, fractionnez l'écran. Sélectionnez les applis que vous voulez voir apparaître en haut et en bas de l'écran.
+Ouvrez le menu Multi-fenêtre via la barre Détection latérale sur le côté."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Vous pouvez afficher 2 applis en divisant l'écran. Sélectionnez les applis que vous voulez voir apparaître en haut et en bas de l'écran. 
+Faites glisser le doigt vers le haut sur la barre Détection latérale pour ouvrir le menu Multi-fenêtre."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Vous pouvez facilement accéder aux fonctions utiles en tapant deux fois ou en faisant glisser vers le haut ou vers le bas la barre Détection latérale située au bord de l'écran.
+
+Le menu Détection latérale qui s'ouvre lorsque vous tapez deux fois sur la barre contient une liste d'icônes d'applications recommandées qui vous permettent d'ouvrir rapidement des applications."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Touchez deux fois la barre Détection latérale sur le côté de l'écran pour afficher les prédictions d'applis selon votre utilisation de l'appareil.
+
+Faites glisser votre doigt sur cette barre pour revenir à l'écran précédent."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">"Partie inférieure du mode multi-fenêtre. Vous pouvez maintenant choisir l'appli à afficher dans cette partie."</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">"Partie supérieure du mode multi-fenêtre. Vous pouvez maintenant choisir l'appli à afficher dans cette partie."</string>
+    <string name="ss_strings_active_side_subheader_txt">Côté activé</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Sélec. appli / raccourci</string>
+    <string name="ss_strings_add_app_txt">Ajouter une appli</string>
+    <string name="ss_strings_add_widget_txt">Ajouter un widget</string>
+    <string name="ss_strings_already_launched_toast">Appli déjà ouverte</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Aucun(e) appli / raccourci attribué(e) à ce geste.
+
+Sélectionnez une appli / un raccourci à attribuer à ce geste sur l'écran suivant."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Appli / raccourci indisponible</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">"Menu Lanceur d'applications"</string>
+    <string name="ss_strings_app_launcher_menu_txt">"Menu Lanceur d'applications"</string>
+    <string name="ss_strings_app_launcher_txt">"Lanceur d'applis"</string>
+    <string name="ss_strings_app_name_txt">Détection latérale</string>
+    <string name="ss_strings_app_not_available_txt">"Cette appli n'est pas disponible"</string>
+    <string name="ss_strings_assist_entry_txt">Touchez ici pour exploiter votre Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatique</string>
+    <string name="ss_strings_back_operation_summary_txt">"Faites glisser votre doigt le long du capteur sur le côté de l'écran pour revenir au volet précédent"</string>
+    <string name="ss_strings_back_operation_title_txt">Revenir en arrière</string>
+    <string name="ss_strings_button_activate_txt">Activer</string>
+    <string name="ss_strings_button_later_txt">Plus tard</string>
+    <string name="ss_strings_configure_toucharea_description_txt">"La fonction de détection latérale détecte automatiquement les endroits où l'utilisateur touche l'écran"</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">"Configurer l'emplacement de la zone tactile de détection latérale et le mode de détection de l'appui"</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Configurer emplacement tactile</string>
+    <string name="ss_strings_customization_settings_txt">Personnalisation de la détection latérale</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Rotation auto</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">"Le Tableau de bord vous permet de rapidement modifier ou vérifier l'état de vos paramètres les plus utilisés."</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Extra faible</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lampe de poche</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Données mobiles</string>
+    <string name="ss_strings_dashboard_screenshot_txt">"Capture d'écran"</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Basculez vers le bas : retour</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">"Basc. vers le haut : ouv. menu Lanceur d'appli"</string>
+    <string name="ss_strings_dashboard_txt">Tableau de bord</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Voulez-vous mettre la détection latérale hors fonction ?
+
+Vous pouvez la remettre en fonction ultérieurement dans les réglages."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Mettre hors fonct.</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">La détection latérale a noté plusieurs doubles pressions</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Util. Tableau de bord</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">"Lorsque vous souhaitez activer ou désactiver le réseau rapidement, vous pouvez faire basculer la Barre de détection latérale vers l'intérieur de l'écran pour afficher le Tableau de bord à une main en toute simplicité."</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">"Vous pouvez modifier l'attribution des fonctions des gestes à partir des paramètres."</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Tableau de bord disponible</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Vous pouvez modifier les actions attribuées aux gestes à partir des paramètres.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">"Vous pouvez accéder aux menus et aux fonctions pratiques à tout moment et d'un seul geste (basculer vers l'intérieur de l'écran/basculer vers le haut/basculer vers le bas) sur la barre Détection latérale au bord de l'écran."</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Barre Détection latérale disponible</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"La Détection latérale est actuellement indisponible.
+Activez ce réglage pour pouvoir utiliser à nouveau la Détection latérale."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Vous pouvez désormais utiliser la Détection latérale</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">"Pour pouvoir utiliser cette fonction, activez « Détection latérale » > « Superposition sur d'autres applis » sur l'écran suivant."</string>
+    <string name="ss_strings_do_not_show_again_txt">Ne plus afficher</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Tapez deux fois sur la barre de menu pour maximiser la fenêtre contextuelle ou la restaurer à sa taille initiale.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">"Même lorsque la barre est masquée, vous pouvez afficher le menu à partir de raccourcis tels que le Lanceur d'applications sur l'écran d'accueil."</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">"Même lorsque la barre est masquée, vous pouvez afficher le menu à partir de raccourcis tels que le Gestionnaire de fenêtres sur l'écran d'accueil."</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Utiliser la barre Détection latérale</string>
+    <string name="ss_strings_enabled_app_summary_txt">"Vous pouvez choisir d'afficher ou de masquer la barre Détection latérale pour chaque application"</string>
+    <string name="ss_strings_enabled_app_title_txt">Sélec. applis utilisant barre Détection latérale</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Fermez la fenêtre contextuelle et réessayez</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Emplacement de la zone tactile</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuel</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Auc. élém. sélectionné</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Lancer une appli / un raccourci</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">"Ouvrir le menu Lanceur d'applications"</string>
+    <string name="ss_strings_gesture_category_general_txt">Général</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Autres</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Raccourci</string>
+    <string name="ss_strings_gesture_dashboard_txt">Ouvrir le Tableau de bord</string>
+    <string name="ss_strings_gesture_double_tap_txt">Taper deux fois sur</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Ouvrir le Changement multi-fenêtre</string>
+    <string name="ss_strings_gesture_flick_down_txt">Basculer vers le bas</string>
+    <string name="ss_strings_gesture_flick_inside_txt">"Basculer vers l'intérieur de l'écran"</string>
+    <string name="ss_strings_gesture_flick_up_txt">Basculer vers le haut</string>
+    <string name="ss_strings_gesture_home_txt">"Accéder à l'écran d'accueil"</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Ouvrir la dernière appli utilisée</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Ouvrir le menu multi-fenêtre</string>
+    <string name="ss_strings_gesture_navigate_back_txt">"Revenir à l'écran précédent"</string>
+    <string name="ss_strings_gesture_none_txt">Ne rien faire</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Ouvrir le panneau de notification</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Activer le mode une main</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Ouvrir les applis utilisées récemment</string>
+    <string name="ss_strings_gesture_screenshot_txt">"Faire une capture d'écran"</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Ouvrir le menu Détection latérale</string>
+    <string name="ss_strings_gesture_slide_down_txt">Faire glisser vers le bas</string>
+    <string name="ss_strings_gesture_slide_up_txt">Faire glisser vers le haut</string>
+    <string name="ss_strings_gesture_summary_txt">"Personnalisez les fonctions utiles qui peuvent être activées par des gestes. Vous pouvez, par exemple, faire des captures d'écran ou ouvrir des applications en une seule action."</string>
+    <string name="ss_strings_gesture_title_txt">Attribution des fonctions des gestes</string>
+    <string name="ss_strings_guidance_desc1_txt">"Accédez facilement aux fonctions utiles en effectuant les gestes ci-dessous sur la barre Détection latérale située au bord de l'écran."</string>
+    <string name="ss_strings_guidance_desc2_txt">"- Basculez vers l'intérieur de l'écran : ouvrir le Tableau de bord"</string>
+    <string name="ss_strings_guidance_desc3_txt">"- Basculez vers le haut : ouvrir le menu Lanceur d'applications"</string>
+    <string name="ss_strings_guidance_desc4_txt">- Basculez vers le bas : écran précédent (Retour)</string>
+    <string name="ss_strings_guidance_desc5_txt">"Vous pouvez rapidement modifier ou vérifier l'état de vos paramètres les plus utilisés à partir du Tableau de bord."</string>
+    <string name="ss_strings_guidance_desc6_txt">"Le menu Lanceur d'applications vous permet d'ouvrir rapidement des applications, ainsi que d'afficher une autre appli dans une fenêtre contextuelle au-dessus de l'écran principal. Vous pouvez ouvrir le menu Multi-fenêtre pour diviser l'écran et afficher deux applis à la fois."</string>
+    <string name="ss_strings_guidance_desc_txt">"Vous pouvez lancer des applications, contrôlez la barre de navigation, et bien plus encore d'un seul geste sur la barre Détection latérale au bord de l'écran."</string>
+    <string name="ss_strings_guidance_entry_txt">Touchez ici pr en savoir + sur Détection lat.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">"La présence des détecteurs sur le côté de l'écran facilite l'utilisation de l'appareil d'une seule main. Par défaut, touchez-les deux fois pour afficher les prédictions d'applis en fonction de votre utilisation de l'appareil, faites-les glisser vers le haut pour activer le mode multi-fenêtre et vers le bas pour revenir à l'écran précédent."</string>
+    <string name="ss_strings_guidance_txt">"Avec les capteurs situés sur le côté de l'écran, l'appareil est plus facile à manier d'une seule main. Touchez-les deux fois pour afficher les prédictions d'applis en fonction de votre utilisation.
+
+Faites glisser votre doigt vers le haut ou vers le bas pour revenir à l'écran précédent."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">"Vous pouvez consulter ce guide à tout moment dans Paramètres > Fonctionnement et vue > Guides d'utilisation Multitâche"</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">"Vous pouvez consulter ce guide à tout moment dans Réglages > Apparence > Guides d'utilisation Multitâche"</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Voir les explications des fonctions Écran partagé et Détection latérale</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Voir les explications des fonctions Écran partagé, Fenêtre contextuelle, et Détection latérale</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">"Guides d'utilisation Multitâche"</string>
+    <string name="ss_strings_guide_top_title_txt">Guides Multitâche</string>
+    <string name="ss_strings_hpc_desc_txt">Vous pouvez contrôler les paramètres du casque directement dans le Tableau de bord</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Vous pouvez contrôler les paramètres du casque directement dans le menu Détection latérale</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Ajouter boutons casque</string>
+    <string name="ss_strings_hpc_notification_content_txt">Vous pouvez contrôler les paramètres du casque directement dans le menu Détection latérale</string>
+    <string name="ss_strings_hpc_notification_title_txt">Réglez les paramètres de votre casque</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">"Activer la Détection latérale sur l'écran suivant"</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">AJOUTER</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Ajouter un panneau de commande de casque ici ?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">"Cette option permet d'utiliser la détection latérale sur l'écran si l'étui cache le bord de l'appareil, par exemple"</string>
+    <string name="ss_strings_inside_toucharea_title_txt">"Utiliser le bord intérieur de l'écran"</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">"Touchez ici pr améliorer les prédictions d'applis"</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">"Autoriser l'accès aux données de localisation pour améliorer la précision des prédictions d'applis affichées dans le menu Détection latérale"</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Améliorer la précision des prédictions</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Lancer à partir des notifications</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">"Activer la détection latérale sur l'écran de verrouillage"</string>
+    <string name="ss_strings_lockscreen_txt">"Menu Détection latérale sur l'écran de verrouillage"</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lent</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Très lent</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Par défaut</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rapide</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">"Sélectionner une option plus rapide pour réduire le temps nécessaire pour appuyer longuement avant de pouvoir déplacer la barre ou l'icône flottante"</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Vitesse de défilement</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Écran principal et fenêtres contextuelles</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Pratique pour des opérations provisoires rapides.
+Vous pouvez lancer une fenêtre contextuelle maximisée depuis une notification, comme dans l'exemple ci-dessous :
+1. Alors que vous consultez un navigateur sur l'écran principal, vous recevez une notification e-mail.
+2. Vous pouvez lancer l'application e-mail dans une fenêtre contextuelle.
+3. Vous lisez et répondez à l'e-mail.
+4. Vous fermez la fenêtre contextuelle et l'écran principal revient à son état d'origine.
+
+*Dans l'étape 1, si vous utilisez deux applis en écran partagé telles qu'une vidéo et un navigateur, l'état de ces deux applis sera préservé lorsque vous reviendrez à l'écran principal lors de l'étape 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximiser</string>
+    <string name="ss_strings_menu_all_apps_txt">Toutes les applications</string>
+    <string name="ss_strings_menu_more_apps_txt">"Plus d'applis"</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Mode multi-fenêtre</string>
+    <string name="ss_strings_menu_not_available_txt">"Vous ne pouvez pas utiliser le menu de détection latérale pour l'instant"</string>
+    <string name="ss_strings_menu_notification_txt">Notification</string>
+    <string name="ss_strings_menu_onehand_txt">Mode une main</string>
+    <string name="ss_strings_menu_screenshot_txt">"Capture d'écran"</string>
+    <string name="ss_strings_menu_settings_txt">Paramètres avancés</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">"Tapez sur le bouton qui permet de réduire pour réduire la fenêtre contextuelle. Affichez à nouveau la fenêtre contextuelle en tapant dessus sur l'écran Applis récentes."</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Réduire</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Déplacez la barre de menu pour déplacer la fenêtre contextuelle.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Déplacer</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Ajouter une paire</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Aucune appli sélectionnée</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Inférieur</string>
+    <string name="ss_strings_multi_window_cancel_txt">Quitter Multi-fen</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">"Trois paires d'applis figureront dans le menu Multi-fenêtre. Vous pouvez créer ces paires vous-même. Celles que vous ne créez pas seront recommandées par le menu Multi-fenêtre, en fonction de votre utilisation des applis."</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">"Vous pouvez créer des raccourcis vers les paires d'applis que vous utilisez fréquemment. Ils apparaîtront dans le menu Multi-fenêtre."</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Réglages des paires</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">"Raccourci du menu Multi-fenêtre. Comme ce menu fait partie des fonctions de détection latérale, vous devez activer l'option Détection latérale dans les réglages pour pouvoir l'utiliser."</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Aller aux réglages</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Mode multi-fenêtre</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Mode multi-fenêtre 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Enregistrer</string>
+    <string name="ss_strings_multi_window_launcher_txt">Mode multi-fenêtre</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Mode multi-fenêtre 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Modifier</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Sélectionner une appli</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Vous pouvez définir deux de vos applications préférées comme une paire pour pouvoir les ouvrir toutes les deux en tapant une seule fois</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menu Multi-fenêtre</string>
+    <string name="ss_strings_multi_window_not_available_txt">"Impossible d'utiliser cette fonction lorsque %s est en cours"</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Supprimer la ou les paires sélectionnées du menu Multi-fenêtre ?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Supprimer une ou des paires</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Détection latérale</string>
+    <string name="ss_strings_multi_window_summary1_txt">"Vous pouvez afficher deux applis à la fois en divisant l'écran. Sélectionnez les applis que vous voulez voir apparaître en haut et en bas de l'écran."</string>
+    <string name="ss_strings_multi_window_summary2_txt">"Vous pouvez également passer au menu du mode Multi-fenêtre à partir du menu Lanceur d'applications."</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">"Sélectionner l'appli à afficher en bas"</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">"Sélectionner l'appli à afficher en haut"</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Permuter les fenêtres</string>
+    <string name="ss_strings_multi_window_swap_txt">Permuter les fenêtres</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Mode multi-fenêtre 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Supérieur</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">"Voir les guides d'utilisation Multitâche"</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Vous pouvez diviser l'écran pour afficher et contrôler deux applis en même temps.
+Par exemple, vous pouvez profiter de la grande taille de l'écran en regardant une vidéo à l'horizontale dans la partie supérieure de l'écran, tout en faisant défiler une page Web entière dans la partie inférieure.
+
+*Certaines applis peuvent ne pas prendre en charge le mode Écran partagé"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">"En savoir plus sur l'écran partagé (mode multi-fenêtre)"</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">"Profitez de la grande taille de l'écran en affichant deux applis en même temps"</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Écran partagé (mode multi-fenêtre)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Les applis recommandées sont affichées de la même manière que dans le menu Lanceur d'applications, pour vous permettre de lancer rapidement deux applis dans un écran partagé.
+En tapant sur la case à côté du menu et en tapant ensuite sur une icône d'appli, vous pouvez spécifier exactement les applis que vous souhaitez voir apparaître en haut et en bas."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Les applis recommandées sont affichées de la même manière que dans le menu Détection latérale, pour vous permettre de lancer rapidement deux applis dans un écran partagé.
+En tapant sur la case à côté du menu et en tapant ensuite sur une icône d'appli, vous pouvez spécifier exactement les applis que vous souhaitez voir apparaître en haut et en bas."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">En savoir plus sur le mode Détection latérale et sur le menu Multi-fenêtre</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menu Multi-fenêtre</string>
+    <string name="ss_strings_mute_dialog_title_txt">Désactiver la barre Détection latérale</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Vous pouvez choisir de masquer la barre Détection latérale dans certaines applis pour mieux vous concentrer sur l'appli ou pour y naviguer plus facilement.
+
+Pour masquer la détection latérale lorsque vous utilisez une appli, désactivez le bouton de cette appli dans la liste sur l'écran suivant."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Vous pouvez modifier ces paramètres à tout moment dans Paramètres > Système > Gestes > Détection latérale > Personnalisation de la détection latérale > Sélectionner les applis utilisant la barre Détection latérale</string>
+    <string name="ss_strings_mute_title_txt">Désac. détec. latér.</string>
+    <string name="ss_strings_not_available_landscape_txt">"Pour utiliser cette fonction en mode Paysage, lancez-la d'abord en Portrait"</string>
+    <string name="ss_strings_notification_content_txt">"Touchez l'écran ici pour en savoir plus"</string>
+    <string name="ss_strings_notification_entry_txt">Comment utiliser Détection latérale</string>
+    <string name="ss_strings_notification_title_txt">"Utilisez votre appareil d'une seule main"</string>
+    <string name="ss_strings_onehand_not_available_txt">Mode à une main indisponible actuellement</string>
+    <string name="ss_strings_onehand_off_toast_txt">"Vous pouvez utiliser le mode à une main en l'activant dans le menu Écran"</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Par défaut</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lent</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Très lent</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Ajuster la vitesse du double appui</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Vitesse du double appui</string>
+    <string name="ss_strings_parameter_slide_default_txt">Par défaut</string>
+    <string name="ss_strings_parameter_slide_long_txt">Long</string>
+    <string name="ss_strings_parameter_slide_short_txt">Court</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Ajuster la longueur du geste \"Faire glisser\" vers le haut/bas</string>
+    <string name="ss_strings_parameter_slide_title_txt">Longueur du geste \"Faire glisser\"</string>
+    <string name="ss_strings_parameter_summary_txt">Ajuster la vitesse de saisie gestuelle et la longueur du geste « Faire glisser »</string>
+    <string name="ss_strings_parameter_title_txt">Sensibilité</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Infos appli</string>
+    <string name="ss_strings_permission_dialog_message1_txt">"Pour que cette action soit réalisable, l'appli exige les autorisations suivantes."</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">"Pour accorder des autorisations, sélectionnez Informations sur l'appli > Autorisations."</string>
+    <string name="ss_strings_permission_dialog_title_txt">Impossible de continuer</string>
+    <string name="ss_strings_permission_rationale_location_txt">Pour contrôler les fonctionnalités Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">"Cet écran a été modifié dans Android 17. Vous pouvez lancer une appli dans une fenêtre contextuelle depuis l'écran Applis récentes."</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Vous pouvez afficher et utiliser d'autre applis dans des fenêtres superposées sur l'écran principal.
+En associant cette fonction à la fonction Écran partagé, vous pouvez afficher plusieurs applis en même temps.
+Vous pouvez lancer la fenêtre contextuelle sous sa taille maximisée ou redimensionnable.
+
+*Il se peut que la fenêtre contextuelle ne soit pas disponible avec certaines applis.
+*Il se peut que la fenêtre contextuelle ne soit pas disponible selon les conditions établies par les applis sur l'écran principal."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">En savoir plus sur les fenêtres contextuelles</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">"Vous pouvez afficher et utiliser une autre appli dans une fenêtre superposée sur l'écran principal"</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Fenêtre contextuelle</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (non installée)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">"Supprimer l'appli/les applis sélectionnées du menu Détection latérale ?"</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Supprimer une ou des applis</string>
+    <string name="ss_strings_remove_txt">Supprimer</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Supprimer le(s) widget(s) sélectionné(s) du menu %s ?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Supprimer un ou des widgets</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">"Redimensionnez la fenêtre contextuelle en déplaçant l'un des quatre coins."</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Redimensionner</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"La prédiction des 8 meilleures applis/raccourcis en fonction de l'utilisation de votre appareil apparaît dans le menu Lanceur d'applications (Principal et contextuel).
+Si vous souhaitez faire apparaître vos applis/raccourcis préférés, vous pouvez les ajouter manuellement à la liste ci-dessous. Le nombre maximum d'éléments est de 12, mais vous pouvez en ajouter plus à l'aide de la fonction Recommandé."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"La prédiction des 8 meilleures applis / raccourcis en fonction de l'utilisation de votre appareil apparaît dans le menu Détection latérale.
+Si vous souhaitez faire apparaître vos applis / raccourcis préférés, vous pouvez les ajouter manuellement à la liste ci-dessous. Le nombre maximum d'éléments est de 12, mais vous pouvez en ajouter plus à l'aide de la fonction Recommandé."</string>
+    <string name="ss_strings_select_app_description_txt">"Le menu Détection latérale affiche automatiquement 8 prédictions d'applis en fonction de votre utilisation de l'appareil. Vous pouvez aussi sélectionner les applis de votre choix. Si le nombre d'applis sélectionnées est inférieur à 8, les autres seront ajoutées par le menu Détection latérale."</string>
+    <string name="ss_strings_select_app_txt">Sélectionner les applis à afficher</string>
+    <string name="ss_strings_select_widget_description_txt">"Vous pouvez ajouter, supprimer ou modifier l'ordre de tous les widgets à afficher dans le menu Détection latérale."</string>
+    <string name="ss_strings_select_widget_txt">Sélectionner les widgets</string>
+    <string name="ss_strings_settings_off_txt">Désactivé</string>
+    <string name="ss_strings_settings_on_txt">Activé</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Sélectionner les raccourcis à faire apparaître dans le menu Détection latérale</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Recommandé</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">"Raccourci du menu Détection latérale. Pour pouvoir utiliser la détection latérale, vous devez l'activer dans les réglages."</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Détection latérale</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Détection latérale</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">"Personnaliser l'affichage des applications de la fenêtre principale (plein écran)"</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu Détection latérale</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">"Impossible d'utiliser %s en mode multi-fenêtre"</string>
+    <string name="ss_strings_side_sense_not_available_txt">Cette fonction ne peut pas être utilisée maintenant</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Taper pour sélectionner une appli à lancer</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Sélect. appli à lancer dans fenêtre context.</string>
+    <string name="ss_strings_side_sense_turned_off_txt">La détection latérale a été mise hors fonction</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">"Accédez aux menus et aux fonctions en basculant vers l'intérieur de l'écran ou en basculant vers le haut ou vers le bas sur la barre dans la partie latérale de l'écran."</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">"Même lorsque vous utilisez une appli, vous pouvez très rapidement et très simplement réaliser ces gestes d'une seule main, sans avoir à revenir sur l'Écran d'accueil."</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">"Vous pouvez personnaliser l'action attribuée à chaque geste."</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">"Accédez aux menus et aux fonctions en basculant vers l'intérieur de l'écran ou en basculant vers le haut ou vers le bas sur la barre dans la partie latérale de l'écran"</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Accéder aux menus et aux fonctions en tapant deux fois ou en faisant glisser le doigt vers le haut ou vers le bas au niveau du bord de l'écran.
+Même lorsque vous utilisez une appli, vous pouvez très rapidement et très simplement réaliser ces gestes d'une seule main, sans avoir à revenir sur l'écran d'accueil.
+
+- Double pression : ouvrir le menu Détection latérale
+- Glisser vers le haut : ouvrir le menu Multi-fenêtre
+- Glisser vers le bas : écran précédent (retour)
+Vous pouvez personnaliser l'action attribuée à chaque geste."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Accédez aux menus et aux fonctions en tapant deux fois ou en faisant glisser vers le haut ou vers le bas la barre dans la partie latérale de l'écran.
+Même lorsque vous utilisez une appli, vous pouvez très rapidement et très simplement réaliser ces gestes d'une seule main, sans avoir à revenir sur l'écran d'accueil.
+
+- Double pression : ouvrir le menu Détection latérale
+- Glisser vers le haut : ouvrir le menu Multi-fenêtre
+- Glisser vers le bas : écran précédent (retour)
+Vous pouvez personnaliser l'action attribuée à chaque geste.
+
+*Modifiez la position de la barre en gardant votre doigt appuyé dessus et en la déplaçant. De plus, si vous déplacez la barre vers le milieu de l'écran, elle se transformera en un cercle que vous pourrez déplacer partout où vous le souhaitez. Vous pouvez interagir avec le cercle à l'aide des gestes ci-dessus, qui produiront les mêmes actions que vous leur avez attribuées."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Afficher guide Détection latérale</string>
+    <string name="ss_strings_sidesense_guide_link_txt">En savoir plus sur la fonction Détection latérale</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">"Accéder aux menus et aux fonctions en tapant deux fois ou en faisant glisser le doigt vers le haut ou vers le bas au niveau du bord de l'écran"</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">"Accéder aux menus et aux fonctions en tapant deux fois ou en faisant glisser vers le haut ou vers le bas la barre dans la partie latérale de l'écran"</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">"Les applis recommandées sont affichées en fonction de votre historique d'utilisation, vous pouvez ainsi lancer rapidement une appli. Vous pouvez également afficher des notifications et ouvrir des fonctions telles que le mode à une main."</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Les applis recommandées sont affichées en fonction de votre historique d'utilisation, vous pouvez ainsi lancer rapidement une appli."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Modifier les réglages de la Détection latérale</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Vous pouvez accéder aux menus et aux fonctions pratiques à tout moment en une seule action</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Personnalisation des menus</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Gestionnaire de fenêtre (menus)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Paramètres de menu</string>
+    <string name="ss_strings_subheader_settings_txt">Paramètres</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Paramètres de la barre Détection latérale</string>
+    <string name="ss_strings_subheader_txt">Gestes</string>
+    <string name="ss_strings_toucharea_height_max_txt">Long</string>
+    <string name="ss_strings_toucharea_height_min_txt">Court</string>
+    <string name="ss_strings_toucharea_height_txt">Longueur</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Réinitialiser les curseurs</string>
+    <string name="ss_strings_toucharea_summary_both_txt">des deux côtés</string>
+    <string name="ss_strings_toucharea_summary_left_txt">sur le côté gauche</string>
+    <string name="ss_strings_toucharea_summary_right_txt">sur le côté droit</string>
+    <string name="ss_strings_toucharea_title_txt">Côté(s) activé(s)</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Max</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Min</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">"Régler la transparence d'un guide indiquant la position tactile de la détection latérale"</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparence</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Max</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Min</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_strings_transform_popup_title_txt">Fenêtre context.</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Touchez deux fois un peu plus lentement</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Touchez deux fois un peu plus vite</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Touchez deux fois le même endroit</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">"Essayez de toucher deux fois l'écran"</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Sur la page suivante, entraînez-vous à toucher deux fois l'écran.
+Ouvrez le menu Détection latérale depuis n'importe quel écran en touchant 2 fois le bord de l'écran pour passer d'une appli à l'autre sans revenir à l'écran Accueil."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Taper deux fois sur</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Quitter le didacticiel</string>
+    <string name="ss_strings_tutorial_finish_text_txt">"Vous pouvez aussi modifier la vitesse du double appui et la longueur du balayage d'écran dans les réglages."</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Vous avez suivi toutes les leçons</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Entraînez-vous à utiliser Détection latérale en touchant deux fois l'écran ou en faisant glisser votre doigt sur le bord gauche ou droit de l'écran.
+Remarque : ce didacticiel n'active pas Détection latérale ni les autres fonctions."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">"Essayez d'utiliser Détection latérale"</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Fin de la leçon</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">"Touchez le bord de l'écran, pas le bord de l'appareil."</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">"Touchez un peu plus près du bord de l'appareil"</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Pour vous entraîner à nouveau, fermez cet écran et rouvrez-le.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Bravo !</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Leçon suivante</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Vous verrez où la détection latérale a détecté votre pression.
+Utilisez le bord de l'écran."</string>
+    <string name="ss_strings_tutorial_next_txt">Suivant</string>
+    <string name="ss_strings_tutorial_previous_txt">Précédent</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">"Entraînez-vous à toucher deux fois l'écran dans cette leçon"</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">"Entraînez-vous à faire glisser l'écran vers le bas dans cette leçon"</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">"Entraînez-vous à faire glisser l'écran vers le haut dans cette leçon"</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">"Essayez de faire glisser l'écran vers le bas"</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Enfin, essayez de faire glisser l'écran vers le bas.
+Vous pouvez ainsi facilement revenir à l'écran précédent à l'aide de la fonction latérale, même si votre doigt ne peut pas atteindre le bouton Retour."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Faire glisser vers le bas</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Faites glisser votre doigt un peu plus loin</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Faites glisser votre doigt un peu plus lentement</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">"Essayez de faire glisser l'écran vers le haut"</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Sur la page suivante, entraînez-vous à faire glisser l'écran vers le haut.
+Cette fonction permet d'afficher le menu Multi-fenêtre, qui s'ouvre depuis n'importe quel écran à l'aide de la détection latérale."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Faire glisser vers le haut</string>
+    <string name="ss_strings_tutorial_start_txt">DIDACTICIEL DÉT LATÉRALE</string>
+    <string name="ss_strings_tutorial_try_now_txt">Essayer maintenant</string>
+    <string name="ss_strings_usage_guides_txt">"Vous pouvez vérifier les fonctionnalités pratiques de la Détection latérale, de l'écran partagé et de la fenêtre contextuelle."</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">"Vous pouvez lancer une appli dans une fenêtre contextuelle redimensionnable depuis le menu Lanceur d'applications."</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">"Lancement à partir du menu Lanceur d'applications"</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Vous pouvez discuter avec des amis ou consulter vos réseaux sociaux tout en jouant, en lançant une fenêtre contextuelle depuis le menu Optimiseur de jeu. Des fonctions uniques du menu Optimiseur de jeu seront disponibles.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Lancement depuis Optimiseur de jeu</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">"Dans le menu du mode Multi-fenêtre qui s'affiche lorsque vous sélectionnez l'onglet dans le menu Lanceur d'applications, vous pouvez lancer rapidement deux applis dans un écran partagé en tapant simplement deux fois."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">"Dans le menu Multi-fenêtre qui s'affiche lorsque vous faites glisser le doigt vers le haut au niveau du bord de l'écran, vous pouvez lancer rapidement deux applis dans un écran partagé en tapant simplement deux fois."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">"Dans le menu Multi-fenêtre qui s'affiche lorsque vous faites glisser la barre Détection latérale vers le haut, vous pouvez lancer rapidement deux applis dans un écran partagé en tapant simplement deux fois."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Activer le mode Écran partagé dans le menu Multi-fenêtre</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">"Vous pouvez intuitivement sélectionner des applis pour les fenêtres supérieure et inférieure dans les cartes des applis recommandées. Les applis affichées sont recommandées en fonction de votre historique d'utilisation."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">"Tapez sur l'icône Changement multi-fenêtre en bas de l'écran Applications récentes pour afficher le bouton Multi-fenêtre."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Vous pouvez intuitivement sélectionner des applis pour les fenêtres supérieure et inférieure dans les cartes des applis recommandées. Les applis affichées sont recommandées en fonction de votre historique d'utilisation.
+
+Utilisez l'une des méthodes suivantes pour afficher Changement multi-fenêtre :
+- Tapez sur l'icône Changement multi-fenêtre en bas de l'écran Applications récentes
+- Tapez sur l'icône Changement multi-fenêtre après avoir tapé sur la délimitation entre la fenêtre supérieure et la fenêtre inférieur sur l'écran partagé"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Activer le mode Écran partagé dans Changement multi-fenêtre</string>
+    <string name="ss_strings_via_recents_guide_description_txt">"Vous pouvez spécifier une appli sur l'écran Applis récentes, à lancer dans une fenêtre contextuelle."</string>
+    <string name="ss_strings_via_recents_guide_title_txt">"Lancement depuis l'écran Applis récentes"</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Vous pouvez lancer une appli dans une fenêtre contextuelle redimensionnable depuis le menu Détection latérale.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Lancement depuis le menu Détection latérale</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">"Le menu Lanceur d'applications qui s'ouvre lorsque vous basculez vers le haut dans la barre Détection latérale située au bord de l'écran, contient une liste d'icônes d'applications recommandées qui vous permettent d'ouvrir rapidement des applications."</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">"Vous pouvez également lancer des applications lorsque vous souhaitez les utiliser dans une fenêtre contextuelle superposée sur l'écran principal."</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">"Lanceur d'applications"</string>
+    <string name="ss_strings_welcome_button_txt">Démarrer</string>
+    <string name="ss_strings_welcome_intro_txt">"Essayer de basculer la barre vers l'intérieur de l'écran"</string>
+    <string name="ss_strings_welcome_introduction_txt">"Essayez de toucher deux fois le capteur sur le côté de l'écran"</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Divisez l'écran et affichez 2 applis en sélectionnant celles que vous voulez voir apparaître en haut/bas de l'écran.
+Vous pouvez aussi ouvrir le menu du mode multi-fenêtre via la détection latérale au bord de l'écran."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Divisez l'écran et affichez 2 applis en sélectionnant celles que vous voulez voir apparaître en haut/bas de l'écran.
+Faites glisser le doigt vers le haut de l'écran pour ouvrir le menu Multi-fenêtre."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Mode multi-fenêtre</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Mode multi-fenêtre 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Les détecteurs latéraux facilitent l'utilisation de l'appareil d'une main.
+Opérations possibles : toucher 2 fois l'écran pr afficher le menu Détection latérale, le faire glisser vers le bas pr revenir à un écran précédent/vers le haut pr afficher le menu multi-fenêtre."</string>
+    <string name="ss_strings_welcome_summary_txt">"Touchez deux fois le capteur sur le côté de l'écran pour afficher les prédictions d'applis selon votre utilisation.
+
+Faites glisser le doigt vers le haut/bas pour revenir à l'écran précédent."</string>
+    <string name="ss_strings_welcome_title_txt">Détection latérale</string>
+    <string name="ss_strings_window_manager_launcher_txt">Gestionnaire de fenêtre</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">DÉSACTIVÉ</string>
+    <string name="v7_preference_on">ACTIVÉ</string>
+</resources>

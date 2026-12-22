@@ -1,0 +1,171 @@
+.class public final enum Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+.super Ljava/lang/Enum;
+.source "ResUtil.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/sonymobile/sidesenseapp/common/util/ResUtil;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4019
+    name = "DimenId"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+.field public static final enum NAVIGATION_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+.field public static final enum STATUS_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+
+# instance fields
+.field defInfo:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DefInfo;
+
+
+# direct methods
+.method private static synthetic $values()[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+    .locals 2
+
+    .line 75
+    sget-object v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->STATUS_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    sget-object v1, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->NAVIGATION_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    filled-new-array {v0, v1}, [Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 5
+
+    .line 76
+    new-instance v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    const-string v1, "status_bar_height"
+
+    const-string v2, "STATUS_BAR_HEIGHT"
+
+    const/4 v3, 0x0
+
+    const-string v4, "android"
+
+    invoke-direct {v0, v2, v3, v4, v1}, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->STATUS_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    .line 77
+    new-instance v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    const/4 v1, 0x1
+
+    const-string v2, "navigation_bar_height"
+
+    const-string v3, "NAVIGATION_BAR_HEIGHT"
+
+    invoke-direct {v0, v3, v1, v4, v2}, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->NAVIGATION_BAR_HEIGHT:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    .line 75
+    invoke-static {}, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->$values()[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->$VALUES:[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000,
+            0x1000,
+            0x0,
+            0x0
+        }
+        names = {
+            null,
+            null,
+            null,
+            null
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")V"
+        }
+    .end annotation
+
+    .line 81
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 82
+    new-instance p1, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DefInfo;
+
+    const-string p2, "dimen"
+
+    invoke-direct {p1, p2, p3, p4}, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DefInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->defInfo:Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DefInfo;
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8000
+        }
+        names = {
+            null
+        }
+    .end annotation
+
+    .line 75
+    const-class v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    return-object p0
+.end method
+
+.method public static values()[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+    .locals 1
+
+    .line 75
+    sget-object v0, Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->$VALUES:[Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    invoke-virtual {v0}, [Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/sonymobile/sidesenseapp/common/util/ResUtil$DimenId;
+
+    return-object v0
+.end method

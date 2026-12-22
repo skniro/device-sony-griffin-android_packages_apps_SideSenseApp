@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Chỉ đường về nhà</string>
+    <string name="abc_action_bar_up_description">Di chuyển lên</string>
+    <string name="abc_action_menu_overflow_description">Tùy chọn khác</string>
+    <string name="abc_action_mode_done">Xong</string>
+    <string name="abc_activity_chooser_view_see_all">Xem tất cả</string>
+    <string name="abc_activitychooserview_choose_application">Chọn một ứng dụng</string>
+    <string name="abc_capital_off">TẮT</string>
+    <string name="abc_capital_on">BẬT</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Tìm kiếm…</string>
+    <string name="abc_searchview_description_clear">Xóa truy vấn</string>
+    <string name="abc_searchview_description_query">Truy vấn tìm kiếm</string>
+    <string name="abc_searchview_description_search">Tìm kiếm</string>
+    <string name="abc_searchview_description_submit">Gửi truy vấn</string>
+    <string name="abc_searchview_description_voice">Tìm kiếm bằng giọng nói</string>
+    <string name="abc_shareactionprovider_share_with">Chia sẻ với</string>
+    <string name="abc_shareactionprovider_share_with_application">Chia sẻ với %s</string>
+    <string name="abc_toolbar_collapse_description">Thu gọn</string>
+    <string name="accessibility_work_profile_app_description">%s dành cho công việc</string>
+    <string name="bottomsheet_action_collapse">Thu gọn</string>
+    <string name="bottomsheet_action_collapse_description">Thu gọn bảng dưới cùng</string>
+    <string name="bottomsheet_action_expand">Mở rộng</string>
+    <string name="bottomsheet_action_expand_description">Mở rộng bảng dưới cùng</string>
+    <string name="bottomsheet_action_expand_halfway">Mở rộng một nửa</string>
+    <string name="bottomsheet_action_half_expand_description">Mở rộng một nửa bảng dưới cùng</string>
+    <string name="bottomsheet_drag_handle_content_description">Nút kéo</string>
+    <string name="bottomsheet_state_collapsed">Đã thu gọn</string>
+    <string name="bottomsheet_state_expanded">Đã mở rộng</string>
+    <string name="bottomsheet_state_half_expanded">Đã mở rộng một nửa</string>
+    <string name="call_notification_answer_action">Trả lời</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Từ chối</string>
+    <string name="call_notification_hang_up_action">Kết thúc</string>
+    <string name="call_notification_incoming_text">Cuộc gọi đến</string>
+    <string name="call_notification_ongoing_text">Cuộc gọi đang thực hiện</string>
+    <string name="call_notification_screening_text">Đang sàng lọc cuộc gọi đến</string>
+    <string name="character_counter_content_description">Đã nhập %1$d trong số %2$d ký tự</string>
+    <string name="character_counter_overflowed_content_description">Đã vượt quá giới hạn ký tự %1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Xóa văn bản</string>
+    <string name="copy">Sao chép</string>
+    <string name="error_a11y_label">Lỗi: không hợp lệ</string>
+    <string name="error_icon_content_description">Lỗi</string>
+    <string name="expand_button_title">Nâng cao</string>
+    <string name="exposed_dropdown_menu_content_description">Hiển thị menu thả xuống</string>
+    <string name="icon_content_description">Biểu tượng hộp thoại</string>
+    <string name="item_view_role_description">Thẻ</string>
+    <string name="m3_loading_indicator_content_description">Đang tải</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Trình đơn mục bổ sung</string>
+    <string name="material_clock_toggle_content_description">Chọn SA hoặc CH</string>
+    <string name="material_hour_24h_suffix">%1$s giờ</string>
+    <string name="material_hour_selection">Chọn giờ</string>
+    <string name="material_hour_suffix">%1$s giờ</string>
+    <string name="material_minute_selection">Chọn phút</string>
+    <string name="material_minute_suffix">%1$s phút</string>
+    <string name="material_slider_range_end">Điểm kết thúc phạm vi</string>
+    <string name="material_slider_range_start">Điểm bắt đầu phạm vi</string>
+    <string name="material_slider_value">Giá trị</string>
+    <string name="material_timepicker_am">SA</string>
+    <string name="material_timepicker_clock_mode_description">Chuyển sang chế độ đồng hồ để nhập thời gian.</string>
+    <string name="material_timepicker_hour">Giờ</string>
+    <string name="material_timepicker_minute">Phút</string>
+    <string name="material_timepicker_pm">CH</string>
+    <string name="material_timepicker_select_time">Chọn thời gian</string>
+    <string name="material_timepicker_text_input_mode_description">Chuyển sang chế độ nhập văn bản để nhập thời gian.</string>
+    <string name="mtrl_badge_numberless_content_description">Thông báo mới</string>
+    <string name="mtrl_checkbox_state_description_checked">Đã đánh dấu</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Đã đánh dấu một phần</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Chưa đánh dấu</string>
+    <string name="mtrl_chip_close_icon_content_description">Xóa %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Hơn %1$d thông báo mới</string>
+    <string name="mtrl_picker_a11y_next_month">Chuyển sang tháng tiếp theo</string>
+    <string name="mtrl_picker_a11y_prev_month">Chuyển về tháng trước</string>
+    <string name="mtrl_picker_announce_current_range_selection">Ngày bắt đầu được chọn: %1$s – Ngày kết thúc được chọn: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Lựa chọn hiện tại: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">không có</string>
+    <string name="mtrl_picker_cancel">Hủy</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Chọn ngày</string>
+    <string name="mtrl_picker_date_header_unselected">Ngày đã chọn</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Ngày kết thúc %1$s</string>
+    <string name="mtrl_picker_invalid_format">Định dạng không hợp lệ.</string>
+    <string name="mtrl_picker_invalid_format_example">Ví dụ: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Sử dụng: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Phạm vi không hợp lệ.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Chuyển đến năm hiện tại %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Chuyển tới năm %1$d</string>
+    <string name="mtrl_picker_out_of_range">Nằm ngoài phạm vi: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Chế độ xem theo lịch</string>
+    <string name="mtrl_picker_pane_title_year_view">Chế độ xem theo năm</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Ngày bắt đầu – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Ngày kết thúc</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Chọn dải ô</string>
+    <string name="mtrl_picker_range_header_unselected">Ngày bắt đầu – Ngày kết thúc</string>
+    <string name="mtrl_picker_save">Lưu</string>
+    <string name="mtrl_picker_start_date_description">Ngày bắt đầu %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Ngày</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Ngày kết thúc</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Ngày bắt đầu</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Hôm nay %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Chuyển sang chế độ nhập lịch</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Chuyển sang chế độ xem theo Lịch</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Chuyển sang chế độ nhập văn bản</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Chuyển sang chế độ xem theo năm</string>
+    <string name="mtrl_timepicker_cancel">Huỷ</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Chưa đặt</string>
+    <string name="password_toggle_content_description">Hiện mật khẩu</string>
+    <string name="preference_copied">Đã sao chép \"%1$s\" vào bảng nhớ tạm.</string>
+    <string name="search_menu_title">Tìm kiếm</string>
+    <string name="searchview_clear_text_content_description">Xoá văn bản</string>
+    <string name="searchview_navigation_content_description">Quay lại</string>
+    <string name="settingslib_dismiss_button_content_description">Đóng</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">đã thu gọn</string>
+    <string name="settingslib_expressive_expanded_state_expanded">đã mở rộng hết</string>
+    <string name="settingslib_expressive_text_collapse">Thu gọn</string>
+    <string name="settingslib_expressive_text_expand">Mở rộng</string>
+    <string name="settingslib_spinner_item_not_selected">chưa chọn</string>
+    <string name="settingslib_spinner_item_selected">đã chọn</string>
+    <string name="side_sheet_accessibility_pane_title">Trang bên</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Trượt ngón tay của bạn để quay lại màn hình trước</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Tại đây, bạn có thể tinh chỉnh vị trí, kích thước và độ mờ của thanh. Bạn cũng có thể trực tiếp di chuyển thanh bằng cách nhấn và giữ nó.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Cấu hình thanh Cảm biến bên</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Xem trình đơn hoặc chức năng bằng cách sử dụng thanh Cảm biến bên. Theo mặc định, bạn có thể nhấn đúp để hiển thị menu Cảm biến bên, trượt lên để hiển thị Trình đơn nhiều cửa sổ và trượt xuống để trở về màn hình trước. 
+Khi chạm và giữ rồi kéo thanh, bạn có thể di chuyển thanh lên trên, xuống dưới hoặc đến vị trí tùy ý trên màn hình."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Dễ dàng truy cập các chức năng hữu ích bằng cách thực hiện các cử chỉ dưới đây trên thanh Cảm biến bên ở cạnh màn hình.
+- Nhấn đúp: Mở trình đơn Cảm biến bên
+- Trượt lên: Mở trình đơn Chế độ nhiều cửa sổ
+- Trượt xuống: Màn hình trước đó (Quay lại)
+
+Trình đơn Cảm biến bên cho phép bạn mở nhanh các ứng dụng, cũng như hiển thị một ứng dụng khác trong cửa sổ bật lên phía trên màn hình chính.
+Bạn có thể chia đôi màn hình và hiển thị hai ứng dụng cùng một lúc chỉ bằng một hoặc hai lần nhấn từ Trình đơn Chế độ nhiều cửa sổ."</string>
+    <string name="ss_sl_strings_guidance_txt">"Thanh Cảm biến bên trên cạnh màn hình sẽ giúp bạn dễ dàng sử dụng thiết bị bằng một tay. Nhấn đúp để hiển thị các ứng dụng được dự đoán dựa trên cách bạn sử dụng thiết bị.
+
+Trượt ngón tay trên thanh Cảm biến bên để quay lại màn hình trước."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Ẩn thanh và vô hiệu hóa Cảm biến bên để ngăn những hoạt động không mong muốn trong khi tương tác với màn hình cảm ứng</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Tạm thời vô hiệu hóa Cảm biến bên</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestures]
+Bạn có thể chỉ định hành động cho bất kỳ cử chỉ nào trong số 3 cử chỉ của Cảm biến bên (nhấn đúp, trượt lên và trượt xuống). Để thay đổi điều này, hãy chuyển tới màn hình cài đặt.
+
+[Nhiều cửa sổ]
+Với menu mới này, bạn có thể chọn hai ứng dụng để hiển thị trên màn hình chia đôi. Bạn có thể chỉ định tính năng này cho cử chỉ của Cảm ứng hoặc thêm phím tắt trên Màn hình chủ."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Cử chỉ]
+Bạn có thể chỉ định hành động cho bất kỳ cử chỉ nào trong số 3 cử chỉ của Cảm biến bên (nhấn đúp, trượt lên và trượt xuống). Để thay đổi điều này, hãy chuyển tới màn hình cài đặt.
+
+[21:9 Nhiều cửa sổ]
+Với menu mới này, bạn có thể chọn hai ứng dụng để hiển thị trên màn hình chia đôi. Bạn có thể chỉ định tính năng này cho cử chỉ của Cảm biến bên hoặc thêm phím tắt cho tính năng này trên Màn hình chủ."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Các tính năng mới của Cảm biến bên</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Nhấn vào đây để xem chi tiết</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Đã thêm tính năng mới</string>
+    <string name="ss_sl_strings_parameter_title_txt">Độ nhạy cử chỉ</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Dài</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Ngắn</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Chiều dài</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Đặt lại thanh trượt</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Hiển thị thanh Cảm biến bên</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Cao</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Thấp</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Độ trong suốt</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Cao</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Thấp</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Bạn cũng có thể điều chỉnh chỉ báo vị trí chạm bằng cách chạm và giữ chỉ báo rồi kéo lên và xuống hoặc di chuyển chỉ báo đến vị trí tùy ý trên màn hình.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Vị trí</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Rộng</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Thu hẹp</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Độ rộng</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Thử nhấn đúp vào thanh này</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Bạn có thể hiển thị hai ứng dụng cùng lúc bằng cách chia màn hình. Hãy chọn ứng dụng bạn muốn hiển thị ở đầu và cuối màn hình.
+Bạn có thể mở một trình đơn cho chế độ Nhiều cửa sổ bằng cách dùng thanh Cảm biến bên ở cạnh màn hình."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Bạn có thể hiển thị hai ứng dụng cùng lúc bằng cách chia màn hình. Chọn ứng dụng bạn muốn hiển thị ở trên cùng và nửa dưới màn hình. 
+Trượt ngón tay lên thanh Cảm biến bên để mở trình đơn Nhiều cửa sổ."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Bạn có thể dễ dàng truy cập các chức năng hữu ích bằng cách nhấn đúp hoặc trượt lên/xuống trên thanh Cảm biến bên ở cạnh màn hình.
+
+Trình đơn Cảm biến bên mở ra khi bạn nhấn đúp vào thanh sẽ chứa danh sách các biểu tượng ứng dụng đề xuất để bạn có thể mở nhanh các ứng dụng."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Nhấn đúp vào thanh Cảm biến bên trên cạnh màn hình để hiển thị các ứng dụng được dự đoán dựa trên cách bạn sử dụng thiết bị.
+
+Trượt ngón tay trên thanh Cảm biến bên để quay lại màn hình trước."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Phần dưới của chế độ Nhiều cửa sổ. Giờ đây, bạn có thể chọn một ứng dụng để hiển thị ở phần dưới của chế độ Nhiều cửa sổ.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Phần trên của chế độ Nhiều cửa sổ. Giờ đây, bạn có thể chọn một ứng dụng để hiển thị ở phần trên của chế độ Nhiều cửa sổ.</string>
+    <string name="ss_strings_active_side_subheader_txt">Cạnh hoạt động</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Chọn ứng dụng/phím tắt</string>
+    <string name="ss_strings_add_app_txt">Thêm một ứng dụng</string>
+    <string name="ss_strings_add_widget_txt">Thêm một tiện ích</string>
+    <string name="ss_strings_already_launched_toast">Ứng dụng đang mở</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Không có ứng dụng/phím tắt nào được gán cho cử chỉ này.
+
+Chọn ứng dụng/phím tắt để gán cho cử chỉ này trong màn hình tiếp theo."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Ứng dụng/phím tắt không sử dụng được</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Menu Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_app_launcher_menu_txt">Menu Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_app_launcher_txt">Trình khởi chạy ứ.dụng</string>
+    <string name="ss_strings_app_name_txt">Cảm biến bên</string>
+    <string name="ss_strings_app_not_available_txt">Không có ứng dụng này</string>
+    <string name="ss_strings_assist_entry_txt">Nhấn vào đây để khai thác tối đa thiết bị Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Tự động</string>
+    <string name="ss_strings_back_operation_summary_txt">Trượt ngón tay dọc cảm biến trên cạnh của màn hình để quay về màn hình trước</string>
+    <string name="ss_strings_back_operation_title_txt">Điều hướng trở lại</string>
+    <string name="ss_strings_button_activate_txt">Bật</string>
+    <string name="ss_strings_button_later_txt">Sau</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Cảm biến bên tự động phát hiện vị trí mà người dùng đang chạm</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Cài vị trí Cảm biến bên hoạt động và cách phát hiện thao tác chạm của bạn</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Cấu hình vị trí chạm</string>
+    <string name="ss_strings_customization_settings_txt">Tùy chỉnh Cảm biến bên</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Tự động xoay</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Trang tổng quan cho phép bạn nhanh chóng thay đổi hoặc kiểm tra trạng thái của các cài đặt được sử dụng nhiều nhất.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Siêu tối</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Đèn pin</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Dữ liệu di động</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Chụp ảnh màn hình</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Vuốt xuống thanh: Quay lại</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Vuốt lên: Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_dashboard_txt">Trang tổng quan</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Bạn muốn tắt Cảm biến bên?
+
+Bạn có thể bật lại sau trong phần cài đặt."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Tắt</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Cảm biến bên đã phát hiện nhấn đúp liên tục</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Dùng Trang tổng quan</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Khi muốn bật hoặc tắt mạng một cách nhanh chóng, bạn có thể vuốt thanh Cảm biến bên vào phía bên trong màn hình để dễ dàng hiển thị Trang tổng quan chỉ với một tay.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Bạn có thể thay đổi nhiệm vụ chức năng cử chỉ trong phần cài đặt.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Trang tổng quan khả dụng</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Bạn có thể thay đổi hành động nào được gán cho cử chỉ nào từ phần cài đặt.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Bạn có thể truy cập các trình đơn và chức năng tiện lợi bất kỳ lúc nào chỉ bằng một thao tác bằng cách thực hiện các cử chỉ (Vuốt vào trong về phía màn hình/Vuốt lên/ Vuốt xuống) trên thanh Cảm biến bên ở cạnh màn hình.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Thanh Cảm biến bên khả dụng</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Cảm biến bên hiện không khả dụng.
+Bật cài đặt này để sử dụng lại Cảm biến bên."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Giờ đây, bạn có thể sử dụng Cảm biến bên</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Để sử dụng chức năng này, hãy bật \"Cảm biến bên\" > \"Hiển thị trên các ứng dụng khác\" trên màn hình tiếp theo.</string>
+    <string name="ss_strings_do_not_show_again_txt">Không hiển thị lại</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Nhấn đúp vào thanh menu để phóng to cửa sổ bật lên hoặc khôi phục cửa sổ về kích thước ban đầu.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Ngay cả khi thanh bị ẩn, bạn vẫn có thể hiển thị trình đơn từ các phím tắt như Trình khởi chạy ứng dụng trên màn hình chủ.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Ngay cả khi thanh bị ẩn, bạn vẫn có thể hiển thị trình đơn từ các phím tắt như C.trình quản lý cửa sổ trên màn hình chủ.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Sử dụng thanh Cảm biến bên</string>
+    <string name="ss_strings_enabled_app_summary_txt">Bạn có thể chọn hiển thị hoặc ẩn thanh Cảm biến bên cho mỗi ứng dụng</string>
+    <string name="ss_strings_enabled_app_title_txt">Chọn các ứng dụng dùng thanh Cảm biến bên</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Đóng cửa sổ bật lên và thử lại</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Vị trí chạm</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Thủ công</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Chưa chọn mục nào</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Khởi chạy ứng dụng/phím tắt</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Mở menu Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_gesture_category_general_txt">Chung</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Khác</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Phím tắt</string>
+    <string name="ss_strings_gesture_dashboard_txt">Mở Trang tổng quan</string>
+    <string name="ss_strings_gesture_double_tap_txt">Nhấn đúp</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Mở tính năng Chuyển giữa nhiều cửa sổ</string>
+    <string name="ss_strings_gesture_flick_down_txt">Vuốt xuống</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Vuốt vào trong về phía màn hình</string>
+    <string name="ss_strings_gesture_flick_up_txt">Vuốt lên</string>
+    <string name="ss_strings_gesture_home_txt">Đi tới màn hình chủ</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Mở ứng dụng dùng gần nhất</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Mở trình đơn Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Trở về màn hình trước</string>
+    <string name="ss_strings_gesture_none_txt">Không làm gì</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Mở bảng thông báo</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Kích hoạt Chế độ một tay</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Mở ứng dụng dùng gần đây</string>
+    <string name="ss_strings_gesture_screenshot_txt">Chụp màn hình</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Mở trình đơn Cảm biến bên</string>
+    <string name="ss_strings_gesture_slide_down_txt">Trượt xuống</string>
+    <string name="ss_strings_gesture_slide_up_txt">Trượt lên</string>
+    <string name="ss_strings_gesture_summary_txt">Tùy chỉnh các chức năng hữu ích có thể được kích hoạt bằng cử chỉ. Ví dụ: bạn có thể chụp ảnh màn hình hoặc mở các ứng dụng bằng một thao tác.</string>
+    <string name="ss_strings_gesture_title_txt">Nhiệm vụ chức năng của cử chỉ</string>
+    <string name="ss_strings_guidance_desc1_txt">Dễ dàng truy cập các chức năng hữu ích bằng cách thực hiện các cử chỉ dưới đây trên thanh Cảm biến bên ở cạnh màn hình.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Vuốt vào trong về phía màn hình: Mở Trang tổng quan</string>
+    <string name="ss_strings_guidance_desc3_txt">- Vuốt lên: Mở menu Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_guidance_desc4_txt">- Vuốt xuống: Màn hình trước đó (Quay lại)</string>
+    <string name="ss_strings_guidance_desc5_txt">Bạn có thể nhanh chóng thay đổi hoặc kiểm tra trạng thái của các cài đặt được sử dụng nhiều nhất từ Trang tổng quan.</string>
+    <string name="ss_strings_guidance_desc6_txt">Menu Trình khởi chạy ứng dụng cho phép bạn mở nhanh các ứng dụng, cũng như hiển thị một ứng dụng khác trong cửa sổ bật lên phía trên màn hình chính. Bạn có thể mở menu Chế độ nhiều cửa sổ để chia đôi màn hình và hiển thị hai ứng dụng cùng một lúc.</string>
+    <string name="ss_strings_guidance_desc_txt">Bạn có thể khởi chạy các ứng dụng, điều khiển thanh điều hướng và nhiều chức năng khác bằng cách thực hiện các cử chỉ trên thanh Cảm biến bên ở cạnh màn hình.</string>
+    <string name="ss_strings_guidance_entry_txt">Nhấn vào đây để tìm hiểu thêm về Cảm biến bên</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Cảm biến bên giúp bạn dễ dàng sử dụng thiết bị với một tay. Theo mặc định, nhấn đúp để hiển thị các ứng dụng được dự đoán dựa trên mức độ sử dụng thiết bị của bạn, trượt các công tắc lên để vào chế độ Nhiều cửa sổ và trượt xuống để trở về màn hình trước.</string>
+    <string name="ss_strings_guidance_txt">"Nhờ cảm biến trên cạnh của màn hình, bạn có thể dễ dàng sử dụng thiết bị bằng một tay. Nhấn đúp để hiển thị các ứng dụng được dự đoán dựa trên cách bạn sử dụng thiết bị.
+
+Trượt ngón tay lên hoặc xuống để quay lại màn hình trước."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Bạn có thể xem lại hướng dẫn này bất kỳ lúc nào từ mục Cài đặt > Thao tác &amp; Xem > Hướng dẫn sử dụng đa nhiệm</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Bạn có thể xem lại hướng dẫn này bất kỳ lúc nào từ Cài đặt > Giao diện > Hướng dẫn sử dụng đa nhiệm</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Xem lời giải thích về chức năng chia đôi màn hình và Cảm biến bên</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Xem lời giải thích về chức năng chia đôi màn hình, cửa sổ bật lên và Cảm biến bên</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Hướng dẫn sử dụng đa nhiệm</string>
+    <string name="ss_strings_guide_top_title_txt">Hướng dẫn đa nhiệm</string>
+    <string name="ss_strings_hpc_desc_txt">Bạn có thể điều khiển trực tiếp các thông số cài đặt tai nghe từ Trang tổng quan</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Bạn có thể điều khiển trực tiếp các thông số cài đặt tai nghe từ menu Cảm biến bên</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Thêm điều khiển tai nghe</string>
+    <string name="ss_strings_hpc_notification_content_txt">Bạn có thể điều khiển trực tiếp các thông số cài đặt tai nghe từ menu Cảm biến bên</string>
+    <string name="ss_strings_hpc_notification_title_txt">Dễ dàng chỉnh thông số cài đặt tai nghe</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Bật Cảm biến bên trên màn hình tiếp theo</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">THÊM</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Thêm bảng điều khiển tai nghe tại đây?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Tính năng này cho phép thao tác với Cảm biến bên trên màn hình đối với những tình huống như khi cạnh của thiết bị bị vỏ hộp che khuất</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Thao tác trên mép trong của màn hình</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Nhấn vào đây để tăng độ chính xác dự đoán ƯD</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Cho phép truy cập dữ liệu địa điểm để cải thiện độ chính xác dự đoán cho các ứng dụng hiển thị trên trình đơn Cảm biến bên</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Cải thiện độ chính xác dự đoán</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Khởi chạy từ thông báo</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Kích hoạt Cảm biến bên trên màn hình khóa</string>
+    <string name="ss_strings_lockscreen_txt">Hiển thị menu Cảm biến bên trên màn hình khóa</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Chậm</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Rất chậm</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Mặc định</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Nhanh</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Chọn tùy chọn nhanh hơn để giảm thời gian chạm và giữ cần thiết trước khi có thể di chuyển thanh hoặc biểu tượng nổi</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Tốc độ trượt</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Chính và sổ bật lên</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Phù hợp cho các thao tác nhanh chóng, tạm thời.
+Bạn có thể khởi chạy cửa sổ bật lên dưới dạng phóng to từ một thông báo, chẳng hạn như trong trường hợp bên dưới:
+1. Khi đang xem trình duyệt trên màn hình chính, bạn nhận được thông báo qua email.
+2. Bạn khởi chạy ứng dụng email trong cửa sổ bật lên.
+3. Bạn đọc và trả lời email.
+4. Bạn đóng cửa sổ bật lên và màn hình chính trở về trạng thái ban đầu.
+
+*Ở bước 1, nếu sử dụng hai ứng dụng ở chế độ chia đôi màn hình như video và trình duyệt, trạng thái của hai ứng dụng đó sẽ được giữ nguyên khi bạn quay lại màn hình chính ở bước 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Phóng to</string>
+    <string name="ss_strings_menu_all_apps_txt">Tất cả ứng dụng</string>
+    <string name="ss_strings_menu_more_apps_txt">Ứng dụng khác</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Nhiều cửa sổ</string>
+    <string name="ss_strings_menu_not_available_txt">Hiện không thể dùng trình đơn Cảm biến bên</string>
+    <string name="ss_strings_menu_notification_txt">Thông báo</string>
+    <string name="ss_strings_menu_onehand_txt">Chế độ một tay</string>
+    <string name="ss_strings_menu_screenshot_txt">Chụp màn hình</string>
+    <string name="ss_strings_menu_settings_txt">Nâng cao</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Nhấn nút thu nhỏ để thu nhỏ cửa sổ bật lên. Hiển thị lại cửa sổ bật lên bằng cách nhấn vào cửa sổ bật lên trong màn hình Ứng dụng gần đây.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Thu nhỏ</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Kéo thanh menu để di chuyển cửa sổ bật lên.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Di chuyển</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Thêm 1 cặp</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Chưa chọn ứng dụng nào</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Dưới</string>
+    <string name="ss_strings_multi_window_cancel_txt">Thoát nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Ba cặp ứng dụng sẽ được hiển thị trong trình đơn Nhiều cửa sổ. Bạn có thể tự tạo các cặp này. Ngoài ba cặp này, các cặp bạn không tạo sẽ được trình đơn Nhiều cửa sổ đề xuất dựa vào mức sử dụng ứng dụng của bạn.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Bạn có thể tạo phím tắt cho các cặp ứng dụng thường dùng. Các ứng dụng này sẽ được hiển thị trong trình đơn Nhiều cửa sổ.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Cài đặt cho cặp ứng dụng</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Đây là lối tắt tới Menu nhiều cửa sổ. Vì menu này là một trong các chức năng của Cảm biến bên, Cảm biến bên sẽ được bật trong cài đặt để sử dụng.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Đi tới Cài đặt</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_done_txt">Lưu</string>
+    <string name="ss_strings_multi_window_launcher_txt">Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Thay đổi</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Chọn ứng dụng</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Bạn có thể đặt hai ứng dụng bạn yêu thích thành một cặp để có thể mở cả hai ứng dụng chỉ bằng một lần nhấn</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Trình đơn nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_not_available_txt">Không thể sử dụng chức năng này trong khi dùng %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Bạn muốn xóa (các) cặp khỏi Trình đơn nhiều cửa sổ?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Xóa (các) cặp</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menu Cảm biến bên</string>
+    <string name="ss_strings_multi_window_summary1_txt">Bạn có thể hiển thị hai ứng dụng cùng lúc bằng cách chia màn hình. Chọn ứng dụng bạn muốn hiển thị ở trên cùng và nửa dưới màn hình.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Bạn cũng có thể chuyển sang menu Chế độ nhiều cửa sổ từ menu Trình khởi chạy ứng dụng.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Chọn ứng dụng hiển thị trong cửa sổ dưới</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Chọn ứng dụng hiển thị trong cửa sổ trên</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Hoán đổi cửa sổ</string>
+    <string name="ss_strings_multi_window_swap_txt">Hoán đổi cửa sổ</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Nhiều cửa sổ</string>
+    <string name="ss_strings_multi_window_top_app_txt">Trên</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Xem Hướng dẫn sử dụng đa nhiệm</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Bạn có thể chia màn hình để hiển thị và điều khiển hai ứng dụng cùng một lúc.
+Ví dụ: bạn có thể tận dụng màn hình cao bằng cách xem video nằm ngang ở phần trên của màn hình, trong khi cuộn qua một trang web có kích thước đầy đủ ở phần dưới.
+
+*Một số ứng dụng có thể không hỗ trợ chia đôi màn hình"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Tìm hiểu thêm về tính năng chia đôi màn hình (Chế độ nhiều cửa sổ)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Tận dụng màn hình cao bằng cách hiển thị hai ứng dụng cùng một lúc</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Chia đôi màn hình (Nhiều cửa sổ)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Các ứng dụng được đề xuất được hiển thị tương tự như menu Trình khởi chạy ứng dụng để bạn có thể nhanh chóng khởi chạy hai ứng dụng trong chế độ chia đôi màn hình.
+Khi nhấn vào hộp bên cạnh menu, rồi nhấn vào biểu tượng ứng dụng, bạn có thể chỉ định các ứng dụng bạn muốn hiển thị ở phần trên và phần dưới."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Các ứng dụng được đề xuất được hiển thị tương tự như trình đơn Cảm biến bên để bạn có thể nhanh chóng khởi chạy hai ứng dụng trong chế độ chia đôi màn hình.
+Khi nhấn vào hộp bên cạnh trình đơn, rồi nhấn vào biểu tượng ứng dụng, bạn có thể chỉ định các ứng dụng bạn muốn hiển thị ở phần trên và phần dưới."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Tìm hiểu thêm về Cảm biến bên và trình đơn Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Trình đơn Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_mute_dialog_title_txt">Tắt tiếng thanh Cảm biến bên</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Bạn có thể chọn ẩn thanh Cảm biến bên trong một số ứng dụng nhất định để tập trung vào hoặc điều hướng ứng dụng đó dễ dàng hơn.
+
+Để ẩn Cảm biến bên khi sử dụng một ứng dụng, hãy tắt khóa chuyển của ứng dụng đó từ danh sách trên màn hình tiếp theo."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Bạn có thể thay đổi các cài đặt này bất kỳ lúc nào từ mục Cài đặt > Hệ thống > Cử chỉ > Cảm biến bên > Tùy chỉnh Cảm biến bên> Chọn các ứng dụng dùng thanh Cảm biến bên</string>
+    <string name="ss_strings_mute_title_txt">Tắt tiếng C.biến bên</string>
+    <string name="ss_strings_not_available_landscape_txt">Trước tiên, hãy khởi chạy chức năng này ở Chế độ dọc</string>
+    <string name="ss_strings_notification_content_txt">Nhấn vào đây để tìm hiểu thêm</string>
+    <string name="ss_strings_notification_entry_txt">Cách sử dụng Cảm biến bên</string>
+    <string name="ss_strings_notification_title_txt">Dùng thiết bị bằng một tay</string>
+    <string name="ss_strings_onehand_not_available_txt">Chế độ một tay hiện không khả dụng</string>
+    <string name="ss_strings_onehand_off_toast_txt">Có thể dùng Chế độ một tay bằng cách bật chế độ này trên Màn hình</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Mặc định</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Chậm</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Rất chậm</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Điều chỉnh tốc độ nhấn đúp</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Tốc độ nhấn đúp</string>
+    <string name="ss_strings_parameter_slide_default_txt">Mặc định</string>
+    <string name="ss_strings_parameter_slide_long_txt">Dài</string>
+    <string name="ss_strings_parameter_slide_short_txt">Ngắn</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Điều chỉnh độ dài của cử chỉ trượt lên/xuống</string>
+    <string name="ss_strings_parameter_slide_title_txt">Độ dài trượt</string>
+    <string name="ss_strings_parameter_summary_txt">Điều chỉnh chế độ nhập bằng động tác và độ dài trượt</string>
+    <string name="ss_strings_parameter_title_txt">Độ nhạy</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Thông tin app</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Ứng dụng yêu cầu (các) quyền sau đây để thực hiện thao tác này.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Để cấp quyền, chuyển tới Thông tin về ứng dụng > Cho phép.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Không thể tiếp tục</string>
+    <string name="ss_strings_permission_rationale_location_txt">Để điều khiển các chức năng Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Màn hình này đã thay đổi trong Android 17. Bạn có thể khởi chạy ứng dụng trong cửa sổ bật lên từ màn hình Ứng dụng gần đây.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Bạn có thể hiển thị và sử dụng các ứng dụng khác trong các cửa sổ được phủ lên trên màn hình chính.
+Bằng cách kết hợp với tính năng chia đôi màn hình, bạn có thể hiển thị nhiều ứng dụng cùng lúc.
+Cửa sổ bật lên có thể được khởi chạy dưới dạng phóng to hoặc có thể thay đổi kích thước.
+
+*Cửa sổ bật lên có thể không khả dụng với một số ứng dụng.
+*Cửa sổ bật lên có thể không khả dụng tùy thuộc vào các điều kiện do ứng dụng thiết lập trên màn hình chính."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Tìm hiểu thêm về cửa sổ bật lên</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Bạn có thể hiển thị và sử dụng một ứng dụng khác trong một cửa sổ được phủ lên trên màn hình chính</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Cửa sổ bật lên</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (chưa cài đặt)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Xóa (các) ứng dụng đã chọn khỏi menu Cảm biến bên?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Xóa (các) ứng dụng</string>
+    <string name="ss_strings_remove_txt">Xóa</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Xóa (các) tiện ích đã chọn khỏi menu %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Xóa (các) tiện ích</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Chỉnh cỡ cửa sổ bật lên bằng cách kéo một trong bốn góc.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Chỉnh cỡ</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Menu Trình khởi chạy ứng dụng (Chính và pop-up) hiển thị 8 ứng dụng/phím tắt hàng đầu được dự đoán dựa trên cách sử dụng thiết bị của bạn.
+Nếu bạn muốn hiển thị các ứng dụng/phím tắt ưa thích của mình, bạn có thể thêm chúng vào danh sách bên dưới theo cách thủ công. Số mục tối đa là 12 nhưng bạn có thể thêm nhiều mục hơn bằng chức năng Đề xuất."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Menu Cảm biến bên hiển thị 8 ứng dụng/phím tắt thường dùng nhất được dự đoán dựa trên cách bạn sử dụng thiết bị.
+Nếu bạn muốn hiển thị các ứng dụng/phím tắt ưa thích của mình, bạn có thể thêm các ứng dụng/phím tắt đó vào danh sách bên dưới theo cách thủ công. Số mục tối đa là 12 nhưng bạn có thể thêm nhiều mục hơn bằng chức năng Được đề xuất."</string>
+    <string name="ss_strings_select_app_description_txt">Menu Cảm biến bên tự động hiển thị 8 dự đoán ứng dụng dựa trên cách dùng ứng dụng. Bạn cũng có thể chọn các ứng dụng mà mình cần. Nếu số lượng ứng dụng đã chọn ít hơn 8, Cảm biến bên sẽ đề xuất các ứng dụng còn lại.</string>
+    <string name="ss_strings_select_app_txt">Chọn ứng dụng sẽ hiển thị</string>
+    <string name="ss_strings_select_widget_description_txt">Bạn có thể thêm, xóa hoặc thay đổi thứ tự của tất cả các tiện ích mà mình muốn hiển thị trên menu Cảm biến bên.</string>
+    <string name="ss_strings_select_widget_txt">Chọn tiện ích</string>
+    <string name="ss_strings_settings_off_txt">Tắt</string>
+    <string name="ss_strings_settings_on_txt">Bật</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Chọn phím tắt bạn muốn hiển thị trong menu Cảm biến bên</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Được đề xuất</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Đây là phím tắt tới menu Cảm biến bên. Bạn phải bật Cảm biến bên trong phần cài đặt để sử dụng tính năng này.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Cảm biến bên</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Cảm biến bên</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Tùy chỉnh xem ứng dụng nào cho cửa sổ chính (toàn màn hình) sẽ hiển thị</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu Cảm biến bên</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Không thể sử dụng %s với chế độ Nhiều cửa sổ</string>
+    <string name="ss_strings_side_sense_not_available_txt">Không thể dùng tính năng này bây giờ</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Nhấn vào hộp để chọn ứng dụng bạn muốn mở</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Chọn ứng dụng để mở trong cửa sổ bật lên</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Đã tắt cảm biến bên</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Truy cập các trình đơn và chức năng bằng cách vuốt vào trong về phía màn hình hoặc vuốt lên hoặc xuống trên thanh ở bên cạnh màn hình.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Ngay cả khi đang sử dụng ứng dụng, bạn có thể nhanh chóng và dễ dàng thực hiện các cử chỉ này bằng một tay mà không cần quay lại Màn hình chủ.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Bạn có thể tùy chỉnh hành động được gán cho từng cử chỉ.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Truy cập các trình đơn và chức năng bằng cách vuốt vào trong về phía màn hình hoặc vuốt lên hoặc xuống trên thanh ở bên cạnh màn hình</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Truy cập các trình đơn và chức năng bằng cách nhấn đúp hay trượt lên hoặc xuống trên cạnh màn hình.
+Ngay cả khi đang sử dụng ứng dụng, bạn có thể nhanh chóng và dễ dàng thực hiện các cử chỉ này bằng một tay mà không cần quay lại Màn hình chủ.
+
+- Nhấn đúp: Mở trình đơn Cảm biến bên
+- Trượt lên: Mở trình đơn Chế độ nhiều cửa sổ
+- Trượt xuống: Màn hình trước đó (Quay lại)
+Bạn có thể tùy chỉnh hành động được gán cho từng cử chỉ."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Truy cập các trình đơn và chức năng bằng cách nhấn đúp hay trượt lên hoặc xuống trên thanh bên màn hình.
+Ngay cả khi đang sử dụng ứng dụng, bạn có thể nhanh chóng và dễ dàng thực hiện các cử chỉ này bằng một tay mà không cần quay lại Màn hình chủ.
+
+- Nhấn đúp: Mở trình đơn Cảm biến bên
+- Trượt lên: Mở trình đơn Chế độ nhiều cửa sổ
+- Trượt xuống: Màn hình trước đó (Quay lại)
+Bạn có thể tùy chỉnh tác vụ được chỉ định cho từng cử chỉ.
+
+*Thay đổi vị trí thanh bằng cách nhấn và giữ rồi di chuyển thanh. Hơn nữa, nếu bạn di chuyển thanh về phía giữa màn hình, thanh sẽ trở thành một hình tròn bạn có thể tùy ý đặt ở bất cứ đâu. Bạn có thể tương tác với hình tròn này bằng cách sử dụng các cử chỉ vẫn giữ nguyên các tác vụ đã chỉ định ở trên."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Xem hướng dẫn sử dụng Cảm biến bên</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Tìm hiểu thêm về Cảm biến bên</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Truy cập các trình đơn và chức năng bằng cách nhấn đúp hay trượt lên hoặc xuống trên cạnh màn hình</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Truy cập các trình đơn và chức năng bằng cách nhấn đúp hay trượt lên hoặc xuống trên thanh bên màn hình</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Các ứng dụng được đề xuất được hiển thị dựa trên lịch sử sử dụng để bạn có thể nhanh chóng khởi chạy ứng dụng. Bạn cũng có thể hiển thị các thông báo và tính năng mở như Chế độ một tay.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Các ứng dụng được đề xuất được hiển thị dựa trên lịch sử sử dụng để bạn có thể nhanh chóng khởi chạy ứng dụng.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Thay đổi cài đặt Cảm biến bên</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Bạn có thể truy cập trình đơn và các chức năng tiện lợi bất cứ lúc nào chỉ với một thao tác</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Tùy chỉnh trình đơn</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">C.trình quản lý cửa sổ (trình đơn)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Cài đặt Trình đơn</string>
+    <string name="ss_strings_subheader_settings_txt">Cài đặt</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Cài đặt thanh Cảm biến bên</string>
+    <string name="ss_strings_subheader_txt">Cử chỉ</string>
+    <string name="ss_strings_toucharea_height_max_txt">Dài</string>
+    <string name="ss_strings_toucharea_height_min_txt">Ngắn</string>
+    <string name="ss_strings_toucharea_height_txt">Chiều dài</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Đặt lại thanh trượt</string>
+    <string name="ss_strings_toucharea_summary_both_txt">cả 2 bên</string>
+    <string name="ss_strings_toucharea_summary_left_txt">bên trái</string>
+    <string name="ss_strings_toucharea_summary_right_txt">bên phải</string>
+    <string name="ss_strings_toucharea_title_txt">Bên được bật</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Cao</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Thấp</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Điều chỉnh độ trong suốt của bản hướng dẫn về vị trí chạm của Cảm biến bên</string>
+    <string name="ss_strings_toucharea_transparency_txt">Độ trong suốt</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Cao</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Thấp</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Vị trí</string>
+    <string name="ss_strings_transform_popup_title_txt">Cửa sổ bật lên</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Nhấn đúp chậm hơn một chút</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Nhấn đúp nhanh hơn một chút</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Nhấn hai lần vào cùng một vị trí</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Thử nhấn đúp</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Ở trang tiếp theo, bạn có thể luyện nhấn đúp.
+Bạn có thể mở menu Cảm biến bên từ màn hình bất kỳ khi nhấn đúp vào cạnh màn hình, cho phép bạn chuyển sang ứng dụng khác mà không cần quay lại màn hình chủ, v.v."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Nhấn đúp</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Thoát hướng dẫn</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Bạn cũng có thể thay đổi tốc độ nhấn đúp và độ dài trượt trong mục cài đặt.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Bạn đã học xong tất cả các bài</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Bạn có thể sử dụng Cảm biến bên bằng cách nhấn đúp hoặc trượt ngón tay dọc cạnh trái hoặc phải của màn hình.
+Lưu ý: Đây là phần hướng dẫn, do đó, menu Cảm biến bên và các tính năng khác sẽ không kích hoạt."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Hãy thử dùng Cảm biến bên</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Kết thúc bài học</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Chạm vào mép màn hình chứ không phải cạnh của thiết bị.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Chạm gần hơn một chút vào mép thiết bị</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Để thực hành lại, hãy đóng rồi mở lại màn hình này.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Thành công!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Bài học tiếp theo</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Bạn sẽ nhìn thấy nơi Cảm biến bên phát hiện thao tác chạm của bạn.
+Hãy sử dụng cạnh của màn hình."</string>
+    <string name="ss_strings_tutorial_next_txt">Tiếp theo</string>
+    <string name="ss_strings_tutorial_previous_txt">Trước đó</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Vui lòng tập nhấn đúp trong bài học này</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Vui lòng tập trượt xuống trong bài học này</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Vui lòng tập trượt lên trong bài học này</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Thử trượt xuống</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Cuối cùng, hãy thử trượt xuống.
+Bằng cách này, bạn có thể dễ dàng trở lại màn hình trước bằng Cảm biến bên, ngay cả khi ngón tay bạn không chạm được tới nút quay lại."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Trượt xuống</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Trượt ngón tay xa hơn một chút</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Trượt ngón tay chậm hơn một chút</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Thử trượt lên</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Ở trang tiếp theo, bạn có thể luyện tập trượt lên trên.
+Chức năng này hiển thị Trình đơn nhiều cửa sổ, menu này có thể mở từ bất kỳ màn hình nào bằng Cảm biến bên."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Trượt lên</string>
+    <string name="ss_strings_tutorial_start_txt">XEM H.DẪN CẢM BIẾN BÊN</string>
+    <string name="ss_strings_tutorial_try_now_txt">Thử ngay</string>
+    <string name="ss_strings_usage_guides_txt">Bạn có thể kiểm tra các tính năng tiện lợi của Cảm biến bên, chia đôi màn hình và cửa sổ bật lên.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Bạn có thể khởi chạy ứng dụng trong cửa sổ bật lên có thể thay đổi kích thước từ menu Trình khởi chạy ứng dụng.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Khởi chạy từ menu Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Bạn có thể trò chuyện với bạn bè hoặc kiểm tra nội dung phương tiện trên mạng xã hội trong khi chơi trò chơi bằng cách khởi chạy cửa sổ bật lên từ trình đơn Game enhancer. Các tính năng dành riêng cho Game enhancer sẽ khả dụng.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Khởi chạy từ Game enhancer</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Trong menu Chế độ nhiều cửa sổ được hiển thị khi bạn chọn tab trên menu Trình khởi chạy ứng dụng, bạn có thể nhanh chóng khởi chạy hai ứng dụng trong chế độ chia đôi màn hình chỉ với hai lần nhấn.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Trong trình đơn Chế độ nhiều cửa sổ được hiển thị khi bạn trượt lên trên cạnh màn hình, bạn có thể nhanh chóng khởi chạy hai ứng dụng trong chế độ chia đôi màn hình chỉ với hai lần nhấn.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Trong trình đơn Chế độ nhiều cửa sổ được hiển thị khi bạn trượt lên trên thanh Cảm biến bên, bạn có thể nhanh chóng khởi chạy hai ứng dụng trong chế độ chia đôi màn hình chỉ với hai lần nhấn.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Kích hoạt tính năng chia đôi màn hình từ trình đơn Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Bạn có thể chọn ứng dụng cho cửa sổ trên và dưới một cách trực quan từ các thẻ ứng dụng được đề xuất. Các ứng dụng hiển thị được đề xuất dựa trên lịch sử sử dụng của bạn.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Nhấn vào biểu tượng Chuyển giữa nhiều cửa sổ ở cuối màn hình Ứng dụng gần đây để hiển thị nút Chuyển giữa nhiều cửa sổ.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Bạn có thể chọn ứng dụng cho cửa sổ trên và dưới một cách trực quan từ các thẻ ứng dụng được đề xuất. Các ứng dụng hiển thị được đề xuất dựa trên lịch sử sử dụng của bạn.
+
+Sử dụng các phương pháp sau để hiển thị Chuyển giữa nhiều cửa sổ:
+- Nhấn vào biểu tượng Chuyển giữa nhiều cửa sổ ở cuối màn hình Ứng dụng gần đây
+- Nhấn vào biểu tượng Chuyển giữa nhiều cửa sổ xuất hiện sau khi bạn nhấn vào đường viền giữa cửa sổ trên và dưới trong chế độ chia màn hình"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Kích hoạt tính năng chia đôi màn hình từ Chuyển giữa nhiều cửa sổ</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Bạn có thể chỉ định một ứng dụng trên màn hình Ứng dụng gần đây để khởi chạy trong cửa sổ bật lên có thể thay đổi kích thước.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Khởi chạy từ màn hình Ứng dụng gần đây</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Bạn có thể khởi chạy ứng dụng trong cửa sổ bật lên có thể thay đổi kích thước từ trình đơn Cảm biến bên.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Khởi chạy từ trình đơn Cảm biến bên</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Menu Trình khởi chạy ứng dụng mở ra khi bạn vuốt lên trên thanh Cảm biến bên ở cạnh màn hình chứa danh sách các biểu tượng ứng dụng đề xuất để bạn có thể mở nhanh các ứng dụng.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Bạn cũng có thể khởi chạy ứng dụng từ đây khi bạn muốn sử dụng chúng trong cửa sổ bật lên phủ lên trên màn hình chính.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Trình khởi chạy ứng dụng</string>
+    <string name="ss_strings_welcome_button_txt">Bắt đầu</string>
+    <string name="ss_strings_welcome_intro_txt">Hãy thử vuốt thanh này vào trong về phía màn hình</string>
+    <string name="ss_strings_welcome_introduction_txt">Thử nhấn đúp vào cảm biến trên cạnh của màn hình</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Bạn có thể chia đôi màn hình để xem hai ứng dụng cùng lúc. Chọn một ứng dụng để hiển thị trên cùng và dưới cùng.
+Bạn cũng có thể mở menu cho Chế độ nhiều cửa sổ bằng cách dùng Cảm biến bên ở cạnh màn hình."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Bạn có thể chia màn hình và xem hai ứng dụng cùng lúc. Chọn các ứng dụng sẽ hiển thị ở trên và dưới.
+Trượt ngón tay trên cạnh màn hình lên trên để mở Trình đơn nhiều cửa sổ."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Chế độ nhiều cửa sổ</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Nhiều cửa sổ</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Cảm biến bên của màn hình giúp bạn dễ dàng sử dụng thiết bị với một tay.
+Bạn có thể sử dụng tính năng này theo nhiều cách, như nhấn đúp để xem menu Cảm biến bên, trượt xuống để trở về màn hình trước hoặc trượt lên để xem menu Nhiều cửa sổ."</string>
+    <string name="ss_strings_welcome_summary_txt">"Nhấn đúp vào cảm biến trên cạnh của màn hình để hiển thị ứng dụng được dự đoán dựa trên cách sử dụng thiết bị của bạn.
+
+Trượt ngón tay lên hoặc xuống để trở về màn hình trước."</string>
+    <string name="ss_strings_welcome_title_txt">Cảm biến bên</string>
+    <string name="ss_strings_window_manager_launcher_txt">C.trình quản lý cửa sổ</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">TẮT</string>
+    <string name="v7_preference_on">BẬT</string>
+</resources>

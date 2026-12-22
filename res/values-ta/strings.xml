@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">முகப்பிற்குச் செல்லும்</string>
+    <string name="abc_action_bar_up_description">மேலே செல்லும்</string>
+    <string name="abc_action_menu_overflow_description">மேலும் விருப்பங்கள்</string>
+    <string name="abc_action_mode_done">முடிந்தது</string>
+    <string name="abc_activity_chooser_view_see_all">அனைத்தையும் காட்டு</string>
+    <string name="abc_activitychooserview_choose_application">ஆப்ஸைத் தேர்வுசெய்க</string>
+    <string name="abc_capital_off">ஆஃப்</string>
+    <string name="abc_capital_on">ஆன்</string>
+    <string name="abc_menu_alt_shortcut_label">Alt மற்றும்</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl மற்றும்</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function மற்றும்</string>
+    <string name="abc_menu_meta_shortcut_label">Meta மற்றும்</string>
+    <string name="abc_menu_shift_shortcut_label">Shift மற்றும்</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym மற்றும்</string>
+    <string name="abc_prepend_shortcut_label">Menu மற்றும்</string>
+    <string name="abc_search_hint">தேடுக…</string>
+    <string name="abc_searchview_description_clear">வினவலை அழிக்கும்</string>
+    <string name="abc_searchview_description_query">தேடல் வினவல்</string>
+    <string name="abc_searchview_description_search">தேடும்</string>
+    <string name="abc_searchview_description_submit">வினவலைச் சமர்ப்பிக்கும்</string>
+    <string name="abc_searchview_description_voice">குரல் தேடல்</string>
+    <string name="abc_shareactionprovider_share_with">இதில் பகிர்</string>
+    <string name="abc_shareactionprovider_share_with_application">%s மூலம் பகிர்</string>
+    <string name="abc_toolbar_collapse_description">சுருக்கும்</string>
+    <string name="accessibility_work_profile_app_description">பணி %s</string>
+    <string name="bottomsheet_action_collapse">சுருக்கும்</string>
+    <string name="bottomsheet_action_collapse_description">கீழ்ப்புறச் சீட்டைச் சுருக்கும்</string>
+    <string name="bottomsheet_action_expand">விரிவாக்கும்</string>
+    <string name="bottomsheet_action_expand_description">கீழ்ப்புறச் சீட்டை விரிவாக்கும்</string>
+    <string name="bottomsheet_action_expand_halfway">பாதியளவு விரிவாக்கும்</string>
+    <string name="bottomsheet_action_half_expand_description">கீழ்ப்புறச் சீட்டைப் பாதியளவு விரிவாக்கும்</string>
+    <string name="bottomsheet_drag_handle_content_description">இழுப்பதற்கான ஹேண்டில்</string>
+    <string name="bottomsheet_state_collapsed">சுருக்கப்பட்டது</string>
+    <string name="bottomsheet_state_expanded">விரிவாக்கப்பட்டது</string>
+    <string name="bottomsheet_state_half_expanded">பாதியளவு விரிவாக்கப்பட்டது</string>
+    <string name="call_notification_answer_action">பதிலளி</string>
+    <string name="call_notification_answer_video_action">வீடியோ</string>
+    <string name="call_notification_decline_action">நிராகரி</string>
+    <string name="call_notification_hang_up_action">துண்டி</string>
+    <string name="call_notification_incoming_text">உள்வரும் அழைப்பு</string>
+    <string name="call_notification_ongoing_text">செயலில் இருக்கும் அழைப்பு</string>
+    <string name="call_notification_screening_text">உள்வரும் அழைப்பை மதிப்பாய்வு செய்கிறது</string>
+    <string name="character_counter_content_description">%2$d இல் %1$d எழுத்துகள் உள்ளிடப்பட்டுள்ளன</string>
+    <string name="character_counter_overflowed_content_description">%2$d இல் %1$d எழுத்து வரம்பு மீறப்பட்டது</string>
+    <string name="clear_text_end_icon_content_description">உரையை அழிக்கும்</string>
+    <string name="copy">நகலெடு</string>
+    <string name="error_a11y_label">பிழை: தவறானது</string>
+    <string name="error_icon_content_description">பிழை</string>
+    <string name="expand_button_title">மேம்பட்டவை</string>
+    <string name="exposed_dropdown_menu_content_description">கீழ் தோன்றல் மெனுவைக் காட்டும் பட்டன்</string>
+    <string name="icon_content_description">உரையாடல் ஐகான்</string>
+    <string name="item_view_role_description">தாவல்</string>
+    <string name="m3_loading_indicator_content_description">ஏற்றுகிறது</string>
+    <string name="m3_overflow_linear_layout_button_content_description">கூடுதல் விருப்பங்கள்</string>
+    <string name="material_clock_toggle_content_description">AM அல்லது PMமைத் தேர்ந்தெடுக்க உதவும்</string>
+    <string name="material_hour_24h_suffix">%1$s மணிநேரம்</string>
+    <string name="material_hour_selection">மணிநேரத்தைத் தேர்ந்தெடுக்க உதவும்</string>
+    <string name="material_hour_suffix">%1$s மணி</string>
+    <string name="material_minute_selection">நிமிடத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="material_minute_suffix">%1$s நிமிடங்கள்</string>
+    <string name="material_slider_range_end">வரம்பின் அதிகபட்ச மதிப்பு</string>
+    <string name="material_slider_range_start">வரம்பின் குறைந்தபட்ச மதிப்பு</string>
+    <string name="material_slider_value">மதிப்பு</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">நேர உள்ளீட்டிற்காக, கடிகாரப் பயன்முறைக்கு மாற்றும்.</string>
+    <string name="material_timepicker_hour">மணிநேரம்</string>
+    <string name="material_timepicker_minute">நிமிடம்</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">நேரத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="material_timepicker_text_input_mode_description">உரை உள்ளீட்டிற்காக, கடிகாரப் பயன்முறைக்கு மாற்றும்.</string>
+    <string name="mtrl_badge_numberless_content_description">புதிய அறிவிப்பு</string>
+    <string name="mtrl_checkbox_state_description_checked">தேர்வுசெய்யப்பட்டுள்ளது</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">பாதி தேர்வுசெய்யப்பட்டுள்ளது</string>
+    <string name="mtrl_checkbox_state_description_unchecked">தேர்வுசெய்யப்படவில்லை</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$sஐ அகற்று</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d+ புதிய அறிவிப்புகள்</string>
+    <string name="mtrl_picker_a11y_next_month">அடுத்த மாதத்தைக் காட்டு</string>
+    <string name="mtrl_picker_a11y_prev_month">முந்தைய மாதத்தைக் காட்டு</string>
+    <string name="mtrl_picker_announce_current_range_selection">தேர்ந்தெடுத்த தொடக்கத் தேதி: %1$s – தேர்ந்தெடுத்த முடிவுத் தேதி: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">தற்போதைய தேர்வு: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">எதுவுமில்லை</string>
+    <string name="mtrl_picker_cancel">ரத்துசெய்</string>
+    <string name="mtrl_picker_confirm">சரி</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">தேதியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="mtrl_picker_date_header_unselected">தேர்ந்தெடுக்கப்பட்ட தேதி</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">முடியும் தேதி %1$s</string>
+    <string name="mtrl_picker_invalid_format">தவறான வடிவம்.</string>
+    <string name="mtrl_picker_invalid_format_example">உதாரணம்: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$sஐப் பயன்படுத்துக</string>
+    <string name="mtrl_picker_invalid_range">தவறான வரம்பு.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">தற்போதைய வருடத்திற்கு (%1$d) செல்லும்</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d ஆம் ஆண்டிற்குச் செல்லும்</string>
+    <string name="mtrl_picker_out_of_range">எல்லைக்கு வெளியே உள்ளது: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">கேலெண்டர் காட்சி</string>
+    <string name="mtrl_picker_pane_title_year_view">ஆண்டுக் காட்சி</string>
+    <string name="mtrl_picker_range_header_only_end_selected">தொடக்கத் தேதி – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – முடிவுத் தேதி</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">வரம்பைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="mtrl_picker_range_header_unselected">தொடக்கத் தேதி - முடிவுத் தேதி</string>
+    <string name="mtrl_picker_save">சேமி</string>
+    <string name="mtrl_picker_start_date_description">தொடங்கும் தேதி %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">தேதி</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">முடிவுத் தேதி</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">தொடக்கத் தேதி</string>
+    <string name="mtrl_picker_text_input_day_abbr">நா</string>
+    <string name="mtrl_picker_text_input_month_abbr">மா</string>
+    <string name="mtrl_picker_text_input_year_abbr">ஆ</string>
+    <string name="mtrl_picker_today_description">இன்று %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">கேலெண்டர் உள்ளீட்டு முறைக்கு மாற்றும்</string>
+    <string name="mtrl_picker_toggle_to_day_selection">கேலெண்டர் காட்சிக்கு மாற்றும்</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">உரை உள்ளீட்டு முறைக்கு மாற்றும்</string>
+    <string name="mtrl_picker_toggle_to_year_selection">ஆண்டுக் காட்சிக்கு மாற்றும்</string>
+    <string name="mtrl_timepicker_cancel">ரத்துசெய்</string>
+    <string name="mtrl_timepicker_confirm">சரி</string>
+    <string name="not_set">அமைக்கப்படவில்லை</string>
+    <string name="password_toggle_content_description">கடவுச்சொல்லைக் காட்டு</string>
+    <string name="preference_copied">\"%1$s\" கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</string>
+    <string name="search_menu_title">தேடல்</string>
+    <string name="searchview_clear_text_content_description">வார்த்தைகளை அழிக்கும்</string>
+    <string name="searchview_navigation_content_description">பின்செல்லும்</string>
+    <string name="settingslib_dismiss_button_content_description">மூடும்</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">சுருக்கப்பட்டது</string>
+    <string name="settingslib_expressive_expanded_state_expanded">முழுமையாக விரிக்கப்பட்டது</string>
+    <string name="settingslib_expressive_text_collapse">சுருக்கும்</string>
+    <string name="settingslib_expressive_text_expand">விரிவாக்கும்</string>
+    <string name="settingslib_spinner_item_not_selected">தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="settingslib_spinner_item_selected">தேர்ந்தெடுக்கப்பட்டுள்ளது</string>
+    <string name="side_sheet_accessibility_pane_title">பக்கவாட்டுத் தாள்</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">முந்தைய திரைக்குத் திரும்ப, உங்கள் விரலைத் தேய்க்கவும்</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">இங்கே நீங்கள் பட்டி நிலை, அளவு மற்றும் ஒளிபுகாநிலையை சிறப்பாக மாற்றலாம். பட்டியை அழுத்திப் பிடித்து நேரடியாக நகர்த்தலாம்.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">சைடு சென். பட்டி. உள்ள.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"சைடு சென்ஸ் பட்டியைப் பயன்படுத்தி மெனுக்கள் அல்லது செயல்பாடுகளைக் காணவும். இயல்பாக, இருமுறை தட்டுதல் சைடு சென்ஸ் மெனுவைக் காண்பிக்கும், மேலே ஸ்லைடு செய்வது பல-சாளர மெனுவைக் காண்பிக்கும், ஸ்லைடு செய்வது உங்களை முந்தைய திரைக்கு அனுப்பும். 
+பட்டியைத் தொட்டுப் பிடித்து, பின்னர் இழுப்பதன் மூலம், அதை மேல் மற்றும் கீழ் நோக்கி நகர்த்தலாம் அல்லது நீங்கள் விரும்பும் திரையில் எங்கும் வைக்கலாம்."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"திரையின் விளிம்பில் உள்ள சைடு சென்ஸ் பட்டியில் கீழே உள்ள சைகைகளைச் செய்வதன் மூலம் பயனுள்ள செயல்பாடுகளை எளிதாக அணுகலாம்.
+- இருமுறை தட்டுதல்: சைடு சென்ஸ் மெனுவைத் திறக்கும்
+- மேல்நோக்கி ஸ்லைடு செய்தல்: பல-சாளர மெனுவைத் திறக்கும்
+- கீழ்நோக்கி ஸ்லைடு செய்தல்: முந்தைய திரை (திரும்பிச் செல்)
+
+சைடு சென்ஸ் மெனு மூலம் பயன்பாடுகளை விரைவாகத் திறக்கலாம், மேலும் முதன்மைத் திரைக்கு மேலே உள்ள பாப்-அப் சாளரத்தில் மற்றொரு பயன்பாட்டைக் காண்பிக்கலாம்.
+பல-சாளர மெனுவிலிருந்து ஒன்று அல்லது இரண்டு தட்டுகளில் திரையைப் பிரித்து, ஒரே நேரத்தில் இரண்டு பயன்பாடுகளைக் காட்டலாம்."</string>
+    <string name="ss_sl_strings_guidance_txt">"திரையின் பக்கவாட்டிலுள்ள சைடு சென்ஸ் பட்டியின் மூலம் உங்கள் சாதனத்தை ஒரு கையால் எளிதாகப் பயன்படுத்தலாம். உங்கள் சாதன உபயோகத்தின் அடிப்படையில் யூகிக்கப்படும் பயன்பாடுகளைக் காண்பிக்க, இருமுறை தட்டவும்.
+
+முந்தைய திரைக்குத் திரும்ப, சைடு சென்ஸ் பட்டியின் மேல் உங்கள் விரலைத் தேய்க்கவும்."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">தொடுதிரையைப் பயன்படுத்தும்போது எதிர்பாராத செயல்பாடுகளைத் தவிர்ப்பதற்கு, பட்டியை மறைத்து, சைடு சென்ஸை முடக்கவும்</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">சைடு சென். தற்காலிக. முடக்கு</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[சைகைகள்]
+மூன்று சைடு சென்ஸ் சைகைகளில் (இருமுறை தட்டு, மேலே சறுக்கு, கீழே சறுக்கு) எதற்கும் செயல்களை ஒதுக்கீடு செய்யலாம். இதை மாற்ற, அமைப்புகள் திரைக்குச் செல்லவும்.
+
+[பல-சாளரம்]
+இந்த புது மெனுவானது பிரிக்கப்பட்ட திரையில் காட்சிப்படுத்த இரண்டு பயன்பாடுகளைத் தேர்ந்தெடுக்க உங்களை அனுமதிக்கிறது. நீங்கள் இந்த அம்சத்தை ஒரு சைடு சென்ஸ் சைகைக்கு ஒதுக்கலாம், அல்லது முகப்புத் திரையில் அதற்கான ஒரு சுருக்குவழியைச் சேர்க்கலாம்."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[சைகைகள்]
+சைடு சென்ஸின் மூன்று சைகைகளில் ஒன்றுக்கு (இருமுறை தட்டுதல், மேல்நோக்கி நகர்த்துதல், கீழ்நோக்கி நகர்த்துதல்) செயல்களை ஒதுக்கீடு செய்யலாம். இதை மாற்ற, அமைப்புகள் திரைக்குச் செல்லவும்.
+
+[21:9 பல-சாளரம்]
+இந்தப் புதிய மெனுவின் மூலம் பிரிப்புத் திரையில் காண்பிப்பதற்கு இரண்டு பயன்பாடுகளைச் சேர்க்கலாம். இந்த அம்சத்தை ஒரு சைடு சென்ஸ் சைகைக்கு ஒதுக்கீடு செய்யலாம், அல்லது முகப்புத் திரையில் அதற்கான சுருக்குவழியைச் சேர்க்கலாம்."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">சைடு சென்ஸின் புதிய அம்சங்கள்</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">விவரங்களைப் பார்க்க இங்கே தட்ட.</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">புதிய அம்சங்கள் சேர்க்கப்பட்டுள்ளன</string>
+    <string name="ss_sl_strings_parameter_title_txt">சைகை உணர்திறன்</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">நீண்டது</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">குறைவு</string>
+    <string name="ss_sl_strings_toucharea_height_txt">நீளம்</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">நகர்த்திகளை மீட்டமை</string>
+    <string name="ss_sl_strings_toucharea_title_txt">சைடு சென்ஸ் பட்டியைக் காண்பி</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">அதிகம்</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">குறைவு</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">ஒளிபுகும்நிலை</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">அதிகம்</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">குறைவு</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">தொடுகை நிலை வழிகாட்டியைத் தொட்டுப் பிடித்து, மேல் கீழாக இழுத்தும் அதைச் சரிப்படுத்த முடியும் அல்லது நீங்கள் விரும்பும் வகையில் திரையில் எங்கும் நகர்த்தலாம்.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">நிலை</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">அகலம்</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">குறுகல்</string>
+    <string name="ss_sl_strings_toucharea_width_txt">அகலம்</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">இந்தப் பட்டியை இருமுறை தட்டவும்</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"திரையைப் பிரித்து, ஒன்றாக இரு பயன்பாடுகளை காட்டலாம். திரை மேல், கீழ்ப் பாதிகளில் காட்ட பயன்பாடுகளைத் தேர்க.
+திரை பக்கவாட்டில் சைடு சென்ஸ் பட்டி மூலம், பல சாளர மெனுவை திறக்கலாம்."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"திரையைப் பிரித்து, ஒரே நேரத். இரு பயன்பாடு. காண்பிக்கலாம். திரையின் மேல் மற். கீழ். பகுதி. காண்பி. விரு. பயன். தேர்ந்தெடு. 
+பல-சாளர மெனு. திறக்க, சைடு சென்ஸ் பட்டியில் உங். விரலை மேல்நோக்கித் தேய்க்கவும்."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"திரையின் விளிம்பில் உள்ள சைடு சென்ஸ் பட்டியில் இருமுறை தட்டுவதன் அல்லது மேல்/கீழ்நோக்கி ஸ்லைடு செய்வதன் மூலம் பயனுள்ள செயல்பாடுகளை எளிதாக அணுகலாம்.
+
+பட்டியை இருமுறை தட்டும்போது திறக்கும் சைட் சென்ஸ் மெனுவில் பரிந்துரைக்கப்படும் பயன்பாட்டின் படவுருக்கள் பட்டியல் இருக்கும், அதன்மூலம் நீங்கள் விரைவாகப் பயன்பாடுகளைத் திறக்கலாம்."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"உங்கள் சாதன உபயோகத்தின் அடிப்படை. யூகிக்க. பயன்பாடு. காண்பி., திரை. பக்கவா. சைடு சென்ஸ் பட்டி. இருமுறை தட்ட.
+
+முந்தைய திரை. திரும்ப, சைடு சென்ஸ் பட்டி. விரலை. தேய்க்க."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">பல-சாளரத்தின் கீழ்ப்பகுதி. இப்போது நீங்கள் பல-சாளரத்தின் கீழ்ப்பகுதியில் காண்பிப்பதற்கு ஒரு பயன்பாட்டை தேர்ந்தெடுக்கலாம்.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">பல-சாளரத்தின் மேல் பகுதி. இப்போது நீங்கள் பல-சாளரத்தின் மேல் பகுதியில் கான்பிப்பதற்கு ஒரு பயன்பாட்டை தேர்ந்தெடுக்கலாம்.</string>
+    <string name="ss_strings_active_side_subheader_txt">செயல்படுத்திய பக்கம்</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">பயன்பாடு/சுருக்குவழி</string>
+    <string name="ss_strings_add_app_txt">பயன்பாட்டைச் சேர்க்கவும்</string>
+    <string name="ss_strings_add_widget_txt">விட்ஜட்டைச் சேர்</string>
+    <string name="ss_strings_already_launched_toast">பயன்பாடு ஏற்கனவே திறந்துள்ளது</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"இந்தச் சைகைக்குப் பயன்பாடு/சுருக்குவழி ஒதுக்கீடு செய்யப்படவில்லை.
+
+அடுத்த திரையில் இந்தச் சைகைக்கு ஒதுக்கீடு செய்ய, ஒரு பயன்பாடு/சுருக்குவழியைத் தேர்ந்தெடுக்கவும்."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">பயன்பாடு/சுருக்குவழி கிடைக்காது</string>
+    <string name="ss_strings_app_name_txt">சைடு சென்ஸ்</string>
+    <string name="ss_strings_app_not_available_txt">இந்தப் பயன்பாடு கிடைக்கவில்லை</string>
+    <string name="ss_strings_assist_entry_txt">Xperia -ஐ முழுமையா. பயன்படு., இங். தட்ட.</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">தானியங்கு</string>
+    <string name="ss_strings_back_operation_summary_txt">முந்தைய பலகத்திற்குத் திரும்ப, உங்கள் விரலை திரையின் பக்கவாட்டிலுள்ள சென்சாரில் தேய்க்கவும்</string>
+    <string name="ss_strings_back_operation_title_txt">பின் செல்லும்</string>
+    <string name="ss_strings_button_activate_txt">இயக்கு</string>
+    <string name="ss_strings_configure_toucharea_description_txt">பயனர் தொடும் நிலைகளை சைடு சென்ஸ் தானாகக் கண்டறியும்</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">சைடு சென்ஸ் வேலை செய்யும் நிலையையும் உங்கள் தொடுகை எப்படிக் கண்டறியப்படும் என்பதையும் அமைக்கவும்</string>
+    <string name="ss_strings_configure_toucharea_title_txt">தொடுகை நிலையை உள்ளமை</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"சைடு சென்ஸை அணைக்க விரும்புகிறீர்களா?
+
+பின்னர் அமைப்புகளில் இதை இயக்கிக் கொள்ளலாம்."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">அணை</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">சைடு சென்ஸ் பல இர.தட். அறிந்துள்ளது</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"சைடு சென்ஸ் தற்போது கிடைக்கவில்லை.
+சைடு சென்ஸை மீண்டும் பயன்படுத்த இந்த அமைப்பை இயக்கவும்."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">இப்போது நீங்கள் சைடு சென்ஸைப் பயன்படுத்தலாம்</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">இந்தச் செயல்பாட்டைப் பயன்படுத்த, அடுத்த திரையில் \"சைடு சென்ஸ்\" > \"பிற ஆப்ஸின் மேலே காட்டு\" என்பதை இயக்கவும்.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">பட்டி மறைக்கப்பட்டிருந்தாலும் கூட, முகப்பு திரையில் சாளர மேலாளர் போன்ற சுருக்குவழிகளிலிருந்து மெனுவைக் காண்பிக்கலாம்.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">சைடு சென்ஸ் பட்டி உபயோகி</string>
+    <string name="ss_strings_enabled_app_summary_txt">ஒவ்வொரு பயன்பாட்டிற்கும் சைடு சென்ஸ் பட்டியைக் காட்ட வேண்டுமா அல்லது மறைக்க வேண்டுமா என்பதை நீங்கள் தேர்வுசெய்யலாம்</string>
+    <string name="ss_strings_enabled_app_title_txt">சைடு சென்ஸ் பட்டி பயன்பாடு தேர்க</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">பாப்-அப் சாளரத்தை மூடி, மீண்டும் முயலவும்</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">தொடுகை நிலை</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">கைமுறை</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">எதுவும் தேரவில்லை</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">பயன்பாடு/சுருக்குவழி துவ.</string>
+    <string name="ss_strings_gesture_category_general_txt">பொது</string>
+    <string name="ss_strings_gesture_category_menu_txt">மெனு</string>
+    <string name="ss_strings_gesture_category_other_txt">மற்றவை</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">சுருக்குவழி</string>
+    <string name="ss_strings_gesture_double_tap_txt">இருமுறை தட்டுதல்</string>
+    <string name="ss_strings_gesture_dualdrive_txt">பல-சாளர சுவிட்சைத் திற</string>
+    <string name="ss_strings_gesture_home_txt">முகப்பு திரைக்குச் செல்</string>
+    <string name="ss_strings_gesture_last_used_app_txt">கடைசியாக பயன்படுத்தி. பயன்பாட்டைத் திற</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">பல-சாளர மெனுவைத் திற</string>
+    <string name="ss_strings_gesture_navigate_back_txt">முந்தைய திரைக்குத் திரும்பு</string>
+    <string name="ss_strings_gesture_none_txt">எதுவும் செய்யவேண்டாம்</string>
+    <string name="ss_strings_gesture_notification_panel_txt">அறிவிப்புப் பலகத்தைத் திற</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">ஒருகை பயன்முறையைச் செயல்பெறச் செய்</string>
+    <string name="ss_strings_gesture_recent_apps_txt">சமீபத்தில் பயன்படுத்திய பயன்பாடுகளைத் திற</string>
+    <string name="ss_strings_gesture_screenshot_txt">ஸ்கிரீன்ஷாட் எடு</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">சைடு சென்ஸ் மெனுவைத் திற</string>
+    <string name="ss_strings_gesture_slide_down_txt">கீழ்நோக்கி நகர்த்துதல்</string>
+    <string name="ss_strings_gesture_slide_up_txt">மேல்நோக்கி நகர்த்துதல்</string>
+    <string name="ss_strings_gesture_summary_txt">சைகைகள் மூலம் செயல்படுத்தக்கூடிய பயனுள்ள செயல்களை தனிப்பயனாக்கலாம். எடுத்துக்காட்டாக, ஒற்றைச் செயலில் நீங்கள் ஸ்கிரீன்ஷாட்களை எடுக்கலாம் அல்லது பயன்பாட்டைத் திறக்கலாம்.</string>
+    <string name="ss_strings_gesture_title_txt">சைகை செயல்பாடு பணிகள்</string>
+    <string name="ss_strings_guidance_entry_txt">சைடு சென்ஸ் பற்றி மேலு. அறி., இங். தட்.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">திரையின் பக்கவாட்டிலுள்ள சென்சார்கள், உங்கள் சாதனத்தை ஒரு கையால் எளிதாகப் பயன்படுத்த உதவுகின்றன. இயல்புநிலையில், இருமுறை தட்டினால் உங்கள் சாதனப் பயன்பாட்டின் அடிப்படையில் கணிக்கப்படும் பயன்பாடுகள் காண்பிக்கப்படும், மேல்நோக்கித் தேய்த்தால் பல-சாளரப் பயன்முறைக்கு மாறும், கீழ்நோக்கித் தேய்த்தால் முந்தைய திரைக்குத் திரும்பும்.</string>
+    <string name="ss_strings_guidance_txt">"சாதனத்தின் பக்கவாட்டிலுள்ள சென்சார்கள் மூலம் உங்கள் சாதனத்தை ஒரு கையால் எளிதாகப் பயன்படுத்தலாம். உங்கள் சாதன உபயோகத்தின் அடிப்படையில் யூகிக்கப்படும் பயன்பாடுகளைக் காண்பிக்க, இருமுறை தட்டவும்.
+
+முந்தைய திரைக்குச் செல்ல, உங்கள் விரலை மேல்நோக்கி அல்லது கீழ்நோக்கி நகர்த்தவும்."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">அமைப்புகள் > செயல்பாடு &amp; காட்சி > பல பணி வழிகாட்டிகள் என்பதன் மூலம் எந்த நேரத்திலும் இந்த வழிகாட்டியை நீங்கள் மீண்டும் பார்க்கலாம்</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">அமைப்புகள் > தோற்றம் > பலபணி உபயோக வழிகாட்டிகள் என்பதன் மூலம் எந்த நேரத்திலும் இந்த வழிகாட்டியை நீங்கள் மீண்டும் பார்க்கலாம்</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">பிரிப்புத் திரை மற்றும் சைடு சென்ஸ் செயல்பாடுகளின் விளக்கங்களைக் காண்க</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">பிரிப்புத் திரை, பாப்-அப் சாளரம் மற்றும் சைடு சென்ஸ் செயல்பாடுகளின் விளக்கங்களைக் காண்க</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">பல பணி வழிகாட்டிகள்</string>
+    <string name="ss_strings_guide_top_title_txt">பல பணி வழிகாட்டிகள்</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">சைடு சென்ஸ் மெனுவிலிருந்து நேரடியாக ஹெட்ஃபோன் அமைப்புகளை நீங்கள் கட்டுப்படுத்தலாம்</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">ஹெட். கட்டுப்பாடு சேர்</string>
+    <string name="ss_strings_hpc_notification_content_txt">சைடு சென்ஸ் மெனுவிலிருந்து நேரடியாக ஹெட்ஃபோன் அமைப்புகளை நீங்கள் கட்டுப்படுத்தலாம்</string>
+    <string name="ss_strings_hpc_notification_title_txt">ஹெட்ஃபோன் அமை. எளி. சரி.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">அடுத்த திரையில் சைடு சென்ஸை இயக்கவும்</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">சேர்</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">ஹெட்ஃபோன் கட்டுப்பாட்டு பலகத்தை இங்கே சேர்க்கவா?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">சாதனத்தின் விளிம்பை உறை மூடியுள்ளது போன்ற சூழ்நிலைகளுக்கு, திரையில் சைடு சென்ஸின் இயக்கத்தை இது இயக்கும்</string>
+    <string name="ss_strings_inside_toucharea_title_txt">திரை உள் விளிம்பில் ஆப்பரேட்</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">பயன்பா. யூக. துல்லி. மேம்படுத்., இங். தட்ட.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">சைடு சென்ஸ் மெனுவில் காண்பிக்கப்படும் பயன்பாட்டு யூகங்களின் துல்லியத்தை மேம்படுத்த இடத் தரவை அணுக அனுமதிக்கவும்</string>
+    <string name="ss_strings_intelligence_engine_title_txt">யூகத் துல்லியத்தை மேம்படுத்து</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">பூட்டுத் திரையில் சைடு சென். செயல்பெறச் செய்</string>
+    <string name="ss_strings_lockscreen_txt">பூட்டுத் திரையில் சைடு சென்ஸ் மெனுவை. காண்பி</string>
+    <string name="ss_strings_longtouch_timer_long_txt">மெதுவானது</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">மிக மெதுவானது</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">இயல்புநிலை</string>
+    <string name="ss_strings_longtouch_timer_short_txt">வேகம்</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">பட்டியை அல்லது மிதக்கும் படவுருவை நகர்த்துவதற்கு முன் தொட்டுப் பிடிக்க வேண்டிய நேரத்தைக் குறைக்க, வேக விருப்பத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="ss_strings_longtouch_timer_title_txt">நகர்வின் வேகம்</string>
+    <string name="ss_strings_main_and_popup_tab_txt">முதன்மை மற்றும் பாப்-அப்</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"விரைவான, தற்காலிகச் செயல்பாடுகளுக்கு ஏற்றது.
+கீழேயுள்ள சூழல் போன்றவற்றில் அறிவிப்பிலிருந்தே விரிக்கப்பட்ட பாப்-அப் சாளரத்தை நீங்கள் தொடங்கலாம்:
+1. பிரதான திரையில் உலாவியைப் பார்க்கும்போது, மின்னஞ்சல் அறிவிப்பைப் பெறுவீர்கள்.
+2. மின்னஞ்சல் பயன்பாட்டை பாப்-அப் சாளரத்தில் தொடங்குவீர்கள்.
+3. மின்னஞ்சலைப் படித்து பதிலளிப்பீர்கள்.
+4. நீங்கள் பாப்-அப் சாளரத்தை மூடும் போது, பிரதான திரை அதன் அசல் நிலைக்குத் திரும்பும்.
+
+*படி 1-இல், வீடியோ மற்றும் உலாவி என பிரிப்புத் திரையில் இரண்டு பயன்பாடுகளைப் பயன்படுத்தினால், நீங்கள் படி 4-இல் பிரதான திரைக்குத் திரும்பும்போது அந்த இரண்டு பயன்பாடுகளின் நிலையும் தக்கவைக்கப்படும்."</string>
+    <string name="ss_strings_menu_all_apps_txt">அனைத். பயன்பா.</string>
+    <string name="ss_strings_menu_more_apps_txt">மேலும் பயன்பா.</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">பல-சாளரம்</string>
+    <string name="ss_strings_menu_not_available_txt">சைடு சென்ஸ் மெனுவைத் தற்போது பயன்படுத்த முடியாது</string>
+    <string name="ss_strings_menu_notification_txt">அறிவித்தல்</string>
+    <string name="ss_strings_menu_onehand_txt">ஒரு-கைப் பயன்மு.</string>
+    <string name="ss_strings_menu_screenshot_txt">ஸ்கிரீன்ஷாட் எடு</string>
+    <string name="ss_strings_menu_settings_txt">மேம்பட்டவை</string>
+    <string name="ss_strings_multi_window_add_pair_txt">இணையைச் சேர்</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">பயன். தேர்ந்தெடுக்கப்படவில்.</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">கீழே</string>
+    <string name="ss_strings_multi_window_cancel_txt">பல-சாள. வெளியே.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">பல-சாளர மெனுவில் பயன்பாடுகளின் மூன்று இணைகள் காண்பிக்கப்படும். இந்த இணைகளை நீங்களே உருவாக்கலாம். இந்த மூன்றில், நீங்கள் உருவாக்காத இணைகள் உங்கள் பயன்பாட்டு உபயோகத்தின் அடிப்படையில் பல-சாளரப் பயன்முறையால் பரிந்துரைக்கப்படும்.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">நீங்கள் அடிக்கடி பயன்படுத்தும் பயன்பாடுகளின் இணைகளுக்கான சுருக்குவழிகளை உருவாக்கலாம். அவை பல-சாளர மெனுவில் காண்பிக்கப்படும்.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">இணைப்பு அமைப்புகள்</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">இது பல-சாளர மெனுவுக்கான சுருக்குவழியாகும். இந்த மெனு சைடு சென்ஸ் செயல்பாடுகளில் ஒன்று என்பதால், இதைப் பயன்படுத்த சைடு சென்ஸை அமைப்புகளில் செயல்பெறச் செய்ய வேண்டும்.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">அமைப்பு. செல்</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">பல-சாளரம்</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 பல-சாளரம்</string>
+    <string name="ss_strings_multi_window_done_txt">சேமி</string>
+    <string name="ss_strings_multi_window_launcher_txt">பல-சாளரம்</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 பல-சாளரம்</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">மாற்று</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">பயன்பாட்டை. தேர்ந்தெடுக்கவும்</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">உங்களுக்குப் பிடித்த இரு பயன்பாடுகளை ஜோடியாக அமைக்கலாம், அதன்மூலம் இரண்டையும் ஒரே தட்டில் திறக்கலாம்</string>
+    <string name="ss_strings_multi_window_menu_title_txt">பல-சாளர மெனு</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s உபயோகத்தில் இருக்கும்போது இந்தச் செயல்பாட்டைப் பயன்படுத்த முடியாது</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">தேர்ந்தெடுத்த இணையை(களை) பல-சாளர மெனுவிலிருந்து நீக்கவா?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">இணையை(களை) நீக்கு</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">சைடு சென். மெ.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">கீழ். சாள. காண்பிக்க வேண். பயன். தேர்ந்.</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">மேல் சாள. காண்பி. வேண். பயன். தேர்ந்.</string>
+    <string name="ss_strings_multi_window_swap_land_txt">சாளரங். தலைகீ.</string>
+    <string name="ss_strings_multi_window_swap_txt">சாளரங். தலைகீ.</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 பல-சாளரம்</string>
+    <string name="ss_strings_multi_window_top_app_txt">மேலே</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"ஒரே நேரத்தில் இரண்டு பயன்பாடுகளைக் காண்பிக்கவும் கட்டுப்படுத்தவும் செய்யும் வகையில் திரையைப் பிரிக்கலாம்.
+எடுத்துக்காட்டாக, திரையின் மேல் பகுதியில் கிடைமட்ட வீடியோவைப் பார்ப்பதன் மூலம் உயரமான திரையைப் பயன்படுத்திக் கொள்ளலாம், அதே நேரத்தில் முழு அளவிலான வலைப் பக்கத்தைக் கீழ் பகுதியில் ஸ்க்ரோல் செய்யலாம்.
+
+*சில பயன்பாடுகள் பிரிப்புத் திரையை ஆதரிக்காது"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">பிரிப்புத் திரையைப் (பல-சாளரம்) பற்றிய மேலும் தகவல்</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">ஒரே நேரத்தில் இரண்டு பயன்பாடுகளைக் காண்பிப்பதன் மூலம் உயரமான திரையைப் பயன்படுத்திக் கொள்ளவும்</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">பிரிப்புத் திரை (பல-சாளரம்)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"பரிந்துரைக்கப்படும் பயன்பாடுகள் சைட் சென்ஸ் மெனுவைப் போலவே காண்பிக்கப்படுகின்றன, இதன்மூலம் நீங்கள் இரண்டு பயன்பாடுகளை விரைவாகப் பிரிப்புத் திரையில் தொடங்கலாம்.
+மெனுவுக்கு அடுத்துள்ள பெட்டியைத் தட்டி, பயன்பாட்டு ஐகானைத் தட்டுவதன் மூலம், எந்தப் பயன்பாடுகளை மேலே மற்றும் கீழே காட்ட விரும்புகிறீர்கள் என்பதைக் குறிப்பிடலாம்."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">சைடு சென்ஸ் மற்றும் பல-சாளர மெனு பற்றிய மேலும் தகவல்</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">பல-சாளர மெனு</string>
+    <string name="ss_strings_mute_dialog_title_txt">சைடு சென்ஸ் பட்டி ஒலிதடு</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"குறிப்பிட்ட பயன்பாடுகளில் கவனம் செலுத்த அல்லது வழிசெலுத்துவதை எளிதாக்க, அவற்றில் சைட் சென்ஸ் பட்டியை மறைக்க வேண்டுமா என்பதை நீங்கள் தேர்வுசெய்யலாம்.
+
+பயன்பாட்டைப் பயன்படுத்தும்போது சைடு சென்ஸை மறைக்க, அடுத்த திரையில் உள்ள பட்டியலிலிருந்து அந்தப் பயன்பாட்டின் ஸ்விட்சை அணைக்கவும்."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">அமைப்புகள் > திரை > சைடு சென்ஸ் > சைடு சென்ஸ் பட்டி பயன்பாடு தேர்க என்பதற்குச் சென்று எந்த நேரத்திலும் இந்த அமைப்புகளை மாற்றலாம்</string>
+    <string name="ss_strings_mute_title_txt">சைடு செ. தடு</string>
+    <string name="ss_strings_not_available_landscape_txt">இதை அகல முறையில் பயன்., செங்குத்து முறையில் துவக்குக</string>
+    <string name="ss_strings_notification_content_txt">மேலும் அறிய, இங்கே தட்டவும்</string>
+    <string name="ss_strings_notification_entry_txt">சைடு சென்ஸை எப். பயன்படு.</string>
+    <string name="ss_strings_notification_title_txt">உங். சாதனத். ஒருகையால் பயன்படு.</string>
+    <string name="ss_strings_onehand_not_available_txt">ஒற்றைக் கைப் பயன்முறை தற்போது கிடைக்கவில்லை</string>
+    <string name="ss_strings_onehand_off_toast_txt">திரையில் ஒற்றைக் கைப் பயன்முறையை இயக்குவதன் மூலம் அதைப் பயன்படுத்தலாம்</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">இயல்புநிலை</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">மெதுவானது</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">மிக மெதுவானது</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">இருமுறை தட்டுதல் வேகத்தைச் சரிசெய்யவும்</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">இருமுறை தட்டுதலின் வேகம்</string>
+    <string name="ss_strings_parameter_slide_default_txt">இயல்புநிலை</string>
+    <string name="ss_strings_parameter_slide_long_txt">நீண்டது</string>
+    <string name="ss_strings_parameter_slide_short_txt">குறைவு</string>
+    <string name="ss_strings_parameter_slide_summary_txt">மேலே/கீழே நகர்த்தும் சைகையின் நீளத்தைச் சரிசெய்யவும்</string>
+    <string name="ss_strings_parameter_slide_title_txt">நகர்வின் நீளம்</string>
+    <string name="ss_strings_parameter_summary_txt">குறிப்புணர்வு உள்ளீட்டின் வேகத்தையும் நகர்வின் நீளத்தையும் சரிசெய்யலாம்</string>
+    <string name="ss_strings_parameter_title_txt">உணர்திறன்</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">பாப்-அப் சாளரங்களைப் பற்றிய கூடுதல் தகவல்</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">பிரதான திரையின் மேல் மூடப்பட்ட சாளரத்தில் மற்றொரு பயன்பாட்டைக் காண்பிக்கலாம், பயன்படுத்தலாம்</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">பாப்-அப் சாளரம்</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (நிறுவப்படவில்லை)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">தேர்ந்தெடுத்த பயன்பாட்டை(களை) சைடு சென்ஸ் மெனுவிலிருந்து நீக்கவா?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">பயன்பாட்டை(களை) நீக்கவும்</string>
+    <string name="ss_strings_remove_txt">நீக்கு</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">தேர்ந்தெடுத்த விட்ஜட்டை(களை) %s மெனுவிலிருந்து நீக்கவா?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">விட்ஜட்டை(களை) நீக்கு</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"உங்கள் சாதன உபயோகத்தின் அடிப்படையில் கணிக்கப்பட்ட முதல் 8 பயன்பாடுகள்/சுருக்குவழிகள் சைடு சென்ஸ் மெனுவில் காட்டப்பட்டுள்ளன.
+நீங்கள் விரும்பும் பயன்பாடுகள்/சுருக்குவழிகளைக் காட்ட விரும்பினால், அவற்றைக் கைமுறையாகக் கீழே உள்ள பட்டியலில் சேர்க்கலாம். உருப்படிகளின் அதிகபட்ச எண்ணிக்கை 12 ஆகும், எனினும் பரிந்துரைக்கப்படுவது செயல்பாட்டைப் பயன்படுத்தி கூடுதல் உருப்படிகளைச் சேர்க்கலாம்."</string>
+    <string name="ss_strings_select_app_description_txt">சைடு சென்ஸ் மெனு, சாதன உபயோகத்தின் அடிப்படையில் யூகித்து, 8 பயன்பாடுகள் வரை தானியங்காகக் காண்பிக்கும். உங்களுக்குப் பிடித்த பயன்பாடுகளையும் தேர்ந்தெடுக்கலாம். தேர்ந்தெடுத்த பயன்பாடுகளின் எண்ணிக்கை 8-க்கும் குறைவாக இருந்தால், மீதமுள்ளவற்றை சைடு சென்ஸ் பரிந்துரைக்கும்.</string>
+    <string name="ss_strings_select_app_txt">காண்பி. வேண். பயன்பா. தேர்ந்.</string>
+    <string name="ss_strings_select_widget_description_txt">சைடு சென்ஸ் மெனுவில் காண்பிக்க வேண்டிய விட்ஜட்களைச் சேர்க்கலாம், நீக்கலாம் அல்லது அனைத்து விட்ஜட்களின் வரிசையையும் மாற்றலாம்.</string>
+    <string name="ss_strings_select_widget_txt">விட்ஜட்களை. தேர்ந்தெடுக்கவும்</string>
+    <string name="ss_strings_settings_off_txt">முடக்கு</string>
+    <string name="ss_strings_settings_on_txt">இயக்கு</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">சைடு சென்ஸ் மெனுவில் காட்ட, சுருக்குவழிகளைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">பரிந்துரைக்கப்படுவது</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">இது சைடு சென்ஸ் மெனுவிற்கான சுருக்குவழி. இதைப் பயன்படுத்த, அமைப்புகளில் சைடு சென்ஸை இயக்க வேண்டும்.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">சைடு சென்ஸ்</string>
+    <string name="ss_strings_side_sense_menu_header_txt">சைடு சென்ஸ்</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">முதன்மைச் சாளரத்தில் (முழுத்திரை) காட்ட பயன்பாடுகளைத் தனிப்பயனாக்கவும்</string>
+    <string name="ss_strings_side_sense_menu_title_txt">சைடு சென்ஸ் மெனு</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%sஐப் பல-சாளரப் பயன்முறையில் பயன்படுத்த முடியாது</string>
+    <string name="ss_strings_side_sense_not_available_txt">இந்த அம்சத்தைத் தற்போது பயன்படுத்த முடியாது</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">தொட. செயலி தேர், பெட்டி. தட்.</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">பாப்-அ. சாள. தொட., பயன்.தேர்.</string>
+    <string name="ss_strings_side_sense_turned_off_txt">சைடு சென்ஸ் அணைக்கப்பட்டுள்ளது</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"திரையின் முனையில் இருமுறை தட்டுதல் அல்லது மேலே அல்லது கீழ்நோக்கி ஸ்லைடு செய்வதன் மூலம் மெனுக்கள் மற்றும் செயல்பாடுகளை அணுகலாம்.
+பயன்பாட்டைப் பயன்படுத்தும்போது கூட, முகப்பு திரைக்குத் திரும்பத் தேவையில்லாமல், இந்தச் சைகைகளை ஒரு கையால் விரைவாகவும் எளிதாகவும் செய்யலாம்.
+
+- இருமுறை தட்டுதல்: சைடு சென்ஸ் மெனுவைத் திறக்கும்
+- மேல்நோக்கி ஸ்லைடு செய்தல்: பல-சாளர மெனுவைத் திறக்கும்
+- கீழ்நோக்கி ஸ்லைடு செய்தல்: முந்தைய திரை (திரும்பிச் செல்)
+ஒவ்வொரு சைகைக்கும் ஒதுக்கப்பட்ட செயலை நீங்கள் தனிப்பயனாக்கலாம்."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"திரையின் பக்கவாட்டில் உள்ள பட்டியில் இருமுறை தட்டுதல் அல்லது மேலே அல்லது கீழ்நோக்கி ஸ்லைடு செய்வதன் மூலம் மெனுக்கள் மற்றும் செயல்பாடுகளை அணுகலாம்.
+பயன்பாட்டைப் பயன்படுத்தும்போது கூட, முகப்பு திரைக்குத் திரும்பத் தேவையில்லாமல், இந்தச் சைகைகளை ஒரு கையால் விரைவாகவும் எளிதாகவும் செய்யலாம்.
+
+- இருமுறை தட்டுதல்: சைடு சென்ஸ் மெனுவைத் திறக்கும்
+- மேல்நோக்கி ஸ்லைடு செய்தல்: பல-சாளர மெனுவைத் திறக்கும்
+- கீழ்நோக்கி ஸ்லைடு செய்தல்: முந்தைய திரை (திரும்பிச் செல்)
+ஒவ்வொரு சைகைக்கும் ஒதுக்கப்பட்ட செயலை நீங்கள் தனிப்பயனாக்கலாம்.
+
+*பட்டியின் நிலையை, அழுத்தி பிடித்து நகர்த்துவதன் மூலம் மாற்றலாம். மேலும், நீங்கள் திரையின் நடுவில் பட்டியை நகர்த்தினால், அது ஒரு வட்டமாக மாறும், அதை நீங்கள் விரும்பும் இடத்தில் வைக்கலாம். மேலே உள்ள சைகைகளைப் பயன்படுத்தி வட்டத்துடன் நீங்கள் தொடர்பு கொள்ளலாம், அது அவற்றுக்கு நீங்கள் வழங்கிய அதே செயல்களைக் கொண்டிருக்கும்."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">சைடு சென்ஸ் வழிகாட்டி பார்</string>
+    <string name="ss_strings_sidesense_guide_link_txt">சைடு சென்ஸ் பற்றிய மேலும் தகவல்</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">திரையின் முனையில் இருமுறை தட்டுதல் அல்லது மேலே அல்லது கீழ்நோக்கி ஸ்லைடு செய்வதன் மூலம் மெனுக்கள் மற்றும் செயல்பாடுகளை அணுகலாம்</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">திரையின் பக்கவாட்டில் உள்ள பட்டியில் இருமுறை தட்டுதல் அல்லது மேலே அல்லது கீழ்நோக்கி ஸ்லைடு செய்வதன் மூலம் மெனுக்கள் மற்றும் செயல்பாடுகளை அணுகலாம்</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">உங்கள் உபயோக வரலாற்றின் அடிப்படையில் பரிந்துரைக்கப்பட்ட பயன்பாடுகள் காண்பிக்கப்படுவதால், நீங்கள் விரைவாக ஒரு பயன்பாட்டைத் தொடங்கலாம். ஒற்றைக் கைப் பயன்முறை போன்ற அறிவிப்புகளையும் திறந்த அம்சங்களையும் நீங்கள் காண்பிக்கலாம்</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"உங்கள் உபயோக வரலாற்றின் அடிப்படையில் பரிந்துரைக்கப்பட்ட பயன்பாடுகள் காண்பிக்கப்படுவதால், நீங்கள் விரைவாக ஒரு பயன்பாட்டைத் தொடங்கலாம்.
+முழுத்திரைப் பயன்பாடுகளைத் தொடங்குவதுடன், மற்றொரு பயன்பாட்டின் மேல் வரும் சிறிய பாப்-அப் சாளரத்தில் தனியாக வேறொரு பயன்பாட்டையும் தொடங்கலாம்."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">சைடு சென்ஸ் அமைப்புகளை மாற்றவும்</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">ஓர் ஒற்றைச் செயலின் மூலம் எந்த நேரத்திலும் மெனுக்கள் மற்றும் வசதியான செயல்பாடுகளை அணுகலாம்</string>
+    <string name="ss_strings_subheader_custom_menus_txt">மெனு தனிப்பயனாக்கல்</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">சாளர மேலாளர் (மெனு)</string>
+    <string name="ss_strings_subheader_txt">சைகைகள்</string>
+    <string name="ss_strings_toucharea_height_max_txt">நீண்டது</string>
+    <string name="ss_strings_toucharea_height_min_txt">குறைவு</string>
+    <string name="ss_strings_toucharea_height_txt">நீளம்</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">நகர்த்திகளை மீட்டமை</string>
+    <string name="ss_strings_toucharea_summary_both_txt">இருபுறங்களிலும்</string>
+    <string name="ss_strings_toucharea_summary_left_txt">இடது பக்கத்தில்</string>
+    <string name="ss_strings_toucharea_summary_right_txt">வலது பக்கத்தில்</string>
+    <string name="ss_strings_toucharea_title_txt">இயக்கிய பக்கம்</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">அதிகம்</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">குறைவு</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">சைடு சென்ஸ் தொடுகை நிலையை குறிக்கின்ற வழிகாட்டியின் ஒளிபுகும் தன்மையைச் சரிசெய்யவும்</string>
+    <string name="ss_strings_toucharea_transparency_txt">ஒளிபுகும்நிலை</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">அதிகம்</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">குறைவு</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">நிலை</string>
+    <string name="ss_strings_transform_popup_title_txt">பாப்-அப் சாளரம்</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">சற்று மெதுவாக இருமுறை தட்டவும்</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">சற்று வேகமாக இருமுறை தட்டவும்</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">ஒரே இடத்தில் இருமுறை தட்டவும்</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">இருமுறை தட்டவும்</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"அடுத்த பக்க., இரு. தட்டு. பயிற்சி செய்.
+திரையின் முனையில் இருமுறை தட்டி எந்தத் திரையி. சைடு சென்ஸ் மெனு. திறக்கலாம், இதன் மூலம் முகப்புத் திரைக்குத் திரும்பாமலேயே பயன்பாடு. இடையில் மாறலாம், மேலும் பல. செய்."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">இருமுறை தட்டுதல்</string>
+    <string name="ss_strings_tutorial_finish_button_txt">வழிகாட்டியை விட்டு வெளியேறு</string>
+    <string name="ss_strings_tutorial_finish_text_txt">அமைப்புகளில் இருமுறை தட்டுதலின் வேகத்தையும் தேய்க்கும் நீளத்தையும் மாற்றலாம்.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">எல்லா வகுப்புகளையும் முடித்துவிட்டீர்கள்</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"இருமு. தட்டி. திரையின் இடது அல். வலது முனை. ஓரமாக உங். விர. தேய்த். சைடு சென்.பயிற்சி செய்யலாம்.
+குறிப்பு: இது பயிற்சி மட்டுமே, இதனால் சைடு சென்ஸ் மெனுவும் பிற அம்சங்களும் செயல்படுத்தப்படாது."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">சைடு சென்ஸை முயற்சிப்போம்</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">வகுப்பை முடி</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">திரையின் முனையைத் தொடவும், சாதன. முனை. அல்ல.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">சாதனத்தின் முனைக்குச் சற்று அருகில் தொடவும்</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">மீண்டும் பயிற்சி செய்ய, இந்தத் திரையை மூடி, மீண்டும் திறக்கவும்.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">வெற்றி!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">அடுத்த கட்டுரை</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"உங்கள் தொடுகையை சைடு சென்ஸ் கண்டறிந்த இடத்தைப் பார்ப்பீர்கள்.
+திரையின் முனையைப் பயன்படுத்தவும்."</string>
+    <string name="ss_strings_tutorial_next_txt">அடுத்து</string>
+    <string name="ss_strings_tutorial_previous_txt">முந்தைய</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">இந்த வகுப்பில் இருமுறை தட்டுதலைப் பயிற்சிசெய்க</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">இந்த வகுப்பில் கீழ்நோக்கித் தேய்த்தலைப் பயிற்சி செய்க</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">இந்த வகுப்பில் மேல்நோக்கி. தேய்த்தலைப் பயிற்சிசெய்க</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">கீழ்நோக்கி நகர்த்தவும்</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"இறுதியாக, கீழ்நோக்கித் தேய்த்தலை முயற்சி செய்யவும்.
+இதன் மூலம், உங். விரலால் ’பின்செல்’ பொத்தானை எட்ட முடியாதபோதும் சைடு சென்ஸைப் பயன்படுத்தி முந். திரைக்கு எளிதாகத் திரும்பலாம்."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">கீழ்நோக்கி நகர்த்துதல்</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">விரலை இன்னும் சற்று தூரம் நகர்த்தவும்</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">விரலைச் சற்று மெதுவாக நகர்த்தவும்</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">மேல்நோக்கி நகர்த்தவும்</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"அடுத்த பக்கத்தில், மேல்நோக்கித் தேய்த்தலைப் பயிற்சி செய்யலாம்.
+இந்தச் செயல்பாடு பல-சாளர மெனுவைக் காண்பிக்கும், இதை சைடு சென்ஸ் மெனுவைப் பயன்படுத்தி எந்தத் திரையிலிருந்தும் திறக்கலாம்."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">மேல்நோக்கி நகர்த்துதல்</string>
+    <string name="ss_strings_tutorial_start_txt">சைடு சென். வழிகாட். பார்.</string>
+    <string name="ss_strings_tutorial_try_now_txt">இப்போது முயற்சிக்கவும்</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">கேம் என்ஹான்சர் மெனுவிலிருந்து பாப்-அப் சாளரத்தைத் தொடங்குவதன் மூலம் நீங்கள் நண்பர்களுடன் அரட்டையடிக்கலாம் அல்லது விளையாடும் போது சமூக ஊடகங்களைப் பார்க்கலாம். கேம் என்ஹான்சருக்கான தனித்துவ அம்சங்கள் கிடைக்கும்.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">கேம் என்ஹான்சலிருந்து தொடங்கலாம்</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">திரையில் முனையில் நீங்கள் மேல்நோக்கி ஸ்லைடு செய்யும் போது காண்பிக்கப்படும் பல-சாளர மெனுவில், இரண்டே தட்டுகளில் இரண்டு பயன்பாடுகளைப் பிரிப்புத் திரையில் விரைவாகத் தொடங்கலாம்.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">சைட் சென்ஸ் பட்டியில் நீங்கள் மேல்நோக்கி ஸ்லைடு செய்யும் போது காண்பிக்கப்படும் பல-சாளர மெனுவில், இரண்டே தட்டுகளில் இரண்டு பயன்பாடுகளைப் பிரிப்புத் திரையில் விரைவாகத் தொடங்கலாம்.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">பல-சாளர மெனுவிலிருந்து பிரிப்புத் திரையைச் செயல்படுத்தவும்</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"பரிந்துரைக்கப்படும் பயன்பாட்டு அட்டைகளிலிருந்து மேல் மற்றும் கீழ் சாளரங்களுக்கான பயன்பாடுகளை உள்ளுணர்வுடன் தேர்ந்தெடுக்கலாம். காண்பிக்கப்படும் பயன்பாடுகள் உங்கள் பயன்பாட்டு வரலாற்றின் அடிப்படையில் பரிந்துரைக்கப்படுகின்றன.
+
+பல-சாளர சுவிட்சைக் காட்ட, பின்வரும் முறைகளைப் பயன்படுத்தவும்:
+- சமீபத்திய பயன்பாடுகள் திரையின் அடியில் உள்ள பல-சாளர சுவிட்ச் படவுருவைத் தட்டவும்
+- பிரிப்புத் திரையில் மேல் மற்றும் கீழ் சாளரங்களுக்கு இடையிலான எல்லையில் தட்டிய பின் தோன்றும் பல-சாளர சுவிட்ச் படவுருவில் தட்டவும்"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">பல-சாளர சுவிட்ச்சிலிருந்து பிரிப்புத் திரையைச் செயல்படுத்தவும்</string>
+    <string name="ss_strings_via_recents_guide_description_txt">அளவு மாற்றக்கூடிய பாப்-அப் சாளரத்தில் தொடங்க, சமீபத்திய பயன்பாடுகள் திரையில் ஒரு பயன்பாட்டைக் குறிப்பிடலாம்.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">சமீபத்திய பயன்பாடுகள் திரையிலிருந்து தொடங்கலாம்</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">சைட் சென்ஸ் மெனுவிலிருந்து அளவு மாற்றக்கூடிய பாப்-அப் சாளரத்தில் பயன்பாட்டைத் தொடங்கலாம்.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">சைடு சென்ஸ் மெனுவிலிருந்து தொடங்கு</string>
+    <string name="ss_strings_welcome_button_txt">தொடங்கு</string>
+    <string name="ss_strings_welcome_introduction_txt">திரை. பக்கவாட்டில் உள்ள சென்சாரை இருமுறை தட்டவும்</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"இரண்டு பயன்பாடு. ஒரேநேர. பார்க்கும் வகையில் திரை. பிரிக்கலாம். திரை. மேலும் கீழும் காண்பி. ஒரு பயன்பா. தேர்ந்தெ.
+திரையின் முனையிலுள்ள சைடு சென்ஸைப் பயன்படுத்தியும் பல-சாளர மெனுவைத் திறக்கலாம்."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"திரையைப் பிரித்து, இரண்டு பயன்பாடுகளை ஒரே நேரத்தில் பார்க்கலாம். மேலும் கீழும் காண். வேண்டிய பயன்பா. தேர்ந்தெடு.
+பல-சாளர மெனுவைத் திறக்க, திரையில் முனையில் உங்கள் விரலை மேல்நோக்கித் தேய்க்க."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">பல-சாளரம்</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 பல-சாளரம்</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"திரை. பக்கவா. சென்சார்., உங். சாதன. ஒரு கை. எளி. பயன். உத.
+இது பல வழி. செய., அதா. சைடு சென்ஸ் மெனு. பார்., இரு. தட்., முந். திரை. செல்., கீழ். தேய்., அல். பல-சாள. பய. மெனு. பார்., மேல். தேய்க்கலாம்."</string>
+    <string name="ss_strings_welcome_summary_txt">"சாதன உபயோக. அடிப்படையில் யூகிக்க. பயன்பாடு. காண்பிக்க, திரை. பக்கவாட்டி. சென்சாரை இருமுறை தட்டவும்.
+
+முந்தைய திரை. திரும்ப, விரலை மேல். அல். கீழ்நோக்கி. தேய்க்க."</string>
+    <string name="ss_strings_welcome_title_txt">சைடு சென்ஸ்</string>
+    <string name="ss_strings_window_manager_launcher_txt">சாளர மேலாளர்</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ஆஃப்</string>
+    <string name="v7_preference_on">ஆன்</string>
+</resources>

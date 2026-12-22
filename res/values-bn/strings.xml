@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">হোমে নেভিগেট করুন</string>
+    <string name="abc_action_bar_up_description">উপরে নেভিগেট করুন</string>
+    <string name="abc_action_menu_overflow_description">আরও বিকল্প</string>
+    <string name="abc_action_mode_done">হয়ে গেছে</string>
+    <string name="abc_activity_chooser_view_see_all">সবগুলি দেখুন</string>
+    <string name="abc_activitychooserview_choose_application">একটি অ্যাপ বেছে নিন</string>
+    <string name="abc_capital_off">বন্ধ আছে</string>
+    <string name="abc_capital_on">চালু করুন</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">মুছুন</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">সার্চ করুন…</string>
+    <string name="abc_searchview_description_clear">কোয়েরি মুছে ফেলুন</string>
+    <string name="abc_searchview_description_query">সার্চ কোয়েরি</string>
+    <string name="abc_searchview_description_search">সার্চ করুন</string>
+    <string name="abc_searchview_description_submit">কোয়েরি জমা দিন</string>
+    <string name="abc_searchview_description_voice">ভয়েস সার্চ করুন</string>
+    <string name="abc_shareactionprovider_share_with">শেয়ার করুন</string>
+    <string name="abc_shareactionprovider_share_with_application">%s-এর সাথে শেয়ার করুন</string>
+    <string name="abc_toolbar_collapse_description">সঙ্কুচিত করুন</string>
+    <string name="accessibility_work_profile_app_description">অফিসের %s অ্যাপ</string>
+    <string name="bottomsheet_action_collapse">আড়াল করুন</string>
+    <string name="bottomsheet_action_collapse_description">স্ক্রিনের নিচে অ্যাটাচ করা শিট আড়াল করুন</string>
+    <string name="bottomsheet_action_expand">বড় করুন</string>
+    <string name="bottomsheet_action_expand_description">স্ক্রিনের নিচে অ্যাটাচ করা শিট বড় করুন</string>
+    <string name="bottomsheet_action_expand_halfway">অর্ধেক প্রসারিত করুন</string>
+    <string name="bottomsheet_action_half_expand_description">স্ক্রিনের নিচে অ্যাটাচ করা শিট অর্ধেকটা বড় করুন</string>
+    <string name="bottomsheet_drag_handle_content_description">টেনে আনার হ্যান্ডেল</string>
+    <string name="bottomsheet_state_collapsed">আড়াল করা হয়েছে</string>
+    <string name="bottomsheet_state_expanded">বড় করা হয়েছে</string>
+    <string name="bottomsheet_state_half_expanded">অর্ধেকটা বড় করা হয়েছে</string>
+    <string name="call_notification_answer_action">উত্তর দিন</string>
+    <string name="call_notification_answer_video_action">ভিডিও</string>
+    <string name="call_notification_decline_action">বাতিল করুন</string>
+    <string name="call_notification_hang_up_action">কল কেটে দিন</string>
+    <string name="call_notification_incoming_text">ইনকামিং কল</string>
+    <string name="call_notification_ongoing_text">চালু থাকা কল</string>
+    <string name="call_notification_screening_text">ইনকামিং কল স্ক্রিনিং করা হচ্ছে</string>
+    <string name="character_counter_content_description">%2$dটির মধ্যে %1$dটি অক্ষর লেখা হয়েছে</string>
+    <string name="character_counter_overflowed_content_description">অক্ষরের সীমা %1$d এর %2$d অতিক্রম করেছে</string>
+    <string name="clear_text_end_icon_content_description">টেক্সট মুছুন</string>
+    <string name="copy">কপি করুন</string>
+    <string name="error_a11y_label">সমস্যা: সঠিক নয়</string>
+    <string name="error_icon_content_description">সমস্যা</string>
+    <string name="expand_button_title">উন্নত</string>
+    <string name="exposed_dropdown_menu_content_description">ড্রপ-ডাউন মেনু দেখুন</string>
+    <string name="icon_content_description">ডায়ালগ আইকন</string>
+    <string name="item_view_role_description">ট্যাব</string>
+    <string name="m3_loading_indicator_content_description">লোড করা হচ্ছে</string>
+    <string name="m3_overflow_linear_layout_button_content_description">ওভারফ্লো মেনু</string>
+    <string name="material_clock_toggle_content_description">AM অথবা PM বেছে নিন</string>
+    <string name="material_hour_24h_suffix">%1$s ঘণ্টা</string>
+    <string name="material_hour_selection">ঘণ্টা বেছে নিন</string>
+    <string name="material_hour_suffix">%1$sটা বাজে</string>
+    <string name="material_minute_selection">মিনিট বেছে নিন</string>
+    <string name="material_minute_suffix">%1$s মিনিট</string>
+    <string name="material_slider_range_end">রেঞ্জ শেষ</string>
+    <string name="material_slider_range_start">রেঞ্জ শুরু</string>
+    <string name="material_slider_value">মান</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">সময় ইনপুট দেওয়ার জন্য ঘড়ি মোডে যান।</string>
+    <string name="material_timepicker_hour">ঘণ্টা</string>
+    <string name="material_timepicker_minute">মিনিট</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">সময় বেছে নিন</string>
+    <string name="material_timepicker_text_input_mode_description">সময় ইনপুট দেওয়ার জন্য পাঠ্য ইনপুট মোডে যান।</string>
+    <string name="mtrl_badge_numberless_content_description">নতুন বিজ্ঞপ্তি</string>
+    <string name="mtrl_checkbox_state_description_checked">টিক চিহ্ন দেওয়া হয়েছে</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">আংশিকভাবে টিক চিহ্ন দেওয়া হয়েছে</string>
+    <string name="mtrl_checkbox_state_description_unchecked">টিক চিহ্ন দেওয়া নেই</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s সরিয়ে দিন</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$dটির বেশি নতুন বিজ্ঞপ্তি</string>
+    <string name="mtrl_picker_a11y_next_month">আগামী মাসে যান</string>
+    <string name="mtrl_picker_a11y_prev_month">আগের মাসে যান</string>
+    <string name="mtrl_picker_announce_current_range_selection">শুরুর তারিখ বাছুন: %1$s – সমাপ্তির তারিখ বাছুন: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">বর্তমান বাছাই: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">কোনওটিই নয়</string>
+    <string name="mtrl_picker_cancel">বাতিল করুন</string>
+    <string name="mtrl_picker_confirm">ঠিক আছে</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">তারিখ বেছে নিন</string>
+    <string name="mtrl_picker_date_header_unselected">বেছে নেওয়া তারিখ</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">শেষ হওয়ার তারিখ %1$s</string>
+    <string name="mtrl_picker_invalid_format">ভুল ফর্ম্যাট।</string>
+    <string name="mtrl_picker_invalid_format_example">উদাহরণ: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$s ফর্ম্যাটে লিখুন</string>
+    <string name="mtrl_picker_invalid_range">তারিখ সঠিক নয়।</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">বর্তমান বছর %1$d-এ নেভিগেট করুন</string>
+    <string name="mtrl_picker_navigate_to_year_description">নেভিগেট করে %1$d সালে যান</string>
+    <string name="mtrl_picker_out_of_range">নির্দিষ্ট তারিখের বাইরে: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">ক্যালেন্ডার ভিউ</string>
+    <string name="mtrl_picker_pane_title_year_view">বছরের ভিউ</string>
+    <string name="mtrl_picker_range_header_only_end_selected">শুরুর তারিখ – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – সমাপ্তির তারিখ</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">রেঞ্জ বেছে নিন</string>
+    <string name="mtrl_picker_range_header_unselected">শুরুর তারিখ - সমাপ্তির তারিখ</string>
+    <string name="mtrl_picker_save">সেভ করুন</string>
+    <string name="mtrl_picker_start_date_description">শুরু হওয়ার তারিখ %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">তারিখ</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">সমাপ্তির তারিখ</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">শুরুর তারিখ</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">আজ %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">ক্যালেন্ডার ইনপুট মোডে বদল করুন</string>
+    <string name="mtrl_picker_toggle_to_day_selection">ক্যালেন্ডার ভিউতে পাল্টান</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">টেক্সট ইনপুট মোডে বদল করুন</string>
+    <string name="mtrl_picker_toggle_to_year_selection">বছরের ভিউতে পাল্টান</string>
+    <string name="mtrl_timepicker_cancel">বাতিল করুন</string>
+    <string name="mtrl_timepicker_confirm">ঠিক আছে</string>
+    <string name="not_set">সেট করা হয়নি</string>
+    <string name="password_toggle_content_description">পাসওয়ার্ড দেখান</string>
+    <string name="preference_copied">\"%1$s\" ক্লিপবোর্ডে লিঙ্কটি কপি করা হয়েছে।</string>
+    <string name="search_menu_title">সার্চ করুন</string>
+    <string name="searchview_clear_text_content_description">টেক্সট মুছুন</string>
+    <string name="searchview_navigation_content_description">ফিরে যান</string>
+    <string name="settingslib_dismiss_button_content_description">বাতিল করুন</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">আড়াল করা হয়েছে</string>
+    <string name="settingslib_expressive_expanded_state_expanded">সম্পূর্ণ বড় করা হয়েছে</string>
+    <string name="settingslib_expressive_text_collapse">আড়াল করুন</string>
+    <string name="settingslib_expressive_text_expand">বড় করুন</string>
+    <string name="settingslib_spinner_item_not_selected">বেছে নেওয়া হয়নি</string>
+    <string name="settingslib_spinner_item_selected">বেছে নেওয়া হয়েছে</string>
+    <string name="side_sheet_accessibility_pane_title">সাইড শিট</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">পূর্বের স্ক্রীনে ফিরে যেতে আপনার আঙ্গুল স্লাইড করুন</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">এখানে আপনি অবস্থান, আকার এবং বারটির অস্পষ্টতা ফাইন টিউন করতে পারবেন। বারটি টিপে ধরে রেখে আপনি সেটি সরাসরি সরাতে পারবেন।</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">সাইড সেন্স বার কনফিগার করুন</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"সাইড সেন্স বার ব্যবহার করে মেনু বা কার্যকারিতাগুলি দেখা: ডিফল্ট হিসেবে, দুবার ট্যাপ করলে সাইড সেন্স মেনু দেখাবে, ওপরের দিকে স্লাইড করলে মাল্টি উইন্ডো মেনু দেখাবে, এবং নিচের দিকে স্লাইড করলে আগের স্ক্রিনে ফিরিয়ে নিয়ে যাবে। 
+বারটি স্পর্শ করে ধরে রেখে, তারপর সেটিকে টেনে, আপনি সেটিকে ওপরে বা নিচে, বা স্ক্রিনে আপনার পছন্দমতো যে কোনো জায়গায় সরাতে পারবেন।"</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"পর্দার প্রান্তে সাইড সেন্স বারে নিচের ইঙ্গিতসমূহ সম্পন্ন করে উপকারী ক্রিয়াগুলি সহজে অ্যাক্সেস করুন।
+- দুবার আলতো চাপা: সাইড সেন্স মেনুটি খোলে
+- ওপরের দিকে স্লাইড করা: মাল্টি-উইন্ডো মেনুটি খোলে
+- নিচের দিকে স্লাইড করা: পূর্ববর্তী স্ক্রীন (ফিরে যাওয়া)
+
+সাইড সেন্স মেনুটি আপনাকে দ্রুত অ্যাপগুলি খুলতে দেয়, সেইসাথে মূল পর্দার একদম ওপরে থাকা একটি পপ-আপ উইন্ডোতে অন্য একটি অ্যাপ প্রদর্শন করে।
+মাল্টি উইন্ডো মেনু থেকে আপনি পর্দাটি বিভক্ত করতে এবং শুধুমাত্র এক বা দুবার আলতো চেপে একই সময়ে দুটি অ্যাপ প্রদর্শন করতে পারবেন।"</string>
+    <string name="ss_sl_strings_guidance_txt">"সাইড সেন্সের স্ক্রীনে সাইড স্ক্রীনের বার আপনার যন্ত্রটিকে এক হাত দিয়ে ব্যবহার করা সহজ করে তোলে। আপনার যন্ত্র ব্যবহারের ভিত্তিতে পূর্বানুমান করা অ্যাপ্স দেখাতে দুবার আলতো চাপুন।
+
+পূর্ববর্তী স্ক্রীনে ফিরে যেতে বারে সাইড সেন্সের বারে আপনার আঙ্গুল সাইড করুন।"</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">টাচস্ক্রীনে পারস্পরিক ক্রিয়া করার সময় অপ্রত্যাশিত ক্রিয়াকলাপ প্রতিরোধ করতে বার লুকান ও সাইড সেন্স নিষ্ক্রিয় করুন</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">সাময়িকভাবে সাইড সেন্স নিষ্ক্রিয় করুন</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[সংকেত]
+আপনি সাইড সেন্স অঙ্গিভঙ্গিগুলির মধ্যে যেকোনো তিনটি কাজ (দুইবার আলতো চাপুন, স্লাইড আপ এবং স্লাইড ডাউন করা ) বরাদ্দ করতে পারেন। এই পরিবর্তন করতে, সেটিংস পর্দায় যান।
+
+[মাল্টি-উইন্ডো]
+এই নতুন মেনুটি আপনাকে বিভক্ত স্ক্রিনে দুটি অ্যাপ্লিকেশন প্রদর্শন করার জন্য নির্বাচন করতে অনুমতি প্রদান করে। আপনি এই বৈশিষ্ট্যটি একটি সাইড সেন্স অঙ্গিভঙ্গিতে বরাদ্দ করতে পারেন, অথবা হোম স্ক্রীনে এর মধ্যে একটি শর্টকাট যোগ করতে পারেন।"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[সংকেত]
+আপনি তিনটি যেকোন সাইড সেন্স সংকেতগুলির মধ্যে ক্রিয়াকলাপ বরাদ্দ করতে পারেন (দুবার আলতো চাপুন, উপরদিকে স্লাইড করুন এবং নীচেরদিকে স্লাইড করুন)। এটি পরিবর্তন করতে, সেটিংস পর্দায় যান।
+
+[21:9 মাল্টি-উইন্ডো]
+এই নতুন মেনুটি আপনাকে স্প্লিট স্ক্রিনে প্রদর্শনের জন্য দুটি অ্যাপ নির্বাচন করতে দেয়। আপনি এই বৈশিষ্ট্যটি একটি সাইড সেন্স সংকেত বরাদ্দ করতে পারেন, অথবা হোম স্ক্রীনে এটিতে একটি শর্টকাট যোগ করতে পারেন।"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">সাইড সেন্সের নতুন বৈশিষ্ট্য</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">বিস্তারিত দেখতে এখানে আলতো চাপুন</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">নতুন বৈশিষ্ট্যগুলি যোগ করা হয়েছে</string>
+    <string name="ss_sl_strings_parameter_title_txt">ইঙ্গিতের সংবেদনশীলতা</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">দীর্ঘ</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">কম</string>
+    <string name="ss_sl_strings_toucharea_height_txt">দৈর্ঘ্য</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">স্লাইডার রিসেট করুন</string>
+    <string name="ss_sl_strings_toucharea_title_txt">সাইড সেন্স বার দেখান</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">বেশি</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">কম</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">স্বচ্ছতা</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">বেশি</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">কম</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">আপনি স্পর্শ করে এবং ধরে রাখার মাধ্যমে স্পর্শ অবস্থান নির্দেশিকাটি সমন্বয় করতে পারেন, তারপরে এটি উপরে ও নিচে টেনে আনতে পারেন, বা স্ক্রিনে আপনার পছন্দের যে কোনো জায়গায় সরাতে পারবেন।</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">অবস্থান</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">প্রস্থ</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">সংকীর্ণ</string>
+    <string name="ss_sl_strings_toucharea_width_txt">প্রস্থ</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">এই বারে দুবার আলতো চাপার চেষ্টা করুন</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"আপনি পর্দা বিভক্ত করে একবা.. দুটি অ্যাপ প্রদর্শন কর.. পারেন। পর্দার উপরের এবং নীচের অংশে আপনি যে অ্যাপ.. প্রদর্শন করতে চান তা নির্বাচন করুন।
+পর্দার পাশে সাইড সেন্স বারটি ব্যবহার করে আপনি মাল্টি উইন্ডোতে একটি মেনু খুলতে পারেন।"</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"আপনি স্ক্রীন বিভাজিত করে একসাথে দুটো অ্যাপ প্রদর্শন করতে পারেন। স্ক্রীনের উপরে ও অর্ধেক নীচে আপনি যেখানে অ্যাপটি প্রদর্শন করতে চান সেই স্থানটি নির্বাচন করুন।
+মাল্টি-উইন্ডো মেনু খুলতে সাইড সেন্স বারের উপরের দিকে আপনার আঙ্গুল স্লাইড করুন।"</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"দুবার আলতো চেপে অথবা পর্দার প্রান্তে সাইড সেন্স বারে ওপরে/নিচের দিকে স্লাইড করে আপনি সহজে উপকারী ক্রিয়াগুলি অ্যাক্সেস করতে পারবেন।
+
+সাইড সেন্স মেনু যেটি সুপারিশকৃত অ্যাপ আইকনগুলির একটি তালিকা থাকা বারটি দুবার আলতো চাপলে খোলে যাতে আপনি দ্রুত অ্যাপগুলি খুলতে পারেন।"</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"আপনার যন্ত্র ব্যবহারের ভিত্তিতে পূর্বানুমান করা অ্যাপ্স দেখাতে স্ক্রীনের সাইডে বারে দুবার আলতো চাপুন। 
+
+পূর্ববর্তী স্ক্রীনে ফিরে যেতে সাইড সেন্সে আপনার আঙ্গুল সাইড করুন।"</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">মাল্টি-উইন্ডোর নীচের অংশ। আপনি এখন মাল্টি-উইন্ডোর নীচের অংশে প্রদর্শনের জন্য একটি অ্যাপ নির্বাচন করতে পারবেন।</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">মাল্টি-উইন্ডোর উপরের অংশ। আপনি এখন মাল্টি-উইন্ডোর উপরের অংশে প্রদর্শনের জন্য একটি অ্যাপ নির্বাচন করতে পারবেন।</string>
+    <string name="ss_strings_active_side_subheader_txt">সাইড সক্রিয় করুন</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">অ্যাপ/শর্টকাট নির্বাচন করুন</string>
+    <string name="ss_strings_add_app_txt">একটি অ্যাপ যোগ করুন</string>
+    <string name="ss_strings_add_widget_txt">একটি উইডগেট যোগ করুন</string>
+    <string name="ss_strings_already_launched_toast">অ্যাপ আগে থেকেই খোলা</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"এই ইঙ্গিতে কোনও অ্যাপ/শর্টকাট বরাদ্দ করা নেই।
+
+পরবর্তী স্ক্রীনে এই ইঙ্গিতটি বরাদ্দ করতে একটি অ্যাপ/শর্টকাট নির্বাচন করুন।"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">অ্যাপ/শর্টকাট অনুপলভ্য</string>
+    <string name="ss_strings_app_name_txt">সাইড সেন্স</string>
+    <string name="ss_strings_app_not_available_txt">এই অ্যাপটি উপলভ্য নয়</string>
+    <string name="ss_strings_assist_entry_txt">Xperia সবটা ব্যবহার করতে এখানে চাপুন</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">স্বয়ংক্রিয়</string>
+    <string name="ss_strings_back_operation_summary_txt">পূর্বের পেনে ফিরতে আপনার স্ক্রীনের পাশে সেন্সরের সাথে আপনার আঙ্গুল স্লাইড করুন</string>
+    <string name="ss_strings_back_operation_title_txt">পিছনে যান</string>
+    <string name="ss_strings_button_activate_txt">চালু করুন</string>
+    <string name="ss_strings_configure_toucharea_description_txt">সাইড সেন্স স্বয়ংক্রিয়ভাবে ব্যবহারকারীর দ্বারা স্পর্শ করা অবস্থানটি সনাক্ত করে।</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">যেখানে সাইড সেন্স কাজ করবে এবং কিভাবে আপনার স্পর্শ সনাক্ত করবে তার জন্য একটি অবস্থান সেট করুন</string>
+    <string name="ss_strings_configure_toucharea_title_txt">স্পর্শ অবস্থান কনফিগার করুন</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"আপনি কি সাইড সেন্স বন্ধ করতে চান?
+
+আপনি পরে এটি সেটিংসের মধ্যে আবার চালু করতে পারেন।"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">বন্ধ করুন</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">সাইড সেন্স দুবার আলতো চাপের পুনরাবৃত্তি শনাক্ত করেছে</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"সাইড সেন্স বর্তমানে অনুপলভ্য।
+আবার সাইড সেন্স ব্যবহার করতে এই সেটিংটি চালু করুন।"</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">আপনি এখন সাইড সেন্স ব্যবহার করতে পারেন</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">এই ক্রিয়াটি ব্যবহার করতে, পরবর্তী পর্দায় \"সাইড সেন্স\" > \"অন্যান্য অ্যাপের উপরে দেখুন\" চালু করুন।</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">এমনকি বারটি যখন লুকায়িত থাকে তখন হোম স্ক্রীনে উইন্ডো পরিচালকের মতো শর্টকাটগুলি থেকে আপনি মেনুটি প্রদর্শন করতে পারবেন।</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">সাইড সেন্স বার ব্যবহার করুন</string>
+    <string name="ss_strings_enabled_app_summary_txt">প্রতিটি অ্যাপের জন্য সাইড সেন্স বার দেখাতে হবে না লুকাতে হবে তা আপনি বেছে নিতে পারবেন</string>
+    <string name="ss_strings_enabled_app_title_txt">সাইড সেন্স বার ব্যবহার করা অ্যাপ বাছুন</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">পপ-আপ উইন্ডো বন্ধ করে আবার চেষ্টা করুন</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">স্পর্শ করা অবস্থান</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">নিজে থেকে</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">কিছু নির্বাচন করা হয়নি</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">অ্যাপ/শর্টকাট শুরু করুন</string>
+    <string name="ss_strings_gesture_category_general_txt">সাধারণ</string>
+    <string name="ss_strings_gesture_category_menu_txt">মেনু</string>
+    <string name="ss_strings_gesture_category_other_txt">অন্যান্য</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">শর্টকাট</string>
+    <string name="ss_strings_gesture_double_tap_txt">"দু'বার আলতো চাপুন"</string>
+    <string name="ss_strings_gesture_dualdrive_txt">মাল্টি-উইন্ডো স্যুইচ খুলুন</string>
+    <string name="ss_strings_gesture_home_txt">হোম স্ক্রীনে যান</string>
+    <string name="ss_strings_gesture_last_used_app_txt">সর্বশেষ ব্যবহৃত অ্যাপ্লিকেশনটি খুলুন</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">মাল্টি-উইন্ডো মেনু খুলুন</string>
+    <string name="ss_strings_gesture_navigate_back_txt">আগের স্ক্রীনে ফিরে যান</string>
+    <string name="ss_strings_gesture_none_txt">কিছু করে না</string>
+    <string name="ss_strings_gesture_notification_panel_txt">বিজ্ঞপ্তি প্যানেল খুলুন</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">এক-হাতের মোড সক্রিয় করুন</string>
+    <string name="ss_strings_gesture_recent_apps_txt">সম্প্রতি ব্যবহৃত অ্যাপ্লিকেশন খুলুন</string>
+    <string name="ss_strings_gesture_screenshot_txt">স্ক্রীনশট নিন</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">সাইড সেন্স মেনু খুলুন</string>
+    <string name="ss_strings_gesture_slide_down_txt">নীচেরদিকে স্লাইড করুন</string>
+    <string name="ss_strings_gesture_slide_up_txt">উপরদিকে স্লাইড করুন</string>
+    <string name="ss_strings_gesture_summary_txt">ইঙ্গিতসমূহ দিয়ে সক্রিয় করা যেতে পারে এমন উপকারী ক্রিয়াগুলি কাস্টোমাইজ করুন। উদাহরণস্বরূপ, আপনি একটি ক্রিয়ার মাধ্যমে স্ক্রীনশটগুলি নিতে বা অ্যাপগুলি খুলতে পারবেন।</string>
+    <string name="ss_strings_gesture_title_txt">ইঙ্গিতের ক্রিয়া বরাদ্দকরণ</string>
+    <string name="ss_strings_guidance_entry_txt">সাইড সেন্স সম্বন্ধে আরও জানতে আলতো চাপুন</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">স্ক্রীনের পাশের সেন্সরগুলি আপনার ডিভাইসটি এক হাত দিয়ে ব্যবহার করতে সহজ করে তোলে। স্বাভাবিকভাবে, আপনার ডিভাইস ব্যবহারের উপর ভিত্তি করে দুবার আলতো চাপলে প্রত্যাশিত অ্যাপ্সগুলি দেখায়, উপরে স্লাইড করলে মাল্টি-উইন্ডো মোডে পরিবর্তিত হয় এবং নীচে স্লাইড করলে পূরবর্তী স্ক্রীনে ফিরে যায়।</string>
+    <string name="ss_strings_guidance_txt">"স্ক্রীনের সাইডে সেন্সর আপনার যন্ত্রটিকে এক হাতে ব্যবহার করা সহজ করে। আপনার যন্ত্র ব্যবহারের ভিত্তিতে পূর্বানুমান করা অ্যাপ্লিকেশন দেখাতে দুবার-আলতো চাপুন। 
+
+আপনার পূর্বের স্ক্রীনে ফিরতে উপরে বা নীচে আপনার আঙ্গুল স্লাইড করুন।"</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">আপনি সেটিংস > অপারেটিং ও ভিউ > মাল্টিটাস্কিং ব্যবহারের নির্দেশিকা থেকে যে কোনো সময় এই নির্দেশিকাটি আবার দেখতে পারবেন</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">আপনি সেটিংস > উপস্থিতি > মাল্টিটাস্কিং ব্যবহারের নির্দেশিকা থেকে যে কোনো সময় এই নির্দেশিকাটি আবার দেখতে পারবেন</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">স্ক্রিন স্প্লিট করা এবং সাইড সেন্স ক্রিয়ার ব্যাখ্যাগুলি দেখুন</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">স্ক্রিন স্প্লিট করা, পপ-আপ উইন্ডো, এবং সাইড সেন্স ক্রিয়ার ব্যাখ্যাগুলি দেখুন</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">মাল্টিটাস্কিং ব্যবহারের নির্দেশিকা</string>
+    <string name="ss_strings_guide_top_title_txt">মাল্টিটাস্কিং নির্দেশিকা</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">সাইড সেন্স মেনু থেকে আপনি সরাসরি হেডফোন সেটিংস নিয়ন্ত্রণ করতে পারবেন</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">হেডফোন নিয়ন্ত্রণগুলি যোগ করুন</string>
+    <string name="ss_strings_hpc_notification_content_txt">সাইড সেন্স মেনু থেকে আপনি সরাসরি হেডফোন সেটিংস নিয়ন্ত্রণ করতে পারবেন</string>
+    <string name="ss_strings_hpc_notification_title_txt">সহজে আপনার হেডফোন সেটিংস সুবিন্যস্ত করে</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">পরবর্তী স্ক্রিনে সাইড সেন্স চালু করুন</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">যোগ করুন</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">এখানে একটি হেডফোন নিয়ন্ত্রণ প্যানেল যোগ করবেন?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">যন্ত্রের প্রান্ত একটি কেস দ্বারা কভার করার মত পরিস্থিতির জন্য এটি পর্দার উপর সাইড সেন্স পরিচালন সক্রিয় করে</string>
+    <string name="ss_strings_inside_toucharea_title_txt">পর্দার ভিতরের প্রান্তে পরিচালনা করুন</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">অ্যাপ্স-অনুমানের সঠিকতা ভাল করতে এখানে চাপুন</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">সাইড সেন্স মেনুতে প্রদর্শনের জন্য অ্যাপ্সের পূর্বানুমানের যথার্থতা উন্নত করতে অবস্থানের তথ্য ব্যবহারের অনুমতি দিন</string>
+    <string name="ss_strings_intelligence_engine_title_txt">পূর্বানুমানের সঠিকতা উন্নত করুন</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">তালা লাগানো স্ক্রিনে সাইড সেন্স সক্রিয় করুন</string>
+    <string name="ss_strings_lockscreen_txt">লক স্ক্রিনে সাইড সেন্সের মেনু প্রদর্শন করে</string>
+    <string name="ss_strings_longtouch_timer_long_txt">ধীরে</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">খুব ধীরে</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">ডিফল্ট</string>
+    <string name="ss_strings_longtouch_timer_short_txt">দ্রুত</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">দণ্ড বা ভাসমান আইকনটিকে সরাতে সক্ষম করার আগে স্পর্শ করা ও ধরে রাখার আবশ্যক সময়টি কমাতে একটি দ্রুততর বিকল্প নির্বাচন করুন</string>
+    <string name="ss_strings_longtouch_timer_title_txt">স্লাইডের গতি</string>
+    <string name="ss_strings_main_and_popup_tab_txt">মূল এবং পপ-আপ</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"দ্রুত, সাময়িক অপারেশনগুলির জন্য উপযুক্ত।
+নিচের কেসটির মতো, একটি ঘোষণা থেকে আপনি একটি সর্বাধিক করা পপ-আপ উইন্ডো লঞ্চ করতে পারবেন:
+1. মুখ্য স্ক্রিনে একটি ব্রাউজার দেখার সময়, আপনি একটি ইমেল ঘোষণা পেলেন।
+2. একটি পপ-আপ উইন্ডোতে আপনি ইমেল অ্যাপটি লঞ্চ করলেন।
+3. আপনি ইমেলটি পড়লেন এবং তার উত্তর দিলেন।
+4. আপনি পপ-আপ উইন্ডোটি বন্ধ করলেন এবং মুখ্য স্ক্রিনটি তার প্রকৃত অবস্থায় ফিরে গেল।
+
+*ধাপ 1 এ, বিভক্ত স্ক্রিনে ভিডিও এবং একটি ব্রাউজারের মতো দুটি অ্যাপ ব্যবহার করলে, ধাপ 4 এ আপনি মুখ্য স্ক্রিনে ফিরে গেলে ওই দুটি অ্যাপের অবস্থাটি সংরক্ষণ করা হবে।"</string>
+    <string name="ss_strings_menu_all_apps_txt">সমস্ত অ্যাপ্লিকেশান</string>
+    <string name="ss_strings_menu_more_apps_txt">আরও অ্যাপ্লিকেশন</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_menu_not_available_txt">সাইড সেন্স এখন ব্যবহার করা যাবে না</string>
+    <string name="ss_strings_menu_notification_txt">ঘোষণা</string>
+    <string name="ss_strings_menu_onehand_txt">এক-হাতের মোড</string>
+    <string name="ss_strings_menu_screenshot_txt">স্ক্রীনশট নিন</string>
+    <string name="ss_strings_menu_settings_txt">উন্নত</string>
+    <string name="ss_strings_multi_window_add_pair_txt">এক জোড়া অ্যাপ যোগ করুন</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">কোনো অ্যাপ নির্বাচন করা নেই</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">নীচ</string>
+    <string name="ss_strings_multi_window_cancel_txt">মাল্টি-উইন্ডো থেকে প্রস্থান</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">অ্যাপের এই যুগ্মকরণগুলো মাল্টি-উইন্ডো মেনুতে প্রদর্শিত হবে। আপনি নিজেই এই যুগ্মকরণ তৈরি করতে পারবেন। এই তিনটির মধ্যে আপনি যে যুগ্মকরণটি তৈরি করবেন না সেটি আপনার অ্যাপ ব্যবহারের মাল্টি-উইন্ডোর ভিত্তিতে প্রস্তাবিত হবে।</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">আপনি যে অ্যাপগুলো ঘন ঘন ব্যবহার করেন সেই অ্যাপের যুগ্মকরণের শর্টকাট তৈরি করতে পারবেন। সেগুলো মাল্টি-উইন্ডো মেনুতে প্রদর্শিত হবে।</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">যুগ্মকরণ সেটিংস</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">এটি মাল্টি-উইন্ডো মেনুর একটি সংক্ষিপ্ত পথ। যেহেতু এই মেনু সাইড সেন্স প্রক্রিয়াগুলির অন্যতম একটি প্রক্রিয়া, তাই এটি ব্যবহার করার জন্য সেটিংসে সাইড সেন্স সক্ষম করা আবশ্যক।</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">সেটিং-এ যান</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_multi_window_done_txt">সংরক্ষণ করুন</string>
+    <string name="ss_strings_multi_window_launcher_txt">মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">পরিবর্তন করুন</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">অ্যাপ নির্বাচন করুন</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">আপনি আপনার প্রিয় অ্যাপগুলি থেকে দুটির একটি সেট একটি জোড়া হিসেবে সেট করতে পারেন যাতে একবার আলতো চেপে আপনি দুটোই খুলতে পারেন</string>
+    <string name="ss_strings_multi_window_menu_title_txt">মাল্টি-উইন্ডো মেনু</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s ব্যবহারের সময়ে এই প্রক্রিয়াটি ব্যবহার করতে পারবেন না</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">মাল্টি উইন্ডো মেনু থেকে নির্বাচিত জোড়া(গুলি)কি মুছবেন?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">জোড়া(গুলি)মুছুন</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">সাইড সেন্স মেনু</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">নীচের উইন্ডোতে দেখানোর জন্য অ্যাপ্স নির্বাচন করুন</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">উপরের উইন্ডোতে দেখানোর জন্য অ্যাপ্স নির্বাচন করুন</string>
+    <string name="ss_strings_multi_window_swap_land_txt">উইন্ডোজ বদলা-বদলি</string>
+    <string name="ss_strings_multi_window_swap_txt">উইন্ডোজ বদলা-বদলি</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_multi_window_top_app_txt">উপর</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"একই সময়ে দুটি অ্যাপ প্রদর্শন এবং নিয়ন্ত্রণ করতে আপনি স্ক্রিনটিকে বিভক্ত করতে পারেন।
+উদাহরণস্বরূপ, নিচের অংশে একটি পূর্ণ আকারের ওয়েব পৃষ্ঠা স্ক্রোল করার সময় স্ক্রিনের ওপরের অংশে একটি উল্লম্ব ভিডিও দেখে আপনি লম্বা স্ক্রিনের সুবিধা নিতে পারেন।
+
+*কিছু অ্যাপ স্ক্রিন স্প্লিট করাকে সমর্থন নাও করতে পারে"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">স্প্লিট স্ক্রিন (মাল্টি-উইন্ডো) সম্পর্কে আরো</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">একই সময়ে দুটি অ্যাপ প্রদর্শন করে লম্বা স্ক্রিনের সুবিধা নিন</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">স্ক্রিন স্প্লিট করুন (মাল্টি-উইন্ডো)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"সাইড সেন্স মেনুর সদৃশ প্রস্তাবিত অ্যাপগুলি দেখানো হয়, যাতে আপনি স্প্লিট স্ক্রিনে দ্রুত দুটি অ্যাপ লঞ্চ করতে পারেন।
+মেনুর ঠিক পরের বক্সটিতে আলতো চেপে এবং তারপর একটি অ্যাপ আইকনে আলতো চেপে ওপরে এবং নিচে অ্নিআপনি কোন অ্যাপ প্রদর্শন করতে চান তা নির্দিষ্ট করতে পারবেন।"</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">সাইড সেন্স এবং মাল্টি উইন্ডো মেনু সম্পর্কে আরো</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">মাল্টি-উইন্ডো মেনু</string>
+    <string name="ss_strings_mute_dialog_title_txt">সাইড সেন্স বার নিঃশব্দ করুন</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"ফোকাস চালু করতে বা নির্দিষ্ট কিছু অ্যাপ নেভিগেট করা সহজতর করতে ওই অ্যাপগুলিতে সাইড সেন্স বার লুকাতে হবে কিনা তা আপনি বেছে নিতে পারবেন।
+
+একটি অ্যাপ ব্যবহারের সময় সাইড সেন্স লুকাতে, পরবর্তী পর্দার তালিকা থেকে ওই অ্যাপের সুইচটি বন্ধ করুন।"</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">সেটিংস > ডিসপ্লে > সাইড সেন্স > সাইড সেন্স বার ব্যবহার করা অ্যাপগুলি নির্বাচন করুন থেকে আপনি যে কোনও সময় এই সেটিংগুলি পরিবর্তন করতে পারবেন</string>
+    <string name="ss_strings_mute_title_txt">সাইড সেন্স নিঃশব্দ</string>
+    <string name="ss_strings_not_available_landscape_txt">এই ক্রিয়াটি ল্যান্ডস্কেপ মোডে ব্যবহার করতে, প্রথমে এটি পোর্ট্রেট মোডে লঞ্চ করুন</string>
+    <string name="ss_strings_notification_content_txt">আরও জানতে এখানে আলতো চাপুন</string>
+    <string name="ss_strings_notification_entry_txt">সাইড সেন্স কিভাবে ব্যবহার করবেন</string>
+    <string name="ss_strings_notification_title_txt">এক হাত দিয়ে আপনার যন্ত্র ব্যবহার করুন</string>
+    <string name="ss_strings_onehand_not_available_txt">এক হাতের মোড এখন উপলভ্য নেই</string>
+    <string name="ss_strings_onehand_off_toast_txt">ডিসপ্লেতে এটি চালু করে এক হাতের মোড ব্যবহার করা যেতে পারে</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">ডিফল্ট</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">ধীরে</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">খুব ধীরে</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">দুইবার-আলতো চাপার গতি সমন্বয় করুন</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">দুবার-আলতো চাপার গতি</string>
+    <string name="ss_strings_parameter_slide_default_txt">ডিফল্ট</string>
+    <string name="ss_strings_parameter_slide_long_txt">দীর্ঘ</string>
+    <string name="ss_strings_parameter_slide_short_txt">কম</string>
+    <string name="ss_strings_parameter_slide_summary_txt">স্লাইডিং-এর উপর/নীচের দৈর্ঘ্য সমন্বয় করুন</string>
+    <string name="ss_strings_parameter_slide_title_txt">স্লাইডের দৈর্ঘ্য</string>
+    <string name="ss_strings_parameter_summary_txt">ইঙ্গিত ইনপুটের গতি ও স্লাইডের দৈর্ঘ্য সমন্বয় করুন</string>
+    <string name="ss_strings_parameter_title_txt">সংবেদনশীলতা</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">পপ-আপ উইন্ডোগুলি সম্পর্কে আরো</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">মুখ্য স্ক্রিনের একদম ওপরে থাকা একটি উইন্ডোতে আপনি অন্য একটি অ্যাপ প্রদর্শন এবং ব্যবহার করতে পারবেন</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">পপ-আপ উইন্ডো</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ইনস্টল করা নেই)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">সাইড সেন্স মেনু থেকে নির্বাচিত অ্যাপ (গুলি) মুছবেন?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">অ্যাপ(গুলি) মুছুন</string>
+    <string name="ss_strings_remove_txt">মুছুন</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">%s মেনু থেকে নির্বাচিত উইডগেট (গুলি) মুছবেন?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">উইডগেট (গুলি) মুছুন</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"আপনার যন্ত্র ব্যবহারের ভিত্তিতে পূর্বানুমান করা সেরা 8টি অ্যাপ/শর্টকাট সাইড সেন্স মেনুতে দেখানো হয়।
+আপনি আপনার পছন্দের আপ/শর্টকাটগুলি দেখাতে চাইলে, নিচের তালিকায় আপনি সেগুলি ম্যানুয়ালি যোগ করতে পারেন। সর্বাধিক আইটেম হল 12, কিন্তু প্রস্তাবিত ক্রিয়া ব্যবহার করে আরও বেশি আইটেম যোগ করা যেতে পারে।"</string>
+    <string name="ss_strings_select_app_description_txt">সাইড সেন্স আপনার ডিভাইস ব্যবহারের পূর্বানুমানের ভিত্তিতে মেনু স্বয়ংক্রিয়ভাবে 8টি অ্যাপ দেখায়। আপনি এছাড়া আপনার পছন্দমত অ্যাপ্স নির্বাচন করতে পারবেন। নির্বাচিত অ্যাপ্সের সংখ্যা 8 এর কম হলে, সাইড সেন্স বাকি অ্যাপের পরামর্শ দেবে।</string>
+    <string name="ss_strings_select_app_txt">প্রদর্শনের জন্য অ্যাপ্স নির্বাচন করুন</string>
+    <string name="ss_strings_select_widget_description_txt">সাইড সেন্স মেনুতে আপনি যেগুলি প্রদর্শন করতে চান সেই উইডগেটগুলির ক্রম আপনি যোগ করতে, মুছতে বা পরিবর্তন করতে পারবেন।</string>
+    <string name="ss_strings_select_widget_txt">উইডগেটগুলি নির্বাচন করুন</string>
+    <string name="ss_strings_settings_off_txt">বন্ধ</string>
+    <string name="ss_strings_settings_on_txt">চালু</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">সাইড সেন্স মেনুতে দেখাতে শর্টকাটগুলি নির্বাচন করুন</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">প্রস্তাবিত</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">এটি সাইড সেন্স মেনুর একটি শর্টকাট।এটি ব্যবহার করার জন্য সেটিংসে সাইড সেন্স সক্রিয় করা আবশ্যক।</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">সাইড সেন্স</string>
+    <string name="ss_strings_side_sense_menu_header_txt">সাইড সেন্স</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">মূল উইন্ডোর (পূর্ণ পর্দা) কোন অ্যাপগুলি দেখানো হয় তা কাস্টোমাইজ করুন</string>
+    <string name="ss_strings_side_sense_menu_title_txt">সাইড সেন্স মেনু</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s মাল্টি-উইন্ডো-এর সাহায্যে ব্যবহার করা যাবে না</string>
+    <string name="ss_strings_side_sense_not_available_txt">এই বৈশিষ্ট্য এখন ব্যবহার করা যাবে না</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">লঞ্চ করতে একটি অ্যাপ বেছে নিতে বক্সে আলতো চাপুন</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">একটি পপ-আপ উইন্ডোতে লঞ্চ করার জন্য একটি অ্যাপ নির্বাচন করুন</string>
+    <string name="ss_strings_side_sense_turned_off_txt">সাইড সেন্স বন্ধ হয়েছে</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"স্ক্রিনের প্রান্তে দুবার আলতো চেপে অথবা ওপরে বা নিচের দিকে স্লাইড করে মেনু এবং ক্রিয়াগুলি অ্যাক্সেস করুন।
+এমনকি একটি অ্যাপ ব্যবহার করার সময়, হোম স্ক্রীনে ফিরে না এসেই আপনি এক হাতে দ্রুত এবং সহজে এই ইঙ্গিতগুলি সম্পাদন করতে পারবেন।
+
+- দুবার আলতো চাপা: সাইড সেন্স মেনুটি খোলে
+- ওপরের দিকে স্লাইড করা: মাল্টি-উইন্ডো মেনুটি খোলে
+- নিচের দিকে স্লাইড করা: পূর্ববর্তী স্ক্রিন (ফিরে যাওয়া)
+প্রতিটি ভঙ্গিমায় বরাদ্দ কার্যটি আপনি কাস্টোমাইজ করতে পারবেন।"</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"দুবার আলতো চেপে অথবা স্ক্রিনের পাশে ওপরে বা নিচের দিকে স্লাইড করে মেনু এবং ক্রিয়াগুলি অ্যাক্সেস করুন।
+এমনকি একটি অ্যাপ ব্যবহার করার সময়, হোম স্ক্রীনে ফিরে না এসেই আপনি এক হাতে দ্রুত এবং সহজে এই ইঙ্গিতগুলি সম্পাদন করতে পারবেন।
+
+- দুবার আলতো চাপা: সাইড সেন্স মেনুটি খোলে
+- ওপরের দিকে স্লাইড করা: মাল্টি-উইন্ডো মেনুটি খোলে
+- নিচের দিকে স্লাইড করা: পূর্ববর্তী স্ক্রিন (ফিরে যাওয়া)
+প্রতিটি ইঙ্গিতে অর্পিত ক্রিয়াটি আপনি কাস্টোমাইজ করতে পারবেন।
+
+*বারটি টিপে ধরে রেখে এবং সেটি সরিয়ে সেটির অবস্থান পরিবর্তন করুন। উপরন্তু, বারটি আপনি স্ক্রিনের মাঝখানের দিকে সরালে, সেটি একটি বৃত্তে পরিণত হবে যা আপনি যেখানে চাইবেন সেখানে স্থাপন করা যাবে। আপনি ওপরের ইঙ্গিত ব্যবহার করে বৃত্তটির সাথে ইন্ট্যার‍্যাক্ট করতে পারবেন, যেটিতে আপনার অর্পণ করা সেই একই ক্রিয়াগুলি থেকে যাবে।"</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">সাইড সেন্স ব্যবহারের নির্দেশিকা দেখুন</string>
+    <string name="ss_strings_sidesense_guide_link_txt">সাইড সেন্স সম্বন্ধে আরো তথ্য</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">স্ক্রিনের প্রান্তে দুবার আলতো চেপে অথবা ওপরে বা নিচের দিকে স্লাইড করে মেনু এবং ক্রিয়াগুলি অ্যাক্সেস করুন</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">দুবার আলতো চেপে অথবা স্ক্রিনের পাশে ওপরে বা নিচের দিকে স্লাইড করে মেনু এবং ক্রিয়াগুলি অ্যাক্সেস করুন</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">আপনার ব্যবহারের ওপর ভিত্তি করে প্রস্তাবিত অ্যাপগুলি দেখানো হয় যাতে আপনি দ্রুত একটি অ্যাপ লঞ্চ করতে পারেন। আপনি ঘোষণাগুলি ডিসপ্লে করতে পারেন এবং এক হাতের মোডের মতো বৈশিষ্ট্যগুলি খুলতে পারবেন।</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"আপনার ব্যবহারের ওপর ভিত্তি করে প্রস্তাবিত অ্যাপগুলি দেখানো হয় যাতে আপনি দ্রুত একটি অ্যাপ লঞ্চ করতে পারেন।
+পূর্ণ পর্দার অ্যাপগুলি লঞ্চ করার পাশাপাশি, অন্য অ্যাপের ওপরে আচ্ছাদিত একটি ছোটো পপ-আপ উইন্ডোতে আপনি একটি অন্য অ্যাপও লঞ্চ করতে পারবেন।"</string>
+    <string name="ss_strings_sidesense_settings_link_txt">সাইড সেন্স সেটিং পরিবর্তন করুন</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">আপনি একটি একক ক্রিয়াকলাপের মাধ্যমে যে কোনও সময় মেনু এবং সুবিধাজনক ক্রিয়াগুলি অ্যাক্সেস করতে পারেন</string>
+    <string name="ss_strings_subheader_custom_menus_txt">মেনু কাস্টোমাইজেশন</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">উইন্ডো পরিচালক (মেনুসমূহ)</string>
+    <string name="ss_strings_subheader_txt">ইঙ্গিতসমূহ</string>
+    <string name="ss_strings_toucharea_height_max_txt">দীর্ঘ</string>
+    <string name="ss_strings_toucharea_height_min_txt">কম</string>
+    <string name="ss_strings_toucharea_height_txt">দৈর্ঘ্য</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">স্লাইডার রিসেট করুন</string>
+    <string name="ss_strings_toucharea_summary_both_txt">উভয় দিক</string>
+    <string name="ss_strings_toucharea_summary_left_txt">বাম দিক</string>
+    <string name="ss_strings_toucharea_summary_right_txt">ডান দিক</string>
+    <string name="ss_strings_toucharea_title_txt">সাইড সক্রিয় করুন</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">বেশি</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">কম</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">যেই নির্দেশিকাটি সাইড সেন্স স্পর্শ অবস্থান নির্দেশ করে তার স্বচ্ছতা সামঞ্জস্য করুন</string>
+    <string name="ss_strings_toucharea_transparency_txt">স্বচ্ছতা</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">বেশি</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">কম</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">অবস্থান</string>
+    <string name="ss_strings_transform_popup_title_txt">পপ-আপ উইন্ডো</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">একটু ধীরে দুবার আলতো চাপুন</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">একটু দ্রুত দুবার আলতো চাপুন</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">দুবার একই জায়গায় আলতো চাপুন</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">দুবার আলতো চাপ দিতে চেষ্টা করুন</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"পরের পৃষ্ঠায় আপনি দুবার আলতো চাপ দেওয়া অনুশীলন করতে পারেন।
+আপনি স্ক্রিনের প্রান্ত. দুইবার আলতো চাপ দিয়ে যে. স্ক্রীন থেকে সাইড সেন্স মেনু খুলতে পা., যা আপ. হোম স্ক্রীনে ফিরে যা. ছাড়া অ্যাপ বদল ক. এবং আরও অনেক কিছু ক. অনুমতি প্র. করে থাকে।"</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">"দু'বার আলতো চাপুন"</string>
+    <string name="ss_strings_tutorial_finish_button_txt">টিউটোরিয়াল থেকে বেরিয়ে আসুন</string>
+    <string name="ss_strings_tutorial_finish_text_txt">আপনি সেটিংসের মধ্যে দুবার আলতো চাপ দেবার গতি এবং স্লাইডের দৈর্ঘ্য পরিবর্তন করতে পারেন।</string>
+    <string name="ss_strings_tutorial_finish_title_txt">আপনি সব পাঠ সম্পন্ন করেছেন</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"আপনি পর্দার বাম অথবা ডান প্রান্ত বরাবর আপনার আঙ্গুল দিয়ে স্লাইড করে অথবা দুবার আলতো চাপ দিয়ে সাইড সেন্স ব্যবহার করে অনুশীলন করতে পারেন।
+দ্রষ্টব্য: এটি একটি টিউটোরি. এবং সাইড সেন্স মেনু এবং অন্যান্য বৈশিষ্ট্যগুলি সক্রিয় করা হবে না।"</string>
+    <string name="ss_strings_tutorial_learn_title_txt">আসুন সাইড সেন্স ব্যবহার করার চেষ্টা করি</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">প্রশিক্ষণ সমাপ্ত</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">পর্দার প্রান্তটি স্পর্শ করুন, ডিভাইসের প্রান্তটি নয়।</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">যন্ত্রের প্রান্তের একটু কাছে স্পর্শ করুন</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">আবার অনুশীলন করতে, এই পর্দাটি আবার খুলুন।</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">সাফল্য!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">পরবর্তী পাঠ</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"সাইড সেন্স আপনার স্পর্শ কোথায় সনাক্ত করেছে আপনি তা দেখতে পাবেন।
+পর্দার প্রান্তটি ব্যবহার করুন।"</string>
+    <string name="ss_strings_tutorial_next_txt">পরবর্তী</string>
+    <string name="ss_strings_tutorial_previous_txt">পূর্ববর্তী</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">এই পাঠে দুবার-আলতো চাপ দেওয়া অনুশীলন করুন</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">এই পাঠে নীচে স্লাইডিং করা অনুশীলন করুন</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">এই পাঠে উপরে স্লাইডিং করা অনুশীলন করুন</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">নীচে স্লাইড করার চেষ্টা করুন</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"অবশেষে, নিচে স্লাইড করার চেষ্টা করুন।
+এটি করার মাধ্যমে, এমনকি যখন আপনার আঙ্গুল পেছনের বোতামে পৌঁছাতে পারে না, আপনি সাইদ সেন্স ব্যবহার করে পূর্বের স্ক্রীনে সহজেই ফিরে যেতে পারেন।"</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">নীচেরদিকে স্লাইড করুন</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">আপনার আঙুল সামান্য আরো একটু স্লাইড করুন</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">আপনার আঙুল একটু ধীরে স্লাইড করুন</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">উপরে স্লাইড করার চেষ্টা করুন</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"পরবর্তী পৃষ্ঠায় আপনি উপরে স্লাইডিং করার জন্য অনুশীলন করতে পারেন।
+এই ফাংশনটি মাল্টি-উইন্ডো মেনু প্রদর্শন করে,যা সাইড সেন্স ব্যবহার করে যে কোনও স্ক্রীন থেকে খোলা যেতে পারে।"</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">উপরদিকে স্লাইড করুন</string>
+    <string name="ss_strings_tutorial_start_txt">সাইড সেন্স টিউ…ব্যব.ক</string>
+    <string name="ss_strings_tutorial_try_now_txt">এখনই ব্যবহার করুন</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">গেম এনহান্সার মেনু থেকে একটি পপ-আপ উইন্ডো লঞ্চ করে গেমে থাকাকালীন আপনি বন্ধুদের সাথে চ্যাট করতে বা সোশ্যাল মিডিয়া চেক করত পারবেন। গেম এনহান্সারের সমরূপ বৈশিষ্ট্যগুলি উপলভ্য হবে।</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">গেম এনহান্সার থেকে লঞ্চ করুন</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">স্ক্রিনের প্রান্তে আপনি যখন ওপরের দিকে স্লাইড করেন তখন প্রদর্শিত মাল্টি উইন্ডো মেনুতে, আপনি স্প্লিট স্ক্রিনে শুধুমাত্র দুবার আলতো চেপে দ্রুত দুটি অ্যাপ লঞ্চ করতে পারবেন।</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">সাইড সেন্স বারে আপনি যখন ওপরের দিকে স্লাইড করেন তখন প্রদর্শিত মাল্টি উইন্ডো মেনুতে, আপনি স্প্লিট স্ক্রিনে শুধুমাত্র দুবার আলতো চেপে দ্রুত দুটি অ্যাপ লঞ্চ করতে পারবেন।</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">মাল্টি-উইন্ডো মেনু থেকে স্ক্রিন স্প্লিট করাকে সক্রিয় করুন</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"প্রস্তাবিত অ্যাপ কার্ডগুলি থেকে আপনি ওপরের এবং নিচের উইন্ডোর জন্য বিচক্ষণতার সাথে অ্যাপগুলি নির্বাচন করতে পারবেন। আপনার ব্যবহারের ইতিহাসের ওপর ভিত্তি করে দেখানো অ্যাপগুলির সুপারিশ করা হয়।
+
+মাল্টি উইন্ডো সুইচ প্রদর্শন করতে নিম্নলিখিত পদ্ধতিগুলি ব্যবহার করুন:
+- সাম্প্রতিক অ্যাপের স্ক্রিনের নিচের দিকে মাল্টি উইন্ডো সুইচ আইকন আলতো চাপুন
+- বিভক্ত স্ক্রিনের ওপরের এবং নিচের মধ্যেকার সীমারেখায় আপনি আলতো চাপার পরে ভেসে ওঠা মাল্টি উইন্ডো সুইচ আইকনে আলতো চাপুন"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">মাল্টি-উইন্ডো সুইচ থেকে স্ক্রিন স্প্লিট করাকে সক্রিয় করুন</string>
+    <string name="ss_strings_via_recents_guide_description_txt">একটি পুনরাকারযোগ্য পপ-আপ উইন্ডোতে লঞ্চ করার জন্য আপনি একটি অ্যাপ নির্দিষ্ট করতে পারেন।</string>
+    <string name="ss_strings_via_recents_guide_title_txt">সাম্প্রতিক অ্যাপগুলির স্ক্রিন থেকে লঞ্চ করুন</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">সাইড সেন্স মেনু থেকে একটি পুনরাকারযোগ্য পপ-আপ উইন্ডোতে আপনি একটি অ্যাপ লঞ্চ করতে পারবেন।</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">সাইড সেন্স মেনু থেকে লঞ্চ করুন</string>
+    <string name="ss_strings_welcome_button_txt">সূচনা</string>
+    <string name="ss_strings_welcome_introduction_txt">স্ক্রীনের পাশে সেন্সরে দুবার-চাপার চেষ্টা করুন</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"আপনি একই সময়ে দুটি অ্যাপ দেখতে স্ক্রীন বিভক্ত করতে পারেন। উপরে এবং নীচে প্রদর্শন করতে একটি অ্যাপ নির্বাচন করুন।
+আপনি স্ক্রীনের প্রান্তে সাইড সেন্স ব্যবহার করে মাল্টি-উইন্ডোতে একটি মেনু খুলতে পারেন।"</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"আপনি পর্দাটি বিভক্ত করে এবং একই সময়ে দুটি অ্যাপ্স দেখতে পারেন। উপরের এবং নীচে প্রদর্শিত করতে অ্যাপ্স নির্বাচন করুন।
+মাল্টি উইন্ডো মেনু খুলতে পর্দার প্রান্ত অবধি আপনার আঙুলটি স্লাইড করুন।"</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 মাল্টি-উইন্ডো</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"স্ক্রীনের পাশের সেন্সরগুলি এক হাত দিয়ে ডিভাইসটির ব্যবহার সহজ করে তোলে।
+এটি অনেক ভাবে কাজ করে, যেমন সাইড সেন্স মেনু দেখতে দুবার আলতো চাপুন, পূর্বের স্ক্রীনে ফিরে যেতে স্লাইড করে নীচে নামান বা মাল্টি-উইন্ডো মেনু দেখতে উপরে স্লাইড করুন।"</string>
+    <string name="ss_strings_welcome_summary_txt">"আপনার ডিভাইস ব্যবহারের ভিত্তিতে পূর্বানুমানের অ্যাপ দেখাতে সাইড সেন্সরে দুবার আলতো চাপুন। 
+
+আপনার পূর্ববর্তী স্ক্রীনে ফিরে যেতে উপরে বা নীচে আপনার আঙ্গুল স্লাইড করুন।"</string>
+    <string name="ss_strings_welcome_title_txt">সাইড সেন্স</string>
+    <string name="ss_strings_window_manager_launcher_txt">উইন্ডো পরিচালক</string>
+    <string name="status_bar_notification_info_overflow">৯৯৯+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">বন্ধ</string>
+    <string name="v7_preference_on">চালু</string>
+</resources>

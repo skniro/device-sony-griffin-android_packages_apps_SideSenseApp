@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Fara heim</string>
+    <string name="abc_action_bar_up_description">Fara upp</string>
+    <string name="abc_action_menu_overflow_description">Fleiri valkostir</string>
+    <string name="abc_action_mode_done">Lokið</string>
+    <string name="abc_activity_chooser_view_see_all">Sjá allt</string>
+    <string name="abc_activitychooserview_choose_application">Veldu forrit</string>
+    <string name="abc_capital_off">SLÖKKT</string>
+    <string name="abc_capital_on">KVEIKT</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">eyða</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Aðgerðarlykill+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">bilslá</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Valmynd+</string>
+    <string name="abc_search_hint">Leita…</string>
+    <string name="abc_searchview_description_clear">Hreinsa fyrirspurn</string>
+    <string name="abc_searchview_description_query">Leitarfyrirspurn</string>
+    <string name="abc_searchview_description_search">Leit</string>
+    <string name="abc_searchview_description_submit">Senda fyrirspurn</string>
+    <string name="abc_searchview_description_voice">Raddleit</string>
+    <string name="abc_shareactionprovider_share_with">Deila með</string>
+    <string name="abc_shareactionprovider_share_with_application">Deila með %s</string>
+    <string name="abc_toolbar_collapse_description">Minnka</string>
+    <string name="accessibility_work_profile_app_description">%s fyrir vinnu</string>
+    <string name="bottomsheet_action_collapse">Minnka</string>
+    <string name="bottomsheet_action_collapse_description">Minnka blað neðst</string>
+    <string name="bottomsheet_action_expand">Stækka</string>
+    <string name="bottomsheet_action_expand_description">Stækka blað neðst</string>
+    <string name="bottomsheet_action_expand_halfway">Stækka til hálfs</string>
+    <string name="bottomsheet_action_half_expand_description">Stækka blað neðst til hálfs</string>
+    <string name="bottomsheet_drag_handle_content_description">Dragkló</string>
+    <string name="bottomsheet_state_collapsed">Minnkað</string>
+    <string name="bottomsheet_state_expanded">Stækkað</string>
+    <string name="bottomsheet_state_half_expanded">Stækkað til hálfs</string>
+    <string name="call_notification_answer_action">Svara</string>
+    <string name="call_notification_answer_video_action">Myndsímtal</string>
+    <string name="call_notification_decline_action">Hafna</string>
+    <string name="call_notification_hang_up_action">Leggja á</string>
+    <string name="call_notification_incoming_text">Símtal berst</string>
+    <string name="call_notification_ongoing_text">Símtal í gangi</string>
+    <string name="call_notification_screening_text">Síar símtal sem berst</string>
+    <string name="character_counter_content_description">Innslegnir stafir %1$d af %2$d</string>
+    <string name="character_counter_overflowed_content_description">Yfir hámarksstafafjölda, %1$d af %2$d</string>
+    <string name="clear_text_end_icon_content_description">Hreinsa texta</string>
+    <string name="copy">Afrita</string>
+    <string name="error_a11y_label">Villa: Ógilt</string>
+    <string name="error_icon_content_description">Villa</string>
+    <string name="expand_button_title">Ítarlegt</string>
+    <string name="exposed_dropdown_menu_content_description">Sýna fellivalmynd</string>
+    <string name="icon_content_description">Gluggatákn</string>
+    <string name="item_view_role_description">Flipi</string>
+    <string name="m3_loading_indicator_content_description">Hleður</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Aukavalmynd</string>
+    <string name="material_clock_toggle_content_description">Velja f.h. eða e.h.</string>
+    <string name="material_hour_24h_suffix">%1$s klst.</string>
+    <string name="material_hour_selection">Velja tíma</string>
+    <string name="material_hour_suffix">klukkan %1$s</string>
+    <string name="material_minute_selection">Veldu mínútur</string>
+    <string name="material_minute_suffix">%1$s mínútur</string>
+    <string name="material_slider_range_end">Lok sviðs</string>
+    <string name="material_slider_range_start">Upphaf sviðs</string>
+    <string name="material_slider_value">Gildi</string>
+    <string name="material_timepicker_am">fh</string>
+    <string name="material_timepicker_clock_mode_description">Skipta yfir í klukkustillingu til að færa inn tíma.</string>
+    <string name="material_timepicker_hour">Klukkustund</string>
+    <string name="material_timepicker_minute">Mínúta</string>
+    <string name="material_timepicker_pm">eh</string>
+    <string name="material_timepicker_select_time">Veldu tíma</string>
+    <string name="material_timepicker_text_input_mode_description">Skipta yfir í textastillingu til að færa inn tíma.</string>
+    <string name="mtrl_badge_numberless_content_description">Ný tilkynning</string>
+    <string name="mtrl_checkbox_state_description_checked">Merkt</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Merkt við að hluta til</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ekki merkt</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjarlægja %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Yfir %1$d nýjar tilkynningar</string>
+    <string name="mtrl_picker_a11y_next_month">Breyta í næsta mánuð</string>
+    <string name="mtrl_picker_a11y_prev_month">Breyta í fyrri mánuð</string>
+    <string name="mtrl_picker_announce_current_range_selection">Val upphafsdags: %1$s – Val lokadags: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Núverandi val: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ekkert</string>
+    <string name="mtrl_picker_cancel">Hætta við</string>
+    <string name="mtrl_picker_confirm">Í lagi</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Veldu dagsetningu</string>
+    <string name="mtrl_picker_date_header_unselected">Valin dagsetning</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Lokadagur %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ógilt snið.</string>
+    <string name="mtrl_picker_invalid_format_example">Dæmi: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Nota: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ógilt svið.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Fara á núverandi ár %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Fara í árið %1$d</string>
+    <string name="mtrl_picker_out_of_range">Utan sviðs: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Calendar view</string>
+    <string name="mtrl_picker_pane_title_year_view">Year view</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Upphafsdagur – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Lokadagur</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Veldu tímabil</string>
+    <string name="mtrl_picker_range_header_unselected">Upphafsdagur – Lokadagur</string>
+    <string name="mtrl_picker_save">Vista</string>
+    <string name="mtrl_picker_start_date_description">Upphafsdagur %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dagsetning</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Lokadagur</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Upphafsdagur</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">á</string>
+    <string name="mtrl_picker_today_description">Í dag %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Skipta yfir í innfærsluaðferð fyrir dagatal</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Skipta yfir í dagatalsyfirlit</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Skipta yfir í innfærsluaðferð fyrir texta</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Skipta yfir í ársyfirlit</string>
+    <string name="mtrl_timepicker_cancel">Hætta við</string>
+    <string name="mtrl_timepicker_confirm">Í lagi</string>
+    <string name="not_set">Ekki stillt</string>
+    <string name="password_toggle_content_description">Sýna aðgangsorð</string>
+    <string name="preference_copied">„%1$s“ afritað á klippiborðið.</string>
+    <string name="search_menu_title">Leit</string>
+    <string name="searchview_clear_text_content_description">Hreinsa texta</string>
+    <string name="searchview_navigation_content_description">Til baka</string>
+    <string name="settingslib_dismiss_button_content_description">Loka</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">minnkað</string>
+    <string name="settingslib_expressive_expanded_state_expanded">stækkað til fulls</string>
+    <string name="settingslib_expressive_text_collapse">Minnka</string>
+    <string name="settingslib_expressive_text_expand">Stækka</string>
+    <string name="settingslib_spinner_item_not_selected">ekki valið</string>
+    <string name="settingslib_spinner_item_selected">valið</string>
+    <string name="side_sheet_accessibility_pane_title">Hliðarblað</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Renndu fingrinum til að fara til baka í fyrri skjá</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Hér er hægt að fínstilla staðsetningu, stærð og gagnsæi stikunnar. Einnig er hægt að færa stikuna beint með því að ýta niður og halda.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Grunnst. Hliðarskynjunarbrík</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Skoðun valmynda eða eiginleika með Hliðarskynjunarbrík. Sjálfgefið er að tvípikkun birti valmynd Hliðarskynjunar, skipt er yfir í fjölglugga-valmynd með því að renna fingrinum upp og farið er til baka í fyrri skjá með því að renna fingrinum niður. 
+Með því að snerta bríkina og halda henni og draga hana síðan getur þú fært hana upp og nioður eða hvar sem þú vilt á skjánum."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Fáðu auðveldan aðgang að nytsamlegum aðgerðum með því að gera bendingarnar hér fyrir neðan á Hliðarskynjunarbríkinni á skjábrúninni.
+- Tvípikka: Opnar valmynd Hliðarskynjunar
+- Renna upp: Opnar Fjölglugga-valmynd
+- Renna niður: Fyrri skjár (fara til baka)
+
+Valmynd hliðarskynjunar leyfir þér að opna forrit á fljótlegan hátt og sýna annað forrit í sprettiglugga ofan á aðalskjánum.
+Þú getur skipt skjánum og sýnt tvö forrit í einu með því að pikka einu sinni eða tvisvar í Valmynd fjölglugga."</string>
+    <string name="ss_sl_strings_guidance_txt">"Hliðarskynjunarbríkin auðveldar að nota tækið með annarri hendi. Tvísmelltu til að sýna umbeðin forrit sem byggjast á notkun þinni á tækinu.
+
+Renndu fingrinum eftir Hliðarskynjunarbríkinni til að fara til baka í fyrri skjá."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Feldu stikuna og aftengdu Hliðarskynjun til að koma í veg fyrir óvæntar aðgerðir meðan þú hefur samskipti við snertiskjáinn.</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Aftengja hliðarskynjun tímabundið</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Bendingar]
+Þú getur úthlutað aðgerðum til allra þriggja bendinga hliðarskynjunar (tvípikkun, renna upp og renna niður). Farðu í stillingaskjáinn til að breyta þessu. 
+
+[Fjölgluggar]
+Í þessari valmynd geturðu valið tvö forrit til að birta á skipta skjánum. Þú getur úthlutað þessum valkosti til bendingar í hliðarskynjun eða bæta flýtileið fyrir hann á heimaskjánum."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Bendingar]
+Þú getur úthlutað aðgerðum til allra þriggja bendinga hliðarskynjunar tvípikkun, renna upp og renna niður). Farðu í stillingaskjáinn til að breyta þessu.
+
+[21:9 Fjölgluggar]
+Í þessari valmynd geturðu valið tvö forrit til að birta á skipta skjánum. Þú getur úthlutað þessum valkosti til bendingar í hliðarslynjun eða bæta flýtileið fyrir hann á heimaskjánum."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Hliðarskynjun nýir valkostir</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Pikkaðu hérna til að skoða nánar</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Nýjum valkostum bætt við</string>
+    <string name="ss_sl_strings_parameter_title_txt">Næmi bendinga</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Langur</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Stuttur</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Lengd</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Endurstilla renninga</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Sýna Hliðarskynjunarbríkina</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Hátt</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Lágt</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Gegnsæi</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Hátt</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Lágt</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Þú getur stillt staðsetningu leiðbeininga um snertingu með því að snerta þær og færa þær upp og niður eða fært þær hvar sem þú vilt á skjánum.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Staðsetning</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Víð</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Mjó</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Breidd</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Prófaðu að tvípikka á þessa stiku</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Þú getur sýnt tvö forrit í einu með því að skipta skjánum. Veldu forritin sem þú vilt birta efst og neðst á skjánum.
+Þú getur opnað valmynd fyrir fjölglugga með því að nota Hliðarskynjunarbríkina á hlið skjásins."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Þú getur birt tvö forrit samtímis með því að skipta skjánum. Veldu forritin sem þú vilt birta í einu á efri og neðri hluta skjásins.
+Renndu fingrinum upp Hliðarskynjunarbríkina til að opna fjölglugga-valmyndina."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Þú getur auðveldlega farið í valmyndir og nytsamlegar aðgerðir með því að tvípikka eða renna upp og niður á Hliðarskynjunarbrík á hlið skjásins.
+
+Valmynd hliðarskynjunar sem opnast þegar tvípikkað er á stikuna er með lista yfir ráðlögð forritstákn svo þú getir opnað forrit fljótt."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Tvísmelltu á Hliðarskynjunarbríkina til að sýna umbeðnar græjur sem byggjast á notkun þinni á tækinu.
+
+Renndu fingrinum eftir Hliðarskynjunarbríkinni til að fara til baka í fyrri skjá."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Neðri hluti fjölgluggans. Nú geturðu valið að forrit birtist í neðri hluta Fjölgluggans.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Efri hluti Fjölgluggans. Nú geturðu valið að forrit birtist í efri hluta Fjölgluggans.</string>
+    <string name="ss_strings_active_side_subheader_txt">Virk hlið</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Velja forrit/flýtileið</string>
+    <string name="ss_strings_add_app_txt">Bæta við forriti</string>
+    <string name="ss_strings_add_widget_txt">Græju bætt við</string>
+    <string name="ss_strings_already_launched_toast">Forrit er þegar opið</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Ekkert forrit/flýtileið er stillt fyrir þessa bendingu.
+
+Veldu forrit/flýtileið til að stilla á þessa bendingu í næsta skjá."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Forrit/flýtileið ótiltæk</string>
+    <string name="ss_strings_app_name_txt">Hliðarskynjun</string>
+    <string name="ss_strings_app_not_available_txt">Þetta forrit er ekki í boði</string>
+    <string name="ss_strings_assist_entry_txt">Pikkaðu hér til að nota Xperia-tækið sem best</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Sjálfvirkt</string>
+    <string name="ss_strings_back_operation_summary_txt">Renndu fingrinum eftir skynjaranum á hlið skjásins til að fara aftur í fyrri glugga</string>
+    <string name="ss_strings_back_operation_title_txt">Fara til baka</string>
+    <string name="ss_strings_button_activate_txt">Kveikja</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Hliðarskynjun skynjar sjálfkrafa staðsetningar sem notandinn snertir</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Settu staðsetningu þar sem hliðarskynjun virkar og hverig snertingin er greind</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Settu upp staðsetningu snertingar</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Viltu slökkva á hliðarskynjun?
+
+Þú getur kveikt á henni aftur í stillingum."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Slökkva</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Hliðarskynjun hefur greint endurtekna tvípikkun</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Hliðarskynjun er ekki í boði eins og er.
+Virkjaðu þessa stillingu til að nota Hliðarskynjun aftur."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Þú getur nú notað Hliðarskynjun</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Hliðarskynjun: Til að nota þennan eiginleika skaltu virkja „Hliðarskynjun“> Opna ofan á öðrum forritum í næsta skjá.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Þótt bríkin sé falin er hægt að sýna valmyndina frá flýtileiðum, til dæmis Gluggastjórnun á heimaskjánum.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Nota Hliðarskynjunarbrík</string>
+    <string name="ss_strings_enabled_app_summary_txt">Þú getur valið um að fela eða sýna Hliðarskynjunarbrík fyrir hvert forrit</string>
+    <string name="ss_strings_enabled_app_title_txt">Veldu forrit sem nota Hliðarskynjunarbrík</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Lokaðu sprettiglugganum og reyndu aftur</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Staðsetning snertingar</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Handvirkt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ekkert valið</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Ræsa forrit/flýtileið</string>
+    <string name="ss_strings_gesture_category_general_txt">Almennt</string>
+    <string name="ss_strings_gesture_category_menu_txt">Valmynd</string>
+    <string name="ss_strings_gesture_category_other_txt">Annað</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Flýtileið</string>
+    <string name="ss_strings_gesture_double_tap_txt">Tvípikka</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Opna fjölgluggarofann</string>
+    <string name="ss_strings_gesture_home_txt">Fara á heimaskjá</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Opna síðast notaða forrit</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Opna valmynd fyrir fjölglugga</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Fara til baka í fyrri skjá</string>
+    <string name="ss_strings_gesture_none_txt">Gerðu ekkert</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Opna tilkynningaspjald</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Virkja einhenta notkun</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Opna nýlega notuð forrit</string>
+    <string name="ss_strings_gesture_screenshot_txt">Taka skjáskot</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Opna valmynd hliðarskynjunar</string>
+    <string name="ss_strings_gesture_slide_down_txt">Renndu niður</string>
+    <string name="ss_strings_gesture_slide_up_txt">Renndu upp</string>
+    <string name="ss_strings_gesture_summary_txt">Sérsníddu nytsamlega valkosti sem hægt er að virkja með bendingum. Til dæmis getur þú tekið skjámyndir eða opnað forrit með einni aðerð.</string>
+    <string name="ss_strings_gesture_title_txt">Úthlutun á valkostum bendinga</string>
+    <string name="ss_strings_guidance_entry_txt">Pikkaðu hér til að kynna þér hliðarskynjun nánar</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Hliðarskynjarar á skjánum auðvelda notkun tækisins með annarri hendi. Sjálfgefið er að tvípikkun birti forvalin forrit sem byggjast á notkun tækisins, skipt er yfir í fjölgluggahátt með því að renna fingrinum upp og farið er til baka í fyrri skjá með því að renna fingrinum niður.</string>
+    <string name="ss_strings_guidance_txt">"Skynjarar á hlið skjásins auðvelda notkun þess með annarri hendi.Tvípikkaðu til að birta umbeðin forrit sem byggjast á notkun þinni á tækinu.
+
+Renndu fingrinum upp eða niður til að fara til baka í fyrri skjá."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Þú getur lesið leiðbeiningarnar aftur hvenær sem er í Stillingar > Aðgerðir og yfirlit > Notkunarleiðb. f. fjölverkavinnslu</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Þú getur lesið leiðbeiningarnar aftur hvenær sem er í Stillingar > Útlit > Notkunarleiðbeiningar um fjölverkavinnslu</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Sjá leiðbeiningar um aðgerðir fyrir skiptan skjá og Hliðarskynjun</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Sjá leiðbeiningar um skiptan skjá, sprettiglugga og aðgerðir fyrir Hliðarskynjun</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Notkunarleiðb. f. fjölverkavinnslu</string>
+    <string name="ss_strings_guide_top_title_txt">Leiðb. f. fjölverkavinnslu</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Þú getur stýrt stillingum heyrnartólanna beint úr valmynd hliðarskynjunar</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Bæta við stjórnb. heyrnartóls</string>
+    <string name="ss_strings_hpc_notification_content_txt">Þú getur stýrt stillingum heyrnartólanna beint úr valmynd hliðarskynjunar</string>
+    <string name="ss_strings_hpc_notification_title_txt">Breyttu auðveldlega stillingum f. heyrnartól</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Kveiktu á hliðarskynjun í næsta skjá</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">BÆTA VIÐ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Bæta við stjórnborði fyrir heyrnartól hérna?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Þannig er hægt að nota hliðarskynjun á skjánum við aðstæður t.d. ef brún tækisins er hulin af hylki</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Vinna á innri brún skjásins</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Pikkaðu fyrir meiri nákvæmni í forritaspám</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Leyfðu aðgang að staðsetningargögnum til að bæta nákvæmni forspár fyrir forrit sem birtast á valmynd Hliðarskynjunar</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Bæta nákvæmni forspár</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Kveikja á hliðarskynjun á lásskjá</string>
+    <string name="ss_strings_lockscreen_txt">Sýna hliðarskynjun á læsiskjá</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Hægt</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Mjög hægt</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Sjálfgefið</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Hratt</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Veldu hraðari valkost til að stytta tímann sem þarf til að snerta og halda niðri þar til hægt er að færa stiku eða fljótandi tákn</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Hraði rennings</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Aðal og sprettigluggi</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Hentar fyrir fljótar, tímabundnar aðgerðir.
+Þú getur virkjað sprettiglugga í fullri stærð frá tilkynningu, eins og í dæminu hér fyrir neðan:
+1. Þú færð tilkynningu um tölvupóst á meðan þú skoðar vefvafra í aðalskjánum.
+2. Þú virkjar tölvupóstsforritið í sprettiglugga.
+3. Þú lest tölvupóstinn og svarar honum.
+4. Þú lokar sprettiglugganum og aðalskjárinn fer aftur í fyrra horf.
+
+*Í skrefi 1, ef þú notar tvö forrit í skiptum skjá, til dæmis myndskeið og vefvafra, fara þau forrit í fyrra horf þegar þú kemur aftur í aðalskjáinn í skrefi 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Öll forrit</string>
+    <string name="ss_strings_menu_more_apps_txt">Fleiri forrit</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Fjölgluggi</string>
+    <string name="ss_strings_menu_not_available_txt">Ekki er hægt að nota valmyndina fyrir hliðarskynjun núna</string>
+    <string name="ss_strings_menu_notification_txt">Tilkynning</string>
+    <string name="ss_strings_menu_onehand_txt">Annarrar-handar háttur</string>
+    <string name="ss_strings_menu_screenshot_txt">Taka skjáskot</string>
+    <string name="ss_strings_menu_settings_txt">Ítarlegt</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Bættu við tvennu</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Ekkert forrit valið</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Neðri</string>
+    <string name="ss_strings_multi_window_cancel_txt">Fara úr fjölglugga</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Þrjú pör af forritum birtast í valmyndinni fyrir fjölglugga. Þú getur búið þessi pör til sjálf/ur Fjölglugginn mælir með þeim sem þú býrð ekki til eftir því hvaða forrit þú notar.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Þú getur búið til flýtileið til para af forritum sem þú notar oft. Þau birtast í valmynd fjölgluggans.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Stillingar á pörum</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Þetta er flýtileið að valmyndinni fyrir fjölglugga. Þar sem þessi valmynd er einn af valkostum hliðarskynjunar þarf hliðarskynjun að vera virk í stillingunum til að nota hana.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Fara í Stillingar</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Fjölgluggi</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Fjölgluggar</string>
+    <string name="ss_strings_multi_window_done_txt">Vista</string>
+    <string name="ss_strings_multi_window_launcher_txt">Fjölgluggi</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Fjölgluggar</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Breyta</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Veldu forrit</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Þú getur stillt tvö af uppáhaldsforritunum þínum sem pör svo þú getir opnað bæði með því að pikka aðeins einu sinni</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Fjölglugga-valmynd</string>
+    <string name="ss_strings_multi_window_not_available_txt">Get ekki notað þennan valkost meðan %s er í notkun</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">á að eyða tvennu(m) úr fjölglugga-valmyndini?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Eyða tvennu(m)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Hliðarskynjun</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Veldu forrit til að birta í neðri glugganum</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Veldu forrit til að birta í efri glugganum</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Skipta um glugga</string>
+    <string name="ss_strings_multi_window_swap_txt">Skipta um glugga</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Fjölgluggastilling</string>
+    <string name="ss_strings_multi_window_top_app_txt">Efri</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Þú getur skipt skjánum til að sýna og stjórna tveimur forritum samtímis.
+Til dæmis geturðu nýtt þér háa skjáinn með því að horfa á lárétt myndband í efri hluta skjásins og skrunað um leið í gegnum vefsíðu í fullri stærð í neðri hluta skjásins.
+
+*Sum forrit geta mögulega ekki notað skiptan skjá"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Meira um skiptan skjá (Fjölglugga)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Nýttu þér háan skjá með því að sýna tvö forrit samtímis</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Skiptur skjár (Fjölgluggi)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Ráðlögð forrit eru sýnd á svipaðan hátt og valmynd Hliðarskynjunar svo þú getur virkjað tvö forrit í skiptum skjá á fljótlegan hátt.
+Ef þú pikkar á kassann næst valmyndinni og síðan á tákn forrits getur þú tilgreint hvaða forrit þú vilt sýna efst og neðst."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Meira um Hliðarskynjun og Fjölglugga-valmynd</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Fjölglugga-valmynd</string>
+    <string name="ss_strings_mute_dialog_title_txt">F. Hliðarsk.st.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Þú getur valið um að fela Hliðarskynjunarbrík í tilteknum forritum sem þarfnast einbeitingar eða til að stýra forritinu auðveldar.
+
+Til að fela Hliðarskynjun þegar forrit er notað skaltu slökkva á rofa forritsins á listanum í næsta skjá."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Þú getur breytt stillingunum hvenær sem er í Stillingar > Skjár > Hliðarskynjun > Velja forrit sem nota Hliðarskynjunarbrík</string>
+    <string name="ss_strings_mute_title_txt">F. Hliðarsk.</string>
+    <string name="ss_strings_not_available_landscape_txt">Til að nota þennan valkost í láréttum hætti skaltu fyrst ræsa hann í lóðréttum hætti</string>
+    <string name="ss_strings_notification_content_txt">Pikkaðu hér til að kynna þér nánar</string>
+    <string name="ss_strings_notification_entry_txt">Hvernig á að nota hliðarskynjun</string>
+    <string name="ss_strings_notification_title_txt">Notaðu tækið með annarri hendi</string>
+    <string name="ss_strings_onehand_not_available_txt">Annarar handar háttur ekki tiltækur eins og er</string>
+    <string name="ss_strings_onehand_off_toast_txt">Hægt er að nota annarrar handar snið með því að kveikja á því í Skjár</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Sjálfgefið</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Hægt</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Mjög hægt</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Stilltu hraða tvípikkunar</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Hraði tvípikkunar</string>
+    <string name="ss_strings_parameter_slide_default_txt">Sjálfgefið</string>
+    <string name="ss_strings_parameter_slide_long_txt">Langur</string>
+    <string name="ss_strings_parameter_slide_short_txt">Stuttur</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Stilltu lengd hreyfingarinnar að renna upp/niður</string>
+    <string name="ss_strings_parameter_slide_title_txt">Lengd rennings</string>
+    <string name="ss_strings_parameter_summary_txt">Stilltu hraðann á bendiinnslætti og lengd rennings</string>
+    <string name="ss_strings_parameter_title_txt">Næmi</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Meira um sprettiglugga</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Þú getur sýnt og notað annað forrit í glugga ofan á aðalskjánum</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Sprettigluggi</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ekki uppsett)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Á að eyða völdu/m forriti/forritum úr valmynd hliðarskynjunar?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Eyða forriti/forritum</string>
+    <string name="ss_strings_remove_txt">Eyða</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Á að eyða valinni/völdum græju/m %s úr valmyndinni?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Eyða græju/m</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Efstu 8 forritin/flýtileiðirnar miðað við notkun í tækinu þínu eru sýnd í Hliðarskynjun.
+Ef þú vilt sýna uppáhalds forritin/flýtileiðirnar sem þú notar geturðu bætt þeim við listann hér fyrir neðan. Hámarksfjöldi atriða er 12 en hægt er að nota fleiri atriði með því að nota aðgerðina Mælt með."</string>
+    <string name="ss_strings_select_app_description_txt">Valmynd Hliðarskynjunar birtir sjálfkrafa forspá fyrir 8 forrit sem byggð eru á notkun þinni á tækinu. Þú getur einnig valið forrit að vild. Ef fjöldi valinna forrita er minni en 8 leggur forritið til það sem upp á vantar.</string>
+    <string name="ss_strings_select_app_txt">Veldu forrit sem á að birta</string>
+    <string name="ss_strings_select_widget_description_txt">Þú getur bætt við, eytt eða breytt röðinni á þeim forritum sem þú vilt að birtist í valmyndinni Hliðarskynjun.</string>
+    <string name="ss_strings_select_widget_txt">Veldu græjur</string>
+    <string name="ss_strings_settings_off_txt">Slökkt</string>
+    <string name="ss_strings_settings_on_txt">Kveikt</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Valdar flýtileiðir til að sýna í Hliðarskynjun</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Mælt með</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Þetta er tengiliður til valmyndarinnar hliðarskynjun. Hliðarskynjun þarf að vera virkjuð í stillingum til að nota hana.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Hliðarskynjun</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Hliðarskynjun</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Stilltu hvaða forrit fyrir aðalgluggann (heilskjár) eru sýnd</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Valmynd hliðarskynjunar</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Ekki er hægt að nota %s með fjölgluggum</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ekki er hægt að nota þennan eiginleika núna</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Pikkaðu á kassann til að velja forrit til að ræsa</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Veldu forrit til að ræsa í sprettiglugga</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Slökkt er á hliðarskynjun</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Farðu í valmyndir og aðgerðir með því að tvípikka eða renna upp og niður á brún skjásins.
+Þú getur gert þessar hreyfingar fljótt og auðveldlega með einni hendi, án þess að fara aftur í Heimaskjáinn, líka þegar þú notar forrit.
+
+- Tvípikka: Opnar valmynd Hliðarskynjunar
+- Renna upp: Opnar Fjölglugga-valmynd
+- Renna niður: Fyrri skjá (fara til baka)
+Þú getur stillt hvaða aðgerð er úthlutað fyrir hverja handahreyfingu."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Farðu í valmyndir og aðgerðir með því að tvípikka eða renna upp og niður á stikunni á hlið skjásins.
+Þú getur gert þessar hreyfingar fljótt og auðveldlega með einni hendi, án þess að fara aftur í Heimaskjáinn, líka þegar þú notar forrit.
+
+- Tvípikka: Opnar valmynd Hliðarskynjunar
+- Renna upp: Opnar Fjölglugga-valmynd
+- Renna niður: Fyrri skjá (fara til baka)
+Þú getur breytt hvaða aðgerð tengist hvaða hreyfingu.
+
+*Breyttu stöðu stikunnar með því að ýta niður og halda. Færðu hana síðan til. Ef þú færir stikuna í átt að miðju skjásins breytist hún í hring sem hægt er að setja hvar sem þú vilt. Þú getur stýrt hringnum með því að nota ofangreindar hreyfingar, sem hafa enn sömu aðgerðir og þú tengdir við þær."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Leiðbeiningar fyrir hliðarskynjun á skjá</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Meiri upplýsingar um Hliðarskynjun</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Farðu í valmyndir og aðgerðir með því að tvípikka eða renna upp og niður á brún skjásins</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Farðu í valmyndir og aðgerðir með því að tvípikka eða renna upp og niður á stikunni á hlið skjásins</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Ráðlögð forrit eru sýnd samkvæmt notkunarsögu þinni svo þú getur kveikt á forriti á fljótlegan hátt. Þú getur líka sýnt tilkynningar og opna eiginleika svo sem einhentan hátt.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Ráðlögð forrit eru sýnd samkvæmt notkunarsögu þinni svo þú getur kveikt á forriti á fljótlegan hátt.
+Þú getur ræst forrit sem fylla út í skjáinn og ræst annað forrit í minni sprettiglugga ofan á öðru forriti."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Breyta stillingum fyrir Hliðarskynjun</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Þú hefur aðgang að valmyndum og nytsamlegum aðgerðum hvenær sem er með einni aðgerð</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Sérsnið á valmynd</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Gluggastjórnun (valmyndir)</string>
+    <string name="ss_strings_subheader_txt">Bendingar</string>
+    <string name="ss_strings_toucharea_height_max_txt">Langur</string>
+    <string name="ss_strings_toucharea_height_min_txt">Stuttur</string>
+    <string name="ss_strings_toucharea_height_txt">Lengd</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Endurstilla renninga</string>
+    <string name="ss_strings_toucharea_summary_both_txt">á báðum hliðum</string>
+    <string name="ss_strings_toucharea_summary_left_txt">á vinstri hlið</string>
+    <string name="ss_strings_toucharea_summary_right_txt">á hægri hlið</string>
+    <string name="ss_strings_toucharea_title_txt">Virk hlið</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Hátt</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Lágt</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Stilla gegnsæi vísis sem gefur til kynna staðsetningu snertingar á hliðarstikunni</string>
+    <string name="ss_strings_toucharea_transparency_txt">Gegnsæi</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Hátt</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Lágt</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Staðsetning</string>
+    <string name="ss_strings_transform_popup_title_txt">Sprettigluggi</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tvípikkaðu aðeins hægar</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tvípikkaðu aðeins hraðar</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Pikkaðu tvisvar á sama stað</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Prófaðu að tvípikka</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Á næstu síðu geturðu ft að tvípikka.
+Þú getur opnað valmyndina fyrir hliðarskynjun úr hvaða skjá sem er með því að tvípikka á brún skjásins og þannig geturðu skipt um forrit án þess að fara í Heimaskjáinn, meðal annars."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Tvípikka</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Hætta í kennslustund</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Þú getur einnig breytt hraða tvípikkunarinnar og lengd rennings í stillingunum.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Þú hefur lokið öllum kennslustundunum</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Þú getur æft þig í að nota Hliðarskynjun með því að tvípikka eða renna fingrinum meðfram vinstri eða hægri brún skjásins.
+Athugasemd: þetta er kennslustund og valmynd Hliðarskynjunar og aðrir valkosti verða ekki virkir."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Prófum að nota Hliðarskynjun</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Endir á kennslu</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Snertu brún skjásins, ekki brún tækisins.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Snertu aðeins nær brún tækisins</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Til að æfa þig aftur skaltu opna þennan skjá aftur.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Það tókst!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Næsta kennslustund</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Þú sérð hvar Hliðarskynjun hefur greint snertingu þína.
+Notaðu brún skjásins."</string>
+    <string name="ss_strings_tutorial_next_txt">Næste</string>
+    <string name="ss_strings_tutorial_previous_txt">Fyrra</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Æfðu tvípikkun í þessari kennslustund</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Æfðu að renna niður í þessari kennslustund</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Æfðu að renna upp í þessari kennslustund</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Prófaðu að renna niður</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Að lokum prófaðu að renna niður.
+Þannig geturðu auðveldlega komist aftur í fyrri skjá með Hliðarskynjun, jafnvel þegar fingurinn getur ekki náð til til baka-hnappsins."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Renndu niður</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Renndu fingrinum aðeins lengra</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Renndu fingrinum aðeins hægar</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Prófaðu að renna upp</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Á næstu síðu geturðu æft að renna þér upp.
+Þessi valkostur birtir valmynd fyrir fjölglugga sem hægt er að opna frá hvaða skjá sem er með Hliðarskynjun."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Renndu upp</string>
+    <string name="ss_strings_tutorial_start_txt">PRÓFA Í HLIÐARSKYNJUN</string>
+    <string name="ss_strings_tutorial_try_now_txt">Prófaðu núna</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Þú getur spjallað við vini eða skoðað samfélagsmiðla á meðan þú spilar með því að opna sprettiglugga úr valmynd Leikjabætis. Eiginleikar frá Leikjabæti verða til staðar.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Virkjað frá Leikjabæti</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Í Fjölglugga-valmyndinni sem birtist þegar þú rennir upp á brún skjásins er hægt að virkja tvö forrit í skiptum skjá með því að pikka aðeins tvisvar.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Í Fjölglugga-valmyndinni sem birtist þegar þú rennir upp á Hliðarskynjunarbríkinni er hægt að virkja tvö forrit í skiptum skjá með því að pikka aðeins tvisvar.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Skiptur skjár virkjaður úr Fjölglugga-valmynd</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Þú getur auðveldlega valið forrit fyrir efri og neðri gluggana úr spjöldunum fyrir ráðlögð forrit. Forritin eru ráðlögð samkvæmt notandasögu þinni.
+
+Notaðu eftirfarandi aðferðir til að sýna Fjölgluggarofa.
+- Pikkaðu á Fjölgluggarofann neðst á skjánum Nýleg forrit
+- Pikkaðu á táknið fyrir Fjölgluggarofa sem birtist eftir að þú pikkar á jaðarinn á milli efri og neðri glugga í skiptum skjá."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Skiptur skjár virkjaður frá Fjölgluggarofa</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Þú getur tilgreint forrit í skjánum yfir nýleg forrit og látið það virkjast í sprettiglugga í stillanlegri stærð.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Virkjað úr skjánum yfir nýleg forrit</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Þú getur virkjað forrit í sprettiglugga í stillanlegri stærð úr valmynd hliðarskynjunr.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Virkjað úr valmynd Hliðarskynjunar</string>
+    <string name="ss_strings_welcome_button_txt">Byrja</string>
+    <string name="ss_strings_welcome_introduction_txt">Tvípikkaðu á skynjarann á hlið skjásins</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Þú getur skipt skjánum til að sjá tvö forrit í einu. Veldu forrit til að birta á efri og neðri hlutanum.
+Þú getur einnig opnað valmynd fyrir fjölglugga með því að nota hliðarskynjun á brún skjásins."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Þú getur skipt skjánum og skoðað tvö forrit í einu. Veldu forritin sem á að birta að ofan og að neðan.
+Renndu fingrinum upp eftir brún skjásins til að opna valmynd fyrir fjölglugga."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Fjölgluggi</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Fjölgluggastilling</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Hliðarskynjarar á skjánum auðvelda notkun tækisins með annarri hendi.
+Þetta virkar á ýmsa vegu svo sem að tvípikka til að sjá valmynd hliðarskynjunar, renna niður til að fara í fyrri skjá eða renna upp til að sjá valmynd fyrir fjölglugga."</string>
+    <string name="ss_strings_welcome_summary_txt">"Tvípikkaðu á hliðarskynjarann til að birta forrit sem mælt er með, byggt á notkun þinni á tækinu.
+
+Renndu fingrinum upp eða niður til að fara til baka í fyrri skjámynd."</string>
+    <string name="ss_strings_welcome_title_txt">Hliðarskynjun</string>
+    <string name="ss_strings_window_manager_launcher_txt">Gluggastjórnun</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">SLÖKKT</string>
+    <string name="v7_preference_on">KVEIKT</string>
+</resources>

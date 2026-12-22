@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ss_sl_strings_back_operation_summary_txt">Deslice el dedo para volver a la pantalla anterior</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Aquí puede ajustar la posición, el tamaño y la opacidad de la barra. También puede mover la barra directamente si la mantiene presionada.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Conf. barra de Sensor lateral</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Use la barra de Sensor lateral para ver menús y funciones. De forma predeterminada, al pulsar dos veces, se muestra el menú de Sensor lateral, al deslizar el dedo hacia arriba, aparece el menú del modo multiventana y, al deslizar el dedo hacia abajo, se vuelve a la pantalla anterior. 
+Si mantiene pulsada la barra y, a continuación, la arrastra, puede moverla arriba y abajo, o a cualquier lugar de la pantalla que desee."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Acceda fácilmente a funciones útiles mediante los siguientes gestos en la barra de Sensor lateral al costado de la pantalla.
+- Pulsar dos veces: Abrir el menú de Sensor lateral
+- Deslizar arriba: Abrir el menú del modo Multiventana
+- Deslizar abajo: Pantalla anterior (Atrás)
+
+El menú de Sensor lateral permite abrir rápidamente aplicaciones, así como mostrar otra aplicación en una ventana emergente sobre la ventana principal.
+Puede dividir la pantalla y mostrar dos aplicaciones a la vez con solo pulsar una o dos veces en el menú de Multiventana."</string>
+    <string name="ss_sl_strings_guidance_txt">"La barra de Sensor lateral situada en el lateral de la pantalla facilita el uso de su dispositivo con una mano. Puntee dos veces para mostrar las aplicaciones recomendadas según su uso del dispositivo.
+
+Deslice el dedo por la barra de Sensor lateral para volver a la pantalla anterior."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Oculte la barra y deshabilite el Sensor lateral para evitar operaciones inesperadas al interactuar con la pantalla táctil</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Deshabilitar Sensor lateral temporal.</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestos]
+Puede asignar acciones a cualquiera de los tres gestos de Sensor lateral (pulsar dos veces, deslizar hacia arriba y deslizar hacia abajo). Para cambiarlo, vaya a la pantalla de ajustes.
+
+[Multiventana]
+Este nuevo menú le permite seleccionar dos aplicaciones para mostrar en la pantalla dividida. Puede asignar esta característica a un gesto de Sensor lateral o añadirle un acceso directo en la pantalla de inicio."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestos]
+Puede asignar acciones a cualquiera de los tres gestos de Sensor lateral (pulsar dos veces, deslizar hacia arriba y deslizar hacia abajo). Para cambiarlo, vaya a la pantalla de ajustes.
+
+[Multiventana 21:9]
+Este nuevo menú le permite seleccionar dos aplicaciones para mostrar en la pantalla dividida. Puede asignar esta característica a un gesto de Sensor lateral o añadirle un acceso directo en la pantalla de inicio."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nuevas características de Sensor lateral</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Pulse aquí para ver los detalles</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Se han añadido nuevas características</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensibilidad de gestos</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Larga</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Corta</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Longitud</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Restablecer controles deslizantes</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Mostrar la barra de Sensor lateral</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Alto</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Bajo</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparencia</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Alto</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Bajo</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Para ajustar la guía de la posición de contacto, también puede mantenerla pulsada y, a continuación, arrastrarla arriba y abajo, o puede moverla a cualquier lugar de la pantalla que desee.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Posición</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Ancho</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Estrecho</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Ancho</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Pruebe a puntear esta barra dos veces</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Para mostrar 2 aplicaciones a la vez, divida la pantalla. Seleccione las aplicaciones que desee mostrar en la mitad superior e inferior de la pantalla.
+Para abrir un menú de Multiventana, use la barra de Sensor lateral del lado de la pantalla."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Puede dividir la pantalla para mostrar 2 apps a la vez. Seleccione las apps que desee ver en las mitades superior e inferior de la pantalla. 
+Deslice el dedo hacia arriba por la barra de Sensor lateral para abrir Multiventana."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Acceda fácilmente a funciones pulsando dos veces o deslizando hacia arriba y abajo en la barra de Sensor lateral al costado de la pantalla.
+
+El menú de Sensor lateral que se abre al pulsar dos veces en la barra contiene una lista de iconos de aplicación recomendados para que pueda abrir las aplicaciones rápidamente."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Puntee dos veces la barra de Sensor lateral del lado de la pantalla para ver las aplicaciones recomendadas.
+
+Deslice el dedo por la barra de Sensor lateral para volver a la pantalla anterior."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Parte inferior de Multiventana. Ahora puede seleccionar una aplicación para mostrarla en la parte inferior de Multiventana.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Parte superior de Multiventana. Ahora puede seleccionar una aplicación para mostrarla en la parte superior de Multiventana.</string>
+    <string name="ss_strings_active_side_subheader_txt">Lado activo</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Aplicación/acceso directo</string>
+    <string name="ss_strings_add_app_txt">Añadir una app</string>
+    <string name="ss_strings_add_widget_txt">Añadir un widget</string>
+    <string name="ss_strings_already_launched_toast">La aplicación ya está abierta</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"No se asignó ninguna aplicación/acceso directo a este gesto.
+
+Seleccione una aplicación/acceso directo para asignar a este gesto en la pantalla siguiente."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplicación/acceso directo no disponible</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Menú del Selector de aplicaciones</string>
+    <string name="ss_strings_app_launcher_menu_txt">Menú del Selector de aplicaciones</string>
+    <string name="ss_strings_app_launcher_txt">Selector de aplicaciones</string>
+    <string name="ss_strings_app_name_txt">Sensor lateral</string>
+    <string name="ss_strings_app_not_available_txt">Esta aplicación no está disponible</string>
+    <string name="ss_strings_assist_entry_txt">Puntear para aprovechar al máximo el Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automático</string>
+    <string name="ss_strings_back_operation_summary_txt">Deslice el dedo por el sensor del lateral de la pantalla para volver al panel anterior</string>
+    <string name="ss_strings_back_operation_title_txt">Volver</string>
+    <string name="ss_strings_button_activate_txt">Habilitar</string>
+    <string name="ss_strings_button_later_txt">Después</string>
+    <string name="ss_strings_configure_toucharea_description_txt">El sensor lateral detecta automáticamente las posiciones que toca el usuario</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Establezca una posición en la que el sensor lateral funcionará y cómo se detectará su contacto</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Configurar posición de contacto</string>
+    <string name="ss_strings_customization_settings_txt">Personalización de Sensor lateral</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Giro automático</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">El Panel de control le permite cambiar o verificar rápidamente el estado de sus ajustes más utilizados.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Atenuación extra</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Linterna</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Datos móviles</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Hacer captura</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Desl. hacia abajo en la barra: regresar</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Desl. hacia arriba: abrir Selector de aplicaciones</string>
+    <string name="ss_strings_dashboard_txt">Panel de control</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"¿Desea desactivar Sensor lateral?
+
+Puede activarlo de nuevo en los ajustes."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Desactivar</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sensor lateral ha detectado varias dobles pulsaciones</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Usar Panel de control</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Cuando desee encender o apagar rápidamente la red, puede deslizar la barra de Sensor lateral hacia adentro hacia la pantalla para ver fácilmente el panel con una mano.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Puede cambiar las asignaciones de funciones a gestos en los ajustes.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">El Panel de control está disponible</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Puede cambiar las acciones asociadas a cada gesto en los ajustes.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Puede acceder a los menús y a prácticas funciones en cualquier momento con una única acción realizando gestos (Deslizar hacia adentro hacia la pantalla/Deslizar hacia arriba/Deslizar hacia abajo) en la barra de Sensor lateral en el borde de la pantalla.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Barra de Sensor lateral disponible</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sensor lateral no está disponible en este momento.
+Habilite este ajuste para volver a usar Sensor lateral."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Ahora puede usar Sensor lateral</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Para usar esta función, habilite \"Sensor lateral\" > \"Mostrar sobre otras aplicaciones\" en la siguiente pantalla.</string>
+    <string name="ss_strings_do_not_show_again_txt">No volver a mostrar</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Pulse dos veces la barra de menús para maximizar la ventana emergente o restaurar su tamaño original.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Incluso cuando la barra está oculta, puede mostrar el menú desde accesos directos como el Selector de aplicaciones en la pantalla de inicio.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Incluso cuando la barra está oculta, puede mostrar el menú desde accesos directos como Gestor de ventanas en la pantalla principal.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Usar la barra de Sensor lateral</string>
+    <string name="ss_strings_enabled_app_summary_txt">Puede elegir mostrar u ocultar la barra de Sensor lateral para cada aplicación</string>
+    <string name="ss_strings_enabled_app_title_txt">Selec. aplic. que usen barra de Sensor lateral</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Cierre la ventana emergente e inténtelo de nuevo.</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Posición de contacto</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">No se seleccionó nada</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Iniciar aplicación/acceso directo</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Abrir el menú del Selector de aplicaciones</string>
+    <string name="ss_strings_gesture_category_general_txt">General</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menú</string>
+    <string name="ss_strings_gesture_category_other_txt">Otro</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Acceso directo</string>
+    <string name="ss_strings_gesture_dashboard_txt">Abrir el Panel de control</string>
+    <string name="ss_strings_gesture_double_tap_txt">Puntear dos veces</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Abrir Interruptor multiventana</string>
+    <string name="ss_strings_gesture_flick_down_txt">Deslizar hacia abajo</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Desl. hacia adentro hacia la pant.</string>
+    <string name="ss_strings_gesture_flick_up_txt">Deslizar hacia arriba</string>
+    <string name="ss_strings_gesture_home_txt">Ir a la pantalla de inicio</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Abrir la última aplicación usada</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Abrir menú Multiventana</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Volver a la pantalla anterior</string>
+    <string name="ss_strings_gesture_none_txt">No hacer nada</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Abrir el panel de notificaciones</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Habilitar Modo a una mano</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Abrir aplicaciones usadas recientemente</string>
+    <string name="ss_strings_gesture_screenshot_txt">Hacer captura de pantalla</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Abrir el menú de Sensor lateral</string>
+    <string name="ss_strings_gesture_slide_down_txt">Deslizar hacia abajo</string>
+    <string name="ss_strings_gesture_slide_up_txt">Deslizar hacia arriba</string>
+    <string name="ss_strings_gesture_summary_txt">Personalice funciones útiles que se puedan activar con gestos. Por ejemplo, puede tomar capturas de pantalla o abrir aplicaciones con una sola acción.</string>
+    <string name="ss_strings_gesture_title_txt">Asignaciones de funciones a gestos</string>
+    <string name="ss_strings_guidance_desc1_txt">Acceda fácilmente a funciones útiles mediante los siguientes gestos en la barra de Sensor lateral al borde de la pantalla.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Deslizar el dedo hacia adentro, hacia la pantalla: abre el Panel de control</string>
+    <string name="ss_strings_guidance_desc3_txt">- Deslizar hacia arriba: abre el menú del Selector de aplicaciones</string>
+    <string name="ss_strings_guidance_desc4_txt">- Deslizar hacia abajo: pantalla anterior (Atrás)</string>
+    <string name="ss_strings_guidance_desc5_txt">Puede cambiar o verificar rápidamente el estado de sus ajustes más utilizados desde el Panel de control.</string>
+    <string name="ss_strings_guidance_desc6_txt">El menú del Selector de aplicaciones permite abrir rápidamente aplicaciones, así como mostrar otra aplicación en una ventana emergente sobre la pantalla de inicio. Puede abrir el menú de modo multiventana que divide la pantalla y muestra dos aplicaciones a la vez.</string>
+    <string name="ss_strings_guidance_desc_txt">Puede abrir aplicaciones, controlar la barra de navegación y mucho más realizando gestos en la barra de Sensor lateral en el borde de la pantalla.</string>
+    <string name="ss_strings_guidance_entry_txt">Puntee aquí para saber sobre Sensor lateral</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Los sensores laterales de la pantalla facilitan el uso de su dispositivo con una mano. De forma predeterminada, al pulsar dos veces se muestran las aplicaciones recomendadas según su uso del dispositivo, al deslizar el dedo hacia arriba se cambia al modo Multiventana y al deslizar el dedo hacia abajo se vuelve a la pantalla anterior.</string>
+    <string name="ss_strings_guidance_txt">"Los sensores del lateral de la pantalla permiten usar el dispositivo fácilmente con una sola mano. Puntee dos veces para mostrar las aplicaciones recomendadas según su uso del dispositivo.
+
+Deslice el dedo hacia arriba o hacia abajo para volver a la pantalla anterior."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Puede volver a esta guía en cualquier momento en Ajustes > Operación y visualización > Guías de uso de multitarea</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Puede volver a esta guía en cualquier momento en Configuración > Aspecto > Guías de uso de multitarea</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Consulte explicaciones sobre la pantalla dividida y las funciones de Sensor lateral</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Consulte explicaciones sobre la pantalla dividida, la ventana emergente y las funciones de Sensor lateral</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Guías de uso de multitarea</string>
+    <string name="ss_strings_guide_top_title_txt">Guías de multitarea</string>
+    <string name="ss_strings_hpc_desc_txt">Puede ajustar los auriculares directamente desde el Panel de control</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Puede configurar los auriculares directamente en el menú Sensor lateral</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Añadir controles auriculares</string>
+    <string name="ss_strings_hpc_notification_content_txt">Puede configurar los auriculares directamente en el menú Sensor lateral</string>
+    <string name="ss_strings_hpc_notification_title_txt">Configure fácilmente sus auriculares</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Active Sensor lateral en la siguiente pantalla</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">AÑADIR</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">¿Añadir un panel de control de auriculares aquí?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Permite usar Sensor lateral en la pantalla, por ejemplo, cuando el borde del dispositivo está cubierto por una funda</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Usar en el borde interno de la pantalla</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Puntear para mejorar predicción aplicaciones</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Permitir acceder a datos de ubicación para mejorar la predicción de las aplicaciones que se muestran en el menú del sensor lateral</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Mejorar predicción de aplicaciones</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Iniciar desde notificaciones</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Habilitar sensor lateral en bloqueo de pantalla</string>
+    <string name="ss_strings_lockscreen_txt">Mostrar el menú de Sensor lateral en la pantalla de bloqueo</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lenta</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Muy lenta</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Predeterminada</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rápido</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Seleccione una opción más rápida para disminuir el tiempo que se deben mantener pulsados la barra o el icono flotante para poder moverlos.</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Velocidad de deslizamiento</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Ventana principal y emergente</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Adecuada para operaciones temporales rápidas.
+Puede abrir una ventana emergente maximizada desde una notificación, como en el siguiente caso.
+1. Mientras mira un navegador en la pantalla principal, recibe una notificación por correo electrónico.
+2. Abre la aplicación de correo electrónico en una ventana emergente.
+3. Lee y responde el correo electrónico.
+4. Cierra la ventana emergente y la pantalla principal vuelve a su estado original.
+
+*En el paso 1, si está usando dos aplicaciones en pantalla dividida, como un vídeo y un navegador, el estado de esas dos aplicaciones se conservará cuando vuelva a la pantalla principal en el paso 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximizar</string>
+    <string name="ss_strings_menu_all_apps_txt">Todas las aplicaciones</string>
+    <string name="ss_strings_menu_more_apps_txt">Más apps</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Multiventana</string>
+    <string name="ss_strings_menu_not_available_txt">El menú del sensor lateral no se puede usar en este momento</string>
+    <string name="ss_strings_menu_notification_txt">Notificación</string>
+    <string name="ss_strings_menu_onehand_txt">Modo a una mano</string>
+    <string name="ss_strings_menu_screenshot_txt">Captura de pantalla</string>
+    <string name="ss_strings_menu_settings_txt">Opciones avanzadas</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Pulse el botón Minimizar para minimizar la ventana emergente. Vuelva a mostrar la ventana emergente pulsando en ella en la pantalla Aplicaciones recientes.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimizar</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Arrastre la barra de menús para mover la ventana emergente.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Mover</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Añadir un par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">No se seleccionó ninguna aplicación</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Abajo</string>
+    <string name="ss_strings_multi_window_cancel_txt">Salir de Multiven.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Se mostrarán tres pares de aplicaciones en el menú Multiventana. Puede crear estos tres pares usted mismo. Además de estos tres pares, Multiventana recomendará otros pares que usted no haya creado según las aplicaciones que utilice.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Puede crear accesos directos a pares de aplicaciones que utilice con frecuencia. Se mostrarán en el menú Multiventana.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Ajustes de par</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Este es un acceso directo al Menú del modo multiventana. Como este menú es una de las funciones de Sensor lateral, Sensor lateral debe estar habilitado en los ajustes para poder usarse.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Ir a Ajustes</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Multiventana</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Multiventana 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Guardar</string>
+    <string name="ss_strings_multi_window_launcher_txt">Multiventana</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Multiventana 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Cambiar</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Seleccionar aplicación</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Puede configurar dos de sus aplicaciones favoritas como un par para abrir ambas con solo pulsar una vez</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menú del modo multiventana</string>
+    <string name="ss_strings_multi_window_not_available_txt">No puede usar esta función al mismo tiempo que %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">¿Eliminar los pares seleccionados del menú del modo multiventana?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Eliminar pares</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menú Sensor lateral</string>
+    <string name="ss_strings_multi_window_summary1_txt">Puede dividir la pantalla para mostrar dos aplicaciones a la vez. Seleccione las aplicaciones que desee ver en las mitades superior e inferior de la pantalla.</string>
+    <string name="ss_strings_multi_window_summary2_txt">También puede cambiar al menú del modo multiventana desde el menú del Selector de aplicaciones.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Seleccionar la aplicación de la ventana inferior</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Seleccionar la aplicación de la ventana superior</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Intercambiar ventanas</string>
+    <string name="ss_strings_multi_window_swap_txt">Intercambiar ventanas</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Multiventana 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Arriba</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Ver guías de uso de multitarea</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Puede dividir la pantalla para ver y controlar dos aplicaciones a la vez.
+Por ejemplo, puede aprovechar la pantalla larga para ver un vídeo horizontal en la parte superior, mientras se desplaza por una página web de tamaño completo en la parte inferior.
+
+*Algunas aplicaciones no admiten la pantalla dividida"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Más información sobre pantalla dividida (Multiventana)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Aproveche la pantalla larga para ver dos aplicaciones al mismo tiempo</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Pantalla dividida (Multiventana)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Las aplicaciones recomendadas se muestran de manera similar al menú del Selector de aplicaciones para que pueda abrir rápidamente dos aplicaciones en pantalla dividida.
+Al pulsar el cuadro junto al menú y, luego, pulsar un icono de aplicación, puede especificar qué aplicaciones desea mostrar arriba y abajo."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Las aplicaciones recomendadas se muestran de manera similar al menú de Sensor lateral para que pueda abrir rápidamente dos aplicaciones en pantalla dividida.
+Al pulsar el cuadro junto al menú y, luego, pulsar un icono de aplicación, puede especificar qué aplicaciones desea mostrar arriba y abajo."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Más información sobre Sensor lateral y el menú del modo multiventana</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menú del modo multiventana</string>
+    <string name="ss_strings_mute_dialog_title_txt">Desact. barra de Sensor lateral</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Puede elegir ocultar la barra de Sensor lateral en ciertas aplicaciones para facilitar centrarse en esa aplicación o desplazarse por ella.
+
+Para ocultar el Sensor lateral al usar una aplicación, desactive el interruptor de esa aplicación en la lista de la siguiente pantalla."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Puede cambiar estos ajustes en cualquier momento en Ajustes > Sistema > Gestos > Sensor lateral > Personalización de Sensor lateral > Seleccionar aplicaciones que usen la barra de Sensor lateral</string>
+    <string name="ss_strings_mute_title_txt">Desact. Sensor lat.</string>
+    <string name="ss_strings_not_available_landscape_txt">Para usar esta función en Modo apaisado, primero ábrala en Modo vertical</string>
+    <string name="ss_strings_notification_content_txt">Puntee aquí para obtener más información</string>
+    <string name="ss_strings_notification_entry_txt">Cómo usar Sensor lateral</string>
+    <string name="ss_strings_notification_title_txt">Use el dispositivo con una mano</string>
+    <string name="ss_strings_onehand_not_available_txt">Modo a una mano no está disponible</string>
+    <string name="ss_strings_onehand_off_toast_txt">Para usar el Modo a una mano, actívelo en Pantalla</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Predeterminada</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lenta</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Muy lenta</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Ajustar la velocidad al puntear dos veces</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Velocidad del punteo doble</string>
+    <string name="ss_strings_parameter_slide_default_txt">Predeterminada</string>
+    <string name="ss_strings_parameter_slide_long_txt">Larga</string>
+    <string name="ss_strings_parameter_slide_short_txt">Corta</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Ajustar la longitud del gesto de deslizamiento hacia arriba o abajo</string>
+    <string name="ss_strings_parameter_slide_title_txt">Longitud de deslizamiento</string>
+    <string name="ss_strings_parameter_summary_txt">Ajustar la longitud de deslizamiento y la velocidad de escritura con gestos</string>
+    <string name="ss_strings_parameter_title_txt">Sensibilidad</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Inform. aplicación</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Para realizar esta acción, la aplicación necesita el (los) siguiente(s) permiso(s).</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Para conceder permisos, vaya a Información de la aplicación > Permisos.</string>
+    <string name="ss_strings_permission_dialog_title_txt">No se pudo continuar</string>
+    <string name="ss_strings_permission_rationale_location_txt">Para controlar el acceso a la funcionalidad Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Esta pantalla ha cambiado en Android 17. Puede abrir una aplicación en una ventana emergente desde la ventana Aplicaciones recientes.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Puede ver y usar otras aplicaciones en ventanas que aparecen encima de la pantalla principal.
+Al combinarlo con pantalla dividida, puede ver varias aplicaciones a la vez.
+La ventana emergente se puede abrir como maximizada o ajustable.
+
+*La ventana emergente podría no estar disponible con algunas aplicaciones.
+*La ventana emergente podría no estar disponible según las condiciones establecidas por las aplicaciones en la pantalla principal."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Más información sobre ventanas emergentes</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Puede ver y usar otra aplicación en una ventana que aparece encima de la pantalla principal</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Ventana emergente</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (no instalada)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">¿Desea eliminar las aplicaciones seleccionadas del menú de Sensor lateral?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Eliminar apps</string>
+    <string name="ss_strings_remove_txt">Eliminar</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">¿Desea eliminar los widgets seleccionados del menú de %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Eliminar widgets</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Arrastre una de las cuatro esquinas para cambiar el tamaño de la ventana emergente.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Cambiar tamaño</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Las 8 principales aplicaciones/accesos directos previstos según el uso de su dispositivo se muestran en el menú del Selector de aplicaciones (principal y emergente).
+Si desea mostrar sus aplicaciones/accesos directos preferidos, puede agregarlos manualmente a la lista a continuación. El número máximo de elementos es 12, pero se pueden agregar más elementos utilizando la función Recomendado."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Las 8 aplicaciones/accesos directos recomendadas según su uso del dispositivo se muestran en el menú de Sensor lateral.
+Si desea ver las aplicaciones/accesos directos, puede agregarlas manualmente a la lista siguiente. El número máximo de elementos es 12, pero pueden agregarse más mediante la función Recomendados."</string>
+    <string name="ss_strings_select_app_description_txt">El menú de Sensor lateral muestra automáticamente 8 aplicaciones recomendadas según su uso del dispositivo. También puede seleccionar las aplicaciones que prefiera. Si el número de aplicaciones seleccionadas es menor que 8, Sensor lateral añadirá el resto.</string>
+    <string name="ss_strings_select_app_txt">Seleccionar aplicaciones mostradas</string>
+    <string name="ss_strings_select_widget_description_txt">Puede añadir, eliminar o cambiar el orden de los widgets que desea ver en el menú de Sensor lateral.</string>
+    <string name="ss_strings_select_widget_txt">Seleccionar widgets</string>
+    <string name="ss_strings_settings_off_txt">Desactivado</string>
+    <string name="ss_strings_settings_on_txt">Activado</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Seleccione accesos directos para mostrar en el menú de Sensor lateral</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Recomendados</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Este es un acceso directo al menú de Sensor lateral. Sensor lateral debe estar habilitado en los ajustes para usarlo.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sensor lateral</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sensor lateral</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Personalizar qué aplicaciones se muestran en la pantalla principal (pantalla completa)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menú de Sensor lateral</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s no se pueda usar con Multiventana</string>
+    <string name="ss_strings_side_sense_not_available_txt">Esta característica no se puede usar ahora</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Pulse casilla para elegir aplicación para abrir</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Elija aplicación para abrir en ventana emergente</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sensor lateral se ha desactivado</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Acceda a menús y funciones deslizándose hacia adentro hacia la pantalla o deslizándose hacia arriba o hacia abajo en la barra lateral de la pantalla.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Incluso mientras usa una aplicación, puede realizar rápidamente estos gestos con una mano, sin necesidad de volver a la pantalla de inicio.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Puede personalizar la acción asignada a cada gesto.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Acceda a menús y funciones deslizándose hacia adentro hacia la pantalla o deslizándose hacia arriba o hacia abajo en la barra lateral de la pantalla</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Acceda a menús y funciones pulsando dos veces o deslizando hacia arriba y abajo en el borde de la pantalla.
+Incluso mientras usa una aplicación, puede realizar rápidamente estos gestos con una mano, sin necesidad de volver a la pantalla de inicio.
+
+- Pulsar dos veces: abrir el menú de Sensor lateral
+- Deslizar arriba: abrir el menú del modo multiventana
+- Deslizar abajo: pantalla anterior (Atrás)
+Puede personalizar la acción asignada a cada gesto."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Acceda a menús y funciones pulsando dos veces o deslizando arriba y abajo la barra que se encuentra en el borde de la pantalla.
+Incluso mientras usa una aplicación, puede realizar rápidamente estos gestos con una mano, sin necesidad de volver a la pantalla de inicio.
+
+- Pulsar dos veces: abrir el menú de Sensor lateral
+- Deslizar arriba: abrir el menú del modo multiventana
+- Deslizar abajo: pantalla anterior (Atrás)
+Puede personalizar la acción asignada a cada gesto.
+
+*Para cambiar la posición de la barra, manténgala pulsada y muévala. Además, si mueve la barra hacia el centro de la pantalla, se convertirá en un círculo para que pueda colocarla donde desee. Puede interactuar con el círculo mediante los gestos anteriores, que tendrán las mismas acciones que les asignó."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Ver la guía de uso de Sensor lateral</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Más información sobre Sensor lateral</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Acceda a menús y funciones pulsando dos veces o deslizando hacia arriba y abajo en el borde de la pantalla</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Acceda a menús y funciones pulsando dos veces o deslizando hacia arriba y abajo en la barra al costado de la pantalla</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Las aplicaciones recomendadas se muestran según su historial de uso, de manera que pueda abrirlas rápidamente. También puede ver las notificaciones y las características abiertas con el Modo a una mano.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Las aplicaciones recomendadas se muestran según su historial de uso, de manera que pueda abrirlas rápidamente.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Cambiar ajustes de Sensor lateral</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Puede acceder a los menús y las funciones prácticas en cualquier momento con una sola acción</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Personalización de menús</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Gestor de ventanas (menús)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Configuración del menú</string>
+    <string name="ss_strings_subheader_settings_txt">Ajustes</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Configuración de la barra de Sensor lateral</string>
+    <string name="ss_strings_subheader_txt">Gestos</string>
+    <string name="ss_strings_toucharea_height_max_txt">Larga</string>
+    <string name="ss_strings_toucharea_height_min_txt">Corta</string>
+    <string name="ss_strings_toucharea_height_txt">Longitud</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Restablecer controles deslizantes</string>
+    <string name="ss_strings_toucharea_summary_both_txt">en ambos lados</string>
+    <string name="ss_strings_toucharea_summary_left_txt">en el lado izquierdo</string>
+    <string name="ss_strings_toucharea_summary_right_txt">en el lado derecho</string>
+    <string name="ss_strings_toucharea_title_txt">Lado habilitado</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Alto</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Bajo</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Ajuste la transparencia de una guía que indica la posición de contacto de Sensor lateral</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparencia</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Alto</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Bajo</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Posición</string>
+    <string name="ss_strings_transform_popup_title_txt">Ventana emergente</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Pulse dos veces un poco más despacio</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Pulse dos veces un poco más rápidamente</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Pulse dos veces en el mismo lugar</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Pruebe a pulsar dos veces</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"En la siguiente página, puede practicar el gesto de pulsar 2 veces.
+Para abrir el menú Sensor lateral desde cualquier pantalla, pulse 2 veces el borde de la pantalla: podrá cambiar de aplicación sin volver a la pantalla de inicio, etc."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Puntear dos veces</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Salir del tutorial</string>
+    <string name="ss_strings_tutorial_finish_text_txt">También puede cambiar la velocidad del gesto de pulsar dos veces y la longitud de deslizamiento en los ajustes.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Ha completado todas las lecciones</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Para practicar el uso de Sensor lateral, pulse dos veces el borde izquierdo o el derecho de la pantalla o deslice el dedo por ellos.
+Nota: Esto es un tutorial y no se activarán ni el menú ni otras características de Sensor lateral."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Probemos Sensor lateral</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Finalizar lección</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Toque el borde de la pantalla, no el borde del dispositivo.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Toque un poco más cerca del borde del dispositivo</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Para volver a practicar, cierre esta pantalla y, a continuación, ábrala de nuevo.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Correcto</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Siguiente clase</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Verá dónde ha detectado Sensor lateral su toque.
+Use el borde de la pantalla."</string>
+    <string name="ss_strings_tutorial_next_txt">Siguiente</string>
+    <string name="ss_strings_tutorial_previous_txt">Anterior</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Practique el gesto de pulsar dos veces en esta lección</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Practique el gesto de deslizar el dedo hacia abajo en esta lección</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Practique el gesto de deslizar el dedo hacia arriba en esta lección</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Pruebe a deslizar el dedo hacia abajo</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Por último, pruebe a deslizar el dedo hacia abajo.
+Así podrá volver fácilmente a la pantalla anterior con Sensor lateral, aunque no alcance con el dedo el botón Atrás."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Deslizar hacia abajo</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Deslice el dedo un poco más hacia arriba</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Deslice el dedo un poco más despacio</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Pruebe a deslizar el dedo hacia arriba</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"En la siguiente página, puede practicar el gesto de deslizar el dedo hacia arriba.
+Esta función muestra el menú del modo multiventana, que puede abrirse desde cualquier pantalla con Sensor lateral."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Deslizar hacia arriba</string>
+    <string name="ss_strings_tutorial_start_txt">PROBAR TUT. SENSOR LAT.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Probarlo ahora</string>
+    <string name="ss_strings_usage_guides_txt">Puede ver funciones convenientes de Sensor lateral, pantalla dividida y ventana emergente.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Puede abrir una aplicación en una ventana emergente ajustable desde el menú del Selector de aplicaciones.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Abrir desde el menú del Selector de aplicaciones</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Puede chatear con amigos o ver sus redes sociales mientras está en un juego si abre una ventana emergente desde el menú del Optimizador de juegos. Estarán disponibles las características exclusivas del Optimizador de juegos.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Abrir desde el Optimizador de juegos</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">En el menú del modo multiventana que se muestra cuando selecciona la pestaña en el menú del Selector de aplicaciones, puede iniciar rápidamente dos aplicaciones en pantalla dividida con solo dos pulsaciones.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">En el menú del modo multiventana que aparece cuando desliza hacia arriba en el borde de la pantalla, puede abrir rápidamente dos aplicaciones en pantalla dividida con solo pulsar dos veces.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">En el menú del modo multiventana que aparece cuando desliza hacia arriba en la barra de Sensor lateral, puede abrir rápidamente dos aplicaciones en pantalla dividida con solo pulsar dos veces.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Activar la pantalla dividida desde el menú del modo multiventana</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Puede seleccionar de manera intuitiva aplicaciones para las ventanas inferior y superior en las tarjetas de aplicaciones recomendadas. Las aplicaciones que aparecen se recomiendan según su historial de uso.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Pulse el icono del interruptor multiventana en la parte inferior de la pantalla Aplicaciones recientes para mostrar el interruptor multiventana.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Puede seleccionar de manera intuitiva aplicaciones para las ventanas inferior y superior en las tarjetas de aplicaciones recomendadas. Las aplicaciones que aparecen se recomiendan según su historial de uso.
+
+Use los siguientes métodos para ver el interruptor multiventana:
+- Pulse el icono del interruptor multiventana en la parte inferior de la pantalla Aplicaciones recientes
+- Pulse el icono del interruptor multiventana que aparece después del pulsar el borde que divide las ventanas superior e inferior de la pantalla dividida"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Activar la pantalla dividida desde el interruptor multiventana</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Puede especificar una aplicación en la pantalla Aplicaciones recientes para abrirla en una ventana emergente ajustable.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Abrir desde la ventana Aplicaciones recientes</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Puede abrir una aplicación en una ventana emergente ajustable desde el menú de Sensor lateral.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Abrir desde el menú de Sensor lateral</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">El menú del Selector de aplicaciones que se abre cuando desliza hacia arriba la barra de Sensor lateral en el borde de la pantalla contiene una lista de iconos de aplicaciones recomendados para que pueda abrir aplicaciones rápidamente.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">También puede iniciar aplicaciones desde aquí cuando desee usarlas en una ventana emergente superpuesta encima de la pantalla de inicio.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Selector de aplicaciones</string>
+    <string name="ss_strings_welcome_button_txt">Iniciar</string>
+    <string name="ss_strings_welcome_intro_txt">Intente mover la barra hacia adentro, hacia la pantalla</string>
+    <string name="ss_strings_welcome_introduction_txt">Pruebe a puntear dos veces el sensor del lateral de la pantalla</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Puede dividir la pantalla y ver dos aplicaciones a la vez. Seleccione las aplicaciones que desee ver en la parte superior y en la parte inferior.
+También puede abrir un menú para Multiventana desde Sensor lateral en el borde de la pantalla."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Puede dividir la pantalla y ver dos aplicaciones a la vez. Seleccione las aplicaciones que desee ver en la parte superior y en la parte inferior.
+Deslice el dedo hasta el borde superior de la pantalla para abrir el menú del modo multiventana."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Multiventana</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Multiventana 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Los sensores laterales de la pantalla facilitan usar su dispositivo con una mano.
+Pulse dos veces y vea el menú Sensor lateral; deslice hacia abajo y vuelva a la pantalla anterior/hacia arriba y vea el menú Multiventana."</string>
+    <string name="ss_strings_welcome_summary_txt">"Puntee dos veces el sensor del lateral de la pantalla para mostrar las aplicaciones recomendadas según su uso del dispositivo.
+
+Deslice el dedo hacia arriba o hacia abajo para volver a la pantalla anterior."</string>
+    <string name="ss_strings_welcome_title_txt">Sensor lateral</string>
+    <string name="ss_strings_window_manager_launcher_txt">Gestor de ventanas</string>
+</resources>

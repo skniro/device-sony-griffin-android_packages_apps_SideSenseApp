@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Движи се кон дома</string>
+    <string name="abc_action_bar_up_description">Движи се нагоре</string>
+    <string name="abc_action_menu_overflow_description">Повеќе опции</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Прикажи ги сите</string>
+    <string name="abc_activitychooserview_choose_application">Избери апликација</string>
+    <string name="abc_capital_off">ИСКЛУЧЕНО</string>
+    <string name="abc_capital_on">ВКЛУЧЕНО</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">избриши</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">вселена</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Пребарување…</string>
+    <string name="abc_searchview_description_clear">Исчисти барање</string>
+    <string name="abc_searchview_description_query">Пребарај барање</string>
+    <string name="abc_searchview_description_search">Пребарај</string>
+    <string name="abc_searchview_description_submit">Испрати барање</string>
+    <string name="abc_searchview_description_voice">Гласовно пребарување</string>
+    <string name="abc_shareactionprovider_share_with">Сподели со</string>
+    <string name="abc_shareactionprovider_share_with_application">Сподели со %s</string>
+    <string name="abc_toolbar_collapse_description">Собери</string>
+    <string name="accessibility_work_profile_app_description">Работна %s</string>
+    <string name="bottomsheet_action_collapse">Соберете</string>
+    <string name="bottomsheet_action_collapse_description">Соберете го долниот лист</string>
+    <string name="bottomsheet_action_expand">Проширете</string>
+    <string name="bottomsheet_action_expand_description">Проширете го долниот лист</string>
+    <string name="bottomsheet_action_expand_halfway">Прошири до половина</string>
+    <string name="bottomsheet_action_half_expand_description">Проширете го долниот лист до половина</string>
+    <string name="bottomsheet_drag_handle_content_description">Рачка за влечење</string>
+    <string name="bottomsheet_state_collapsed">Собрано</string>
+    <string name="bottomsheet_state_expanded">Проширено</string>
+    <string name="bottomsheet_state_half_expanded">Проширено до половина</string>
+    <string name="call_notification_answer_action">Одговори</string>
+    <string name="call_notification_answer_video_action">Видео</string>
+    <string name="call_notification_decline_action">Одбиј</string>
+    <string name="call_notification_hang_up_action">Спушти</string>
+    <string name="call_notification_incoming_text">Дојдовен повик</string>
+    <string name="call_notification_ongoing_text">Тековен повик</string>
+    <string name="call_notification_screening_text">Проверка на дојдовен повик</string>
+    <string name="character_counter_content_description">Внесени се %1$d од %2$d знаци</string>
+    <string name="character_counter_overflowed_content_description">Ограничувањето на знаците надмина %1$d од %2$d</string>
+    <string name="clear_text_end_icon_content_description">Избриши го текстот</string>
+    <string name="copy">Копирај</string>
+    <string name="error_a11y_label">Грешка: неважечко</string>
+    <string name="error_icon_content_description">Грешка</string>
+    <string name="expand_button_title">Напредни</string>
+    <string name="exposed_dropdown_menu_content_description">Прикажи паѓачко мени</string>
+    <string name="icon_content_description">Икона за дијалог</string>
+    <string name="item_view_role_description">Картичка</string>
+    <string name="m3_loading_indicator_content_description">Се вчитува</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Проширено мени</string>
+    <string name="material_clock_toggle_content_description">Изберете претпладне или попладне</string>
+    <string name="material_hour_24h_suffix">%1$s часа</string>
+    <string name="material_hour_selection">Изберете час</string>
+    <string name="material_hour_suffix">%1$s часот</string>
+    <string name="material_minute_selection">Избери минути</string>
+    <string name="material_minute_suffix">%1$s минути</string>
+    <string name="material_slider_range_end">Крај на опсегот</string>
+    <string name="material_slider_range_start">Почеток на опсегот</string>
+    <string name="material_slider_value">Вредност</string>
+    <string name="material_timepicker_am">пр.</string>
+    <string name="material_timepicker_clock_mode_description">Префрлете се на режимот за часовник за да внесете време.</string>
+    <string name="material_timepicker_hour">Час</string>
+    <string name="material_timepicker_minute">Минута</string>
+    <string name="material_timepicker_pm">по.</string>
+    <string name="material_timepicker_select_time">Изберете време</string>
+    <string name="material_timepicker_text_input_mode_description">Префрлете се на режимот за внесување текст за да внесете време.</string>
+    <string name="mtrl_badge_numberless_content_description">Ново известување</string>
+    <string name="mtrl_checkbox_state_description_checked">Штиклирано</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Делумно штиклирано</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Не е штиклирано</string>
+    <string name="mtrl_chip_close_icon_content_description">Отстрани %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Над %1$d нови известувања</string>
+    <string name="mtrl_picker_a11y_next_month">Промени на следниот месец</string>
+    <string name="mtrl_picker_a11y_prev_month">Промени на претходниот месец</string>
+    <string name="mtrl_picker_announce_current_range_selection">Избор на датум на започнување: %1$s – Избор на датум на завршување: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Тековен избор: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">нема</string>
+    <string name="mtrl_picker_cancel">Откажи</string>
+    <string name="mtrl_picker_confirm">Во ред</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Изберете датум</string>
+    <string name="mtrl_picker_date_header_unselected">Избран датум</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Краен датум %1$s</string>
+    <string name="mtrl_picker_invalid_format">Неважечки формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Користете: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Погрешен опсег.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Одете на тековната година: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Оди на %1$d година</string>
+    <string name="mtrl_picker_out_of_range">Надвор од опсег: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Календарски приказ</string>
+    <string name="mtrl_picker_pane_title_year_view">Годишен приказ</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Почетен датум - %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Датум на завршување</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">Изберете опсег</string>
+    <string name="mtrl_picker_range_header_unselected">Датум на започнување – Датум на завршување</string>
+    <string name="mtrl_picker_save">Зачувај</string>
+    <string name="mtrl_picker_start_date_description">Почетен датум %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Датум</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Краен датум</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Почетен датум</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_today_description">Денес: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Префрли на режим за внесување во календарот</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Префрли на приказ во „Календар“</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Префрли на режим за внесување текст</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Префрли на годишен приказ</string>
+    <string name="mtrl_timepicker_cancel">Откажи</string>
+    <string name="mtrl_timepicker_confirm">Во ред</string>
+    <string name="not_set">Не е поставено</string>
+    <string name="password_toggle_content_description">Прикажи ја лозинката</string>
+    <string name="preference_copied">„%1$s“ копирано во привремена меморија.</string>
+    <string name="search_menu_title">Пребарување</string>
+    <string name="searchview_clear_text_content_description">Бришење на текстот</string>
+    <string name="searchview_navigation_content_description">Враќање назад</string>
+    <string name="settingslib_dismiss_button_content_description">Отфрли</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">собрано</string>
+    <string name="settingslib_expressive_expanded_state_expanded">целосно проширено</string>
+    <string name="settingslib_expressive_text_collapse">Собери</string>
+    <string name="settingslib_expressive_text_expand">Прошири</string>
+    <string name="settingslib_spinner_item_not_selected">не е избрано</string>
+    <string name="settingslib_spinner_item_selected">избрано</string>
+    <string name="side_sheet_accessibility_pane_title">Страничен лист</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Лизгајте со прстот за да се вратите на претходниот екран</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Овде можете фино да ја прилагодите позицијата, големината и непроѕирноста на лентата. Можете и директно да ја поместувате лентата со притискање и држење на истата.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Конф. ја лен. за Стран. сенз.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Погледнете ги менијата или функциите користејќи ја лентата за Страничниот сензор. Стандардно, двојното допирање ќе го прикаже Менито за страничниот сензор, лизгањето нагоре ќе го прикаже Менито со повеќе прозорци, а лизгањето надолу ќе ве врати на претходниот екран. 
+Со допирање и задржување на лентата, можете да ја движите нагоре и надолу, или каде и да сакате низ екранот."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Лесно пристапувајте до корисни функции со изведување на движењата подолу на лентата за страничен сензор на работ на екранот.
+- Допрете двапати: Отворете го Менито за страничен сензор
+- Лизгање нагоре: Се отвора Менито со повеќе прозорци
+- Лизгање надолу: Претходен екран (Врати се назад)
+
+Менито за страничен сензор ви овозможува брзо отворање на апликации, како и прикажување на друга апликација во скокачки прозорец над главниот екран.
+Може да го поделите екранот и да прикажете две апликации одеднаш со само еден или два допири од Менито со повеќе прозорци."</string>
+    <string name="ss_sl_strings_guidance_txt">"Лентата за Страничен сензор странично на екранот го олеснува користењето на уредот со една рака. Допрете двапати за да се прикажат предвидените апликации врз основа на користењето на уредот.
+
+Лизгајте со прстот на лентата за Страничен сензор за да се вратите на претходниот екран."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Скријте ја лентата и исклучете го Страничниот сензор за да спречите неочекувани операции додека работите на екранот на допир.</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Искл. го Страничн. сензор привр.</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Движења]
+Може да им доделите дејства на трите движења на страничниот сензор (двоен допир, лизгај нагоре и лизгај надолу). За да го промените ова, појдете на екранот со поставки.
+
+[Повеќе прозорци]
+Ова ново мени ви дозволува да одберете две апликации и да ги прикажете на поделен екран. Оваа функција може да му ја доделите на некое од движењата на страничниот сензор или да додадете кратенка до него на почетниот екран."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Движења]
+Може да им доделите дејства на трите движења на страничниот сензор (двоен допир, лизгај нагоре и лизгај надолу). За да го промените ова, појдете на екранот со поставки.
+
+[Повеќе прозорци со 21:9]
+Ова ново мени ви дозволува да одберете две апликации и да ги прикажете на поделен екран. Оваа функција може да му ја доделите на некое од движењата на страничниот сензор или да додадете кратенка до него на почетниот екран."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Нови функции на страничниот сензор</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Допрете тука за да видите детали</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Се додадоа нови функции</string>
+    <string name="ss_sl_strings_parameter_title_txt">Чувствителност на движења</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Долга</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Кратка</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Должина</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Ресетирај ги лизгачите</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Прикажи ја лентата на Страничниот сензор</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Висока</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Ниска</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Проѕирност</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Висока</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Ниска</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Може да го приспособите и индикаторот за положбата за допир така што ќе допрете и ќе задржите, па ќе влечете нагоре и надолу, или пак ќе го движите каде и да сакате низ екранот.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Положба</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Широка</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Тесно</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Ширина</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Обидете се со двоен допир на оваа лента</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Може да прикаж. две апл. одеднаш така што ќе го под. екр. Одб. ги апл. кои сакате да се прик. во горната и во долната половина од екранот.
+Може да отв. мени за пов. проз. со помош на лентата за Стр. сензор отстрана на екранот."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Може да прикаж. две аплик истовр. со делење на екр. Избер. аплик. што ќе се прикажат во горната и долната половина на екранот. 
+Лизг. со прст нагоре по лентата на Страничниот сензор за да го отворите менито со пов. прозорци."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Пристапете до корисни функции лесно со двоен допир или лизгање нагоре/надолу на лентата за страничен сензор на работ на екранот.
+
+Менито за страничен сензор што се отвора кога двапати ќе ја допрете лентата содржи список со препорачани икони за апликации за да можете брзо да ги отворате апликациите."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Допрете ја двапати лентата за Страничен сензор странично на екранот за да се прикажат предвидените апликации врз основа на користењето на уредот.
+Лизг. со прст на лент. за Стран. сенз. за да се врат. на претх. екран."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Долен дел при повеќе прозорци. Сега може да изберете апликација што ќе се прикаже во долниот дел при повеќе прозорци.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Горен дел при повеќе прозорци. Сега може да изберете апликација што ќе се прикаже во горниот дел при повеќе прозорци.</string>
+    <string name="ss_strings_active_side_subheader_txt">Активна страна</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Избери апл./кратенка</string>
+    <string name="ss_strings_add_app_txt">Додај апликација</string>
+    <string name="ss_strings_add_widget_txt">Додај елемент</string>
+    <string name="ss_strings_already_launched_toast">Апликацијата веќе е отворена</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Ниту една апликација/кратенка не е доделена на овој гест.
+
+Изберете апликација/кратенка за доделување на овој гест на следниот екран."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Апликацијата/кратенката е недостапна</string>
+    <string name="ss_strings_app_name_txt">Страничен сензор</string>
+    <string name="ss_strings_app_not_available_txt">Оваа апликација не е достапна</string>
+    <string name="ss_strings_assist_entry_txt">Доп. тука за максимал. искор. на вашата Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Автоматски</string>
+    <string name="ss_strings_back_operation_summary_txt">Лизгајте со прстот долж сензорот странично на екранот за да се вратите на претходното окно</string>
+    <string name="ss_strings_back_operation_title_txt">Оди назад</string>
+    <string name="ss_strings_button_activate_txt">Вклучи</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Страничниот сензор автоматски ги препознава положбите кога ќе го допре корисникот</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Поставете положба во којашто страничниот сензор ќе работи и начин на препознавање на допирот</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Конфигурирај положба за допир</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Дали сакате да го исклучите страничниот сензор?
+
+Може да го вклучите повторно во поставките подоцна."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Исклучи</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Страничниот сензор откри повторен двоен допир</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Страничниот сензор во моментов е недостапен.
+Овозможете ја оваа поставка за повторно користење на Страничен сензор."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Сега можете да користите Страничен сензор</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">За да ја користите оваа функција, овозможете „Страничен сензор“ > „Приказ врз други апликации“ на следниот екран.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Дури и кога лентата е скриена, можете да го прикажете менито од кратенките како што е Менаџер на прозорци на почетниот екран.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Употр. лента на Стр. сензор</string>
+    <string name="ss_strings_enabled_app_summary_txt">Може да изберете дали да се прикаже или сокрие лентата за Страничен сензор за секоја апликација</string>
+    <string name="ss_strings_enabled_app_title_txt">Изб. апл. што кор. лента за стр. сензор</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Затворете го скокачкиот прозорец и обидете се повторно</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Положба за допир</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Рачно</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ништо не е избрано</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Стартувај апликација/кратенка</string>
+    <string name="ss_strings_gesture_category_general_txt">Општо</string>
+    <string name="ss_strings_gesture_category_menu_txt">Мени</string>
+    <string name="ss_strings_gesture_category_other_txt">Друго</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Кратенка</string>
+    <string name="ss_strings_gesture_double_tap_txt">Двоен допир</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Отвори Префрлање помеѓу повеќе прозорци</string>
+    <string name="ss_strings_gesture_home_txt">Појди на почетниот екран</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Отвори ја последно користената апликација</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Отвори го менито со повеќе прозорци</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Врати се на претходниот екран</string>
+    <string name="ss_strings_gesture_none_txt">Не прави ништо</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Отвори го паното со известувања</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Вклучи го режимот за една рака</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Отвори ги неодамна користените апликации</string>
+    <string name="ss_strings_gesture_screenshot_txt">Направи слика од екранот</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Отвори го менито за страничен сензор</string>
+    <string name="ss_strings_gesture_slide_down_txt">Лизгај надолу</string>
+    <string name="ss_strings_gesture_slide_up_txt">Лизгај нагоре</string>
+    <string name="ss_strings_gesture_summary_txt">Приспособете корисни функции што може да се активираат со движења. На пример, можете да правите слики од екранот или да отворате апликации со едно дејство.</string>
+    <string name="ss_strings_gesture_title_txt">Доделување на движења</string>
+    <string name="ss_strings_guidance_entry_txt">Допр. за да дознаете пов. за стран. сензор</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Страничните сензори на екранот го олеснуваат користењето на уредот со една рака. Стандардно, двојното допирање ги прикажува предложените апликации врз основа на употребата на уредот, лизгањето нагоре ве префрла во режимот на повеќе прозорци, а лизгањето надолу ве враќа на претходниот екран.</string>
+    <string name="ss_strings_guidance_txt">"Сензорите странично на екранот го олеснуваат користењето на уредот со една рака. Допрете двапати за да се прикажат предвидените апликации врз основа на користењето на уредот.
+
+Лизгајте со прстот нагоре или надолу за да се вратите на претходниот екран."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Ова упатство можете да го прегледате во секое време преку Поставки > Работа и приказ > Упатства за мултитаскинг</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Ова упатство можете да го прегледате во секое време преку Поставки > Изглед > Упатства за употреба на мултитаскинг</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Погледнете ги објаснувањата за функциите поделен екран и страничен сензор</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Погледнете ги објаснувањата за поделениот екран, скокачкиот прозорец и функциите на страничниот сензор</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Упатства за мултитаскинг</string>
+    <string name="ss_strings_guide_top_title_txt">Упатства за мултитаскинг</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Можете да ги контролирате поставките на слушалките за виртуелна реалност директно од менито за Страничен сензор</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Додај контр. за слуш.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Можете да ги контролирате поставките на слушалките за виртуелна реалност директно од менито за Страничен сензор</string>
+    <string name="ss_strings_hpc_notification_title_txt">Лесно прил. пост. за слуш. за вирт. реал.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Вклучете го Страничниот сензор на следниот екран</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ДОДАЈ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Дали да се додаде пано со контроли за слушалките за виртуелна реалност тука?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Ова ја овозможува работата на страничниот сензор на екранот за ситуациите кога работ на уредот е покриен со футрола</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Оперирај на внатр. раб од екранот</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Доп. тука за да ја под. точ. на пред. за аплик.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Дозволете пристап до податоците за локацијата за да ја подобрите точноста на предвидување за апликациите прикажани во менито за страничен сензор</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Подобри ја точноста на предвидување</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Овозможи страничен сензор на екранот при заклучување</string>
+    <string name="ss_strings_lockscreen_txt">Прикажи мени за Страничен сензор на екр. при заклучув.</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Бавна</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Многу бавна</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Стандардна</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Брзо</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Изберете побрза опција за да го намалите времето потребно за допир и задржување пред да можете да ја преместите лентата или слободната икона</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Брзина на лизгање</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Главен и скокачки</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Погоден за брзи, привремени операции.
+Може да активирате максимизиран скокачки прозорец од известување, како што е во случајот подолу:
+1. Додека е прикажан пребарувач на главниот екран, добивате известување по е-пошта.
+2. Ја активирате апликацијата за е-пошта во скокачки прозорец.
+3. Ја читате и одговарате на е-поштата.
+4. Го затворате скокачкиот прозорец и главниот екран се враќа во првобитната состојба.
+
+*Во чекор 1, ако користите две апликации во поделен екран, како што се видео и пребарувач, состојбата на тие две апликации ќе се зачува кога ќе се вратите на главниот екран во чекор 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Сите апликации</string>
+    <string name="ss_strings_menu_more_apps_txt">Повеќе апликации</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Повеќе прозорци</string>
+    <string name="ss_strings_menu_not_available_txt">Менито на страничниот сензор не може да се користи во моментов</string>
+    <string name="ss_strings_menu_notification_txt">Известување</string>
+    <string name="ss_strings_menu_onehand_txt">Режим за една рака</string>
+    <string name="ss_strings_menu_screenshot_txt">Напр. сл. од екран</string>
+    <string name="ss_strings_menu_settings_txt">Напредни</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Додај пар</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Не е избрана апликација</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Долу</string>
+    <string name="ss_strings_multi_window_cancel_txt">Излези од пов. проз.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Три пара апликации ќе се прикажат во менито со повеќе прозорци. Вие може самите да ги создадете. Ако не ги создадете, Повеќе прозорци ќе ви препорача парови врз основа на користењето на апликациите.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Може да создадете кратенки за паровите апликации што ги користите често. Тие ќе се прикажат во менито со повеќе прозорци.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Поставки на паровите</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ова е кратенка до менито со повеќе прозорци. Ова мени е една од функциите на страничниот сензор, па страничниот сензор мора да биде вклучен во поставките за да се користи.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Оди во поставки</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Повеќе прозорци</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 повеќе прозорци</string>
+    <string name="ss_strings_multi_window_done_txt">Зачувај</string>
+    <string name="ss_strings_multi_window_launcher_txt">Повеќе прозорци</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Повеќе проз. со 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Промени</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Одберете апликација</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Можете да поставите две од вашите омилени апликации како пар, така што ќе можете да ги отворите двете со еден допир</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Мени со повеќе прозорци</string>
+    <string name="ss_strings_multi_window_not_available_txt">Ова функција не може да се користи додека се користи %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Да се избришат одбраните парови од менито со повеќе прозорци?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Бришење на паровите</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Мени за Стр. сенз.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Одберете апликација за долниот прозорец</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Одберете апликација за горниот прозорец</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Префрли прозорци</string>
+    <string name="ss_strings_multi_window_swap_txt">Префрли прозорци</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Повеќе проз. со 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Горе</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Можете да го поделите екранот за да прикажете и контролирате две апликации истовремено.
+На пример, можете да го искористите високиот екран гледајќи хоризонтално видео во горниот дел од екранот, додека лизгате низ цела веб-страница во долниот дел.
+
+*Некои апликации може да не поддржуваат поделен екран"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Повеќе за поделен екран (Повеќе прозорци)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Искористете го високиот екран со прикажување на две апликации истовремено</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Поделен екран (Повеќе прозорци)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Препорачаните апликации се прикажани слично на менито за страничен сензор, така што ќе можете брзо да активирате две апликации во поделен екран.
+Со допир на полето до менито и потоа допирање на иконата за апликацијата, можете да наведете кои апликации сакате да ги прикажувате на горниот и долниот дел."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Повеќе за страничниот сензор и менито со повеќе прозорци</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Мени со повеќе прозорци</string>
+    <string name="ss_strings_mute_dialog_title_txt">Иск. звук на лента за стр. сен.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Можете да изберете дали да се скрие лентата за страничен сензор во одредени апликации за да се олесни фокусирањето или навигацијата на таа апликација.
+
+За да го скриете Страничниот сензор кога користите апликација, исклучете го прекинувачот на таа апликација од списокот на следниот екран."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Може да ги промените овие поставки во секое време од Поставки > Приказ > Страничен сензор > Изберете апликации што ја користат лентата за страничен сензор</string>
+    <string name="ss_strings_mute_title_txt">Иск. звук на стр. сен.</string>
+    <string name="ss_strings_not_available_landscape_txt">За да кор. функ. во Режим за пејзаж, прво старт. ја во Режим за портрет</string>
+    <string name="ss_strings_notification_content_txt">Допрете тука за да дознаете повеќе</string>
+    <string name="ss_strings_notification_entry_txt">Користење на страничниот сензор</string>
+    <string name="ss_strings_notification_title_txt">Користете го уредот со една рака</string>
+    <string name="ss_strings_onehand_not_available_txt">Режимот за една рака не е достапен во моментов</string>
+    <string name="ss_strings_onehand_off_toast_txt">Режимот за една рака може да се користи со вклучување преку Екранот</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Стандардна</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Бавна</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Многу бавна</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Приспособете ја брзината за двоен допир</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Брзина за двоен допир</string>
+    <string name="ss_strings_parameter_slide_default_txt">Стандардна</string>
+    <string name="ss_strings_parameter_slide_long_txt">Долга</string>
+    <string name="ss_strings_parameter_slide_short_txt">Кратка</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Приспособете ја должината на движењето за лизгање нагоре/надолу</string>
+    <string name="ss_strings_parameter_slide_title_txt">Должина за лизгање</string>
+    <string name="ss_strings_parameter_summary_txt">Прилагодете ја брзината на внесување со движење и должината за лизгање</string>
+    <string name="ss_strings_parameter_title_txt">Чувствителност</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Повеќе за скокачките прозорци</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Може да прикажете и да користите друга апликација во прозорецот што е поставен на горниот дел од главниот екран</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Скокачки прозорец</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (не е инсталирано)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Да се избришат избраните апликации од менито за Страничен сензор?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Избриши апликации</string>
+    <string name="ss_strings_remove_txt">Избриши</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Да се избришат избраните елементи од менито за %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Избриши елементи</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Најголемите 8 апликации/кратенки предвидени врз основа на употребата на вашиот уред се прикажани во менито за Страничен сензор.
+Ако сакате да ги покажете претпочитаните апликации/кратенки, можете рачно да ги додадете на списокот подолу. Максималниот број на ставки е 12, но може да се додадат повеќе ставки со помош на функцијата Препорачани."</string>
+    <string name="ss_strings_select_app_description_txt">Менито за Страничен сензор автоматски прикажува 8 апликации предвидени врз основа на користењето на уредот. Може и да одберете апликации по ваш избор. Ако бројот на избрани апликации е помал од 8, страничниот сензор ќе ги предложи останатите.</string>
+    <string name="ss_strings_select_app_txt">Одбери апликации за прикажување</string>
+    <string name="ss_strings_select_widget_description_txt">Може да додавате, да бришете или да им го променувате редоследот на сите елементи што сакате да се прикажат во менито за Страничен сензор.</string>
+    <string name="ss_strings_select_widget_txt">Одбери елементи</string>
+    <string name="ss_strings_settings_off_txt">Исклучено</string>
+    <string name="ss_strings_settings_on_txt">Вклучено</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Изберете кратенки за прикажување во менито за Страничен сензор</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Препорачани</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Ова е кратенка до менито за Страничен сензор. Страничниот сензор мора да е вклучен во поставките за да се користи.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Страничен сензор</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Страничен сензор</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Приспособете кои апликации за главниот прозорец (на цел екран) се прикажуваат</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Мени за Страничен сензор</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s не може да се користи со повеќе прозорци</string>
+    <string name="ss_strings_side_sense_not_available_txt">Функцијава не може да се користи сега</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Допри поле за избор на апл. за стартување</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Изберете апл. за старт. во скок. прозорец</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Страничниот сензор се исклучи</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Пристапете до менијата и функциите со двоен допир или лизгање нагоре или надолу на лентата странично на екранот.
+Дури и додека користите апликација, можете брзо и лесно да ги изведувате овие гестови со една рака, без потреба да се враќате на Почетниот екран.
+
+- Допрете двапати: Отворете го менито за страничен сензор
+- Лизгање нагоре: Се отвора менито со повеќе прозорци
+- Лизгање надолу: Претходен екран (Врати се назад)
+Можете да го прилагодите дејството доделено на секој гест."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Пристапете до менијата и функциите со двоен допир или лизгање нагоре или надолу на лентата странично на екранот.
+Дури и додека користите апликација, можете брзо и лесно да ги изведувате овие гестови со една рака, без потреба да се враќате на Почетниот екран.
+
+- Допрете двапати: Отворете го менито за страничен сензор
+- Лизгање нагоре: Се отвора менито со повеќе прозорци
+- Лизгање надолу: Претходен екран (Врати се назад) 
+Може да го прилагодите дејството доделено на секој гест.
+
+*Променете ја положбата на лентата со притискање и држење, а потоа придвижување. Понатаму, ако ја преместите лентата кон средината на екранот, таа ќе се претвори во круг што може да се постави каде сакате. Можете да комуницирате со кругот користејќи ги гестовите погоре, кои сепак ќе ги имаат истите дејства што сте им ги доделиле."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Прикажи упатство на стр. сензор</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Повеќе информации за страничниот сензор</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Пристапете до менијата и функциите со двоен допир или лизгање нагоре или надолу странично на екранот</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Пристапете до менијата и функциите со двоен допир или лизгање нагоре или надолу на лентата странично на екранот</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Препорачаните апликации се прикажани врз основа на вашата историја на употреба за да можете брзо да активирате апликација. Можете исто така да прикажувате известувања и да отворате функции како што е режимот за една рака.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Препорачаните апликации се прикажани врз основа на вашата историја на употреба за да можете брзо да активирате апликација.
+Покрај стартувањето апликации на цел екран, може да стартувате и посебна апликација во помал скокачки прозорец преклопен над друга апликација."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Променете ги поставките за страничниот сензор</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Можете да пристапите до менија и практични функции во секое време со едно дејство</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Приспособување на менијата</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Менаџер на прозорци (менија)</string>
+    <string name="ss_strings_subheader_txt">Движења</string>
+    <string name="ss_strings_toucharea_height_max_txt">Долга</string>
+    <string name="ss_strings_toucharea_height_min_txt">Кратка</string>
+    <string name="ss_strings_toucharea_height_txt">Должина</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Ресетирај ги лизгачите</string>
+    <string name="ss_strings_toucharea_summary_both_txt">на двете страни</string>
+    <string name="ss_strings_toucharea_summary_left_txt">на левата страна</string>
+    <string name="ss_strings_toucharea_summary_right_txt">на десната страна</string>
+    <string name="ss_strings_toucharea_title_txt">Вклучена страна</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Висока</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Ниска</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Приспособете ја проѕирноста на индикаторот што укажува на положбата за допир на страничниот сензор</string>
+    <string name="ss_strings_toucharea_transparency_txt">Проѕирност</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Висока</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Ниска</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Положба</string>
+    <string name="ss_strings_transform_popup_title_txt">Скокачки прозорец</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Допрете двапати малку побавно</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Допрете двапати малку побргу</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Допрете на истото место двапати</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Обидете се да допрете двапати</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"На следната страница, може да го вежбате двојното допирање.
+Отв. го менито за стр. сензор од кој било екран, така што ќе допр. двапати на работ на екр., со што ќе се овозможи менување апл. без враќање на поч. екран и друго."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Двоен допир</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Излези од упатството</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Може да ги промените и брзината на двојното допирање и должината на лизгање во поставките.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Ги завршивте сите лекции</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Вежбајте го користењето на страничниот сензор со двоен допир или со лизгање на прстот по левиот или десниот раб на екр.
+Забелешка: ова е упатство, па менито за страничниот сензор и другите функции нема да се активираат."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Ајде да се обидеме со страничниот сензор</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Заврши ја лекцијата</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Допрете на работ од екранот, не на работ од уредот.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Допрете малку поблиску до работ на уредот</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">За да вежбате уште еднаш, затворете го и повторно отворете го овој екран.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Успешно!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Следна лекција</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Ќе видите каде страничниот сензор го открил вашиот допир.
+Користете го работ на екранот."</string>
+    <string name="ss_strings_tutorial_next_txt">Следно</string>
+    <string name="ss_strings_tutorial_previous_txt">Претходно</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Вежбајте двоен допир во оваа лекција</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Вежбајте лизгање надолу во оваа лекција</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Вежбајте лизгање нагоре во оваа лекција</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Лизгајте надолу</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"На крај, обидете се да лизгате надолу.
+Со тоа може лесно да се вратите на претходниот екран со помош на страничниот сензор, дури и кога не може да го досегнете копчето за назад со прстот."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Лизгај надолу</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Лизгајте со прстот малку подалеку</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Лизгајте со прстот малку побавно</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Лизгајте нагоре</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"На следната страница може да го вежбате лизгањето нагоре.
+Оваа функција го прикажува менито со повеќе прозорци, кое може да се отвори од секој екран со помош на страничниот сензор."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Лизгај нагоре</string>
+    <string name="ss_strings_tutorial_start_txt">ПРОБАЈ УП. ЗА СТР. СЕНЗОР</string>
+    <string name="ss_strings_tutorial_try_now_txt">Пробајте сега</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Може да разговарате со пријателите или да ги проверувате социјалните медиуми додека играте со активирање на скокачки прозорец од менито на Подобрувачот на игри. Ќе бидат достапни функции уникатни за Подобрувачот на игри.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Активирајте од Подобрувачот на игри</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Во менито со повеќе прозорци што се прикажува кога ќе лизгате нагоре на работ на екранот, можете брзо да активирате две апликации во поделен екран со само две допирања.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Во менито со повеќе прозорци што се прикажува кога ќе лизгате нагоре на лентата за страничен сензор, можете брзо да активирате две апликации во поделен екран со само две допирања.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Активирајте го поделениот екран од менито со повеќе прозорци</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Интуитивно можете да изберете апликации за горните и долните прозорци од картичките за препорачани апликации. Прикажаните апликации се препорачуваат врз основа на вашата историја на употреба.
+
+Користете ги следниве методи за да се прикаже Префрлање помеѓу повеќе прозорци:
+- Допрете ја иконата за Префрлање помеѓу повеќе прозорци на дното на екранот со неодамнешни апликации
+- Допрете на иконата за Префрлање помеѓу повеќе прозорци што се појавува откако ќе допрете на границата помеѓу горниот и долниот прозорец во поделениот екран"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Активирајте го поделениот екран преку Префрлање помеѓу повеќе прозорци</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Може да наведете апликација на екранот за неодамнешни апликации за да се активира во скокачки прозорец со променлива големина.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Активирајте од екранот за неодамнешни апликации</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Може да стартувате апликација во скокачки прозорец со променлива големина од менито за страничен сензор.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Активирајте од менито за Страничен сензор</string>
+    <string name="ss_strings_welcome_button_txt">Започни</string>
+    <string name="ss_strings_welcome_introduction_txt">Обидете се со двоен допир на сензорот странично на екранот</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Може да го поделите екранот и да гледате две апликации одеднаш. Изберете која апликација ќе се прикаже горе, а која долу.
+Може да отворите и мени за повеќе прозорци со помош на страничниот сензор на работ од екранот."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Може да го поделите екранот и да гледате две апликации одеднаш. Изберете која апликација ќе се прикаже горе, а која долу.
+Лизгајте со прстот нагоре по работ на екранот за да го отворите менито со повеќе прозорци."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Повеќе прозорци</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Повеќе прозорци со 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Страничните сензори на екранот го олеснуваат користењето на уредот со една рака.
+Ова работи разл., на пр. двоен допир за мени за стран. сензор, лизг. надолу за претх. екран или лизг. нагоре за мени за повеќе про."</string>
+    <string name="ss_strings_welcome_summary_txt">"Допрете го двапати сензорот странично на екранот за да се прикажат предвидените апликации врз основа на користењето на уредот.
+
+Лиз. со прс. наг. ил. над. за прет. ек."</string>
+    <string name="ss_strings_welcome_title_txt">Страничен сензор</string>
+    <string name="ss_strings_window_manager_launcher_txt">Менаџер на прозорци</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ИСКЛУЧЕНО</string>
+    <string name="v7_preference_on">ВКЛУЧЕНО</string>
+</resources>

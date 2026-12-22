@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Идите на почетну</string>
+    <string name="abc_action_bar_up_description">Идите нагоре</string>
+    <string name="abc_action_menu_overflow_description">Још опција</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Прикажи све</string>
+    <string name="abc_activitychooserview_choose_application">Изаберите апликацију</string>
+    <string name="abc_capital_off">ИСКЉУЧЕНО</string>
+    <string name="abc_capital_on">УКЉУЧЕНО</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">тастер за размак</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Претражите…</string>
+    <string name="abc_searchview_description_clear">Обришите упит</string>
+    <string name="abc_searchview_description_query">Претражите упит</string>
+    <string name="abc_searchview_description_search">Претражите</string>
+    <string name="abc_searchview_description_submit">Пошаљите упит</string>
+    <string name="abc_searchview_description_voice">Гласовна претрага</string>
+    <string name="abc_shareactionprovider_share_with">Делите помоћу</string>
+    <string name="abc_shareactionprovider_share_with_application">Делите помоћу апликације %s</string>
+    <string name="abc_toolbar_collapse_description">Скупи</string>
+    <string name="accessibility_work_profile_app_description">Пословна апликација %s</string>
+    <string name="bottomsheet_action_collapse">Скупите</string>
+    <string name="bottomsheet_action_collapse_description">Скупите доњу табелу</string>
+    <string name="bottomsheet_action_expand">Проширите</string>
+    <string name="bottomsheet_action_expand_description">Проширите доњу табелу</string>
+    <string name="bottomsheet_action_expand_halfway">Проширите до пола</string>
+    <string name="bottomsheet_action_half_expand_description">Проширите доњу табелу до пола</string>
+    <string name="bottomsheet_drag_handle_content_description">Ручица за превлачење</string>
+    <string name="bottomsheet_state_collapsed">Скупљено</string>
+    <string name="bottomsheet_state_expanded">Проширено</string>
+    <string name="bottomsheet_state_half_expanded">Проширено до пола</string>
+    <string name="call_notification_answer_action">Одговори</string>
+    <string name="call_notification_answer_video_action">Видео</string>
+    <string name="call_notification_decline_action">Одбиј</string>
+    <string name="call_notification_hang_up_action">Прекини везу</string>
+    <string name="call_notification_incoming_text">Долазни позив</string>
+    <string name="call_notification_ongoing_text">Позив је у току</string>
+    <string name="call_notification_screening_text">Проверава се долазни позив</string>
+    <string name="character_counter_content_description">Унети знакови: %1$d од %2$d</string>
+    <string name="character_counter_overflowed_content_description">Прекорачено је ограничење броја знакова: %1$d од %2$d</string>
+    <string name="clear_text_end_icon_content_description">Обриши текст</string>
+    <string name="copy">Копирај</string>
+    <string name="error_a11y_label">Грешка: неважеће</string>
+    <string name="error_icon_content_description">Грешка</string>
+    <string name="expand_button_title">Напредно</string>
+    <string name="exposed_dropdown_menu_content_description">Прикажи падајући мени</string>
+    <string name="icon_content_description">Икона дијалога</string>
+    <string name="item_view_role_description">Картица</string>
+    <string name="m3_loading_indicator_content_description">Учитава се</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Преклопни мени</string>
+    <string name="material_clock_toggle_content_description">Изаберите пре подне или по подне</string>
+    <string name="material_hour_24h_suffix">%1$s с</string>
+    <string name="material_hour_selection">Изаберите сат</string>
+    <string name="material_hour_suffix">%1$s с</string>
+    <string name="material_minute_selection">Изаберите минуте</string>
+    <string name="material_minute_suffix">%1$s мин</string>
+    <string name="material_slider_range_end">Крај опсега</string>
+    <string name="material_slider_range_start">Почетак опсега</string>
+    <string name="material_slider_value">Вредност</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Пређите у режим сата ради уноса времена.</string>
+    <string name="material_timepicker_hour">Сат</string>
+    <string name="material_timepicker_minute">Минут</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Изаберите време</string>
+    <string name="material_timepicker_text_input_mode_description">Пређите у режим уноса текста ради уноса времена.</string>
+    <string name="mtrl_badge_numberless_content_description">Ново обавештење</string>
+    <string name="mtrl_checkbox_state_description_checked">Означено</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Делимично означено</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Није означено</string>
+    <string name="mtrl_chip_close_icon_content_description">Уклоните %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Нових обавештења: више од %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Пређите на следећи месец</string>
+    <string name="mtrl_picker_a11y_prev_month">Пређите на претходни месец</string>
+    <string name="mtrl_picker_announce_current_range_selection">Избор датума почетка: %1$s – Избор датума завршетка: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Актуелни избор: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ништа</string>
+    <string name="mtrl_picker_cancel">Откажи</string>
+    <string name="mtrl_picker_confirm">Потврди</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Изаберите датум</string>
+    <string name="mtrl_picker_date_header_unselected">Изабрани датум</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Датум завршетка %1$s</string>
+    <string name="mtrl_picker_invalid_format">Формат је неважећи.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Користите: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Неважећи период.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Идите на актуелну годину %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Идите на годину %1$d</string>
+    <string name="mtrl_picker_out_of_range">Изван периода: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Приказ календара</string>
+    <string name="mtrl_picker_pane_title_year_view">Приказ године</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Датум почетка – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Датум завршетка</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Изаберите период</string>
+    <string name="mtrl_picker_range_header_unselected">Датум почетка – Датум завршетка</string>
+    <string name="mtrl_picker_save">Сачувај</string>
+    <string name="mtrl_picker_start_date_description">Датум почетка %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Датум</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Датум завршетка</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Датум почетка</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_today_description">Данас %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Пређите на режим уноса у Календару</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Пређите на приказ календара</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Пређите на режим уноса текста</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Пређите на приказ године</string>
+    <string name="mtrl_timepicker_cancel">Откажи</string>
+    <string name="mtrl_timepicker_confirm">Потврди</string>
+    <string name="not_set">Није подешено</string>
+    <string name="password_toggle_content_description">Прикажи лозинку</string>
+    <string name="preference_copied">Резиме „%1$s“ је копиран у привремену меморију.</string>
+    <string name="search_menu_title">Претражите</string>
+    <string name="searchview_clear_text_content_description">Обриши текст</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string name="settingslib_dismiss_button_content_description">Одбаците</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">скупљено</string>
+    <string name="settingslib_expressive_expanded_state_expanded">потпуно проширено</string>
+    <string name="settingslib_expressive_text_collapse">Скупи</string>
+    <string name="settingslib_expressive_text_expand">Прошири</string>
+    <string name="settingslib_spinner_item_not_selected">није изабрана</string>
+    <string name="settingslib_spinner_item_selected">изабранa</string>
+    <string name="side_sheet_accessibility_pane_title">Бочна табела</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Prevucite prstom da biste se vratili na prethodni ekran</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Ovde možete precizno da podesite položaj, veličinu i neprozirnost trake. Takođe, možete da pritisnete i držite traku da biste je direktno premestili.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konf. trake Bočnog senzora</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Prikaz menija ili funkcija korišćenjem trake za Bočni senzor. Podrazumevano, dvostruko tapkanje će prikazati meni \"Bočni senzor\", prevlačenje nagore će prikazati meni Više prozora, a prevlačenje nadole će vas vratiti na prethodni ekran. 
+Dodirom i zadržavanjem trake, a zatim prevlačenjem, možete da je pomerate gore i dole ili bilo gde na ekranu."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Lako pristupite korisnim funkcijama primenom pokreta ispod trake za Bočni senzor na ivici ekrana.
+- Dvaput tapnite: Otvori Meni „Bočni senzor“
+- Prevucite nagore: Otvori Meni Više prozora
+- Prevucite nadole: Prethodni ekran (Idi nazad)
+
+Meni „Bočni senzor“ vam omogućava da brzo otvorite aplikacije, kao i da prikažete još jednu aplikaciju u iskačućem prozoru iznad glavnog ekrana.
+Jedan tap ili dva su dovoljni da iz Menija Više prozora podelite ekran i prikažete dve aplikacije istovremeno."</string>
+    <string name="ss_sl_strings_guidance_txt">"Traka Bočnog senzora na bočnoj strani ekrana olakšava korišćenje uređaja jednom rukom. Tapnite dvaput da biste prikazali predviđene aplikacije na osnovu vašeg korišćenja uređaja.
+
+Prevucite prstom preko trake Bočnog senzora da biste se vratili na prethodni ekran."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Sakrijte traku i onemogućite Bočni senzor da biste sprečili neočekivane operacije prilikom interakcije sa dodirnim ekranom</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Privremeno onemogući Bočni senzor</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Pokreti]
+Možete da dodelite radnje bilo kom od pokreta na bočnom senzoru (dvostruki tap, povlačenje nagore i povlačenje nadole). Da biste to promenili, idite na ekran sa podešavanjima.
+
+[Višestruki prozor]
+Ovaj novi meni vam omogućava da izaberete dve aplikacije koje će biti prikazane na razdeljenom ekranu. Ovu funkciju možete da dodelite pokretu na bočnom senzoru ili da dodate prečicu na početni ekran."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Pokreti]
+Možete da dodelite radnje bilo kom od tri pokreta Bočnog senzora (tapkanje dvaput, povlačenje nagore i povlačenje nadole). Da biste to promenili, idite na ekran sa podešavanjima.
+
+[21:9 Više prozora]
+Ovaj novi meni omogućava vam da izaberete dve aplikacije koje će se prikazivati na podeljenom ekranu. Možete da dodelite ovu funkciju pokretu Bočnog senzora ili da dodate prečicu do nje na početni ekran."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nove funkcije Bočnog senzora</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tapnite ovde da biste videli detalje</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Dodate su nove funkcije</string>
+    <string name="ss_sl_strings_parameter_title_txt">Osetljivost pokreta</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Dugačak</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kratak</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Dužina</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Resetuj klizače</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Prikaži traku Bočnog senzora</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Velika</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Mala</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Prozirnost</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Visoko</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Nisko</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Možete i da prilagodite vodič za položaj dodira tako što ćete ga dodirnuti i zadržati, a zatim prevlačiti nagore i nadole, ili pomeriti bilo gde na ekranu.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Položaj</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">U širinu</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Usko</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Širina</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Pokušajte dvaput da tapnete na ovu traku</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Možete podeliti ekran i istovremeno prikazati dve aplikacije. Odaberite aplikacije koje želite prikazati na gornjoj i donjoj polovini ekrana.
+Meni za više prozora možete otvoriti pomoću trake Bočnog senzora na bočnoj strani ekrana."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Možete prikazati dve aplikacije istovremeno podelom ekrana. Izaberite aplikacije za prikaz u gornjoj i donjoj polovini ekrana. 
+Prevucite prstom uz traku Bočnog senzora da biste otvorili meni „Više prozora“."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Možete lako da pristupite korisnim funkcijama tako što ćete dvaput tapnuti ili prevući nagore/nadole na traci za Bočni senzor na ivici ekrana.
+
+Meni „Bočni senzor“ koji se otvara kada dvaput tapnete na traku sadrži listu ikona preporučenih aplikacija kako biste mogli brzo da otvorite aplikacije."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Tapnite dvaput na traku Bočnog senzora sa strane za prikaz aplikacija na osnovu korišćenja uređaja.
+
+Prevucite prstom preko trake Bočnog senzora za povratak na prethodni ekran."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Donji deo Višestrukog prozora. Sada možete da izaberete aplikaciju koja će se prikazivati u donjem delu Višestrukog prozora.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Gornji deo Višestrukog prozora. Sada možete da izaberete aplikaciju koja će se prikazivati u gornjem delu Višestrukog prozora.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktivna strana</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Izbor aplikacije/prečice</string>
+    <string name="ss_strings_add_app_txt">Dodaj aplikaciju</string>
+    <string name="ss_strings_add_widget_txt">Dodaj vidžet</string>
+    <string name="ss_strings_already_launched_toast">Aplikacija je već otvorena</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Nijedna aplikacija/prečica nije dodeljena ovom pokretu.
+
+Na sledećem ekranu izaberite aplikaciju/prečicu koju ćete dodeliti ovom pokretu."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikacija/prečica nije dostupna</string>
+    <string name="ss_strings_app_name_txt">Bočni senzor</string>
+    <string name="ss_strings_app_not_available_txt">Ova aplikacija nije dostupna</string>
+    <string name="ss_strings_assist_entry_txt">Tapnite ovde za najbolju upotrebu Xperia tel.</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatski</string>
+    <string name="ss_strings_back_operation_summary_txt">Prevucite prstom duž senzora na bočnoj strani ekrana da biste se vratili na prethodno okno</string>
+    <string name="ss_strings_back_operation_title_txt">Idite nazad</string>
+    <string name="ss_strings_button_activate_txt">Omogući</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Bočni senzor automatski otkriva položaje koje korisnik dodiruje</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Podesite položaj u kojem Bočni senzor funkcioniše i način na koji se otkriva vaš dodir</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurišite položaj dodira</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Želite li da isključite bočni senzor?
+
+Kasnije možete ponovo da ga uključite u podešavanjima."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Isključi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Bočni senzor je otkrio ponovljen dvostruki tap</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Bočni senzor je trenutno nedostupan.
+Omogućite ovo podešavanje da biste ponovo koristili Bočni senzor."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Sada možete da koristite Bočni senzor</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Da biste koristili ovu funkciju, na sledećem ekranu omogućite „Bočni senzor“ > „Prikaži preko drugih aplikacija“.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Pomoću prečica kao što je Upravljač prozorima na početnom ekranu možete da prikažete meni, čak i kada je traka skrivena.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Koristi traku za Bočni senzor</string>
+    <string name="ss_strings_enabled_app_summary_txt">Možete da birate da li će traka za Bočni senzor biti prikazana ili sakrivena za svaku aplikaciju</string>
+    <string name="ss_strings_enabled_app_title_txt">Izbor aplikacija koje koriste traku za B. senzor</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Zatvorite iskačući prozor i pokušajte ponovo</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Položaj dodira</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Ručno</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ništa nije izabrano</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Pokreni aplikaciju/prečicu</string>
+    <string name="ss_strings_gesture_category_general_txt">Opšte</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meni</string>
+    <string name="ss_strings_gesture_category_other_txt">Ostalo</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Prečica</string>
+    <string name="ss_strings_gesture_double_tap_txt">Dvaput tapnuti</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Otvorite režim prebacivanja između višestrukih prozora</string>
+    <string name="ss_strings_gesture_home_txt">Idi na početni ekran</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Otvori poslednju korišćenu aplikaciju</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Otvori meni sa više prozora</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Vrati se na prethodni ekran</string>
+    <string name="ss_strings_gesture_none_txt">Ne radi ništa</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Otvori tablu sa obaveštenjima</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Omogući režim rada jednom rukom</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Otvori nedavno korišćene aplikacije</string>
+    <string name="ss_strings_gesture_screenshot_txt">Napravi snimak ekrana</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Otvori meni Bočni senzor</string>
+    <string name="ss_strings_gesture_slide_down_txt">Povlačenje nadole</string>
+    <string name="ss_strings_gesture_slide_up_txt">Povlačenje nagore</string>
+    <string name="ss_strings_gesture_summary_txt">Prilagodite korisne funkcije koje se mogu aktivirati pokretima. Na primer, možete da napravite snimke ekrana ili otvorite aplikacije jednim potezom.</string>
+    <string name="ss_strings_gesture_title_txt">Dodela funkcija pokretima</string>
+    <string name="ss_strings_guidance_entry_txt">Tapnite ovde da saznate više o Bočnom senzoru</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Senzori na bočnoj strani ekrana olakšavaju korišćenje uređaja jednom rukom. Podrazumevano, dvostruko tapkanje prikazuje predviđene aplikacije na osnovu korišćenja uređaja, prevlačenje nagore prebacuje na režim većeg broja prozora, a prevlačenje nadole vraća na prethodni ekran.</string>
+    <string name="ss_strings_guidance_txt">"Senzori na bočnoj strani ekrana olakšavaju korišćenje uređaja jednom rukom. Tapnite dvaput da biste prikazali predviđene aplikacije na osnovu korišćenja uređaja.
+
+Prevucite prstom nagore ili nadole da biste se vratili na prethodni ekran."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Možete u bilo kom trenutku da ponovo pogledate ova uputstva preko stavki Podešavanja > Rad i prikaz > Uput.za koriš. više funk. odjednom</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Možete ponovo da pogledate ova uputstva iz Podešavanja > Izgled > Uputstva za korišćenje više funkcija odjednom</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Pogledajte objašnjenja za podeljeni ekran i funkcije Bočnog senzora</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Pogledajte objašnjenja za podeljeni ekran, iskačući prozor i funkcije Bočnog senzora</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Uput. za koriš. više funk. odjednom</string>
+    <string name="ss_strings_guide_top_title_txt">Uput. za obav. više funk. odj.</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Možete da kontrolišete podešavanja naočara za VR neposredno iz menija \"Bočni senzor\"</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Dodajte kom. za sluš.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Možete da kontrolišete podešavanja naočara za VR neposredno iz menija \"Bočni senzor\"</string>
+    <string name="ss_strings_hpc_notification_title_txt">Lako prilagodite podeš. naočara za VR</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Uključite Bočni senzor na sledećem ekranu</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">DODAJTE</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Dodati ovde kontrolnu tablu za slušalice?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">To omogućava rad bočnog senzora na ekranu za situacije kao kad je ivica uređaja pokrivena futrolom</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Rad na unutrašnjoj ivici ekrana</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tapnite ovde za bolju preciznost pred. apl.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Omogućite pristup podacima lokacije da biste povećali preciznost predviđanja aplikacija prikazanih u meniju aplikacije Bočni senzor</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Poboljšaj preciznost predviđanja</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Omogući bočni pristup na zaključanom ekranu</string>
+    <string name="ss_strings_lockscreen_txt">Prikaži meni Bočni senzor na ekranu za zaključavanje</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Sporo</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Veoma sporo</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Podrazumevano</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Brzo</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Izaberite bržu opciju da biste smanjili vreme koje je potrebno da dodirnete i zadržite pre nego što budete mogli da pomerite traku ili plutajuću ikonu</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Brzina pokreta prevlačenja</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Glavni i iskačući</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Pogodno za brze, privremene radnje.
+Možete da pokrenete uvećani iskačući prozor iz obaveštenja, kao u sledećem slučaju:
+1. Dok gledate pretraživač na glavnom ekranu, dobićete e-poruku.
+2. Pokrećete aplikaciju e-pošte u iskačućem prozoru.
+3. Čitate i odgovarate na e-poruke.
+4. Zatvarate iskačući prozor i glavni ekran se vraća u početno stanje.
+
+*U koraku 1, ako koristite dve aplikacije u podeljenom ekranu, kao na primer video zapis i pretraživač, stanje ove dve aplikacije će se sačuvati kada se vratite na glavni ekran u koraku 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Sve aplikacije</string>
+    <string name="ss_strings_menu_more_apps_txt">Još aplikacija</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Višestruki prozor</string>
+    <string name="ss_strings_menu_not_available_txt">Meni Bočnog senzora trenutno nije moguće koristiti</string>
+    <string name="ss_strings_menu_notification_txt">Obaveštenje</string>
+    <string name="ss_strings_menu_onehand_txt">Režim za jednu ruku</string>
+    <string name="ss_strings_menu_screenshot_txt">Snimi ekran</string>
+    <string name="ss_strings_menu_settings_txt">Napredna</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Dodaj par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Nije izabrana nijedna aplikacija</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Ispod</string>
+    <string name="ss_strings_multi_window_cancel_txt">Zat. Višestr. prozor</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Tri para aplikacija će se prikazivati u meniju „Više prozora“. Te parove možete da napravite sami. Osim ta tri, parove koje ne napravite preporučuje meni više prozora na osnovu aplikacija koje koristite.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Možete da napravite prečice do parova aplikacija koje često koristite. One će se prikazivati u meniju „Više prozora“.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Podešavanja parova</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ovo je prečica do menija Više prozora. Pošto je ovaj meni jedna od funkcija bočnog senzora, bočni senzor mora da bude omogućen u podešavanjima da biste ga koristili.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Idite u Podeš.</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Višestruki prozor</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Više prozora</string>
+    <string name="ss_strings_multi_window_done_txt">Sačuvaj</string>
+    <string name="ss_strings_multi_window_launcher_txt">Višestruki prozor</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Više prozora</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Promeni</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Izaberite aplikaciju</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Možete da podesite dve omiljene aplikacije kao par kako biste jednim tapom mogli da otvorite obe istovremeno</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Meni Više prozora</string>
+    <string name="ss_strings_multi_window_not_available_txt">Nije moguće koristiti ovu funkciju dok se koristi %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Želite li da izbrišete izabrane parove iz menija Više prozora?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Izbriši par(ove)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Meni Bočni senzor</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Izaberite aplikaciju za prikaz u donjem prozoru</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Izaberite aplikaciju za prikaz u gornjem prozoru</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Zameni prozore</string>
+    <string name="ss_strings_multi_window_swap_txt">Zameni prozore</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Više prozora</string>
+    <string name="ss_strings_multi_window_top_app_txt">Iznad</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Možete da podelite ekran da biste prikazali i kontrolisali dve aplikacije istovremeno.
+Na primer, možete da iskoristite visoki ekran tako što ćete da gledate horizontalni video zapis u gornjem delu ekrana, dok klizite kroz veb stranicu preko celog ekrana u donjem delu.
+
+*Neke aplikacije možda ne podržavaju podeljeni ekran"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Više informacija o podeljenom ekranu (višestruki prozor)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Iskoristite visoki ekran tako što ćete prikazivati dve aplikacije istovremeno</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Podeljeni ekran (višestruki prozor)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Preporučene aplikacije se prikazuju slično meniju „Bočni senzor“, tako da možete brzo da pokrenete dve aplikacije u podeljenom ekranu.
+Ako tapnete na polje pored menija, a zatim na ikonicu aplikacije, možete da izaberete aplikaciju za koju želite da se prikaže u gornjem i u donjem delu."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Više informacija o Bočnom senzoru i meniju Višestruki prozor</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Meni Više prozora</string>
+    <string name="ss_strings_mute_dialog_title_txt">Skrivanje trake za Bočni senzor</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Možete da birate da li će traka za Bočni senzor biti sakrivena u određenim aplikacijama da biste se lakše fokusirali na datu aplikaciju ili kretali u okviru nje.
+
+Da biste sakrili Bočni senzor tokom korišćenja aplikacije, isključite prebacivač aplikacije sa liste na narednom ekranu."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Uvek možete da promenite ova podešavanja u okviru Podešavanja > Ekran > Bočni senzor > Izbor aplikacija koje koriste traku za B. senzor</string>
+    <string name="ss_strings_mute_title_txt">Skrivanje B. senzora</string>
+    <string name="ss_strings_not_available_landscape_txt">Da biste koristili ovu funkciju u položenom režimu, najpre je pokrenite u uspravnom</string>
+    <string name="ss_strings_notification_content_txt">Tapnite ovde da biste saznali više</string>
+    <string name="ss_strings_notification_entry_txt">Kako se koristi Bočni senzor</string>
+    <string name="ss_strings_notification_title_txt">Korišćenje uređaja jednom rukom</string>
+    <string name="ss_strings_onehand_not_available_txt">Režim rada jednom rukom trenutno nije dostupan</string>
+    <string name="ss_strings_onehand_off_toast_txt">Režim rada jednom rukom možete da koristite ako ga uključite u postavkama Prikaza</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Podrazumevano</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Sporo</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Veoma sporo</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Prilagodite brzinu dvostrukog tapa</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Brzina dvostrukog tapa</string>
+    <string name="ss_strings_parameter_slide_default_txt">Podrazumevano</string>
+    <string name="ss_strings_parameter_slide_long_txt">Dugačak</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kratak</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Prilagodite dužinu pokreta prevlačenja nagore/nadole</string>
+    <string name="ss_strings_parameter_slide_title_txt">Dužina pokreta prevlačenja</string>
+    <string name="ss_strings_parameter_summary_txt">Prilagodite brzinu unosa pokretom i dužine pokreta prevlačenje</string>
+    <string name="ss_strings_parameter_title_txt">Osetljivost</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Više informacija o iskačućem prozoru</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Možete da prikažete i koristite još jednu aplikaciju u prozoru koji prekriva glavni ekran u gornjem delu</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Iskačući prozor</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nije instalirano)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Da li želite da izbrišete izabrane aplikacije iz menija aplikacije Bočni senzor?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Brisanje aplikacija</string>
+    <string name="ss_strings_remove_txt">Izbriši</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Da li želite da izbrišete izabrane vidžete iz menija aplikacije %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Brisanje vidžeta</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"U meniju „Bočni senzor“ je prikazano osam vodećih aplikacija/prečica predviđenih na osnovu vašeg korišćenja uređaja.
+Ako želite da vidite svoje poželjne aplikacije/prečice, možete ručno da ih dodate na donju listu. Maksimalno dozvoljen broj stavki je 12, iako možete da dodate još pomoću funkcije „Preporučeno“."</string>
+    <string name="ss_strings_select_app_description_txt">Meni aplikacije Bočni senzor automatski prikazuje 8 predviđenih aplikacija na osnovu korišćenja uređaja. Možete i sami da izaberete aplikacije. Ako je broj odabranih aplikacija manji od 8, bočni senzor će predložiti ostale.</string>
+    <string name="ss_strings_select_app_txt">Izaberite aplikacije za prikaz</string>
+    <string name="ss_strings_select_widget_description_txt">Možete da dodajete, brišete i menjate redosled svih vidžeta koje želite da prikažete u meniju aplikacije Bočni senzor.</string>
+    <string name="ss_strings_select_widget_txt">Izabrani vidžeti</string>
+    <string name="ss_strings_settings_off_txt">Isključeno</string>
+    <string name="ss_strings_settings_on_txt">Uključeno</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Izaberite prečice za prikaz u meniju „Bočni senzor“</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Preporučeno</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Ovo je prečica do menija bočnog senzora. Da biste ga koristili, bočni senzor mora da bude omogućen u podešavanjima.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Bočni senzor</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Bočni senzor</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Prilagodite koje će se aplikacije za glavni prozor (ceo ekran) prikazati</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Meni aplikacije Bočni senzor</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s ne može da se koristi uz veći broj prozora</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ova funkcija trenutno ne može da se koristi</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tapnite na kvadrat da izaberete aplikaciju</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Izaberite apl. da se pokrene u iskač. prozoru</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Bočni senzor je isključen</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Pristupite menijima i funkcijama tako što ćete dvaput tapnuti ili povući nagore ili nadole po ivici ekrana.
+Čak i dok koristite aplikaciju, možete brzo i lako da uradite ove pokrete jednom rukom, a da ne morate da se vratite na početni ekran.
+
+- Dvaput tapnite: Otvori meni „Bočni senzor“
+- Prevucite nagore: Otvori meni Višestruki prozor
+- Prevucite nadole: Prethodni ekran (Idi nazad)
+Možete da prilagodite radnju dodeljenu svakom pokretu."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Pristupite menijima i funkcijama tako što ćete dvaput tapnuti ili povući nagore ili nadole na traci sa strane ekrana.
+Čak i dok koristite aplikaciju, možete brzo i lako da uradite ove pokrete jednom rukom, a da ne morate da se vratite na početni ekran.
+
+- Dvaput tapnite: Otvori meni „Bočni senzor“
+- Prevucite nagore: Otvori meni Višestruki prozor
+- Prevucite nadole: Prethodni ekran (Idi nazad)
+Možete da prilagodite radnju dodeljenu svakom pokretu.
+
+*Promenite poziciju trake tako što ćete je pritisnuti i držati, a zatim pomeriti. Ako pomerite traku ka sredini ekrana, pretvoriće se u krug koji može da se postavi gde god želite. Možete da imate interakciju s krugom uz pomoć gore opisanih pokreta, koji će i dalje obavljati radnje koje ste im dodelili."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Prikaži Uputstvo za koriš. boč. senz.</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Više informacija o Bočnom senzoru</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Pristupite menijima i funkcijama tako što ćete dvaput tapnuti ili povući nagore ili nadole po ivici ekrana</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Pristupite menijima i funkcijama tako što ćete dvaput tapnuti ili povući nagore ili nadole na traci sa strane ekrana</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Preporučene aplikacije se prikazuju na osnovu istorije korišćenja, tako da možete brzo da pokrenete aplikaciju. Takođe možete da prikažete obaveštenja i otvorite funkcije kao što je režim rada jednom rukom.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Preporučene aplikacije se prikazuju na osnovu vaše istorije korišćenja, tako da možete brzo da pokrenete aplikaciju.
+Osim pokretanja aplikacija preko celog ekrana, možete da pokrenete i posebnu aplikaciju u manjem iskačućem prozoru koji prekriva neku drugu aplikaciju u gornjem delu."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Promenite podešavanja bočnog senzora</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Jednom radnjom možete u bilo kom trenutku da pristupite menijima i pogodnim funkcijama</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Prilagođavanje menija</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Upravljač prozorima (meniji)</string>
+    <string name="ss_strings_subheader_txt">Pokreti</string>
+    <string name="ss_strings_toucharea_height_max_txt">Dugačak</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kratak</string>
+    <string name="ss_strings_toucharea_height_txt">Dužina</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Resetuj klizače</string>
+    <string name="ss_strings_toucharea_summary_both_txt">na obe strane</string>
+    <string name="ss_strings_toucharea_summary_left_txt">na levoj strani</string>
+    <string name="ss_strings_toucharea_summary_right_txt">na desnoj strani</string>
+    <string name="ss_strings_toucharea_title_txt">Omogućena strana</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Visoko</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Nisko</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Prilagodite prozirnost vodiča koji pokazuje položaj dodira za Bočni senzor</string>
+    <string name="ss_strings_toucharea_transparency_txt">Prozirnost</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Visoko</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Nisko</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Položaj</string>
+    <string name="ss_strings_transform_popup_title_txt">Iskačući prozor</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tapnite dvaput malo sporije</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tapnite dvaput malo brže</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tapnite na istom mestu dvaput</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Pokušajte da tapnete dvaput</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Na sledećoj stranici možete da vežbate dvostruki tap.
+Bočni senzor se otvara sa svakog ekrana dvostrukim tapom na ivicu ekrana, što omogućava prelazak iz jedne u drugu aplik. bez vraćanja na „Početni ekran“ i još toga."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Dvaput tapnuti</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Izlazak iz uputstva</string>
+    <string name="ss_strings_tutorial_finish_text_txt">U podešavanjima možete da promenite i brzinu dvostrukog tapa i dužinu prevlačenja.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Dovršili ste sve lekcije</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Možete da vežbate korišćenje bočnog senzora dvostrukim dodirom ili prevlačenjem prsta uz levu ili desnu ivicu ekrana.
+Napomena: Ovo je uputstvo i meni „Bočni senzor“ i druge funkcije neće se aktivirati."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Hajde da isprobamo bočni senzor</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Završi lekciju</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Dodirnite ivicu ekrana, ne ivicu uređaja.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Dodirnite malo bliže ivici uređaja</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Da biste ponovo vežbali, zatvorite i ponovo otvorite ovaj ekran.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Uspeh!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Sledeća lekcija</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Videćete gde je bočni senzor otkrio vaš dodir.
+Koristite ivicu ekrana."</string>
+    <string name="ss_strings_tutorial_next_txt">Dalje</string>
+    <string name="ss_strings_tutorial_previous_txt">Prethodno</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">U ovoj lekciji vežbajte dvostruki tap</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">U ovoj lekciji vežbajte prevlačenje nadole</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">U ovoj lekciji vežbajte prevlačenje nagore</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Pokušajte da prevučete nadole</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Napokon, pokušajte prevlačenje nadole.
+Kada to uradite, možete lako da se vratite na prethodni ekran pomoću bočnog senzora, čak i kada ne možete prstom da dohvatite taster „Nazad“."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Povlačenje nadole</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Prevucite prstom malo dalje</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Prevucite prstom malo sporije</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Pokušajte da prevučete nagore</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Na sledećoj stranici možete da vežbate prevlačenje nagore.
+Ova funkcija prikazuje meni Više prozora, koji može da se otvori sa bilo kog ekrana pomoću bočnog senzora."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Povlačenje nagore</string>
+    <string name="ss_strings_tutorial_start_txt">VIDI UPUT. ZA BOČNI SENZOR</string>
+    <string name="ss_strings_tutorial_try_now_txt">Probajte sada</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Možete da ćaskate s prijateljima ili da proverite šta se dešava na društvenim mrežama tako što ćete pokrenuti iskačući prozor iz menija Poboljšivač igre. Biće dostupne jedinstvene funkcije Poboljšivača igre.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Pokrenite iz Poboljšivača igre</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">U meniju Višestrukog prozora koji se prikazuje kada prevlačite nagore po ivici ekrana možete brzo da pokrenete dve aplikacije na podeljenom ekranu nakon samo dva tapa.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">U meniju Višestrukog prozora koji se prikazuje kada prevlačite nagore na traci Bočnog senzora možete brzo da pokrenete dve aplikacije u podeljenom ekranu nakon samo dva tapkanja.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivirajte podeljeni ekran iz menija Višestruki prozor</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Možete intuitivno da izaberete aplikacije za gornji i donji prozor iz kartica preporučenih aplikacija. Prikazane aplikacije se preporučuju na osnovu vaše istorije korišćenja.
+
+Koristite sledeće metode da prikažete prebacivač Višestrukog prozora.
+- Tapnite ikonu prebacivača Višestrukog prozora u donjem delu ekrana nedavno korišćenih aplikacija
+- Tapnite ikonu prebacivača Višestrukog prozora koja se pojavljuje kada tapnete na ivicu između donjeg i gornjeg prozora u podeljenom ekranu"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivirajte podeljeni ekran iz prebacivača Višestrukog prozora</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Možete da navedete aplikaciju na ekranu Nedavno korišćene aplikacije da je pokrenete u iskačućem prozoru promenljive veličine.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Pokrenite s ekrana Nedavno korišćene aplikacije</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Možete da pokrenete aplikaciju u iskačućem prozoru promenljive veličine iz menija „Bočni senzor“.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Pokreni iz menija „Bočni senzor“</string>
+    <string name="ss_strings_welcome_button_txt">Počni</string>
+    <string name="ss_strings_welcome_introduction_txt">Probajte da tapnete dvaput na senzor na bočnoj strani ekrana</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Možete da podelite ekran da biste videli dve aplikacije odjednom. Izaberite aplikacije koja će se prikazivati u gornjoj i donjoj polovini.
+Možete i da otvorite meni za Višestruki prozor pomoću Bočnog senzora na ivici ekrana."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Možete da podelite ekran da biste videli dve aplikacije odjednom. Izaberite aplikacije koje želite da prikažete na vrhu i dnu.
+Prevucite prstom nagore sa ivice ekrana da biste otvorili meni meni Više prozora."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Višestruki prozor</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Više prozora</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Senzori sa strane ekrana olakšavaju korišćenje uređaja jednom rukom.
+Ovo radi na više načina, npr. tapnite dvaput za prikaz menija bočnog senzora, prevucite nadole za vraćanje na prethodni ekran ili prevucite nagore za prikaz menija sa više prozora."</string>
+    <string name="ss_strings_welcome_summary_txt">"Tapnite dvaput na senzor na bočnoj strani ekrana da biste prikazali predviđene aplikacije na osnovu korišćenja uređaja.
+
+Prevucite prstom nagore ili nadole da biste se vratili na prethodni ekran."</string>
+    <string name="ss_strings_welcome_title_txt">Bočni senzor</string>
+    <string name="ss_strings_window_manager_launcher_txt">Upravljač prozorima</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ИСКЉУЧЕНО</string>
+    <string name="v7_preference_on">УКЉУЧЕНО</string>
+</resources>

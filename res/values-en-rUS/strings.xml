@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestures]
+You can assign actions to any of the three Side sense gestures (double-tap, slide up, and slide down). To change this, go to the settings screen.
+
+[Multi-window]
+This new menu allows you to select two apps to display on the split screen. You can assign this feature to a Side sense gesture, or add a shortcut to it on the Home screen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestures]
+You can assign actions to any of the three Side sense gestures (double-tap, slide up, and slide down). To change this, go to the settings screen.
+
+[21:9 Multi-window]
+This new menu allows you to select two apps to display on the split screen. You can assign this feature to a Side sense gesture, or add a shortcut to it on the Home screen."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"You can easily access useful functions by double tapping or sliding up/down on the Side sense bar at the edge of the screen.
+
+The Side sense menu which opens when you double tap the bar contains a list of recommended app icons so that you can quickly open apps."</string>
+    <string name="ss_strings_assist_entry_txt">Tap here to make the most out of your Xperia</string>
+    <string name="ss_strings_customization_settings_txt">Side sense customization</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Flashlight</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Do you want to turn off Side sense?
+
+You can turn it on again in the settings later."</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Double tap the menu bar to maximize the pop-up window or restore it to its original size.</string>
+    <string name="ss_strings_gesture_summary_txt">Customize useful functions that can be activated with gestures. For example, you can take screenshots or open apps with a single action.</string>
+    <string name="ss_strings_guidance_desc_txt">You can launch apps, control the navigation bar, and more by performing gestures on the Side sense bar at the edge of the screen.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensors at the side of the screen make it easy to use your device with one hand. By default, double-tapping shows predicted apps based on your device usage, sliding up switches to Multi-window mode, and sliding down returns to the previous screen.</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Launch from notifications</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Suitable for quick, temporary operations.
+You can launch a maximized pop-up window from a notification, such as in the case below:
+1. While viewing a browser in the main screen, you receive an email notification.
+2. You launch the email app in a pop-up window.
+3. You read and reply to the email.
+4. You close the pop-up window and the main screen is returned to its original state.
+
+*In step 1, if using two apps in split-screen such as video and a browser, the state of those two apps will be preserved when you return to the main screen in step 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximize</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Tap the minimize button to minimize the pop-up window. Display the pop-up window again by tapping on it in the Recent apps screen.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimize</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Select app</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">You can set two of your favorite apps as a pair so that you can open both of them with a single tap</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Select app to be shown in lower window</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Select app to be shown in upper window</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">You can change these settings at any time from Settings > System > Gestures > Side sense > Side sense customization > Select apps that use the Side sense bar</string>
+    <string name="ss_strings_mute_title_txt">Mute Side sense</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"You can display and use other apps in windows overlaid on top of the main screen.
+By combining with split-screen, you can display multiple apps at the same time.
+The pop-up window can be launched as either maximized or resizable.
+
+*Pop-up window may be unavailable with some apps.
+*Pop-up window may be unavailable depending on conditions set by the apps on the main screen."</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">You can display and use another app in a window overlaid on top of the main screen</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Customize which apps for the main window (fullscreen) are shown</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">You can customize the action assigned to each gesture.</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Access menus and functions by double-tapping or sliding up or down on the edge of the screen.
+Even while using an app, you can quickly and easily perform these gestures with one hand, without needing to return to the Home screen.
+
+- Double-tap: Open the Side sense menu
+- Slide up: Open the Multi-window menu
+- Slide down: Previous screen (Go back)
+You can customize the action assigned to each gesture."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Access menus and functions by double-tapping or sliding up or down on the bar on the side of the screen.
+Even while using an app, you can quickly and easily perform these gestures with one hand, without needing to return to the Home screen.
+
+- Double-tap: Open the Side sense menu
+- Slide up: Open the Multi-window menu
+- Slide down: Previous screen (Go back)
+You can customize the action assigned to each gesture.
+
+*Change the position of the bar by pressing and holding then moving it. Furthermore, if you move the bar towards the middle of the screen, it will turn into a circle which can be placed wherever you like. You can interact with the circle using the gestures above, which will still have the same actions you have assigned to them."</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menu customization</string>
+    <string name="ss_strings_toucharea_summary_left_txt">on the left side</string>
+    <string name="ss_strings_toucharea_summary_right_txt">on the right side</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"On the next page you can practice double-tapping.
+You can open the Side sense menu from any screen by double-tapping the edge of the screen, allowing you to switch apps without returning to Home screen, and more."</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"You can practice using Side sense by double-tapping or sliding your finger along the left or right edge of the screen.
+Note: This is a tutorial and the Side sense menu and other features will not activate."</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">To practice again, close then reopen this screen.</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Practice double-tapping in this lesson</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Practice sliding down in this lesson</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Practice sliding up in this lesson</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Slide your finger a little farther</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"On the next page you can practice sliding up.
+This function displays the Multi-window menu, which can be opened from any screen using Side sense."</string>
+    <string name="ss_strings_usage_guides_txt">You can check convenient features of Side sense, split-screen, and pop-up window.</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensors at the side of the screen make it easy to use your device with one hand.
+This works in many ways, like double-tap to view Side sense menu, slide down to return to previous screen, or slide up to view Multi-window menu."</string>
+</resources>

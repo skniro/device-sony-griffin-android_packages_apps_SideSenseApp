@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Перейти на головну</string>
+    <string name="abc_action_bar_up_description">Перейти вгору</string>
+    <string name="abc_action_menu_overflow_description">Більше опцій</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показати всі</string>
+    <string name="abc_activitychooserview_choose_application">Вибрати програму</string>
+    <string name="abc_capital_off">ВИМКНЕНО</string>
+    <string name="abc_capital_on">УВІМКНЕНО</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">пробіл</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Введіть пошуковий запит…</string>
+    <string name="abc_searchview_description_clear">Очистити запит</string>
+    <string name="abc_searchview_description_query">Пошуковий запит</string>
+    <string name="abc_searchview_description_search">Пошук</string>
+    <string name="abc_searchview_description_submit">Наіслати запит</string>
+    <string name="abc_searchview_description_voice">Голосовий пошук</string>
+    <string name="abc_shareactionprovider_share_with">Поділитися:</string>
+    <string name="abc_shareactionprovider_share_with_application">Поділитися через додаток %s</string>
+    <string name="abc_toolbar_collapse_description">Згорнути</string>
+    <string name="accessibility_work_profile_app_description">Робочий додаток %s</string>
+    <string name="bottomsheet_action_collapse">Згорнути</string>
+    <string name="bottomsheet_action_collapse_description">Згорнути нижній екран</string>
+    <string name="bottomsheet_action_expand">Розгорнути</string>
+    <string name="bottomsheet_action_expand_description">Розгорнути нижній екран</string>
+    <string name="bottomsheet_action_expand_halfway">Розгорнути нижню половину</string>
+    <string name="bottomsheet_action_half_expand_description">Розгорнути нижній екран наполовину</string>
+    <string name="bottomsheet_drag_handle_content_description">Маркер переміщення</string>
+    <string name="bottomsheet_state_collapsed">Згорнуто</string>
+    <string name="bottomsheet_state_expanded">Розгорнуто</string>
+    <string name="bottomsheet_state_half_expanded">Розгорнуто наполовину</string>
+    <string name="call_notification_answer_action">Відповісти</string>
+    <string name="call_notification_answer_video_action">Відео</string>
+    <string name="call_notification_decline_action">Відхилити</string>
+    <string name="call_notification_hang_up_action">Завершити</string>
+    <string name="call_notification_incoming_text">Вхідний виклик</string>
+    <string name="call_notification_ongoing_text">Активний виклик</string>
+    <string name="call_notification_screening_text">Вхідний виклик (Фільтр)</string>
+    <string name="character_counter_content_description">Введено символів: %1$d з %2$d</string>
+    <string name="character_counter_overflowed_content_description">Перевищено ліміт символів: %1$d з %2$d</string>
+    <string name="clear_text_end_icon_content_description">Видалити текст</string>
+    <string name="copy">Скопіювати</string>
+    <string name="error_a11y_label">Помилка: недійсне значення</string>
+    <string name="error_icon_content_description">Помилка</string>
+    <string name="expand_button_title">Додатково</string>
+    <string name="exposed_dropdown_menu_content_description">Показати спадне меню</string>
+    <string name="icon_content_description">Значок вікна</string>
+    <string name="item_view_role_description">Вкладка</string>
+    <string name="m3_loading_indicator_content_description">Завантаження</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Додаткове меню</string>
+    <string name="material_clock_toggle_content_description">Виберіть ДП чи ПП</string>
+    <string name="material_hour_24h_suffix">%1$s год</string>
+    <string name="material_hour_selection">Вибрати годину</string>
+    <string name="material_hour_suffix">%1$s год</string>
+    <string name="material_minute_selection">Виберіть хвилини</string>
+    <string name="material_minute_suffix">%1$s хв</string>
+    <string name="material_slider_range_end">Кінець діапазону</string>
+    <string name="material_slider_range_start">Початок діапазону</string>
+    <string name="material_slider_value">Значення</string>
+    <string name="material_timepicker_am">дп</string>
+    <string name="material_timepicker_clock_mode_description">Перейти в режим годинника, щоб ввести час.</string>
+    <string name="material_timepicker_hour">Година</string>
+    <string name="material_timepicker_minute">Хвилина</string>
+    <string name="material_timepicker_pm">пп</string>
+    <string name="material_timepicker_select_time">Виберіть час</string>
+    <string name="material_timepicker_text_input_mode_description">Перейти в текстовий режим, щоб ввести час.</string>
+    <string name="mtrl_badge_numberless_content_description">Нове сповіщення</string>
+    <string name="mtrl_checkbox_state_description_checked">Вибрано</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Частково вибрано</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Не вибрано</string>
+    <string name="mtrl_chip_close_icon_content_description">Видалити %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Нових сповіщень більше ніж %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Перейти до наступного місяця</string>
+    <string name="mtrl_picker_a11y_prev_month">Перейти до попереднього місяця</string>
+    <string name="mtrl_picker_announce_current_range_selection">Вибрана дата початку – %1$s. Вибрана дата завершення – %2$s.</string>
+    <string name="mtrl_picker_announce_current_selection">Поточний вибір: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">немає</string>
+    <string name="mtrl_picker_cancel">Скасувати</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Виберіть дату</string>
+    <string name="mtrl_picker_date_header_unselected">Вибрана дата</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Дата завершення: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Недійсний формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Приклад: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Потрібний формат: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Недійсний діапазон.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Перейти до поточного року: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Перейти до %1$d року</string>
+    <string name="mtrl_picker_out_of_range">За межами діапазону: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Перегляд календаря</string>
+    <string name="mtrl_picker_pane_title_year_view">Перегляд років</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Дата початку – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Дата завершення</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Виберіть діапазон дат</string>
+    <string name="mtrl_picker_range_header_unselected">Дата початку – Дата завершення</string>
+    <string name="mtrl_picker_save">Зберегти</string>
+    <string name="mtrl_picker_start_date_description">Дата початку: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Дата</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Дата завершення</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Дата початку</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">р</string>
+    <string name="mtrl_picker_today_description">Сьогодні: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Перейти в режим введення в календарі</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Перейти до режиму перегляду календаря</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Перейти в режим введення тексту</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Перейти до режиму перегляду року</string>
+    <string name="mtrl_timepicker_cancel">Скасувати</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Не налаштовано</string>
+    <string name="password_toggle_content_description">Показувати пароль</string>
+    <string name="preference_copied">\"%1$s\": скопійовано в буфер обміну.</string>
+    <string name="search_menu_title">Пошук</string>
+    <string name="searchview_clear_text_content_description">Видалити текст</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string name="settingslib_dismiss_button_content_description">Закрити</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">згорнуто</string>
+    <string name="settingslib_expressive_expanded_state_expanded">повністю розгорнуто</string>
+    <string name="settingslib_expressive_text_collapse">Згорнути</string>
+    <string name="settingslib_expressive_text_expand">Розгорнути</string>
+    <string name="settingslib_spinner_item_not_selected">не вибрано</string>
+    <string name="settingslib_spinner_item_selected">вибрано</string>
+    <string name="side_sheet_accessibility_pane_title">Бічна панель</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Проведіть пальцем, щоб повернутися до попереднього екрана</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Тут ви можете точно налаштувати положення, розмір і прозорість панелі. Ви можна безпосередньо перемістити панель, натиснувши та утримуючи її.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Налаш. панель «Бічн. сенс.»</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Переглядайте меню або функції за допомогою панелі «Бічного сенсора». За замовчуванням під час подвійного дотику з’являється меню «Бічний сенсор», під час проведення вгору показується меню багатовіконного режиму та під час проведення вниз відбувається повернення на попередній екран. 
+Натисніть і утримуйте панель, а потім перетягніть її — так ви зможете перемістити її вгору або вниз чи до будь-якої точки екрана."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Легко отримуйте доступ до корисних функцій за допомогою наведених нижче жестів на панелі «Бічний сенсор» на краю екрана.
+- Подвійний дотик: відкриття меню «Бічний сенсор»
+- Прокручування вверх: відкриття меню «Багато вікон»
+- Прокручування вниз: попередній екран (повернення)
+
+Меню «Бічний сенсор» дає змогу швидко відкривати програми, а також відображати іншу програму у спливному вікні над головним екраном.
+Ви можете розділити екран і відображати дві програми одночасно, виконавши одну чи дві операції в меню «Багато вікон»."</string>
+    <string name="ss_sl_strings_guidance_txt">"Завдяки панелі «Бічного сенсора» збоку на екрані пристрій зручно використовувати однією рукою. Двічі торкніться, щоб відобразити рекомендовані програми на основі даних про використання пристрою.
+
+Проведіть пальцем по панелі «Бічного сенсора», щоб повернутися до попереднього екрана."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Сховайте панель і вимкніть Бічний сенсор, щоб запобігти небажаним операціям під час взаємодії із сенсорним екраном</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Тимчасово вимк. Бічний сенсор</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Жести]
+Можна призначити дії для будь-якого з трьох жестів бічного сенсора (подвійний дотик, проведення вгору та проведення вниз). Щоб змінити призначення, перейдіть на екран установок.
+
+[Багато вікон]
+Це нове меню дає змогу вибрати дві програми для відображення на розділеному екрані. Цю функцію можна призначити жесту бічного сенсора або додати її ярлик на головному екрані."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Жести]
+Можна призначити дії для будь-якого з трьох жестів Бічного сенсора (подвійний дотик, проведення вгору та проведення вниз). Щоб змінити призначення, перейдіть на екран налаштувань.
+
+[Багато вікон 21:9]
+Це нове меню дає змогу вибрати дві програми для відображення на розділеному екрані. Цю функцію можна призначити жесту Бічного сенсора або додати її ярлик на головному екрані."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Нові функції Бічного сенсора</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Торкніться, щоб переглянути деталі</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Додано нові функції</string>
+    <string name="ss_sl_strings_parameter_title_txt">Чутливість до жестів</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Довге</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Коротке</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Довжина</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Скинути повзунки</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Відобразити панель «Бічного сенсора»</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Макс.</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Мін.</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Прозорість</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Верхнє</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Нижнє</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Також можна налаштувати напрямну положення дотику. Для цього торкніться й утримуйте її, потім перетягніть угору або вниз чи перемістіть до будь-якої точки екрана.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Положення</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Широка</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Вузьке</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Ширина</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Спробуйте двічі торкнутися цієї панелі</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Виберіть дві програми, які відображатимуться внизу та вгорі розділеного екрана.
+За допомогою панелі «Бічного сенсора» збоку екрана можна відкрити меню Багатовіконного режиму."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Виберіть дві програми, які відображатимуться у верхній і нижній половинах розділеного екрана. 
+Проведіть пальцем угору по панелі «Бічного сенсора», щоб відкрити меню Багатовіконного режиму."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Ви можете швидко отримувати доступ до корисних функцій. Для цього двічі торкніться панелі «Бічний сенсор» на краю екрана або прокручуйте її вверх і вниз.
+
+Меню «Бічний сенсор», яке відкривається при подвійному дотику панелі, містить список значків рекомендованих програм, за допомогою яких можна швидко відкривати програми."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Двічі торкніться панелі «Бічного сенсора» збоку екрана, щоб показати рекомендовані програми на основі даних про використання.
+
+Пров. пальцем по панелі «Біч. сенс.», щоб поверн. до попер. екр."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Нижня частина Багатовіконного режиму. Тепер можна вибрати програму, яка відображатиметься в Багатовіконному режимі внизу.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Верхня частина Багатовіконного режиму. Тепер можна вибрати програму, яка відображатиметься в Багатовіконному режимі вгорі.</string>
+    <string name="ss_strings_active_side_subheader_txt">Активована сторона</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Вибір програми/ярлика</string>
+    <string name="ss_strings_add_app_txt">Додати програму</string>
+    <string name="ss_strings_add_widget_txt">Додати віджет</string>
+    <string name="ss_strings_already_launched_toast">Програму вже відкрито</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Цьому жесту не призначено програму/ярлик швидкого доступу.
+
+Виберіть програму/ярлик швидкого доступу, який потрібно призначити цьому жесту на наступному екрані."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Програма/ярлик швидкого доступу недоступні</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Меню запускача програм</string>
+    <string name="ss_strings_app_launcher_menu_txt">Меню запускача програм</string>
+    <string name="ss_strings_app_launcher_txt">Запускач програм</string>
+    <string name="ss_strings_app_name_txt">Бічний сенсор</string>
+    <string name="ss_strings_app_not_available_txt">Ця програма недоступна</string>
+    <string name="ss_strings_assist_entry_txt">Торкн., щоб отримати максимум від Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Автоматичний режим</string>
+    <string name="ss_strings_back_operation_summary_txt">Проведіть пальцем уздовж сенсора збоку на екрані, щоб повернутися до попередньої панелі</string>
+    <string name="ss_strings_back_operation_title_txt">Назад</string>
+    <string name="ss_strings_button_activate_txt">Увімкнути</string>
+    <string name="ss_strings_button_later_txt">Пізніше</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Бічний сенсор автоматично виявляє положення дотиків користувача.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Визначення положення, у якому спрацьовує бічний сенсор, і порядку розпізнавання дотику</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Налаштування положення дотику</string>
+    <string name="ss_strings_customization_settings_txt">Налаштування «Бічного сенсора»</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Автообертання</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Панель керування дозволяє швидко змінювати або перевіряти стан найбільш часто використовуваних налаштувань.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Надзвичайно темний</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Ліхтарик</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Мобільні дані</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Знімок екрана</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Проведіть пальцем униз: повернення</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Проведіть пальцем угору: меню зап. прогр.</string>
+    <string name="ss_strings_dashboard_txt">Панель керування</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Вимкнути боковий датчик?
+
+Його можна повторно ввімкнути пізніше в розділі установок."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Вимкнути</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Боковий датчик виявив повторний подвій. дотик</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Викор. пан. керув.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Якщо ви хочете швидко ввімкнути або вимкнути мережу, ви можете перемістити панель «Бічного сенсора» всередину екрана, щоб легко викликати панель керування однією рукою.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">У налаштуваннях ви можете змінити призначення функцій жестів.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Панель керування доступна</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">У налаштуваннях ви можете змінити, які дії призначені тим чи іншим жестам.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Ви можете отримати доступ до меню та зручних функцій у будь-який час за допомогою однієї дії, виконуючи жести (Проведіть пальцем всередину екрана/Проведіть пальцем угору/Проведіть пальцем униз) на панелі «Бічного сенсора» з краю екрана.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Панель «Бічного сенсора» доступна</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Функція \"Бічний сенсор\" зараз недоступна.
+Активуйте цю установку, щоб використовувати функцію \"Бічний сенсор\" знову."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Тепер ви можете використовувати функцію \"Бічний сенсор\"</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Щоб використовувати цю функцію активуйте \"Бічний сенсор\" > \"Показувати поверх додатків\" на наступному екрані.</string>
+    <string name="ss_strings_do_not_show_again_txt">Більше не показувати</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Двічі торкніться рядка меню, щоб розгорнути спливаюче вікно або відновити його початковий розмір.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Навіть якщо панель приховано, ви можете відображати меню з ярликів швидкого доступу, наприклад, з меню запускача програм на головному екрані.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Навіть якщо панель приховано, ви можете відобразити меню з ярликів швидкого доступу, наприклад Диспетчера вікон на головному екрані.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Викор. панель «Бічн. сенс.»</string>
+    <string name="ss_strings_enabled_app_summary_txt">Ви можете відобразити або приховати панель «Бічний сенсор» для кожної програми</string>
+    <string name="ss_strings_enabled_app_title_txt">Виберіть прогр., що викор. «Бічний сенсор»</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Закрийте спливаюче вікно та повторіть спробу</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Положення дотику</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Ручний режим</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Нічого на вибрано</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Запустити програму/ярлик</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Відкрити меню запускача програм</string>
+    <string name="ss_strings_gesture_category_general_txt">Загальні</string>
+    <string name="ss_strings_gesture_category_menu_txt">Меню</string>
+    <string name="ss_strings_gesture_category_other_txt">Інше</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Ярлик</string>
+    <string name="ss_strings_gesture_dashboard_txt">Відкрити панель керування</string>
+    <string name="ss_strings_gesture_double_tap_txt">Двічі торкнутися</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Відкрити «Багатовіконний перемикач»</string>
+    <string name="ss_strings_gesture_flick_down_txt">Проведіть пальцем униз</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Проведіть пальцем всеред. екр.</string>
+    <string name="ss_strings_gesture_flick_up_txt">Проведіть пальцем угору</string>
+    <string name="ss_strings_gesture_home_txt">Перейти на головний екран</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Відкрити останню програму</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Відкрити меню «Багато вікон»</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Повернутися на попередній екран</string>
+    <string name="ss_strings_gesture_none_txt">Не виконувати жодних дій</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Відкрити панель сповіщень</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Увімкнути режим для однієї руки</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Відкрити останні програми</string>
+    <string name="ss_strings_gesture_screenshot_txt">Зробити знімок екрана</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Відкрити меню «Бічний сенсор»</string>
+    <string name="ss_strings_gesture_slide_down_txt">Проведення вниз</string>
+    <string name="ss_strings_gesture_slide_up_txt">Проведення вгору</string>
+    <string name="ss_strings_gesture_summary_txt">Налаштуйте корисні функції для активації жестами. Наприклад, ви можете робити знімки екрана або відкривати програми однією дією.</string>
+    <string name="ss_strings_gesture_title_txt">Призначення функцій жестам</string>
+    <string name="ss_strings_guidance_desc1_txt">Легко отримуйте доступ до корисних функцій за допомогою наведених нижче жестів на панелі «Бічний сенсор» на краю екрана.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Проведіть пальцем всередину екрана: відкрити панель керування</string>
+    <string name="ss_strings_guidance_desc3_txt">- Проведіть пальцем угору: відкрити меню запускача програм</string>
+    <string name="ss_strings_guidance_desc4_txt">- Проведіть пальцем униз: попередній екран (повернення)</string>
+    <string name="ss_strings_guidance_desc5_txt">Ви можете швидко змінити або перевірити стан найбільш часто використовуваних налаштувань з панелі керування.</string>
+    <string name="ss_strings_guidance_desc6_txt">Меню запускача програм дозволяє швидко відкривати програми, а також відображати іншу програму у спливаючому вікні над головним екраном. Ви можете відкрити меню «Багато вікон», яке розділяє екран і відображає дві програми одночасно.</string>
+    <string name="ss_strings_guidance_desc_txt">Ви можете запускати програми, керувати панеллю навігації та виконувати інші дії, виконуючи жести на панелі «Бічного сенсора» на краю екрана.</string>
+    <string name="ss_strings_guidance_entry_txt">Докладніше про Бічний сенсор</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Завдяки сенсорам збоку на екрані пристрій зручно використовувати однією рукою. За стандартними установками подвійний дотик показує програми, визначені прогнозом на основі даних про використання пристрою; проведення вгору перемикає в багатовіконний режим; проведення вниз повертає до попереднього екрана.</string>
+    <string name="ss_strings_guidance_txt">"Завдяки сенсорам збоку на екрані пристрій зручно використовувати однією рукою. Двічі торкніться, щоб відобразити рекомендовані програми на основі даних про використання пристрою.
+
+Проведіть пальцем угору або вниз, щоб повернутися до попереднього екрана."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Ви можете в будь-який момент знову переглянути цю довідку, вибравши Settings («Налаштування») > Operation &amp; View («Робота та вигляд») > Multitasking usage guides («Довідка з багатозадачності»)</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Ви можете в будь-який момент знову переглянути цю довідку, вибравши «Налаштування» > «Вигляд» > «Довідка з багатозадачності»</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Дізнайтеся про функції розділення екрана та бічного сенсора</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Дізнайтеся про функції розділення екрана, спливаючого вікна та бічного сенсора</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Довідка з багатозадачності</string>
+    <string name="ss_strings_guide_top_title_txt">Довідка з багатозадачності</string>
+    <string name="ss_strings_hpc_desc_txt">Ви можете керувати налаштуваннями навушників безпосередньо з панелі керування</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Ви можете керувати установками гарнітури безпосередньо з меню «Бічний сенсор»</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Додати ел. керув. гарніт.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Ви можете керувати установками гарнітури безпосередньо з меню «Бічний сенсор»</string>
+    <string name="ss_strings_hpc_notification_title_txt">Легко змінюйте установки гарнітури</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Увімкніть меню «Бічний сенсор» на наступному екрані</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ДОДАТИ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Додати панель керування гарнітурою сюди?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Це вмикає роботу бічного сенсора на екрані у випадках, коли край пристрою закритий чохлом.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Працювати на внутр. краю екрана</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Торкніться тут для точніших рекомендацій</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Дозволити доступ до даних про розташування для точнішого визначення рекомендованих програм у меню «Бічний сенсор»</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Покращити точність рекомендацій</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Запуск зі сповіщень</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Увімкнути Бічний сенсор на екрані блокування</string>
+    <string name="ss_strings_lockscreen_txt">Показати меню «Бічний сенсор» на екрані блокування</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Повільно</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Дуже повільно</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Стандартно</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Швидко</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Виберіть швидший варіант для зменшення часу натискання та втримання, який має минути, перш ніж можна буде перемістити панель або спливаючу піктограму</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Швидкість проведення</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Головний екран і спливаюче сповіщення</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Підходить для швидких і короткочасних задач.
+Повнорозмірне спливаюче вікно можна запустити зі сповіщення, як в описаному нижче прикладі.
+1. Під час відображення браузера на основному екрані ви отримуєте сповіщення електронної пошти.
+2. Ви запускаєте програму електронної пошти в спливаючому вікні.
+3. Ви читаєте електронний лист і відповідаєте на нього.
+4. Ви закриваєте спливаюче вікно та повертаєтесь до того основного екрана, який використовували перед цим.
+
+*Якщо ви використовуєте дві програми на розділеному екрані (наприклад, відеопрогравач і браузер), у кроці 1 їхній поточний стан зберігається до того моменту, поки ви повернетеся до основного екрана в кроці 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Розгорнути</string>
+    <string name="ss_strings_menu_all_apps_txt">Усі додатки</string>
+    <string name="ss_strings_menu_more_apps_txt">Інші програми</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Багато вікон</string>
+    <string name="ss_strings_menu_not_available_txt">Зараз меню бічного пеленга недоступне</string>
+    <string name="ss_strings_menu_notification_txt">Сповіщення</string>
+    <string name="ss_strings_menu_onehand_txt">Режим для однієї руки</string>
+    <string name="ss_strings_menu_screenshot_txt">Знімок екрана</string>
+    <string name="ss_strings_menu_settings_txt">Розширені</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Торкніться кнопки «Згорнути», щоб згорнути спливаюче вікно. Щоб знову відобразити спливаюче вікно, торкніться його на екрані нещодавніх програм.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Згорнути</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Перетягніть рядок меню, щоб перемістити спливаюче вікно.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Перемістити</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Додати пару програм</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Програму не вибрано</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Нижня</string>
+    <string name="ss_strings_multi_window_cancel_txt">Закр. «Баг. вік.»</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">У меню Багатовіконного режиму відображатимуться три пари програм. Ці пари можна створити самостійно. Якщо цього не зробити, система запропонує власні пари програм з огляду на ваші вподобання.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Можна створити ярлики для пар програм, які ви часто використовуєте. Вони відображатимуться в меню Багатовіконного режиму.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Установки пари</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Це ярлик меню багатовіконного режиму. Щоб використовувати це меню, спершу ввімкніть в установках Бічний сенсор, бо меню належить до його функцій.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">До установок</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Багато вікон</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Багато вікон 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Зберегти</string>
+    <string name="ss_strings_multi_window_launcher_txt">Багато вікон</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Багато вікон 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Змінити</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Вибір програми</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Дві вибрані програми можна спарувати, щоб мати змогу відкривати їх одним дотиком</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Меню багатовіконного режиму</string>
+    <string name="ss_strings_multi_window_not_available_txt">Ця функція недоступна, коли використовується %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Видалити вибрані пари програм із меню багатовіконного режиму?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Видалення пари</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Меню бічн. сенсора</string>
+    <string name="ss_strings_multi_window_summary1_txt">Ви можете відображати дві програми одночасно, якщо розділите екран. Виберіть програми, які хочете відображати у верхній і нижній частині екрана.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Ви також можете перейти до меню \"Багато вікон\" з меню запускача програм.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Виберіть програму для нижнього вікна</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Виберіть програму для верхнього вікна</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Поміняти вікна</string>
+    <string name="ss_strings_multi_window_swap_txt">Поміняти вікна</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Багато вікон 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Верхня</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Перегл. Довідку з багатозадачності</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Ви можете розділити екран, щоб одночасно використовувати на ньому дві програми.
+Наприклад, можна скористатися перевагою високого екрана, щоб зверху переглядати горизонтальний відеозапис, а знизу прокручувати повнорозмірну веб-сторінку.
+
+*Деякі програми можуть не підтримувати розділення екрана"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Докладніше про розділення екрана (багато вікон)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Скористайтеся перевагою високого екрана, розмістивши на ньому одразу два вікна програм</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Розділення екрана (багато вікон)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Рекомендації для швидкого запуску двох програм на розділеному екрані відображаються так само як у меню \"Бічний сенсор\".
+Щоб визначити програми для відображення зверху й знизу, торкніться поля поруч із меню, а потім піктограми потрібної програми."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Рекомендації для швидкого запуску двох програм на розділеному екрані відображаються так само, як у меню «Бічний сенсор».
+Щоб визначити програми для відображення зверху й знизу, торкніться поля поруч із меню, а потім піктограми потрібної програми."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Докладніше про меню «Бічний сенсор» і «Багато вікон»</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Меню «Багато вікон»</string>
+    <string name="ss_strings_mute_dialog_title_txt">Панель Вимк. Бічн. сенс.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"У певних програмах можна сховати панель «Бічного сенсора», щоб не відволікатися на неї або спростити навігацію в програмі.
+
+Щоб сховати Бічний сенсор під час використання програми, відключіть перемикач цієї програми у списку на наступному екрані."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Ви можете в будь-який момент змінити ці налаштування в розділі «Налаштування > Система > Жести > Бічний сенсор > Налаштування \"Бічного сенсора\" > Виберіть прогр., що викор. \"Бічний сенсор\"»</string>
+    <string name="ss_strings_mute_title_txt">Вимк. Бічн. сенс.</string>
+    <string name="ss_strings_not_available_landscape_txt">Запустіть цю функцію в книжковому режимі, а потім — в альбомному</string>
+    <string name="ss_strings_notification_content_txt">Докладніша інформація тут</string>
+    <string name="ss_strings_notification_entry_txt">Використання Бічного сенсора</string>
+    <string name="ss_strings_notification_title_txt">Користуйтеся пристроєм однією рукою</string>
+    <string name="ss_strings_onehand_not_available_txt">Режим використання однією рукою зараз недоступний</string>
+    <string name="ss_strings_onehand_off_toast_txt">Режим використання однією рукою слід увімкнути в розділі \"Екран\"</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Стандартно</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Повільно</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Дуже повільно</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Налаштуйте швидкість подвійного дотику</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Швидкість подвійного дотику</string>
+    <string name="ss_strings_parameter_slide_default_txt">Стандартно</string>
+    <string name="ss_strings_parameter_slide_long_txt">Довге</string>
+    <string name="ss_strings_parameter_slide_short_txt">Коротке</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Налаштуйте довжину жесту проведення вгору або вниз</string>
+    <string name="ss_strings_parameter_slide_title_txt">Довжина проведення</string>
+    <string name="ss_strings_parameter_summary_txt">Відрегулюйте швидкість введення жестами й довжину проведення</string>
+    <string name="ss_strings_parameter_title_txt">Чутливість</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Дані програми</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Щоб виконати цю дію, програмі потрібно отримати зазначені нижче права доступу.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Щоб надати права доступу, перейдіть до розділу «Інформація» > «Дозволи».</string>
+    <string name="ss_strings_permission_dialog_title_txt">Не вдалося продовжити</string>
+    <string name="ss_strings_permission_rationale_location_txt">Керування функціями Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Цей екран було змінено в Android 17. Ви можете запустити програму в спливному вікні, вибравши її на екрані недавніх програм.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Відкрийте та використовуйте інші програми у вікнах поверх основного екрана.
+У поєднанні з функцією розділення екрана можна одночасно відобразити декілька програм.
+Спливаюче вікно може бути повнорозмірним або настроюваним.
+
+*Спливаюче вікно може бути недоступне в деяких програмах.
+*Спливаюче вікно може бути недоступним залежно від обмежень програми на основному екрані."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Докладніше про спливаючі вікна</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Відкрийте та використовуйте вікно ще одної програми поверх основного екрана</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Спливаюче вікно</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (не встанов.)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Видалити вибрані програми з меню «Бічний сенсор»?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Видалення програм</string>
+    <string name="ss_strings_remove_txt">Видалити</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Видалити вибрані віджети з меню «%s»?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Видалення віджетів</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Щоб змінити розмір спливаючого вікна, потягніть за один із чотирьох кутів.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Змінити розмір</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"У меню запускача програм (головному та спливаючому) відображаються 8 найкращих програм/ярликів швидкого доступу, які спрогнозовано на основі даних про використання вашого пристрою.
+Якщо ви бажаєте показувати обрані програми/ярлики швидкого доступу, їх можна додати вручну до наведеного нижче списку. Максимальна кількість об'єктів — 12, але за допомогою функції \"Рекомендовані\" можна додати більше об'єктів."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"8 популярних програм/ярликів швидкого доступу, визначених на основі даних про використання пристрою, відображаються в меню «Бічний сенсор».
+Якщо необхідно відобразити пріоритетні програми/ярлики швидкого доступу, можна вручну додати їх до списку нижче. Максимальна кількість елементів дорівнює 12, але можна додати більше елементів за допомогою функції «Рекомендовані»."</string>
+    <string name="ss_strings_select_app_description_txt">Автоматично в меню «Бічний сенсор» відображається 8 рекомендованих програм, визначених на основі даних про використання пристрою. Крім того, програми можна вибрати на власний розсуд. Якщо вибрано менше 8 програм, решту запропонує Бічний сенсор.</string>
+    <string name="ss_strings_select_app_txt">Вибрати програми для показу</string>
+    <string name="ss_strings_select_widget_description_txt">У вас є змога додавати будь-які віджети до меню «Бічний сенсор» і видаляти їх звідти. Також можна змінювати їх порядок.</string>
+    <string name="ss_strings_select_widget_txt">Вибрати віджети</string>
+    <string name="ss_strings_settings_off_txt">Вимкнено</string>
+    <string name="ss_strings_settings_on_txt">Увімкнено</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Виберіть ярлики швидкого доступу, які потрібно відобразити в меню «Бічний сенсор»</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Рекомендованi</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Це ярлик для меню бічного сенсора. Щоб використовувати бічний сенсор, його потрібно ввімкнути в установках.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Бічний сенсор</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Бічний сенсор</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Налаштування програм, що відображаються для головного вікна (на весь екран)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Меню «Бічний сенсор»</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s не може використовуватись у багатовіконному режимі</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ця функція зараз недоступна</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Торкн. поля, щоб вибр. прогр. для запуску</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Виберіть прогр. для запуску в сплив. вікні</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Боковий датчик вимкнено</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Щоб перейти до меню та функцій, проведіть пальцем всередину екрана або проведіть пальцем вгору або вниз по панелі збоку екрана.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Ці жести можна швидко виконувати однією рукою навіть на екрані відкритої програми, не повертаючись до головного екрана.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Можна налаштувати дії, призначені кожному жесту.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Щоб перейти до меню та функцій, проведіть пальцем всередину екрана або проведіть пальцем вгору або вниз по панелі збоку екрана</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Щоб перейти до меню та функцій, двічі торкніться або прокручуйте її угору і вниз по краю екрана.
+Ці жести можна швидко виконувати однією рукою навіть на екрані відкритої програми, не повертаючись до головного екрана.
+
+- Подвійний дотик: відкриття меню «Бічний сенсор»
+- Прокручування вверх: відкриття меню «Багато вікон»
+- Прокручування вниз: попередній екран (повернення)
+Можна налаштувати дії, призначені кожному жесту."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Щоб перейти до меню та функцій, двічі торкніться панелі збоку екрана або прокручуйте її вверх і вниз.
+Ці жести можна швидко виконувати однією рукою навіть на екрані відкритої програми, не повертаючись до головного екрана.
+
+- Подвійний дотик: відкриття меню «Бічний сенсор»
+- Прокручування вверх: відкриття меню «Багато вікон»
+- Прокручування вниз: попередній екран (повернення)
+Кожному жесту можна призначити іншу дію.
+
+*Щоб змінити положення панелі, натисніть і утримуйте її, одночасно переміщуючи в потрібне місце. Якщо перемістити панель у центр екрана, вона перетвориться на круг, який можна буде розмістити будь-де. Із кругом можна взаємодіяти за допомогою описаних вище жестів (виконуватимуться дії, які ви призначили жестам)."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Функції бічного сенсора</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Докладніше про Бічний сенсор</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Щоб перейти до меню та функцій, двічі торкніться або прокручуйте її угору і вниз по краю екрана</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Щоб перейти до меню та функцій, двічі торкніться панелі збоку екрана або прокручуйте її вверх і вниз</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">На основі вашої історії використання пропонуються програми для швидкого запуску. Також можна відобразити сповіщення та відкрити такі функції, як «Режим використання однією рукою».</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">На основі вашої історії використання пропонуються програми для швидкого запуску.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Змінити налаштування Бічного сенсора</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Ви можете отримати доступ до меню та зручних функцій у будь-який час за допомогою однієї дії</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Налаштування меню</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Диспетчер вікон (меню)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Налаштування меню</string>
+    <string name="ss_strings_subheader_settings_txt">Налаштування</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Налаштування панелі «Бічного сенсора»</string>
+    <string name="ss_strings_subheader_txt">Жести</string>
+    <string name="ss_strings_toucharea_height_max_txt">Довге</string>
+    <string name="ss_strings_toucharea_height_min_txt">Коротке</string>
+    <string name="ss_strings_toucharea_height_txt">Довжина</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Скинути повзунки</string>
+    <string name="ss_strings_toucharea_summary_both_txt">з обох сторін</string>
+    <string name="ss_strings_toucharea_summary_left_txt">зліва</string>
+    <string name="ss_strings_toucharea_summary_right_txt">справа</string>
+    <string name="ss_strings_toucharea_title_txt">Увімкнений бік</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Верхнє</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Нижнє</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Налаштуйте прозорість вказівника положення дотику для Бічного сенсора</string>
+    <string name="ss_strings_toucharea_transparency_txt">Прозорість</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Верхнє</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Нижнє</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Положення</string>
+    <string name="ss_strings_transform_popup_title_txt">Спливаюче вікно</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Виконайте подвійне торкання повільніше</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Виконайте подвійне торкання швидше</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Двічі торкніться того ж місця</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Спробуймо подвійний дотик</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"На наступній сторінці можна потренувати подвійний дотик.
+Відкрийте меню «Бічний сенсор» з будь-якого екрана, двічі торкнувшись краю. Це дасть змогу перемикатися між програмами не з Головного екрана тощо."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Двічі торкнутися</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Закрити посібник</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Крім того, в установках можна змінити швидкість подвійного дотику та довжину проведення.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Ви пройшли всі уроки</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Можна потренуватися використовувати Бічний сенсор за допомогою подвійного дотику або проведення пальцем по лівому чи правому краю екрана.
+Примітка. Це посібник, тому меню Бічного сенсора й інші функції не вмикатимуться."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Спробуймо використати Бічний сенсор</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Завершити урок</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Торкніться краю екрана, а не краю пристрою.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Торкніться трохи ближче до краю пристрою</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Щоб потренуватися ще, закрийте й знову відкрийте цей екран.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Успішно!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Наступний урок</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Бічний сенсор реагуватиме на ваш дотик.
+Торкайтеся краю екрана."</string>
+    <string name="ss_strings_tutorial_next_txt">Далі</string>
+    <string name="ss_strings_tutorial_previous_txt">Назад</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Потренуйтеся використовувати подвійний дотик на цьому уроці</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Потренуйтеся проводити пальцем униз на цьому уроці</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Потренуйтеся проводити пальцем угору на цьому уроці</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Спробуймо провести вниз</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Нарешті, потренуйтеся проводити пальцем униз.
+Цей жест дає змогу швидко повернутися на попередній екран за допомогою Бічного сенсора, навіть якщо не вдається дотягтися пальцем до кнопки «Назад»."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Проведення вниз</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Проведіть пальцем швидше</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Проведіть пальцем повільніше</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Спробуймо провести вгору</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"На наступній сторінці можна потренуватися проводити пальцем угору.
+Ця функція забезпечує відображення меню Багатовіконного режиму, яке можна відкрити з будь-якого екрана за допомогою Бічного сенсора."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Проведення вгору</string>
+    <string name="ss_strings_tutorial_start_txt">ПОСІБНИК БІЧН. СЕНСОРА</string>
+    <string name="ss_strings_tutorial_try_now_txt">Спробуйте</string>
+    <string name="ss_strings_usage_guides_txt">Ви можете перевірити зручні функції «Бічного сенсора», розділення екрана та спливаючого вікна.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Ви можете запустити програму у настроюваному спливаючому вікні з меню запускача програм.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Запустити з меню запускача програм</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Під час гри можна за допомогою меню Оптимізатора ігор відкрити спливаюче вікно, щоб поспілкуватися з друзями або переглянути сторінки соціальних мереж. Спеціальні функції Оптимізатора ігор при цьому залишаються доступними.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Запуск в Оптимізаторі ігор</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">"У меню \"Багато вікон\", що з'являється при виборі вкладки в меню запускача програм, ви можете швидко запустити дві програми на розділеному екрані лише двома дотиками."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">У меню «Багато вікон», що відображається після прокручування угору по краю екрана, можна двома простими дотиками запустити дві програми в режимі розділення екрана.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">У меню «Багато вікон», що відображається після прокручування вверх на панелі «Бічного сенсора», можна двома простими дотиками запустити дві програми в режимі розділення екрана.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Розділення екрана за допомогою меню «Багато вікон»</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Вибирати програми для відображення зверху й знизу дуже зручно за допомогою карток рекомендованих програм. Програми пропонуються на основі вашої історії використання.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Торкніться піктограми Багатовіконного перемикача в нижній частині екрана нещодавніх програм, щоб відобразити Багатовіконний перемикач.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Вибирати програми для відображення зверху й знизу дуже зручно за допомогою карток рекомендованих програм. Програми пропонуються на основі вашої історії використання.
+
+Нижче описано способи виклику Багатовіконного перемикача.
+- Торкніться піктограми Багатовіконного перемикача внизу екрана недавніх програм
+- Торкніться піктограми Багатовіконного перемикача, яка з’являється після торкання лінії розділення екрана"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Розділення екрана за допомогою Багатовіконного перемикача</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Програму для запуску в настроюваному спливаючому вікні можна вибрати на екрані недавніх програм.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Запуск на екрані недавніх програм</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Програму в настроюваному спливаючому вікні можна запустити з меню «Бічний сенсор».</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Запуск у меню «Бічний сенсор»</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Меню запускача програм, яке відкривається при натисканні на панель \"Бічного сенсора\" на краю екрана, містить список рекомендованих піктограм, за допомогою яких можна швидко відкривати програми.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Ви також можете запускати програми звідси, якщо хочете використовувати їх у спливаючому вікні, накладеному на основний екран.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Запускач програм</string>
+    <string name="ss_strings_welcome_button_txt">Почати</string>
+    <string name="ss_strings_welcome_intro_txt">Спробуйте провести пальцем всередину екрана</string>
+    <string name="ss_strings_welcome_introduction_txt">Спробуйте двічі торкнутися сенсора збоку на екрані</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Виберіть дві програми, які одночасно відображатимуться внизу та вгорі розділеного екрана.
+За допомогою панелі Бічного сенсора збоку екрана можна відкрити меню Багатовіконного режиму."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Можна розділити екран і переглядати дві програми одночасно. Виберіть їх для верхнього й нижнього вікон.
+Проведіть пальцем угору по краю екрана, щоб відкрити меню Багатовіконного режиму."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Багато вікон</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Багато вікон 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Завдяки сенсорам збоку на екрані пристрій зручно використовувати однією рукою.
+Так, подвійний дотик викликає меню «Бічний сенсор», проведення вгору — меню «Багатовіконний режим», униз — попередній екран."</string>
+    <string name="ss_strings_welcome_summary_txt">"Двічі торкніться сенсора збоку екрана, щоб відобразити рекомендовані програми на основі даних про використання пристрою.
+
+Проведіть пальцем угору або вниз, щоб перейти на попередній екран."</string>
+    <string name="ss_strings_welcome_title_txt">Бічний сенсор</string>
+    <string name="ss_strings_window_manager_launcher_txt">Диспетчер вікон</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ВИМКНЕНО</string>
+    <string name="v7_preference_on">УВІМКНЕНО</string>
+</resources>

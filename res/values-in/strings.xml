@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Tunjukkan jalan ke rumah</string>
+    <string name="abc_action_bar_up_description">Kembali ke atas</string>
+    <string name="abc_action_menu_overflow_description">Opsi lainnya</string>
+    <string name="abc_action_mode_done">Selesai</string>
+    <string name="abc_activity_chooser_view_see_all">Lihat semua</string>
+    <string name="abc_activitychooserview_choose_application">Pilih aplikasi</string>
+    <string name="abc_capital_off">NONAKTIF</string>
+    <string name="abc_capital_on">AKTIF</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">spasi</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Telusuri...</string>
+    <string name="abc_searchview_description_clear">Hapus kueri</string>
+    <string name="abc_searchview_description_query">Telusuri kueri</string>
+    <string name="abc_searchview_description_search">Telusuri</string>
+    <string name="abc_searchview_description_submit">Kirim kueri</string>
+    <string name="abc_searchview_description_voice">Penelusuran suara</string>
+    <string name="abc_shareactionprovider_share_with">Bagikan dengan</string>
+    <string name="abc_shareactionprovider_share_with_application">Bagikan dengan %s</string>
+    <string name="abc_toolbar_collapse_description">Ciutkan</string>
+    <string name="accessibility_work_profile_app_description">%s kerja</string>
+    <string name="bottomsheet_action_collapse">Ciutkan</string>
+    <string name="bottomsheet_action_collapse_description">Menciutkan panel bawah</string>
+    <string name="bottomsheet_action_expand">Luaskan</string>
+    <string name="bottomsheet_action_expand_description">Meluaskan panel bawah</string>
+    <string name="bottomsheet_action_expand_halfway">Luaskan setengah</string>
+    <string name="bottomsheet_action_half_expand_description">Meluaskan sebagian panel bawah</string>
+    <string name="bottomsheet_drag_handle_content_description">Handel geser</string>
+    <string name="bottomsheet_state_collapsed">Diciutkan</string>
+    <string name="bottomsheet_state_expanded">Diluaskan</string>
+    <string name="bottomsheet_state_half_expanded">Diluaskan sebagian</string>
+    <string name="call_notification_answer_action">Jawab</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Tolak</string>
+    <string name="call_notification_hang_up_action">Tutup</string>
+    <string name="call_notification_incoming_text">Panggilan masuk</string>
+    <string name="call_notification_ongoing_text">Panggilan sedang berlangsung</string>
+    <string name="call_notification_screening_text">Menyaring panggilan masuk</string>
+    <string name="character_counter_content_description">Karakter yang dimasukkan %1$d dari %2$d</string>
+    <string name="character_counter_overflowed_content_description">Melebihi batas karakter %1$d dari %2$d</string>
+    <string name="clear_text_end_icon_content_description">Menghapus teks</string>
+    <string name="copy">Salin</string>
+    <string name="error_a11y_label">Error: tidak valid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="expand_button_title">Lanjutan</string>
+    <string name="exposed_dropdown_menu_content_description">Tampilkan menu dropdown</string>
+    <string name="icon_content_description">Ikon Dialog</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_loading_indicator_content_description">Memuat</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menu tambahan</string>
+    <string name="material_clock_toggle_content_description">Pilih AM atau PM</string>
+    <string name="material_hour_24h_suffix">%1$s jam</string>
+    <string name="material_hour_selection">Pilih jam</string>
+    <string name="material_hour_suffix">Pukul %1$s</string>
+    <string name="material_minute_selection">Pilih menit</string>
+    <string name="material_minute_suffix">%1$s menit</string>
+    <string name="material_slider_range_end">Rentang akhir</string>
+    <string name="material_slider_range_start">Rentang awal</string>
+    <string name="material_slider_value">Nilai</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Beralih ke mode jam untuk masukan waktu.</string>
+    <string name="material_timepicker_hour">Jam</string>
+    <string name="material_timepicker_minute">Menit</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Pilih waktu</string>
+    <string name="material_timepicker_text_input_mode_description">Beralih ke mode masukan teks untuk masukan waktu.</string>
+    <string name="mtrl_badge_numberless_content_description">Notifikasi baru</string>
+    <string name="mtrl_checkbox_state_description_checked">Dicentang</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Dicentang sebagian</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Tidak dicentang</string>
+    <string name="mtrl_chip_close_icon_content_description">Menghapus %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Lebih dari %1$d notifikasi baru</string>
+    <string name="mtrl_picker_a11y_next_month">Ubah ke bulan berikutnya</string>
+    <string name="mtrl_picker_a11y_prev_month">Ubah ke bulan sebelumnya</string>
+    <string name="mtrl_picker_announce_current_range_selection">Pilihan tanggal mulai: %1$s – Pilihan tanggal akhir: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Pilihan saat ini: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">tidak ada</string>
+    <string name="mtrl_picker_cancel">Batal</string>
+    <string name="mtrl_picker_confirm">Oke</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Pilih Tanggal</string>
+    <string name="mtrl_picker_date_header_unselected">Tanggal yang dipilih</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Tanggal akhir %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format tidak valid.</string>
+    <string name="mtrl_picker_invalid_format_example">Contoh: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Gunakan: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Rentang tidak valid.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Pilih tahun ini %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Buka tahun %1$d</string>
+    <string name="mtrl_picker_out_of_range">Di luar rentang: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Tampilan kalender</string>
+    <string name="mtrl_picker_pane_title_year_view">Tampilan tahun</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Tanggal mulai – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Tanggal akhir</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Pilih Rentang</string>
+    <string name="mtrl_picker_range_header_unselected">Tanggal mulai – Tanggal akhir</string>
+    <string name="mtrl_picker_save">Simpan</string>
+    <string name="mtrl_picker_start_date_description">Tanggal mulai %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tanggal</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Tanggal akhir</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Tanggal mulai</string>
+    <string name="mtrl_picker_text_input_day_abbr">h</string>
+    <string name="mtrl_picker_text_input_month_abbr">b</string>
+    <string name="mtrl_picker_text_input_year_abbr">t</string>
+    <string name="mtrl_picker_today_description">Hari ini %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Beralih ke mode masukan kalender</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Beralih ke tampilan Kalender</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Beralih ke mode masukan teks</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Beralih ke tampilan tahun</string>
+    <string name="mtrl_timepicker_cancel">Batal</string>
+    <string name="mtrl_timepicker_confirm">Oke</string>
+    <string name="not_set">Belum disetel</string>
+    <string name="password_toggle_content_description">Tampilkan sandi</string>
+    <string name="preference_copied">\"%1$s\" disalin ke papan klip.</string>
+    <string name="search_menu_title">Telusuri</string>
+    <string name="searchview_clear_text_content_description">Hapus teks</string>
+    <string name="searchview_navigation_content_description">Kembali</string>
+    <string name="settingslib_dismiss_button_content_description">Tutup</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">diciutkan</string>
+    <string name="settingslib_expressive_expanded_state_expanded">diperluas sepenuhnya</string>
+    <string name="settingslib_expressive_text_collapse">Ciutkan</string>
+    <string name="settingslib_expressive_text_expand">Luaskan</string>
+    <string name="settingslib_spinner_item_not_selected">tidak dipilih</string>
+    <string name="settingslib_spinner_item_selected">dipilih</string>
+    <string name="side_sheet_accessibility_pane_title">Sheet Samping</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Geser jari Anda untuk kembali ke layar sebelumnya</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Di sini Anda dapat menyempurnakan posisi, ukuran, dan keburaman bilah. Anda juga dapat memindahkan bilah secara langsung dengan menekan dan menahannya.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konf. bilah Sensor samping</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Lihat menu atau fungsi menggunakan bilah Sensor samping. Secara default, ketuk dua kali akan menunjukkan menu Sensor samping, menggeser ke atas akan menunjukkan mode Menu multi-jendela, dan menggeser ke bawah akan mengembalikan Anda ke layar sebelumnya. 
+Dengan menyentuh dan menahan bilah, lalu menyeretnya, Anda dapat memindahkan ke atas dan ke bawah, atau ke mana saja di layar yang Anda suka."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Secara mudah mengakses fungsi-fungsi berguna, dengan melakukan gestur di bawah ini pada bilah Sensor sisi di tepi layar.
+- Ketuk dua kali: Membuka menu Sensor sisi
+- Geser ke atas: Buka menu Multi-jendela
+- Geser ke bawah: Layar sebelumnya (Kembali)
+
+Menu Sensor sisi memungkinkan Anda membuka aplikasi secara cepat, serta menampilkan aplikasi lain di jendela pop-up di atas layar utama.
+Anda dapat memecah layar dan menampilkan dua aplikasi sekaligus, cukup dengan satu atau dua ketukan dari menu Multi jendela."</string>
+    <string name="ss_sl_strings_guidance_txt">"Bilah Sensor samping di sisi layar memudahkan penggunaan perangkat dengan satu tangan. Ketuk dua kali untuk menampilkan aplikasi terprediksi berdasarkan penggunaan perangkat.
+
+Geser jari Anda di bilah Sensor samping untuk kembali ke layar sebelumnya."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Sembunyikan bilah dan nonaktifkan Sensor samping untuk mencegah operasi yang tidak disengaja saat berinteraksi dengan layar sentuh</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Nnktfkn smntara Sensor samping</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gerakan]
+Anda dapat menetapkan tindakan ke salah satu dari ketiga gerakan Sensor samping (ketuk dua kali, geser ke atas, dan geser ke bawah). Untuk mengubah ini, buka layar setelan.
+
+[Multi-jendela]
+Menu baru ini memungkinkan Anda memilih dua aplikasi untuk ditampilkan di layar terpisah. Anda dapat menetapkan fitur ini ke gerakan Sensor samping, atau menambahkan pintasan ke Layar beranda."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gerakan]
+Anda dapat menetapkan tindakan ke salah satu dari ketiga gerakan Sensor samping (ketuk dua kali, geser ke atas, dan geser ke bawah). Untuk mengubah ini, buka layar setelan.
+
+[21: 9 Multi-jendela]
+Menu baru ini memungkinkan Anda memilih dua aplikasi untuk ditampilkan di layar terbagi. Anda dapat menetapkan fitur ini ke gerakan Sensor samping, atau menambahkan jalan pintas ke layar Beranda."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Fitur baru sensor samping</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Ketuk di sini untuk detailnya</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Fitur baru ditambahkan</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensitivitas gestur</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Panjang</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Pendek</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Panjang</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Atur ulang penggeser</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Tampilkan bilah Sensor samping</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Tinggi</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Rendah</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparansi</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Tinggi</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Rendah</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Anda juga dapat menyesuaikan pemandu posisi sentuh dan menahannya, lalu menariknya ke atas dan ke bawah, atau memindahkannya di layar ke mana saja yang Anda suka.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Posisi</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Lebar</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Persempit</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Lebar</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Cobalah dua kali mengetuk bilah ini</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Anda dapat menampilkan dua aplikasi sekaligus dengan membagi layar. Pilih aplikasi yang ingin ditampilkan di bagian atas dan bawah layar.
+Anda dapat membuka menu untuk Multi-jendela dengan menggunakan Bilah sensor samping di sisi layar."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Anda dapat menampilkan dua aplikasi bersamaan dengan memisahkan layar. Pilih aplikasi yang ingin ditampilkan di bagian atas dan bawah layar.
+Geser jari Anda ke atas bilah Sensor samping untuk membuka menu Multijendela."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Anda dapat dengan mudah mengakses fungsi-fungsi berguna dengan mengetuk dua kali atau menggeser ke atas/bawah pada bilah Sensor sisi di tepi layar.
+
+Menu Sensor sisi akan terbuka setelah Anda mengetuk dua kali bilah yang berisi daftar ikon aplikasi yang direkomendasikan, sehingga Anda dapat membuka aplikasi dengan cepat."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Ketuk dua kali bilah Sensor samping di sisi layar, untuk menampilkan aplikasi terprediksi berdasarkan penggunaan perangkat.
+
+Geser jari di bilah Sensor samping untuk kembali ke layar sebelumnya."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Bagian bawah Multi-jendela. Sekarang Anda dapat memilih apl untuk ditampilkan di bagian bawah Multi-jendela.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Bagian atas Multi-jendela. Sekarang Anda dapat memilih apl untuk ditampilkan di bagian atas Multi-jendela.</string>
+    <string name="ss_strings_active_side_subheader_txt">Sisi aktif</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Pilih aplikasi/pintasan</string>
+    <string name="ss_strings_add_app_txt">Tambah sebuah apl</string>
+    <string name="ss_strings_add_widget_txt">Tambah widget</string>
+    <string name="ss_strings_already_launched_toast">Apl sudah terbuka</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Tidak ada aplikasi/pintasan yang ditetapkan ke gestur ini.
+
+Pilih aplikasi/pintasan untuk ditetapkan ke gestur ini pada layar berikutnya."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikasi/pintasan tidak tersedia</string>
+    <string name="ss_strings_app_name_txt">Sensor samping</string>
+    <string name="ss_strings_app_not_available_txt">Aplikasi ini tidak tersedia</string>
+    <string name="ss_strings_assist_entry_txt">Ketuk di sini untuk memaksimalkan Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Otomatis</string>
+    <string name="ss_strings_back_operation_summary_txt">Geser jari Anda pada pada sensor di samping layar untuk kembali ke panel sebelumnya</string>
+    <string name="ss_strings_back_operation_title_txt">Tombol kembali</string>
+    <string name="ss_strings_button_activate_txt">Aktifkan</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Sensor samping secara otomatis mendeteksi posisi yang disentuh oleh pengguna.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Setel posisi dimana Sensor samping berfungsi, dan bagaimana sentuhan Anda terdeteksi</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurasi posisi sentuh</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Anda ingin menonaktifkan Sensor samping?
+
+Anda dapat mengaktifkannya lagi nanti di setelan."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Nonaktifkan</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sensor samping mendeteksi ketukan dua kali berulang</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sensor samping saat ini tidak tersedia.
+Aktifkan setelan ini untuk menggunakan lagi Sensor samping."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Anda kini dapat menggunakan Sensor samping</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Untuk menggunakan fungsi ini, aktifkan \"Sensor samping\" > \"Tampilkan di atas apl lain\" di layar berikutnya.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Bahkan saat bilah disembunyikan, Anda dapat menampilkan menu dari pintasan seperti Manajer jendela di layar beranda.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Gunakan bilah Sensor sisi</string>
+    <string name="ss_strings_enabled_app_summary_txt">Anda dapat memilih untuk menampilkan atau menyembunyikan bilah Sensor sisi untuk masing-masing aplikasi</string>
+    <string name="ss_strings_enabled_app_title_txt">Aplikasi yang menggunakan bilah Sensor sisi</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Tutup jendela pop-up dan coba lagi</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Posisi sentuh</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Tidak ada yang dipilih</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Luncurkan aplikasi/pintasan</string>
+    <string name="ss_strings_gesture_category_general_txt">Umum</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Lainnya</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Pintasan</string>
+    <string name="ss_strings_gesture_double_tap_txt">Ketuk dua kali</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Buka alih Multi-jendela</string>
+    <string name="ss_strings_gesture_home_txt">Buka layar beranda</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Buka aplikasi yang terakhir digunakan</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Buka menu Multi jendela</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Kembali ke layar sebelumnya</string>
+    <string name="ss_strings_gesture_none_txt">Jangan lakukan apa pun</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Buka panel pemberitahuan</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktifkan mode satu tangan</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Buka aplikasi yang baru digunakan</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ambil tangkapan layar</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Buka menu Sensor samping</string>
+    <string name="ss_strings_gesture_slide_down_txt">Geser ke bawah</string>
+    <string name="ss_strings_gesture_slide_up_txt">Geser ke atas</string>
+    <string name="ss_strings_gesture_summary_txt">Sesuaikan fungsi-fungsi berguna yang dapat diaktifkan dengan gestur. Misalnya, Anda dapat mengambil tangkapan layar atau membuka aplikasi dengan satu tindakan.</string>
+    <string name="ss_strings_gesture_title_txt">Penetapan fungsi gestur</string>
+    <string name="ss_strings_guidance_entry_txt">Ketuk untuk pelajari tentang Sensor samping</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensor di samping layar memudahkan penggunaan perangkat Anda dengan satu tangan. Secara default, ketuk dua kali menampilkan prediksi aplikasi berdasarkan penggunaan perangkat, geser ke atas beralih ke mode Multijendela, dan geser ke bawah kembali ke layar sebelumnya.</string>
+    <string name="ss_strings_guidance_txt">"Sensor di samping layar memudahkan untuk menggunakan perangkat Anda dengan satu tangan. Ketuk dua kali untuk menampilkan aplikasi berdasarkan perangkat Anda.
+
+Gesek jari ke atas atau ke bawah untuk kembali ke layar sebelumnya."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Anda dapat mengunjungi panduan kapan saja dari Setelan > Operasi &amp; Tampilan > Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Anda dapat mengunjungi kembali panduan ini kapan saja dari panduan penggunaan Setelan > Tampilan > Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Lihat penjelasan fungsi layar terpisah dan Sensor samping</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Lihat penjelasan fungsi layar terpisah, jendela pop-up, dan Sensor samping</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_top_title_txt">Panduan multitugas</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Anda dapat mengontrol setelan headphone langsung dari menu Sensor samping</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Tambah kontrol headphone</string>
+    <string name="ss_strings_hpc_notification_content_txt">Anda dapat mengontrol setelan headphone langsung dari menu Sensor samping</string>
+    <string name="ss_strings_hpc_notification_title_txt">Sesuaikan dgn mudah setelan headphone</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Aktifkan Sensor samping pada layar berikutnya</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">TAMBAH</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Tambahkan panel kontrol headphone di sini?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Ini memungkinkan pengoperasian Sensor samping pada layar untuk situasi seperti ketika tepi perangkat tertutupi oleh sampul</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Operasi di tepi bagian dalam layar</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Ktk di sini utk tingkatkan akurasi prediksi aplikasi</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Izinkan akses ke data lokasi untuk meningkatkan akurasi prediksi dari apl yang ditampilkan pada menu Sensor samping</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Tingkatkan akurasi prediksi</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktifkan Sensor samping pada layar kunci</string>
+    <string name="ss_strings_lockscreen_txt">Tampilkan menu Sensor samping pada layar kunci</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lambat</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Sangat lambat</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Default</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Cepat</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Pilih opsi yang lebih cepat untuk mengurangi waktu yang diperlukan guna menyentuh dan menahan sebelum bisa memindahkan bilah atau ikon mengambang</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Kecepatan salindia</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Utama dan pop-up</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Cocok untuk operasi cepat, sementara.
+Anda dapat meluncurkan jendela pop-up yang dimaksimalkan dari pemberitahuan, seperti pada kasus di bawah ini:
+1. Selagi melihat peramban di layar utama, Anda menerima pemberitahuan email.
+2. Anda meluncurkan aplikasi email dalam jendela pop-up.
+3. Anda membaca dan membalas email.
+4. Anda menutup jendela pop-up dan layar utama dikembalikan ke status aslinya.
+
+*Dalam langkah 1, jika menggunakan dua aplikasi dalam layar terpisah seperti video dan peramban, kondisi dari dua aplikasi tersebut akan dipertahankan saat Anda kembali ke layar utama pada langkah 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Semua aplikasi</string>
+    <string name="ss_strings_menu_more_apps_txt">Aplikasi lainnya</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Multi jendela</string>
+    <string name="ss_strings_menu_not_available_txt">Menu Sensor samping tidak dapat digunakan saat ini</string>
+    <string name="ss_strings_menu_notification_txt">Pemberitahuan</string>
+    <string name="ss_strings_menu_onehand_txt">Mode satu tangan</string>
+    <string name="ss_strings_menu_screenshot_txt">Tangkapan layar</string>
+    <string name="ss_strings_menu_settings_txt">Lanjutan</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Tambahkan pasangan</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Tidak ada aplikasi dipilih</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Paling bawah</string>
+    <string name="ss_strings_multi_window_cancel_txt">Keluar Mltjendela</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Tiga pasang aplikasi akan ditampilkan di menu Multijendela. Anda dapat membuat pasangan aplikasi sendiri. Dari ketiganya, pasangan yang tidak Anda buat akan direkomendasikan oleh Multijendela berdasarkan penggunaan aplikasi Anda.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Anda dapat membuat pintasan untuk memasangkan aplikasi yang sering Anda gunakan. Aplikasi akan ditampilkan di menu Multijendela.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Setelan pasangkan</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ini adalah pintasan ke menu Multi-jendela. Karena menu ini adalah salah satu fungsi Sensor samping, Sensor samping harus diaktifkan pada setelan untuk menggunakannya.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Buka Pengaturan</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Multi jendela</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Multi jendela 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Simpan</string>
+    <string name="ss_strings_multi_window_launcher_txt">Multi jendela</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Multi jendela</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Ubah</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Pilih Apl</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Anda dapat mengeset dua aplikasi favorit sebagai pasangan sehingga Anda dapat membuka keduanya dengan satu ketukan</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menu multi-jendela</string>
+    <string name="ss_strings_multi_window_not_available_txt">Tidak dapat menggunakan fungsi ini saat %s sedang digunakan</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Hapus pasangan yang dipilih dari menu Multi-jendela?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Hapus pasangan</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menu Snsr smpng</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Pilih apl utk ditampilkan di jendela terbawah</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Pilih apl utk tampil di jendela teratas</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Tukar jendela</string>
+    <string name="ss_strings_multi_window_swap_txt">Tukar jendela</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Multi jendela</string>
+    <string name="ss_strings_multi_window_top_app_txt">Paling atas</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Anda dapat memisahkan layar untuk menampilkan dan mengontrol dua aplikasi sekaligus.
+Misalnya, Anda dapat mengambil keuntungan layar tinggi dengan menonton video horizontal di bagian atas layar, sambil bergulir melalui halaman web berukuran penuh di bagian bawah.
+
+*Beberapa aplikasi mungkin tidak mendukung layar terpisah"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Selengkapnya mengenai layar terpisah (Multi-jendela)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Ambil keuntungan layar tinggi dengan menampilkan dua aplikasi pada saat yang bersamaan</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Layar terpisah (Multi-jendela)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Aplikasi yang disarankan ditampilkan mirip dengan menu Sensor samping, sehingga Anda dapat meluncurkan dua aplikasi di layar terpisah secara cepat.
+Dengan mengetuk kotak di sebelah menu dan mengetuk ikon aplikasi, Anda dapat menentukan aplikasi mana yang ingin Anda tampilkan di bagian atas dan bawah."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Selengkapnya mengenai menu Sensor samping dan Multi-jendela</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menu multi-jendela</string>
+    <string name="ss_strings_mute_dialog_title_txt">Bisukan bilah Sensor sisi</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Anda dapat memilih apakah ingin menyembunyikan bilah Sensor samping di aplikasi tertentu untuk membuat fokus menyala atau menavigasikan aplikasi tersebut lebih mudah.
+
+Untuk menyembunyikan Sensor samping saat menggunakan aplikasi, matikan sakelar aplikasi dari daftar pada layar berikutnya."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Anda dapat mengubah setelan ini kapan saja dari Setelan > Tampilan > Sensor sisi > Aplikasi yang menggunakan bilah Sensor sisi</string>
+    <string name="ss_strings_mute_title_txt">Bisukan Sensor sisi</string>
+    <string name="ss_strings_not_available_landscape_txt">Agar bisa digunakan di Mode lanskap, pertama luncurkan di Mode potret</string>
+    <string name="ss_strings_notification_content_txt">Ketuk di sini untuk pelajari selengkapnya</string>
+    <string name="ss_strings_notification_entry_txt">Cara penggunaan Sensor samping</string>
+    <string name="ss_strings_notification_title_txt">Gunakan perangkat dengan satu tangan</string>
+    <string name="ss_strings_onehand_not_available_txt">Mode satu tangan tidak tersedia saat ini</string>
+    <string name="ss_strings_onehand_off_toast_txt">Mode satu tangan hanya dapat digunakan dengan menyalakannya di Tampilan</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Default</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lambat</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Sangat lambat</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Sesuaikan kecepatan ketuk dua kali</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Kecepatan ketuk dua kali</string>
+    <string name="ss_strings_parameter_slide_default_txt">Default</string>
+    <string name="ss_strings_parameter_slide_long_txt">Panjang</string>
+    <string name="ss_strings_parameter_slide_short_txt">Pendek</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Sesuaikan panjang gerakan geser ke atas/ke bawah</string>
+    <string name="ss_strings_parameter_slide_title_txt">Panjang geser</string>
+    <string name="ss_strings_parameter_summary_txt">Sesuaikan kecepatan masukan gerak dan panjang salindia</string>
+    <string name="ss_strings_parameter_title_txt">Sensitivitas</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Selengkapnya mengenai jendela pop-up</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Anda dapat menampilkan dan menggunakan aplikasi lainnya pada jendela yang terhampar di bagian atas layar utama</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Jendela pop-up</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (belum terinstal)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Hapus aplikasi yang dipilih dari menu Sensor samping?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Hapus apl</string>
+    <string name="ss_strings_remove_txt">Hapus</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Hapus widget yang dipilih dari menu %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Hapus widget</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"8 aplikasi/pintasan teratas yang diprediksi berdasarkan penggunaan perangkat Anda ditunjukkan dalam menu Sensor samping.
+Jika Anda ingin menunjukkan aplikasi/pintasan pilihan, Anda dapat menambahkannya secara manual ke daftar di bawah ini. Jumlah item maksimum adalah 12, tetapi lebih banyak item dapat ditambahkan menggunakan fungsi Disarankan."</string>
+    <string name="ss_strings_select_app_description_txt">Menu sensor samping secara otomatis menampilkan 8 apl yang diprediksi berdasarkan penggunaan perangkat Anda. Anda juga dapat memilih apl pilihan sendiri. Jika jumlah apl yang dipilih kurang dari 8, Sensor samping akan menyarankan sisanya.</string>
+    <string name="ss_strings_select_app_txt">Pilih aplikasi untuk ditampilkan</string>
+    <string name="ss_strings_select_widget_description_txt">Anda dapat menambah atau mengubah urutan semua widget untuk ditampilkan pada menu Sensor samping.</string>
+    <string name="ss_strings_select_widget_txt">Pilih widget</string>
+    <string name="ss_strings_settings_off_txt">Nonaktif</string>
+    <string name="ss_strings_settings_on_txt">Aktif</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Pilih pintasan yang akan ditunjukkan dalam menu Sensor samping</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Disarankan</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Ini adalah pintasan ke menu Sensor samping. Sensor samping harus diaktifkan di setelan untuk menggunakannya.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sensor samping</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sensor samping</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Sesuaikan aplikasi mana untuk jendela utama (layar penuh) yang akan ditampilkan</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu sensor samping</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s tidak dapat digunakan dalam Multijendela</string>
+    <string name="ss_strings_side_sense_not_available_txt">Fitur ini tidak dapat digunakan saat ini</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Ketuk kotak untuk pilih aplikasi yg diluncurkan</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Pilih apl yg diluncurkan di jendela pop-up</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sensor samping telah dinonaktifkan</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Akses menu dan fungsi dengan mengetuk dua kali atau menggeser ke atas atau bawah pada tepi layar.
+Bahkan saat menggunakan aplikasi, Anda dapat dengan cepat dan mudah melakukan gestur ini dengan satu tangan, tanpa perlu kembali ke Layar beranda.
+
+- Ketuk dua kali: Buka menu Sensor samping
+- Geser ke atas: Buka menu Multi-jendela
+- Geser ke bawah: Layar sebelumnya (Kembali)
+Anda dapat menyesuaikan tindakan yang ditetapkan ke setiap gestur."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Akses menu dan fungsi dengan mengetuk dua kali atau menggeser ke atas atau bawah pada bilah di samping layar.
+Bahkan saat menggunakan aplikasi, Anda dapat dengan cepat dan mudah melakukan gestur ini dengan satu tangan, tanpa perlu kembali ke Layar beranda.
+
+- Ketuk dua kali: Buka menu Sensor samping
+- Geser ke atas: Buka menu Multi-jendela
+- Geser ke bawah: Layar sebelumnya (Kembali)
+Anda dapat menyesuaikan tindakan yang ditetapkan untuk setiap gestur.
+
+*Ubah posisi bilah dengan menekan dan menahan kemudian menggerakkannya. Selanjutnya, jika Anda memindahkan bilah ke tengah layar, maka akan berubah menjadi lingkaran yang dapat ditempatkan di mana pun. Anda dapat berinteraksi dengan lingkaran menggunakan gestur di atas, yang masih akan memiliki tindakan yang sama dengan yang telah Anda tetapkan sebelumnya."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Lihat pand. penggunaan Sensor smpg</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Info selengkapnya tentang Sensor samping</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Akses menu dan fungsi dengan mengetuk dua kali atau menggeser ke atas atau bawah tepi layar</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Akses menu dan fungsi dengan mengetuk dua kali atau menggeser ke atas atau bawah pada bilah di samping layar</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Aplikasi yang disarankan ditunjukkan berdasarkan riwayat penggunaan sehingga Anda dapat dengan cepat meluncurkan aplikasi. Anda juga dapat menampilkan notifikasi dan membuka fitur seperti Mode satu tangan.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Aplikasi yang disarankan ditunjukkan berdasarkan riwayat penggunaan sehingga Anda dapat dengan cepat meluncurkan aplikasi.
+Selain meluncurkan aplikasi layar penuh, Anda juga dapat meluncurkan aplikasi terpisah di jendela pop-up yang lebih kecil yang terhampar di bagian atas aplikasi lain."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Ubah setelan Sensor samping</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Anda dapat mengakses menu dan fungsi praktis kapan saja dengan satu tindakan</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Kustomisasi menu</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Manajer jendela (menu)</string>
+    <string name="ss_strings_subheader_txt">Gestur</string>
+    <string name="ss_strings_toucharea_height_max_txt">Panjang</string>
+    <string name="ss_strings_toucharea_height_min_txt">Pendek</string>
+    <string name="ss_strings_toucharea_height_txt">Panjang</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Atur ulang penggeser</string>
+    <string name="ss_strings_toucharea_summary_both_txt">pada kedua sisi</string>
+    <string name="ss_strings_toucharea_summary_left_txt">pada sisi kiri</string>
+    <string name="ss_strings_toucharea_summary_right_txt">pada sisi kanan</string>
+    <string name="ss_strings_toucharea_title_txt">Sisi diaktifkan</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Tinggi</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Rendah</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Sesuaikan transparansi panduan yang menunjukkan posisi sentuh Sensor samping</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparansi</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Tinggi</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Rendah</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Posisi</string>
+    <string name="ss_strings_transform_popup_title_txt">Jendela pop-up</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Dua kali ketuk sedikit lebih lambat</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Dua kali ketuk sedikit lebih cepat</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Ketuk dua kali pada tempat yang sama</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Coba dua kali ketuk</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Di halaman berikutnya Anda dapat berlatih mengetuk dua kali.
+Anda dpt buka menu Sensor samping dari layar mana saja dgn ketuk dua kali tepi layar, memungkinkan beralih aplikasi tanpa kembali ke Layar beranda, dan banyak lagi."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Ketuk dua kali</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Keluar dari tutorial</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Anda juga dapat mengubah kecepatan ketuk dua kali dan panjang geser dalam setelan.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Anda telah menyelesaikan semua pelajaran</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Anda dapat berlatih menggunakan Sensor samping dengan mengetuk dua kali atau menggeser jari Anda di tepi kiri atau kanan layar.
+Catatan: Tutorial ini, menu Sensor samping, dan fitur-fitur lainnya tidak akan diaktifkan."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Mari coba gunakan Sensor samping</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Akhiri pelajaran</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Sentuh tepi layar, bukan tepi perangkat.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Sentuh sedikit lebih dekat ke ujung perangkat</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Untuk berlatih kembali, tutup lalu buka ulang layar ini.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Berhasil!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Petunjuk berikutnya</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Anda akan melihat jika Sensor samping mendeteksi sentuhan Anda.
+Gunakan tepi layar."</string>
+    <string name="ss_strings_tutorial_next_txt">Berikutnya</string>
+    <string name="ss_strings_tutorial_previous_txt">Sebelumnya</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Berlatih mengetuk dua kali dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Berlatih menggeser ke bawah dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Berlatih menggeser ke atas dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Coba geser ke bawah</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Terakhir, cobalah menggeser ke bawah.
+Dengan melakukannya, Anda dapat dengan mudah kembali ke layar sebelumnya menggunakan Sensor samping, meskipun jari Anda tidak dapat mencapai tombol kembali."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Geser ke bawah</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Geser jari Anda lebih jauh</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Geser jari Anda lebih lambat</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Coba untuk menggeser ke atas</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Pada halaman berikutnya Anda dapat berlatih menggeser ke atas.
+Fungsi ini menampilkan menu Multi-jendela, yang dapat dibuka dari layar mana pun menggunakan Sensor samping."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Geser ke atas</string>
+    <string name="ss_strings_tutorial_start_txt">CB TUTORIAL SNSR SMPNG</string>
+    <string name="ss_strings_tutorial_try_now_txt">Coba sekarang</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Anda dapat mengobrol dengan teman atau mengecek media sosial selagi main game dengan meluncurkan jendela pop-up dari menu Peningkat game. Fitur unik untuk Peningkat game akan tersedia.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Luncurkan dari Peningkat game</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Dalam menu Multi jendela yang ditampilkan saat Anda menggeser ke atas pada tepi layar, Anda dapat dengan cepat meluncurkan dua aplikasi di layar terpisah hanya dengan dua ketukan.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Dalam menu Multi jendela yang ditampilkan saat Anda menggeser ke atas pada bilah Sensor samping, Anda dapat dengan cepat meluncurkan dua aplikasi di layar terpisah hanya dengan dua ketukan.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktifkan layar terpisah dari menu Multi-jendela</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Anda dapat secara intuitif memilih aplikasi untuk jendela atas dan bawah dari kartu aplikasi yang direkomendasikan. Aplikasi yang disarankan berdasarkan pada riwayat penggunaan Anda.
+
+Gunakan metode berikut untuk menampilkan Alih multi-jendela:
+- Ketuk ikon Alih multi-jendela pada bagian bawah layar Apl terkini
+- Ketuk pada ikon Alih Multi-jendela yang muncul setelah Anda mengetuk pada perbatasan antara jendela atas dan bawah di layar terpisah"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktifkan layar terpisah dari Alih multi-jendela</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Anda dapat menentukan aplikasi pada layar Apl terkini untuk diluncurkan dalam jendela pop-up yang dapat diubah ukurannya.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Luncurkan dari layar Apl terkini</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Anda dapat meluncurkan aplikasi dalam jendela pop-up yang dapat diubah ukurannya dari menu Sensor samping.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Luncurkan dari menu Sensor samping</string>
+    <string name="ss_strings_welcome_button_txt">Mulai</string>
+    <string name="ss_strings_welcome_introduction_txt">Coba ketuk dua kali sensor pada samping layar</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Anda dapat membagi layar untuk melihat dua aplikasi sekaligus. Pilih aplikasi untuk ditampilkan di bagian atas dan bawah.
+Anda juga dpt membuka menu untuk Multi-jendela dengan menggunakan Sensor samping di tepi layar."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Anda dapat membagi layar dan melihat dua apl sekaligus. Pilih apl yang akan ditampilkan di bagian atas dan bawah.
+Geser jari Anda ke atas tepi layar untuk membuka menu Multi-jendela."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Multi jendela</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Multi jendela</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensor di samping layar memudahkan penggunaan perangkat dgn satu tangan.
+Ini brfgsi dgn bnyk cara, ktk dua kali utk lihat menu Snsr smpng, geser ke bawah utk ke layar sblmny, atau geser ke atas utk lihat menu Multijendela."</string>
+    <string name="ss_strings_welcome_summary_txt">"Ketuk dua kali sensor di samping layar untuk menampilkan aplikasi terprediksi berdasarkan penggunaan perangkat Anda.
+
+Geser jari Anda ke atas atau bawah untuk kembali ke layar sebelumnya."</string>
+    <string name="ss_strings_welcome_title_txt">Sensor samping</string>
+    <string name="ss_strings_window_manager_launcher_txt">Manajer jendela</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">NONAKTIF</string>
+    <string name="v7_preference_on">AKTIF</string>
+</resources>

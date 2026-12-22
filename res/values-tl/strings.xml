@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Mag-navigate sa home</string>
+    <string name="abc_action_bar_up_description">Mag-navigate pataas</string>
+    <string name="abc_action_menu_overflow_description">Higit pang opsyon</string>
+    <string name="abc_action_mode_done">Tapos na</string>
+    <string name="abc_activity_chooser_view_see_all">Tingnan lahat</string>
+    <string name="abc_activitychooserview_choose_application">Pumili ng app</string>
+    <string name="abc_capital_off">I-OFF</string>
+    <string name="abc_capital_on">I-ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Maghanap…</string>
+    <string name="abc_searchview_description_clear">I-clear ang query</string>
+    <string name="abc_searchview_description_query">Query sa paghahanap</string>
+    <string name="abc_searchview_description_search">Maghanap</string>
+    <string name="abc_searchview_description_submit">Isumite ang query</string>
+    <string name="abc_searchview_description_voice">Paghahanap gamit ang boses</string>
+    <string name="abc_shareactionprovider_share_with">Ibahagi sa/kay</string>
+    <string name="abc_shareactionprovider_share_with_application">Ibahagi gamit ang %s</string>
+    <string name="abc_toolbar_collapse_description">I-collapse</string>
+    <string name="accessibility_work_profile_app_description">%s para sa trabaho</string>
+    <string name="bottomsheet_action_collapse">I-collapse</string>
+    <string name="bottomsheet_action_collapse_description">I-collapse ang bottom sheet</string>
+    <string name="bottomsheet_action_expand">I-expand</string>
+    <string name="bottomsheet_action_expand_description">I-expand ang bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">I-expand hanggang gitna</string>
+    <string name="bottomsheet_action_half_expand_description">I-expand nang kalahati ang bottom sheet</string>
+    <string name="bottomsheet_drag_handle_content_description">I-drag ang handle</string>
+    <string name="bottomsheet_state_collapsed">Na-collapse</string>
+    <string name="bottomsheet_state_expanded">Na-expand</string>
+    <string name="bottomsheet_state_half_expanded">Na-expand nang kalahati</string>
+    <string name="call_notification_answer_action">Sagutin</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Tanggihan</string>
+    <string name="call_notification_hang_up_action">Ibaba</string>
+    <string name="call_notification_incoming_text">Papasok na tawag</string>
+    <string name="call_notification_ongoing_text">Kasalukuyang tawag</string>
+    <string name="call_notification_screening_text">Nagsi-screen ng papasok na tawag</string>
+    <string name="character_counter_content_description">Mga character na nailagay %1$d sa %2$d</string>
+    <string name="character_counter_overflowed_content_description">Lumampas sa limitasyon sa bilang ng character %1$d sa %2$d</string>
+    <string name="clear_text_end_icon_content_description">I-clear ang text</string>
+    <string name="copy">Kopyahin</string>
+    <string name="error_a11y_label">Error: invalid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="expand_button_title">Advanced</string>
+    <string name="exposed_dropdown_menu_content_description">Ipakita ang dropdown na menu</string>
+    <string name="icon_content_description">Icon ng Dialog</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_loading_indicator_content_description">Naglo-load</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Overflow menu</string>
+    <string name="material_clock_toggle_content_description">Piliin ang AM o PM</string>
+    <string name="material_hour_24h_suffix">%1$s (na) oras</string>
+    <string name="material_hour_selection">Pumili ng oras</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Pumili ng mga minuto</string>
+    <string name="material_minute_suffix">%1$s (na) minuto</string>
+    <string name="material_slider_range_end">Dulo ng sakop</string>
+    <string name="material_slider_range_start">Simula ng sakop</string>
+    <string name="material_slider_value">Value</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Lumipat sa mode ng orasan para sa input na oras.</string>
+    <string name="material_timepicker_hour">Oras</string>
+    <string name="material_timepicker_minute">Minuto</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Pumili ng oras</string>
+    <string name="material_timepicker_text_input_mode_description">Lumipat sa pamamaraan ng pag-input ng text para sa input na oras.</string>
+    <string name="mtrl_badge_numberless_content_description">Bagong notification</string>
+    <string name="mtrl_checkbox_state_description_checked">May check</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Bahagyang may check</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Walang check</string>
+    <string name="mtrl_chip_close_icon_content_description">Alisin ang %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Mahigit %1$d (na) bagong notification</string>
+    <string name="mtrl_picker_a11y_next_month">Lumipat sa susunod na buwan</string>
+    <string name="mtrl_picker_a11y_prev_month">Lumipat sa nakaraang buwan</string>
+    <string name="mtrl_picker_announce_current_range_selection">Napiling petsa ng pagsisimula: %1$s – Napiling petsa ng pagtatapos: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Kasalukuyang seleksyon: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">wala</string>
+    <string name="mtrl_picker_cancel">Kanselahin</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Pumili ng Petsa</string>
+    <string name="mtrl_picker_date_header_unselected">Piniling petsa</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Petsa ng pagtatapos %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid na format.</string>
+    <string name="mtrl_picker_invalid_format_example">Halimbawa: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Gamitin: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid na hanay.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Mag-navigate sa kasalukuyang taon %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Mag-navigate patungo sa taong %1$d</string>
+    <string name="mtrl_picker_out_of_range">Wala sa sakop: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">View ng kalendaryo</string>
+    <string name="mtrl_picker_pane_title_year_view">View ng taon</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Petsa ng pagsisimula – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Petsa ng pagtatapos</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Pumili ng Range</string>
+    <string name="mtrl_picker_range_header_unselected">Petsa ng pagsisimula – Petsa ng pagtatapos</string>
+    <string name="mtrl_picker_save">I-save</string>
+    <string name="mtrl_picker_start_date_description">Petsa ng pagsisimula %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Petsa</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Petsa ng pagtatapos</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Petsa ng pagsisimula</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Ngayon %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Lumipat sa pamamaraan ng pag-input ng kalendaryo</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Lumipat sa view ng Kalendaryo</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Lumipat sa pamamaraan ng pag-input ng text</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Lumipat sa view ng taon</string>
+    <string name="mtrl_timepicker_cancel">Kanselahin</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Hindi nakatakda</string>
+    <string name="password_toggle_content_description">Ipakita ang password</string>
+    <string name="preference_copied">Nakopya sa clipboard ang \"%1$s.\"</string>
+    <string name="search_menu_title">Maghanap</string>
+    <string name="searchview_clear_text_content_description">I-clear ang text</string>
+    <string name="searchview_navigation_content_description">Bumalik</string>
+    <string name="settingslib_dismiss_button_content_description">I-dismiss</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">naka-collapse</string>
+    <string name="settingslib_expressive_expanded_state_expanded">ganap na naka-expand</string>
+    <string name="settingslib_expressive_text_collapse">I-collapse</string>
+    <string name="settingslib_expressive_text_expand">I-expand</string>
+    <string name="settingslib_spinner_item_not_selected">hindi napili</string>
+    <string name="settingslib_spinner_item_selected">napili</string>
+    <string name="side_sheet_accessibility_pane_title">Side Sheet</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">I-slide ang iyong daliri para bumalik sa nakaraang screen</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Dito maisasaayos ang posisyon, laki, at opacity ng bar. Maililipat mo rin ang bar sa pagpindot at pag-hold mismo dito.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">I-configure: Side sense bar</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Ang mga View menu o function na gumagamit ng Side sense bar. Sa default, ang pag-tap dito ng dalawang beses ay magpapakita ng Side sense menu, ang pag-slide pataas ay magpapakita ng Multi-window menu, ang pag-slide pababa ay magbabalik sa iyo sa nakaraang screen. 
+Sa pagpindot at pagdiin sa bar, tapos i-drag ito, maaari mo itong ilipat pataas at pababa, o saanman sa screen na gusto mo."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Madaling i-access ang mga makakatulong na function kapag ginawa ang mga galaw sa ibaba sa Side sense bar sa gilid ng screen.
+- I-tap nang dalawang beses: Buksan ang Side sense menu
+- I-slide pataas: Buksan ang Multi-window na menu
+- I-slide pababa: Nakaraang screen (Bumalik)
+
+Pinapayagan ka ng Side sense menu na buksan nang mabilis ang mga app, at mag-display ng iba pang app sa isang pop-up window sa itaas ng main screen.
+Puwede mong hatiin ang screen at mag-display ng dalawang app nang sabay sa isa o dalawang tap lang mula sa Multi-window na menu."</string>
+    <string name="ss_sl_strings_guidance_txt">"Pinapadali ng Side sense bar sa gilid ng screen na magamit ang iyong device gamit ang isang kamay. I-double tap para ipakita ang mga hinulaang app batay sa iyong paggamit sa device.
+
+I-slide ang iyong daliri sa Side sense bar para bumalik sa nakaraang screen."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Itago ang bar at i-disable ang Side sense para hadlangan ang mga hindi inaasahang pagkilos habang ginagamit ang touchscreen</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">I-disable muna ang Side sense</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Mga Galaw]
+Maaari kang magtalaga ng mga aksyon sa alinman sa tatlong Side sense gesture (dalawang pindot, slide pataas, at slide pababa). Upang palitan ito, magpunta sa screen ng mga setting.
+
+[Multi-window]
+Pinahihintulutan ka ng bagong menu na ito na pumili ng dalawang app na ipapakita sa split screen. Maaari mong italaga ang kakayahang ito sa isang Side sense gesture, o magdagdag ng shortcut papunta rito sa Home screen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Mga Galaw]
+Maaari kang magtalaga ng mga pagkilos sa alinman sa tatlong galaw sa Side sense (pagtapik nang dalawang beses, pag-slide pataas, at pag-slide pababa). Para baguhin ito, pumunta sa mga setting ng screen.
+
+[21:9 na Multi-window]
+Binibigyang-daan ka ng bagong menu na ito na pumili ng dalawang app na ipapakita sa split screen. Maaari mong italaga ang feature na ito sa isang galaw sa Side sense, o magdagdag ng shortcut dito sa Home screen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Mga bagong feature sa Side sense</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tumapik dito para makita ang mga detalye</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Nagdagdag ng mga bagong feature</string>
+    <string name="ss_sl_strings_parameter_title_txt">Pagkasensitibo ng galaw</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Mahaba</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Maikli</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Haba</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">I-reset ang mga slider</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Ipakita ang Side sense bar</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Mataas</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Mababa</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparency</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Mataas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Mababa</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Maaari mo ring i-adjust ang gabay ng posisyon ng pag-pindot sa pamamagitan ng pagpindot nang matagal dito, tapos pag-drag dito nang pataas at pababa, o ilipat ito saanman sa screen na gusto mo.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Posisyon</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Malapad</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Makitid</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Lapad</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Subukang i-double-tap ang bar na ito</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Maaari kang magpakita ng dalawang app nang sabay sa screen. Piliin ang mga app na gusto mong ipakita sa kalahating taas at ibaba.
+Maaari kang magbukas ng Multi-window menu sa Side sense bar sa gilid ng screen."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Sabay na magpakita ng dalawang app sa pag-split sa screen. Piliin ang mga app na gusto mong ipakita sa taas at ibabang kalahati ng screen. 
+I-slide ang iyong daliri pataas sa Side sense bar para buksan ang Multi-window na menu."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Madaling maa-access ang mga makakatulong na function sa pamamagitan ng pag-tap nang dalawang beses o pag-slide nang pataas/pababa sa Side sense bar sa gilid ng screen.
+
+Ang Side sense menu na nagbubukas kapag mag-double tap ka nang dalawang beses sa bar ay naglalaman ng listahan ng mga inirerekomendang app icon para mabilis mong mabubuksan ang mga app."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"I-double tap ang Side sense bar sa gilid ng screen para ipakita ang mga hinulaang app batay sa iyong paggamit sa device.
+
+I-slide ang iyong daliri sa Side sense bar para bumalik sa nakaraang screen."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Ibabang bahagi ng Multi-window. Makakapili ka na ngayon ng app na ipapakita sa ibabang bahagi ng Multi-window.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Itaas na bahagi ng Multi-window. Makakapili ka na ngayon ng app na ipapakita sa itaas na bahagi ng Multi-window.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktibong gilid</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Pumili ng app/shortcut</string>
+    <string name="ss_strings_add_app_txt">Magdagdag ng app</string>
+    <string name="ss_strings_add_widget_txt">Magdagdag ng widget</string>
+    <string name="ss_strings_already_launched_toast">Nakabukas na ang app</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Walang app/shortcut ang nakatalaga sa galaw na ito.
+
+Pumili ng app/shortcut na itatalaga sa galaw na ito sa kasunod na screen."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Hindi available ang app/shortcut</string>
+    <string name="ss_strings_app_name_txt">Side sense</string>
+    <string name="ss_strings_app_not_available_txt">Hindi available ang app na ito</string>
+    <string name="ss_strings_assist_entry_txt">Mag-tap dito para sulitin ang iyong Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Awtomatiko</string>
+    <string name="ss_strings_back_operation_summary_txt">I-slide ang iyong daliri sa sensor sa gilid ng screen para bumalik sa nakaraang pane</string>
+    <string name="ss_strings_back_operation_title_txt">Nagna-navigate pabalik</string>
+    <string name="ss_strings_button_activate_txt">I-enable</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Awtomatikong nade-detect ng Side sense ang mga posisyong pinipindot ng user</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Magtakda ng posisyon kung saan gagana ang Side sense at paano made-detect ang pagpindot mo</string>
+    <string name="ss_strings_configure_toucharea_title_txt">I-configure ang posisyon ng pagpindot</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Gusto mo bang i-off ang Side sense?
+
+Maaari mo itong i-on ulit sa mga setting sa ibang pagkakataon."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">I-off</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Naka-detect ang Side sense ng umuulit na double-tap</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Kasalukuyang hindi available ang Side sense.
+I-enable ang setting na ito para magamit ulit ang Side sense."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Pwede mo na ngayong gamitin ang Side sense</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Para magamit ang function na ito, i-enable ang \"Side sense\" > \"Ipakita sa ibabaw ng ibang app\" sa susunod na screen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Kahit nakatago ang bar, puwede mong i-display ang menu mula sa mga shortcut gaya ng Window manager sa home screen.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Gamitin ang Side sense bar</string>
+    <string name="ss_strings_enabled_app_summary_txt">Mapipili mo kung ipapakita o itatago ang Side sense bar para sa bawat app</string>
+    <string name="ss_strings_enabled_app_title_txt">Piliin ang apps na gagamit ng Side sense bar</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Isara ang pop-up window at subukang muli</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Posisyon ng pagpindot</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manu-mano</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Wala pang napili</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Ilunsad ang app/shortcut</string>
+    <string name="ss_strings_gesture_category_general_txt">Pangkalahatan</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Iba</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Shortcut</string>
+    <string name="ss_strings_gesture_double_tap_txt">Tapikin nang dalawang beses</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Buksan ang Multi-window switch</string>
+    <string name="ss_strings_gesture_home_txt">Pumunta sa home screen</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Buksan ang huling ginamit na app</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Buksan ang menu ng Multi-window</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Bumalik sa nakaraang screen</string>
+    <string name="ss_strings_gesture_none_txt">Walang gagawin</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Buksan ang notification panel</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">I-enable ang Isang kamay na mode</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Buksan ang mga kamakailang ginamit na app</string>
+    <string name="ss_strings_gesture_screenshot_txt">Kumuha ng screenshot</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Buksan ang menu ng Side sense</string>
+    <string name="ss_strings_gesture_slide_down_txt">I-slide pababa</string>
+    <string name="ss_strings_gesture_slide_up_txt">I-slide pataas</string>
+    <string name="ss_strings_gesture_summary_txt">Iangkop ang mga function na maa-activate ng mga galaw. Halimbawa, makakakuha ka ng screenshots o magbukas ng mga app sa isang aksyon.</string>
+    <string name="ss_strings_gesture_title_txt">Pagtalaga ng function ng galaw</string>
+    <string name="ss_strings_guidance_entry_txt">Tumapik dito para matuto sa Side sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Pinapadali ng mga sensor sa gilid ng screen ang iyong paggamit sa device mo gamit lang ang isang kamay. Bilang default, nagpapakita ang pag-double tap ng mga hinulaang app batay sa paggamit mo ng device, naglilipat ang pag-slide pataas sa Multi-window mode, at nagbabalik ang pag-slide pababa sa naunang screen.</string>
+    <string name="ss_strings_guidance_txt">"Pinapadali ng mga sensor sa gilid ng screen na gamitin ang iyong device gamit ang isang kamay. I-double-tap para ipakita ang mga hinulaang app batay sa iyong paggamit sa device.
+
+I-slide ang iyong daliri pataas o pababa para bumalik sa nakaraang screen."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Pwede mong bisitahin ulit ang gabay na ito anumang oras mula sa Mga Setting > Operasyon at Pagtingin > Gabay sa gamit ng multitasking</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Maaari mong bisitahing muli ang gabay na ito anumang oras mula sa Mga setting > Hitsura > Gabay sa gamit ng multitasking</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Makita ang mga paliwanag ng function ng split-screen, at Side sense</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Makita ang mga paliwanag ng function ng split-screen, pop-up window, at Side sense</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Gabay sa gamit ng multitasking</string>
+    <string name="ss_strings_guide_top_title_txt">Mga gabay ng multitasking</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Direkta mong makokontrol ang mga setting ng headphone mula sa Side sense menu</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Idagdag headphone control</string>
+    <string name="ss_strings_hpc_notification_content_txt">Direkta mong makokontrol ang mga setting ng headphone mula sa Side sense menu</string>
+    <string name="ss_strings_hpc_notification_title_txt">Mabilis na ayusin setting ng headphone</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">I-on ang Side sense sa susunod na screen</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">MAGDAGDAG</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Magdagdag ng headphone control panel dito?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Pinahihintulutan nito ang paggana ng Side sense sa screen para sa mga kalagayan tulad ng kapag ang dulo ng device ay natatakpan ng case</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Mag-oprte sa panloob na dulo ng scrn</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Mas tumpak na paghula ng app</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Payagan ang access sa data ng lokasyon para pahusayin ang katumpakan ng paghula ng app na ipinapakita sa menu ng Side sense</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Pahusayin ang katumpakan ng paghula</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">I-enable ang Side sense sa lock screen</string>
+    <string name="ss_strings_lockscreen_txt">Ipakita ang menu ng Side sense sa lock screen</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Mabagal</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Napakabagal</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Default</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Mabilis</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Pumili ng mabilis na opsyon upang mabawasan ang kailangang oras upang pindutin nang matagal bago maigalaw ang bar o floating icon</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Bilis ng slide</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Main at pop-up</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Akma para sa mabilis, pansamantalang mga operasyon.
+Maaaring ilunsad ang na-maximize an pop-up window mula sa notification, gaya nang kaso sa ibaba:
+1. Habang tinitingnan ang browser sa pangunahing screen, nakatanggap ka ng notification na email.
+2. Inilunsad mo ang email app sa pop-up window.
+3. Nabasa mo at tumugon ka sa email.
+4. Isinara mo ang pop-up window at ang pangunahing screen ay bumalik sa dati nitong estado.
+
+*Sa hakbang 1, kung gumagamit ng dalawang mga app sa split-screen gaya ng video at browser, ang estado nang dalawang app na iyo ay ipepreserba kapag bumalik ka sa pangunahing screen sa hakbang 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Lahat ng app</string>
+    <string name="ss_strings_menu_more_apps_txt">Higit pang mga app</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Multi-window</string>
+    <string name="ss_strings_menu_not_available_txt">Hindi magagamit ngayon ang menu ng Side sense</string>
+    <string name="ss_strings_menu_notification_txt">Notificatn</string>
+    <string name="ss_strings_menu_onehand_txt">Isang kamay na mode</string>
+    <string name="ss_strings_menu_screenshot_txt">Kumuha ng screenshot</string>
+    <string name="ss_strings_menu_settings_txt">Advanced</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Magdagdag ng pares</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Walang app na napili</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Ibaba</string>
+    <string name="ss_strings_multi_window_cancel_txt">Multi-window Alis</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Magpapakita ng tatlong pares ng mga app sa Multi-window na menu. Maaari mong gawin ang mga pares na ito nang mag-isa. Sa tatlong ito, ang mga pares na hindi mo ginagawa ay irerekomenda ng Multi-window batay sa iyong paggamit ng app.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Maaari kang gumawa ng mga shortcut sa mga pares ng mga app na madalas mong ginagamit. Ipapakita ang mga iyon sa Multi-window na menu.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Mga setting ng pagpares</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Isa itong shortcut sa Multi-window na menu. Dahil ang menu na ito ay isa sa mga function ng Side sense, dapat i-enable ang Side sense sa mga setting para gamitin ito.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Mga Setting</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Multi-window</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Multi-window</string>
+    <string name="ss_strings_multi_window_done_txt">I-save</string>
+    <string name="ss_strings_multi_window_launcher_txt">Multi-window</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 na Multi-window</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Baguhin</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Pumili ng App</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Mase-set mo ang dalawa sa paborito mong app bilang isang pares at pareho mong mabubuksan ang mga ito sa isang mag-tap</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Multi-window na menu</string>
+    <string name="ss_strings_multi_window_not_available_txt">Hindi magagamit ang function na ito habang ginagamit ang %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">I-delete ang (mga) piniling pares mula sa Multi-window na menu?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Mag-delete ng (mga) pares</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menu ng Side sense</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Piliin ang ipapakita sa window sa ibaba</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Piliin ang ipapakita sa window sa itaas</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Pagpalitin ang window</string>
+    <string name="ss_strings_multi_window_swap_txt">Pagpalitin ang window</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 na Multi-window</string>
+    <string name="ss_strings_multi_window_top_app_txt">Itaas</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Maaari mong i-split ang screen upang i-display at kontrolin ang dalawang mga app nang sabay.
+Halimbawa, maaari mong samantalahin ang mataas na screen sa pamamagitan ng panonood nang video na pahalang sa itaas na bahagi ng screen habang nag-iiscroll sa isang full-size na web page sa ilalim na bahagi.
+
+*Maaaring hindi suportado ng ilang mga app ang split-screen"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Higit pa tungkol sa split-screen (Multi-window)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Samantalahin ang mataas na screen sa pamamagitan ng pagpapakita ng dalawang app nang sabay</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Split-screen (Multi-window)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Ang mga inirekomendang app ay ipinapakita nang katulad sa Side sense menu, upang mabilis mong mailunsad ang dalawang mga app sa split-screen.
+Sa pag-tap sa kahon katabi nang menu tapos i-tap ang icon ng app, maaari mong tukuyin kung aling mga app ang gusto mong i-display sa itaas at ilalim."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Higit pa tungkol sa Side sense at Multi-window menu</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Multi-window na menu</string>
+    <string name="ss_strings_mute_dialog_title_txt">I-mute ang Side sense bar</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Mapipili mo na itago ang Side sense bar sa ilang app para magawang mas madali ang mag-focus o mag-navigate sa app na iyon.
+
+Para itago ang Side sense kapag ginagamit ang isang app, i-off ang switch ng app na iyon mula sa lista sa susunod na screen."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Mababago mo ang mga setting na ito anumang oras mula sa Mga Setting > Display > Side sense > Piliin ang apps na gagamit ng Side sense bar</string>
+    <string name="ss_strings_mute_title_txt">I-mute ang Side sense</string>
+    <string name="ss_strings_not_available_landscape_txt">Para gamitin ang function sa Landscape mode, i-launch muna ito sa Portrait mode</string>
+    <string name="ss_strings_notification_content_txt">Tumapik dito para matuto pa</string>
+    <string name="ss_strings_notification_entry_txt">Paano gamitin ang Side sense</string>
+    <string name="ss_strings_notification_title_txt">Gamitin ang device sa isang kamay</string>
+    <string name="ss_strings_onehand_not_available_txt">Hindi available ngayon ang isang kamay na mode</string>
+    <string name="ss_strings_onehand_off_toast_txt">Magagamit ang isang-kamay na mode sa pamamagitan ng pag-on dito sa Ipakita</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Default</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Mabagal</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Napakabagal</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">I-adjust ang bilis ng pagtapik nang dalawang beses</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Bilis ng pag-double-tap</string>
+    <string name="ss_strings_parameter_slide_default_txt">Default</string>
+    <string name="ss_strings_parameter_slide_long_txt">Mahaba</string>
+    <string name="ss_strings_parameter_slide_short_txt">Maikli</string>
+    <string name="ss_strings_parameter_slide_summary_txt">I-adjust ang haba ng gesture na pag-slide pataas/pababa</string>
+    <string name="ss_strings_parameter_slide_title_txt">Haba ng pag-slide</string>
+    <string name="ss_strings_parameter_summary_txt">I-adjust ang bilis ng gesture na pag-input at haba ng pag-slide</string>
+    <string name="ss_strings_parameter_title_txt">Sensitibidad</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Higit pa tungkol sa mga pop-up window</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Maaari mong i-display at gamitin ang ibang app sa window na nakapatong sa main screen</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">POP-UP window</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (hindi naka-install)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">I-delete ang (mga) napiling app sa menu ng Side sense?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Mag-delete ng (mga) app</string>
+    <string name="ss_strings_remove_txt">Tanggalin</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">I-delete ang (mga) napiling widget sa menu ng %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">I-delete ang (mga) widget</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Ang nangungunang 8 apps/shortcuts na hinulaan batay sa paggamit ng iyong device ay ipinapakita sa Menu ng Side sense.
+Kung gusto mong ipakita ang gusto mong apps/shortcuts, manwal mo itong maidadagdag sa listahan sa ibaba. Ang maximum na bilang ng mga item ay 12, pero maaaring magdagdag ng marami pang item gamit ang function na Inirerekomenda."</string>
+    <string name="ss_strings_select_app_description_txt">Awtomatikong nagpapakita ang menu ng Side sense ng 8 hinulaang app batay sa paggamit sa device. Maaari ka ring pumili ng mga app na gusto mo. Kung ang bilang ng mga napiling app ay mas kaunti sa 8, imumungkahi ng Side sense ang iba pa.</string>
+    <string name="ss_strings_select_app_txt">Pumili ng mga app na ipapakita</string>
+    <string name="ss_strings_select_widget_description_txt">Maaari mong dagdagan, tanggalin o baguhin ang pagkakasunud-sunod ng lahat ng widget na gusto mong ipakita sa menu ng Side sense.</string>
+    <string name="ss_strings_select_widget_txt">Pumili ng mga widget</string>
+    <string name="ss_strings_settings_off_txt">Naka-off</string>
+    <string name="ss_strings_settings_on_txt">Naka-on</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Pumili ng mga shortcut na ipapakita sa Menu ng Side sense</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Inirerekomenda</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Isa itong shortcut sa Side sense menu. Dapat naka-enable ang Side sense sa mga setting upang magamit.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">I-customize kung aling mga app para sa main window (fullscreen) ang ipinapakita</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu ng Side sense</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Hindi magagamit ang %s kasabay ng Multi-window</string>
+    <string name="ss_strings_side_sense_not_available_txt">Hindi magagamit ang feature na ito ngayon</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Mag-tap sa kahon, pumili ng ilulunsad na app</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Pili ng app na ilaunch sa pop-up</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Na-off ang Side sense</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"I-access ang mga menu at function sa pamamagitan ng pag-tap ng dalawang beses o pag-slide ng pataas o pababa sa gilid ng screen.
+Kahit na habang gumagamit ng app, maaari mong mabilis at madaling maisagawa ang mga pagkilos na ito gamit ang isang kamay, nang hindi na kinakailangang bumalik sa Home screen.
+
+- I-tap nang dalawang beses: Buksan ang Side sense menu
+- I-slide pataas: Buksan ang Multi-window menu
+- I-slide pababa: Nakaraang screen (Bumalik)
+Maaari mong ipa-customize ang aksyon na nakatalaga sa bawat gesture."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"I-access ang mga menu at function sa pamamagitan ng pag-tap nang dalawang beses o pag-slide nang pataas o pababa sa may bar sa gilid ng screen.
+Kahit na habang gumagamit ng app, maaari mong mabilis at madaling maisagawa ang mga pagkilos na ito gamit ang isang kamay, nang hindi na kinakailangang bumalik sa Home screen.
+
+- I-tap nang dalawang beses: Buksan ang Side sense menu
+- I-slide pataas: Buksan ang Multi-window menu
+- I-slide pababa: Nakaraang screen (Bumalik)
+Maaari mong i-customize ang aksyon na nakatalaga sa bawat pagkilos.
+
+*Baguhin ang posisyon ng bar sa pamamagitan ng pagpindot at pagdiin tapos igalaw ulit. Bukod dito, kapag ginalaw mo ang bar papunta sa gitna nang screen, ito ay magiging bilog na maaaring ilagay kahit saan mo gusto. Maaari kang makipag-interact sa circle gamit ang mga pagkilos sa itaas, na magkakaroon pa rin ng parehong mga aksyon na iyong naitalaga sa kanila."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Gabay sa paggamit ng View Side sense</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Higit pang impormasyon tungkol sa Side sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">I-access ang mga menu at function sa pamamagitan ng pag-tap ng dalawang beses o pag-slide ng pataas o pababa sa gilid ng screen</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">I-access ang mga menu at function sa pamamagitan ng pag-tap ng dalawang beses o pag-slide ng pataas o pababa sa bar sa gilid ng screen</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Ang inirekomendang mga app ay ipinapakita batay sa history ng iyong paggamit upang madali mong mailunsad ang app. Maaari mo ring i-display ang mga pagpapaalam at buksan ang mga feature tulad ng Isang kamay na mode.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Ang inirekomendang mga app ay ipinapakita batay sa history ng iyong paggamit upang madali mong mailunsad ang app.
+Dagdag sa pag-launch ng mga fullscreen app, makakapag-launch ka rin ng hiwalay na app sa mas maliit na pop-up window na nasa ibaba ng ibang app."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Baguhin ang mga setting ng Side sense</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Pwede mong i-access ang mga menu at kombenyenteng function anumang oras gamit ang isang aksyon</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Pag-customize sa menu</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Window manager (mga menu)</string>
+    <string name="ss_strings_subheader_txt">Mga Galaw</string>
+    <string name="ss_strings_toucharea_height_max_txt">Mahaba</string>
+    <string name="ss_strings_toucharea_height_min_txt">Maikli</string>
+    <string name="ss_strings_toucharea_height_txt">Haba</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">I-reset ang mga slider</string>
+    <string name="ss_strings_toucharea_summary_both_txt">sa magkabilang gilid</string>
+    <string name="ss_strings_toucharea_summary_left_txt">sa kaliwang gilid</string>
+    <string name="ss_strings_toucharea_summary_right_txt">sa kanang gilid</string>
+    <string name="ss_strings_toucharea_title_txt">Naka-enable na panig</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Mataas</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Mababa</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">I-adjust ang transparency ng isang gabay na nagsasaad sa posisyon ng pagpindot sa Side sense</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparency</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Mataas</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Mababa</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Posisyon</string>
+    <string name="ss_strings_transform_popup_title_txt">POP-UP window</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tumapik nang dalawang beses nang mas mabagal</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tumapik nang dalawang beses nang mas mabilis</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tapikin ang isang bahagi nang dalawang beses</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Subukan ang dalawang tap</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Sa next page, maeensayo pag-double tap.
+Mabubuksan ang menu sa anumang screen sa pag-double tap sa gilid ng screen, makakalipat ka ng app nang hindi bumabalik sa Home screen at higit pa."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Tapikin nang dalawang beses</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Lumabas sa tutorial</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Maaari mo ring baguhin ang bilis ng pag-double tap at haba ng pag-slide sa mga setting.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Natapos mo na ang lahat ng leksyon</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Masasanay mo ang paggamit sa Side sense sa pamamagitan ng pagtapik nang dalawang beses o pag-slide sa iyong daliri sa kaliwa o kanang gilid ng screen.
+Tandaan: Tutorial ito at hindi maa-activate ang menu ng Side sense at iba pang feature."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Subukan nating gamitin ang Side sense</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Tapusin ang leksyon</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Pindutin ang gilid ng screen, hindi ang gilid ng device.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Pumindot nang mas malapit sa gilid ng device</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Para magsanay muli, isara at pagkatapos ay buksang muli ang screen na ito.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Tagumpay!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Susunod na leksyon</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Makikita mo kung saan na-detect ng Side sense ang iyong pag-touch.
+Gamitin ang gilid ng screen."</string>
+    <string name="ss_strings_tutorial_next_txt">Susunod</string>
+    <string name="ss_strings_tutorial_previous_txt">Nakaraan</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Mag-ensayong mag-double tap sa leksyong ito</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Mag-ensayong mag-slide pababa sa leksyong ito</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Mag-ensayong mag-slide pataas sa leksyong ito</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Subukang mag-slide pababa</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Bilang panghuli, subukang mag-slide pababa.
+Kapag ginawa mo ito, makakabalik ka sa naunang screen nang walang kahirap-hirap gamit ang Side sense kahit na hindi maabot ng iyong daliri ang button ng bumalik."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">I-slide pababa</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">I-slide ang iyong daliri nang mas malayo</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">I-slide ang iyong daliri nang mas mabagal</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Subukang mag-slide pataas</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Sa susunod na page, makakapag-ensayo ka sa pag-slide pataas.
+Ipinapakita ng function na ito Multi-window na menu na mabubuksan mula sa anumang screen gamit Side sense."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">I-slide pataas</string>
+    <string name="ss_strings_tutorial_start_txt">I-TRY ANG TUTORIAL</string>
+    <string name="ss_strings_tutorial_try_now_txt">Subukan ngayon</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Maaari kang makipag-chat sa mga kaibigan o tingnan ang social media habang nasa laro sa pamamagitan ng paglunsad ng pop-up window mula sa Game enhancer menu. Ang mga feature na natatangi sa Game enhancer ay magiging available.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Ilunsad mula sa Game enhancer</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Sa Multi-window menu na naka-display kapag nag-slide pataas sa gilid ng screen, maaari mong mabilis na mailunsad ang dalawang mga app sa split-screen dahil lang sa dalawang tap.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Sa Multi-window menu na naka-display kapag na-slide pataas sa Side sense bar, maaari mong mabilis na mailunsad ang dalawang mga app sa split-screen dahil lang sa dalawang tap.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">I-activate ang split-screen mula sa Multi-window menu</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Maaari mong madaling mapili ang mga app para sa mga window sa itaas at ibaba mula sa mga inirekomendang card ng app. Ang mga app na ipinakita ay inirekomenda batay sa history ng iyong paggamit.
+
+Gamitin ang sumusunod na mga paraan upang i-display ang Multi-window switch:
+- I-tap ang Multi-window switch icon sa ilalim ng Pinakabagong apps screen
+- I-tap sa Multi-window switch icon na lumilitaw matapos mong i-tap sa border sa pagitan nang itaas at ibabang mga window sa split-screen"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">I-activate ang split-screen mula sa Multi-window switch</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Maaari mong tukuyin ang app sa Pinakabagong mga app na screen upang ilunsad ito sa isang resizable na pop-up window.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Ilunsad mula sa Pinakabagong mga app na screen</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Maaari kang maglunsad ng app sa isang resizable pop-up window mula sa Side sense menu.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Ilunsad mula sa Side sense menu</string>
+    <string name="ss_strings_welcome_button_txt">Simulan</string>
+    <string name="ss_strings_welcome_introduction_txt">Subukang i-double-tap ang sensor sa gilid ng screen</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Maaari mong hatiin ang screen para tumingin ng dalawang app nang sabay. Pumili ng app na para sa itaas at ibaba.
+Maaari ka ring magbukas ng menu para sa Multi-window sa gamit ang Side sense sa gilid ng screen."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Maaari mong i-split ang screen at sabay na tumingin ng dalawang app. Piliin ang mga app na ipapakita sa itaas at ibaba.
+I-slide ang iyong daliri pataas papunta sa gilid ng screen para buksan ang Multi-window na menu."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Multi-window</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 na Multi-window</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Pinapadali ng mga sensor sa gilid ang paggamit nang isang kamay.
+Maraming magagawa gaya ng pag-double tap para makita ang Side sense menu, pag-slide pababa para bumalik sa naunang screen, pag-slide pataas para makita ang Multi-window menu."</string>
+    <string name="ss_strings_welcome_summary_txt">"I-double-tap ang sensor sa gilid ng screen para magpakita ng mga hinulaang app batay sa paggamit sa device.
+
+I-slide ang daliri pataas o pababa para bumalik sa nakaraang screen."</string>
+    <string name="ss_strings_welcome_title_txt">Side sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">Window manager</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">NAKA-OFF</string>
+    <string name="v7_preference_on">NAKA-ON</string>
+</resources>

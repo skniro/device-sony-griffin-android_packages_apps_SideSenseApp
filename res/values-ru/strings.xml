@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Перейти на главный экран</string>
+    <string name="abc_action_bar_up_description">Перейти вверх</string>
+    <string name="abc_action_menu_overflow_description">Ещё</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показать все</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ</string>
+    <string name="abc_capital_on">ВКЛ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Ввод</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Меню +</string>
+    <string name="abc_search_hint">Введите запрос</string>
+    <string name="abc_searchview_description_clear">Удалить запрос</string>
+    <string name="abc_searchview_description_query">Поисковый запрос</string>
+    <string name="abc_searchview_description_search">Поиск</string>
+    <string name="abc_searchview_description_submit">Отправить запрос</string>
+    <string name="abc_searchview_description_voice">Голосовой поиск</string>
+    <string name="abc_shareactionprovider_share_with">Поделиться с помощью</string>
+    <string name="abc_shareactionprovider_share_with_application">Поделиться с помощью %s</string>
+    <string name="abc_toolbar_collapse_description">Свернуть</string>
+    <string name="accessibility_work_profile_app_description">Рабочее приложение \"%s\"</string>
+    <string name="bottomsheet_action_collapse">Свернуть</string>
+    <string name="bottomsheet_action_collapse_description">Свернуть нижний экран</string>
+    <string name="bottomsheet_action_expand">Развернуть</string>
+    <string name="bottomsheet_action_expand_description">Развернуть нижний экран</string>
+    <string name="bottomsheet_action_expand_halfway">Развернуть наполовину</string>
+    <string name="bottomsheet_action_half_expand_description">Развернуть нижний экран наполовину</string>
+    <string name="bottomsheet_drag_handle_content_description">Маркер перемещения</string>
+    <string name="bottomsheet_state_collapsed">Свернуто</string>
+    <string name="bottomsheet_state_expanded">Развернуто</string>
+    <string name="bottomsheet_state_half_expanded">Развернуто наполовину</string>
+    <string name="call_notification_answer_action">Ответить</string>
+    <string name="call_notification_answer_video_action">Видео</string>
+    <string name="call_notification_decline_action">Отклонить</string>
+    <string name="call_notification_hang_up_action">Завершить</string>
+    <string name="call_notification_incoming_text">Входящий вызов</string>
+    <string name="call_notification_ongoing_text">Текущий вызов</string>
+    <string name="call_notification_screening_text">Фильтрация входящего вызова</string>
+    <string name="character_counter_content_description">Введено символов: %1$d из %2$d</string>
+    <string name="character_counter_overflowed_content_description">Превышено ограничение на количество символов (%1$d из %2$d)</string>
+    <string name="clear_text_end_icon_content_description">Очистить текстовое поле</string>
+    <string name="copy">Копировать</string>
+    <string name="error_a11y_label">Ошибка: недопустимое значение</string>
+    <string name="error_icon_content_description">Ошибка</string>
+    <string name="expand_button_title">Дополнительно</string>
+    <string name="exposed_dropdown_menu_content_description">Показать раскрывающееся меню</string>
+    <string name="icon_content_description">Значок диалогового окна</string>
+    <string name="item_view_role_description">Вкладка</string>
+    <string name="m3_loading_indicator_content_description">Загрузка</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Дополнительное меню</string>
+    <string name="material_clock_toggle_content_description">Выберите AM (до полудня) или PM (после полудня)</string>
+    <string name="material_hour_24h_suffix">%1$s ч.</string>
+    <string name="material_hour_selection">Выберите час</string>
+    <string name="material_hour_suffix">%1$s ч.</string>
+    <string name="material_minute_selection">Выберите минуты</string>
+    <string name="material_minute_suffix">%1$s мин.</string>
+    <string name="material_slider_range_end">Конец диапазона</string>
+    <string name="material_slider_range_start">Начало диапазона</string>
+    <string name="material_slider_value">Значение</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Чтобы ввести время, перейдите в режим часов.</string>
+    <string name="material_timepicker_hour">Час</string>
+    <string name="material_timepicker_minute">Минуты</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Выбор времени</string>
+    <string name="material_timepicker_text_input_mode_description">Чтобы ввести время, перейдите в режим ввода текста.</string>
+    <string name="mtrl_badge_numberless_content_description">Новое уведомление</string>
+    <string name="mtrl_checkbox_state_description_checked">Флажок установлен.</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Флажки установлены частично.</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Флажок не установлен.</string>
+    <string name="mtrl_chip_close_icon_content_description">Удалить \"%1$s\"</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Новых уведомлений больше %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Перейти к следующему месяцу</string>
+    <string name="mtrl_picker_a11y_prev_month">Перейти к предыдущему месяцу</string>
+    <string name="mtrl_picker_announce_current_range_selection">Выбранная дата начала: %1$s. Выбранная дата окончания: %2$s.</string>
+    <string name="mtrl_picker_announce_current_selection">Выбранный элемент: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">нет</string>
+    <string name="mtrl_picker_cancel">Отмена</string>
+    <string name="mtrl_picker_confirm">ОК</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Выберите дату</string>
+    <string name="mtrl_picker_date_header_unselected">Выбранная дата</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Дата окончания: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Недействительный формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Используйте: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Недопустимый диапазон.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Перейти к текущему году: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Перейти к %1$d году</string>
+    <string name="mtrl_picker_out_of_range">Вне диапазона: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Режим просмотра \"Календарь\"</string>
+    <string name="mtrl_picker_pane_title_year_view">Режим просмотра \"Год\"</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Дата начала – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Дата окончания</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Выберите диапазон дат</string>
+    <string name="mtrl_picker_range_header_unselected">Дата начала – дата окончания</string>
+    <string name="mtrl_picker_save">Сохранить</string>
+    <string name="mtrl_picker_start_date_description">Дата начала: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Дата</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Дата окончания</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Дата начала</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_today_description">Сегодня: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Перейти в режим выбора дней</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Перейти в режим выбора даты</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Перейти в режим ввода текста</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Перейти в режим выбора года</string>
+    <string name="mtrl_timepicker_cancel">Отмена</string>
+    <string name="mtrl_timepicker_confirm">ОК</string>
+    <string name="not_set">Не указано</string>
+    <string name="password_toggle_content_description">Показать пароль</string>
+    <string name="preference_copied">Текст \"%1$s\" скопирован в буфер обмена</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="searchview_clear_text_content_description">Очистить текстовое поле</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string name="settingslib_dismiss_button_content_description">Закрыть</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">свернуто</string>
+    <string name="settingslib_expressive_expanded_state_expanded">полностью развернуто</string>
+    <string name="settingslib_expressive_text_collapse">Свернуть</string>
+    <string name="settingslib_expressive_text_expand">Развернуть</string>
+    <string name="settingslib_spinner_item_not_selected">не выбрано</string>
+    <string name="settingslib_spinner_item_selected">выбрано</string>
+    <string name="side_sheet_accessibility_pane_title">Боковая панель</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Проведите пальцем для возврата на шаг назад</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Тут можно точно настроить положение, размер и прозрачность панели. Вы также можете перемещать панель непосредственно, нажав и удерживая ее.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Настр. панели Side sense</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Просматривайте меню или функции с помощью панели Side sense. По умолчанию двойное касание открывает меню Side sense. Проведя пальцем вверх, можно открыть меню режима нескольких окон, а проведя пальцем вниз — вернуться к предыдущему экрану. 
+Коснувшись панели и удерживая ее, а потом перетаскивая, можно перемещать ее вверх и вниз или в любое место на экране по желанию."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Легко получайте доступ к полезным функциям, выполняя указанные ниже жесты на панели Side sense на краю экрана.
+- Двойное касание: открыть меню Side sense
+- Сдвиг вверх: открыть меню Режима нескольких окон
+- Сдвиг вниз: предыдущий экран (Назад)
+
+Меню Side sense позволяет вам быстро открывать приложения, а также отображать другое приложение во всплывающем окне над главным экраном.
+Вы можете разделить экран и отображать два приложения одновременно всего одним или двумя действиями из меню Режима нескольких окон."</string>
+    <string name="ss_sl_strings_guidance_txt">"Панель Side sense на боковой части экрана упрощает использование устройства одной рукой. Дважды коснитесь ее для просмотра рекомендованных приложений на основе данных об использовании устройства.
+
+Проведите пальцем по панели Side sense для возврата к предыдущему экрану."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Скрытие панели и отключение Side sense для предотвращения нежелательных действий при взаимодействии с сенсорным экраном</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Временно откл. Side sense</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Жесты]
+Можно назначить действия для любого из трех жестов Side sense (двойное касание, сдвиг вверх или вниз). Для изменения действий перейдите на экран настроек.
+
+[Несколько окон]
+Это новое меню позволяет выбрать два приложения для отображения на разделенном экране. Для этой функции можно назначить жест Side sense или добавить ярлык на начальный экран."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Жесты]
+Можно назначить действия для любого из трех жестов Side sense (двойное касание, сдвиг вверх или вниз). Для изменения действий перейдите на экран настроек.
+
+[Несколько окон 21:9]
+Это новое меню позволяет выбрать два приложения для отображения на разделенном экране. Для этой функции можно назначить жест Side sense или добавить ярлык на начальный экран."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Новые функции Side sense</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Коснитесь для просмотра подробностей</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Добавлены новые функции</string>
+    <string name="ss_sl_strings_parameter_title_txt">Чувствительность к жестам</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Длинная</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Короткая</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Длина</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Сброс ползунков</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Отображение панели Side sense</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Максимум</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Минимум</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Прозрачность</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Максимум</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Минимум</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Чтобы изменить место нажатия, коснитесь указателя и, удерживая его, переместите вверх, вниз или любое место на экране по желанию.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Положение</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Широкое</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Узкий</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Ширина</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Дважды коснитесь панели</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Можно открыть два приложения одновременно с помощью разделения экрана. Выберите приложения для отображения в верхней/нижней части экрана.
+Можно открыть меню Режим неск. окон на панели Side sense сбоку."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Разделение экрана позволяет отобразить сразу два приложения. Выберите приложения для верхней/нижней части экрана. 
+Проведите пальцем вверх по панели Side sense для открытия меню Режим нескольких окон."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Вы можете с легкостью получить доступ к полезным функциям, дважды коснувшись панели Side sense на краю экрана или проведя вверх или вниз по ней.
+
+Меню Side sense, которое открывается при двойном касании панели, содержит список значков рекомендуемых приложений, чтобы вы могли быстро открывать приложения."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Дважды коснитесь панели Side sense на боковой части экрана для просмотра рекоменд. прил. на основе данных об исп. устройства.
+
+Проведите пальцем по панели Side sense для возврата к пред. экрану."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Режим нескольких окон: нижняя часть. Выберите приложение для отображения в нижней части в режиме нескольких окон.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Режим нескольких окон: верхняя часть. Выберите приложение для отображения в верхней части в режиме нескольких окон.</string>
+    <string name="ss_strings_active_side_subheader_txt">Активированная сторона</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Выбрать прилож./ярлык</string>
+    <string name="ss_strings_add_app_txt">Добавить приложение</string>
+    <string name="ss_strings_add_widget_txt">Добавить виджет</string>
+    <string name="ss_strings_already_launched_toast">Приложение уже открыто</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Этому жесту не назначено приложение/ярлык.
+
+Выберите приложение/ярлык, который необходимо назначить этому жесту на следующем экране."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Приложение/ярлык недоступны</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Меню запуска приложений</string>
+    <string name="ss_strings_app_launcher_menu_txt">Меню запуска приложений</string>
+    <string name="ss_strings_app_launcher_txt">Запуск приложений</string>
+    <string name="ss_strings_app_name_txt">Side sense</string>
+    <string name="ss_strings_app_not_available_txt">Приложение недоступно</string>
+    <string name="ss_strings_assist_entry_txt">Коснитесь для оптим. использования Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Автоматически</string>
+    <string name="ss_strings_back_operation_summary_txt">Проведите пальцем по сканеру на боковой части экрана, чтобы вернуться к предыдущей панели</string>
+    <string name="ss_strings_back_operation_title_txt">Вернуться</string>
+    <string name="ss_strings_button_activate_txt">Включить</string>
+    <string name="ss_strings_button_later_txt">Позже</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Side sense автоматически распознает места нажатия</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Выбор места для Side sense на экране и способа распознавания нажатия</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Настроить место нажатия</string>
+    <string name="ss_strings_customization_settings_txt">Настройка Side sense</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Автоповорот</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Информационная панель позволяет быстро изменить или проверить статус ваших часто используемых настроек.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Экстратусклый</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Фонарик</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Мобильные данные</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Скриншот</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Сдвиг вниз: переход назад</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Сдвиг вверх: откр. меню запуска прилож.</string>
+    <string name="ss_strings_dashboard_txt">Информац. панель</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Выключить Side sense?
+
+Функцию можно включить позже в параметрах устройства."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Выключить</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">В Side sense обнар. повтор. двойное касание</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Испол. Инф. панель</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Чтобы быстро включить или выключить сеть, просто проведите по панели Side sense внутрь к экрану, чтобы отобразить Информационную панель.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Вы можете изменять назначение функций жестам в настройках.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Представляем Информационную панель</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Вы можете изменять, какие действия выполнять с помощью жестов, в настройках.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Вы можете в любой момент получить доступ к меню и удобным функциям одним простым действием с помощью жестов (выполнив сдвиг внутрь экрана или сдвиг вверх/вниз) на панели Slide sense на краю экрана.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Доступна панель Side sense</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Side sense: в данный момент недоступно.
+Включите этот параметр, чтобы снова использовать Side sense."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Теперь вы можете использовать Side sense</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Чтобы использовать эту функцию, включите Side sense > Поверх других приложений на следующем экране.</string>
+    <string name="ss_strings_do_not_show_again_txt">Не показывать снова</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Дважды коснитесь полосы меню, чтобы развернуть всплывающее окно или восстановить его исходный размер.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Даже если полоса скрыта, вы можете отобразить меню из таких ярлыков, как \"Запуск приложений\" на начальном экране.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Даже если панель скрыта, вы можете отобразить меню из таких ярлыков, как Диспетчер окон на начальном экране.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Использовать панель Side sense</string>
+    <string name="ss_strings_enabled_app_summary_txt">Можно скрыть или отобразить панель Side sense для каждого приложения</string>
+    <string name="ss_strings_enabled_app_title_txt">Выберите прил., которые исп. Side sense</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Закройте всплывающее окно и повторите попытку</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Место нажатия</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Вручную</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ничего не выбрано</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Запустить приложение/ярлык</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Открытие меню запуска приложений</string>
+    <string name="ss_strings_gesture_category_general_txt">Общие</string>
+    <string name="ss_strings_gesture_category_menu_txt">Меню</string>
+    <string name="ss_strings_gesture_category_other_txt">Другое</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Ярлык</string>
+    <string name="ss_strings_gesture_dashboard_txt">Открытие информационной панели</string>
+    <string name="ss_strings_gesture_double_tap_txt">Дважды коснуться</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Открыть \"Переключатель нескольких окон\"</string>
+    <string name="ss_strings_gesture_flick_down_txt">Сдвиг вниз</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Сдвиг внутрь экрана</string>
+    <string name="ss_strings_gesture_flick_up_txt">Сдвиг вверх</string>
+    <string name="ss_strings_gesture_home_txt">Перейти на начальный экран</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Открыть последнее приложение</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Открыть меню режима нескольких окон</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Вернуться на предыдущий экран</string>
+    <string name="ss_strings_gesture_none_txt">Нет действий</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Открыть панель уведомлений</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Включить режим \"Одной рукой\"</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Открыть недавнее приложение</string>
+    <string name="ss_strings_gesture_screenshot_txt">Сделать снимок экрана</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Открыть меню Side sense</string>
+    <string name="ss_strings_gesture_slide_down_txt">Сдвинуть вниз</string>
+    <string name="ss_strings_gesture_slide_up_txt">Сдвинуть вверх</string>
+    <string name="ss_strings_gesture_summary_txt">Настройте полезные функции, которые можно активировать жестами. Например, вы можете делать снимки экрана или открывать приложения одним действием.</string>
+    <string name="ss_strings_gesture_title_txt">Назначения функций жестам</string>
+    <string name="ss_strings_guidance_desc1_txt">Вы можете с легкостью получать доступ к полезным функциям, выполняя указанные ниже жесты на панели Side sense на краю экрана.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Сдвиг внутрь экрана: открытие информационной панели</string>
+    <string name="ss_strings_guidance_desc3_txt">- Сдвиг вверх: открытие меню запуска приложений</string>
+    <string name="ss_strings_guidance_desc4_txt">- Сдвиг вниз: предыдущий экран (Назад)</string>
+    <string name="ss_strings_guidance_desc5_txt">Вы можете быстро изменить или проверить статус своих часто используемых настроек на информационной панели.</string>
+    <string name="ss_strings_guidance_desc6_txt">Меню запуска приложений позволяет вам быстро открывать приложения, а также отображать другое приложение во всплывающем окне над главным экраном. Вы можете открыть меню \"Режим нескольких окон\", которое разделяет экран, и отображать два приложения одновременно.</string>
+    <string name="ss_strings_guidance_desc_txt">Вы можете открывать приложения, управлять панелью навигации и т. д., выполняя жесты на панели Side sense на краю экрана.</string>
+    <string name="ss_strings_guidance_entry_txt">Подробнее о Side sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Сканеры на боковой части экрана упрощают работу с устройством одной рукой. По умолчанию двойное касание применяется для отображения рекомендуемых приложений на основе данных об использовании устройства, проведя пальцем вверх можно переключиться в режим нескольких окон, а проведя пальцем вниз – вернуться к предыдущему экрану.</string>
+    <string name="ss_strings_guidance_txt">Side sense упрощает использование устройства одной рукой. Коснитесь боковой части экрана дважды, чтобы открыть меню рекомендуемых приложений, либо проведите пальцем вверх или вниз для возврата на предыдущий экран.</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Вы можете вернуться в это руководство в любое время в разделе Настройки > Работа и экран > Руковод. по многозадачности</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Вы можете вернуться в это руководство в любое время в разделе \"Настройки > Вид > Руководства по использованию многозадачности\"</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Описание функций разделенного экрана и Side sense</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Описание функций разделенного экрана, всплывающего окна и Side sense</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Руковод. по многозадачности</string>
+    <string name="ss_strings_guide_top_title_txt">Руков. по многозадачности</string>
+    <string name="ss_strings_hpc_desc_txt">Параметрами гарнитуры можно управлять непосредственно на информационной панели</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Параметрами гарнитуры можно управлять непосредственно в меню Side sense</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Добавить эл. упр-я гарнит.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Параметрами гарнитуры можно управлять непосредственно в меню Side sense</string>
+    <string name="ss_strings_hpc_notification_title_txt">Простая настройка парам-ов гарн.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Включите Side sense на следующем экране</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ДОБАВИТЬ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Добавить здесь панель управления гарнитурой?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Этот параметр позволяет использовать Side sense на экране в тех случаях, когда устройство находится в чехле.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Использовать на внутреннем крае</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Коснитесь для уточнения рекоменд.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Предоставление доступа к данным о местоположении для повышения точности рекомендаций по приложениям в меню Side sense.</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Повысить точность рекомендаций</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Запуск из уведомлений</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Включить Side sense на экране блокировки</string>
+    <string name="ss_strings_lockscreen_txt">Отобр. меню Side sense на экране блокировки</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Медленно</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Очень медленно</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">По умолчанию</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Быстро</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Выберите более быстрый вариант, чтобы уменьшить время нажатия и удержания, которое должно пройти до того, как можно будет перемещать полосу или плавающий значок</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Скорость скольжения</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Главное меню и всплывающие окна</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Подходит для быстрых, временных операций.
+Можно запустить развернутое всплывающее окно из уведомления, как в случае ниже:
+1. Во время просмотра страниц в браузере на главном экране, вы получите уведомление по электронной почте.
+2. Запустите приложение электронной почты во всплывающем окне.
+3. Прочитайте электронное сообщение и ответьте на него.
+4. Закройте всплывающее окно, и главный экран вернется в исходное состояние.
+
+*На шаге 1 в случае использования двух приложений в режиме разделенного экрана (например, видео и браузера), состояние этих двух приложений будет сохранено, когда вы вернетесь на главный экран на шаге 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Развернуть</string>
+    <string name="ss_strings_menu_all_apps_txt">Все приложения</string>
+    <string name="ss_strings_menu_more_apps_txt">Больше</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Режим неск. окон</string>
+    <string name="ss_strings_menu_not_available_txt">В настоящий момент невозможно использовать меню Side sense</string>
+    <string name="ss_strings_menu_notification_txt">Уведомление</string>
+    <string name="ss_strings_menu_onehand_txt">Одной рукой</string>
+    <string name="ss_strings_menu_screenshot_txt">Снимок экрана</string>
+    <string name="ss_strings_menu_settings_txt">Дополнительно</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Коснитесь кнопки «Свернуть», чтобы свернуть всплывающее окно. Снова отобразите всплывающее окно, нажав на него на экране последних использованных приложений.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Свернуть</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Потяните за полосу меню, чтобы переместить всплывающее окно.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Переместить</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Добавить приложения</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Приложения не выбраны</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Нижнее</string>
+    <string name="ss_strings_multi_window_cancel_txt">Выйти из неск. окон</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">В меню режима нескольких окон отображаются три пары приложений. Пары можно создать самостоятельно. Помимо этих пар в режиме нескольких окон появятся рекомендации пар на основании использования приложений (которые вы не создавали).</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Для часто используемых пар приложений можно создать ярлыки. Они будут отображаться в меню режима нескольких окон.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Параметры пары</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Это ярлык для перехода в меню режима нескольких окон. Так как это меню относится к функциям Side sense, для использования меню следует включить Side sense в параметрах.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">В \"Параметры\"</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Режим нескольких окон</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Режим нескольких окон</string>
+    <string name="ss_strings_multi_window_done_txt">Сохранить</string>
+    <string name="ss_strings_multi_window_launcher_txt">Режим нескольких окон</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Несколько окон 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Изменить</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Выбор приложения</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Вы можете настроить два избранных приложения как пару, чтобы открывать их одним нажатием</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Меню режима нескольких окон</string>
+    <string name="ss_strings_multi_window_not_available_txt">Невозможно использовать эту функцию, когда работает %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Удалить выбранные приложения из меню режима нескольких окон?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Удаление приложений</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Меню Side sense</string>
+    <string name="ss_strings_multi_window_summary1_txt">Разделение экрана позволяет отобразить сразу два приложения. Выберите приложения для верхней/нижней части экрана.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Вы также можете перейти в меню \"Режим нескольких окон\" из меню запуска приложений.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Выберите приложения для нижнего окна</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Выберите приложение для верхнего окна</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Поменять окна</string>
+    <string name="ss_strings_multi_window_swap_txt">Поменять окна</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Несколько окон 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Верхнее</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Просмотр Руковод. по многозад.</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Вы можете разделить экран, чтобы открыть два приложения одновременно и управлять ими.
+Например, вы можете использовать возможности длинного экрана, просматривая горизонтальное видео в верхней части экрана и одновременно прокручивая веб-страницу в полном размере в нижней части.
+
+*Некоторые приложения могут не поддерживать режим разделенного экрана"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Подробнее о разделенном экране (Режим нескольких окон)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Используйте возможности длинного экрана, открывая два приложения одновременно</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Разделен. экран (Неск. окон)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Рекомендуемые приложения отображаются подобно меню запуска приложений, позволяя быстро запустить два приложения в режиме разделенного экрана.
+Коснитесь поля возле меню, а затем коснитесь значка приложения, чтобы указать приложения, которые необходимо открыть в верхней и нижней части."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Рекомендуемые приложения отображаются подобно меню Side sense, позволяя быстро запустить два приложения в режиме разделенного экрана.
+Коснитесь поля возле меню, а затем коснитесь значка приложения, чтобы указать приложения, которые необходимо открыть в верхней и нижней части."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Подробнее о Side sense и меню режима нескольких окон</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Меню режима нескольких окон</string>
+    <string name="ss_strings_mute_dialog_title_txt">Откл. панель Side sense</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"В некоторых приложениях можно скрыть панель Side sense, чтобы не отвлекаться на нее и упростить навигацию.
+
+Для этого установите переключатель соответствующего приложения в выключенное положение в списке на следующем экране."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Вы можете изменить эти настройки в любое время в разделе «Настройки > Система > Жесты > Side sense > Настройка Side sense > Выберите прил., которые исп. Side sense»</string>
+    <string name="ss_strings_mute_title_txt">Откл. Side sense</string>
+    <string name="ss_strings_not_available_landscape_txt">Для исп. функции в Альбомной ориент. запустите ее в Книжной ориент.</string>
+    <string name="ss_strings_notification_content_txt">Коснитесь здесь, чтобы узнать больше</string>
+    <string name="ss_strings_notification_entry_txt">Работа Side sense</string>
+    <string name="ss_strings_notification_title_txt">Использование устройства одной рукой</string>
+    <string name="ss_strings_onehand_not_available_txt">Режим управления одной рукой в настоящий момент недоступен</string>
+    <string name="ss_strings_onehand_off_toast_txt">Режим управления одной рукой следует включить в разделе \"Экран\".</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">По умолчанию</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Медленно</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Очень медленно</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Настройка скорости двойного касания</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Скорость двойного касания</string>
+    <string name="ss_strings_parameter_slide_default_txt">По умолчанию</string>
+    <string name="ss_strings_parameter_slide_long_txt">Длинная</string>
+    <string name="ss_strings_parameter_slide_short_txt">Короткая</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Настройка длины прокрутки вверх/вниз</string>
+    <string name="ss_strings_parameter_slide_title_txt">Длина перемещения</string>
+    <string name="ss_strings_parameter_summary_txt">Настройка скорости ввода скольжением и длины перемещения</string>
+    <string name="ss_strings_parameter_title_txt">Чувствительность</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">О приложении</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Чтобы выполнить это действие, приложению необходимо предоставить следующие разрешения.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Для настройки разрешений перейдите к разделу \"О приложении\" > \"Разрешения\".</string>
+    <string name="ss_strings_permission_dialog_title_txt">Невозможно продолжить</string>
+    <string name="ss_strings_permission_rationale_location_txt">Для управления функциями Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Этот экран изменился в Android 17. Из экрана последних использованных приложений можно открыть приложение во всплывающем окне.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Вы можете открыть и использовать другие приложения в окнах, наложенных поверх основного экрана.
+Разделенный экран позволяет отобразить несколько приложений одновременно.
+Всплывающее окно можно запустить в развернутом режиме или режиме, поддерживающем изменение размера.
+
+*Всплывающее окно может быть недоступным в некоторых приложениях.
+*Всплывающее окно может быть недоступным в зависимости от условий, установленных приложениями на главном экране."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Подробнее о всплывающих окнах</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Вы можете открыть и использовать другое приложение в наложенном окне в верхней части главного экрана</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Всплывающее окно</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (не установл.)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Удалить выбранные приложения из меню Side sense?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Удалить приложения</string>
+    <string name="ss_strings_remove_txt">Удалить</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Удалить выбранные виджеты из меню приложения \"%s\"?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Удалить виджеты</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Измените размер всплывающего окна, потянув за один из четырех углов.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Изменить размер</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"8 популярных приложений/ярлыков, предложенных на основе данных об использовании устройства, отображаются в меню запуска приложений (главном и всплывающем).
+Если необходимо отображать приоритетные приложения/ярлыки, можно вручную добавить их в список ниже. Максимальное количество элементов равно 12, но можно добавить больше элементов с помощью функции \"Рекомендованные\"."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"8 популярных приложений/ярлыков, предложенных на основе данных об использовании устройства, отображаются в меню Side sense.
+Если необходимо отображать приоритетные приложения/ярлыки, можно вручную добавить их в список ниже. Максимальное количество элементов равно 12, но можно добавить больше элементов с помощью функции \"Рекомендованные\"."</string>
+    <string name="ss_strings_select_app_description_txt">В меню Side sense автоматически отображаются 8 программ, предложенных на основе данных об использовании устройства. Кроме того, можно указать другие программы. Если указано меньше 8 программ, остальные будут предложены механизмом Side sense.</string>
+    <string name="ss_strings_select_app_txt">Выбор отображаемых приложений</string>
+    <string name="ss_strings_select_widget_description_txt">"Можно добавлять, удалять и изменять порядок виджетов, отображаемых в меню Side sense.
+"</string>
+    <string name="ss_strings_select_widget_txt">Выбрать виджеты</string>
+    <string name="ss_strings_settings_off_txt">Выкл.</string>
+    <string name="ss_strings_settings_on_txt">Вкл.</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Выберите ярлыки, которые необходимо отображать в меню Side sense</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Рекомендуемые</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Это ярлык перехода в меню Side sense. Чтобы использовать функцию Side sense, ее необходимо включить в настройках.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Настройте приложения, которые отображаются для главного окна (на весь экран)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Меню Side sense</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s нельзя использовать в режиме нескольких окон</string>
+    <string name="ss_strings_side_sense_not_available_txt">Сейчас невозможно использовать эту функцию</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Косн. поля для выб. прилож. для зап.</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Выберите прилож. для зап. во всплыв. окне</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Функция Side sense выключена</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Получайте доступ к меню и функциям, выполняя сдвиг внутрь экрана или сдвиг вверх/вниз на полосе на его боковой стороне.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Даже во время использования приложения вы можете быстро и легко делать эти жесты одной рукой без необходимости возвращаться на начальный экран.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Вы можете установить нужное действие для любого жеста.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Получайте доступ к меню и функциям, выполняя сдвиг внутрь экрана или сдвиг вверх/вниз на полосе на его боковой стороне</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Получите доступ к меню и функциям, дважды коснувшись края экрана или проведя вверх или вниз по краю экрана.
+Даже во время использования приложения вы можете быстро и легко делать эти жесты одной рукой без необходимости возвращаться на начальный экран.
+
+- Двойное касание: открыть меню Side sense
+- Сдвиг вверх: открыть меню режима нескольких окон
+- Сдвиг вниз: предыдущий экран (Назад)
+Вы можете установить нужное действие для любого жеста."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Получите доступ к меню и функциям, дважды коснувшись полосы на боковой части экрана или проведя вверх или вниз по ней.
+Даже во время использования приложения вы можете быстро и легко делать эти жесты одной рукой без необходимости возвращаться на начальный экран.
+
+- Двойное касание: открыть меню Side sense
+- Сдвиг вверх: открыть меню режима нескольких окон
+- Сдвиг вниз: предыдущий экран (Назад)
+Вы можете настроить действие, назначенное каждому жесту.
+
+*Чтобы изменить положение полосы, нажмите и удерживайте, а затем переместите ее. Кроме того, если вы переместите полосу на середину экрана, она преобразуется в круг, который можно разместить в любом месте. Вы можете взаимодействовать с кругом, используя описанные выше жесты, которые будут выполнять те же действия, которые вы им назначили."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">См. руководство пользов. Side sense</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Подробнее о Side sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Получите доступ к меню и функциям, дважды коснувшись края экрана или проведя вверх или вниз по краю экрана</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Получите доступ к меню и функциям, дважды коснувшись полосы на боковой части экрана или проведя вверх или вниз по ней</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Рекомендуемые приложения отображаются на основе данных об использовании и позволяют вам быстро запустить приложение. Вы также можете отображать уведомления и запускать функции, например режим управления одной рукой.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Рекомендуемые приложения отображаются на основе данных об использовании и позволяют вам быстро запустить приложение.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Изменить параметры Side sense</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Вы можете получить доступ к меню и удобным функциям в любое время всего одним действием</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Адаптация меню</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Диспетчер окон (меню)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Настройки меню</string>
+    <string name="ss_strings_subheader_settings_txt">Настройки</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Настройки панели Side sense</string>
+    <string name="ss_strings_subheader_txt">Жесты</string>
+    <string name="ss_strings_toucharea_height_max_txt">Длинная</string>
+    <string name="ss_strings_toucharea_height_min_txt">Короткая</string>
+    <string name="ss_strings_toucharea_height_txt">Длина</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Сброс ползунков</string>
+    <string name="ss_strings_toucharea_summary_both_txt">с обеих сторон</string>
+    <string name="ss_strings_toucharea_summary_left_txt">слева</string>
+    <string name="ss_strings_toucharea_summary_right_txt">справа</string>
+    <string name="ss_strings_toucharea_title_txt">Активированная сторона</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Максимум</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Минимум</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Настройте прозрачность направляющей, которая указывает место нажатия на Side sense</string>
+    <string name="ss_strings_toucharea_transparency_txt">Прозрачность</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Максимум</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Минимум</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Положение</string>
+    <string name="ss_strings_transform_popup_title_txt">Всплывающее окно</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Дважды коснитесь немного медленнее</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Дважды коснитесь немного быстрее</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Дважды коснитесь того же места</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Попробуйте дважды коснуться</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"На следующей странице можно попробовать двойное касание.
+Меню Side sense можно открыть на любом экране, дважды коснувшись края, чтобы перейти из одного прил. в другое без возврата к начальному экрану и др."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Дважды коснуться</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Выйти из урока</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Скорость двойного касания и длину перемещения можно изменить в параметрах.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Вы прошли все уроки</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Можно потренироваться в использовании Side sense с помощью двойного касания или проведения пальцем вдоль левого либо правого края экрана.
+Примечание. Это урок, поэтому меню Side sense и др. функции не будут включены."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Попробуйте использовать Side sense</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Завершить урок</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Коснитесь края экрана, а не края устройства.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Коснитесь устройства ближе к краю</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Чтобы попробовать еще раз, закройте экран и откройте его снова.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Получилось!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Следующий урок</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Вы увидите место, где Side sense распознал ваше касание.
+Используйте край экрана."</string>
+    <string name="ss_strings_tutorial_next_txt">Далее</string>
+    <string name="ss_strings_tutorial_previous_txt">Назад</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Попрактикуйтесь в выполнении двойного касания в этом уроке</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Попрактикуйтесь в выполнении сдвига вниз в этом уроке</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Попрактикуйтесь в выполнении сдвига вверх в этом уроке</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Попробуйте провести пальцем вниз</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Наконец, попробуйте провести пальцем вниз.
+Так можно легко вернуться к предыдущему экрану с помощью Side sense, даже если палец не дотягивается до кнопки возврата назад."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Сдвинуть вниз</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Проведите пальцем немного дальше</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Проведите пальцем немного медленнее</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Попробуйте провести пальцем вверх</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"На следующей странице можно попробовать провести пальцем вверх.
+Эта функция отображает меню режима нескольких окон, которое можно открыть на любом экране с помощью Side sense."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Сдвинуть вверх</string>
+    <string name="ss_strings_tutorial_start_txt">НАЧАТЬ УРОК SIDE SENSE</string>
+    <string name="ss_strings_tutorial_try_now_txt">Попробуйте</string>
+    <string name="ss_strings_usage_guides_txt">Изучите удобные функции Side sense, разделенного экрана и всплывающего окна.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Вы можете запустить приложение во всплывающем окне в режиме поддержки изменения размера из меню запуска приложений.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Выполните запуск из меню запуска приложений</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Вы можете общаться с друзьями или просматривать публикации в социальных сетях прямо во время игры. Для этого необходимо запустить всплывающее окно из меню Игрового усилителя. Вам будут доступны эксклюзивные функции Игрового усилителя.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Запуск из Игрового усилителя</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">В меню \"Режим нескольких окон\", которое отображается при переходе на вкладку в меню запуска приложений, вы можете быстро запустить два приложения в режиме разделенного экрана всего двумя касаниями.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">В меню режима нескольких окон, которое отображается при прокручивании вверх по краю экрана, вы можете быстро запустить два приложения в режиме разделенного экрана всего двумя касаниями.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">В меню режима нескольких окон, которое отображается, когда вы прокручиваете вверх по полосе Side sense, вы можете быстро запустить два приложения в режиме разделенного экрана всего двумя касаниями.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Активация разделенного экрана в меню режима нескольких окон</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Вы можете интуитивно выбирать приложения для верхнего и нижнего окна из карточек рекомендованных приложений. Отображаемые приложения рекомендуются на основании ваших данных об использовании.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Коснитесь значка переключателя нескольких окон в нижней части экрана последних использованных приложений, чтобы отобразить переключатель нескольких окон.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Вы можете интуитивно выбирать приложения для верхнего и нижнего окна из карточек рекомендованных приложений. Отображаемые приложения рекомендуются на основании ваших данных об использовании.
+
+Используйте следующие способы для отображения переключателя нескольких окон:
+- Коснитесь значка переключателя нескольких окон в нижней части экрана последних использованных приложений
+- Коснитесь значка переключателя нескольких окон, который появится после того, как вы коснетесь границы между верхним и нижним окнами в режиме разделенного экрана"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Активация режима разделенного экрана из переключателя нескольких окон</string>
+    <string name="ss_strings_via_recents_guide_description_txt">На экране последних использованных приложений вы можете указать приложение, которое необходимо запускать во всплывающем окне в режиме поддержки изменения размера.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Запуск с экрана последних использованных приложений</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Вы можете запустить приложение во всплывающем окне в режиме поддержки изменения размера из меню Side sense.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Запуск из меню Side sense</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Меню запуска приложений, которое открывается при выполнении сдвига вверх на панели Side sense на краю экрана, содержит список значков рекомендуемых приложений, чтобы вы могли быстро открывать приложения.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Вы также можете запускать отсюда приложения, если их необходимо использовать во всплывающем окне, наложенном на верхнюю часть главного экрана.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Запуск приложений</string>
+    <string name="ss_strings_welcome_button_txt">Пуск</string>
+    <string name="ss_strings_welcome_intro_txt">Попробуйте сдвинуть полосу внутрь экрана</string>
+    <string name="ss_strings_welcome_introduction_txt">Дважды коснитесь боковой части экрана</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Можно разделить экран для просмотра сразу двух приложений. Выберите приложения для верхнего и нижнего окон.
+Открыть меню режима нескольких окон можно также с помощью Side sense на боковой части экрана."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Можно разделить экран для просмотра сразу двух приложений. Выберите приложения для верхнего и нижнего окон.
+Проведите пальцем вверх к краю экрана для открытия меню режима нескольких окон."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Режим нескольких окон</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Несколько окон 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Сканер на боковой части экрана упрощает работу с устройством одной рукой.
+Варианты: двойное касание – откр. меню Side sense, проведение вниз – возврат к пред. экрану, вверх – откр. меню неск. окон."</string>
+    <string name="ss_strings_welcome_summary_txt">"Дважды коснитесь боковой части экрана для просм. рекоменд. прил. на основе данных об использовании устройства.
+
+Проведите пальцем вверх/вниз для возврата к пред. экрану."</string>
+    <string name="ss_strings_welcome_title_txt">Side sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">Диспетчер окон</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ВЫКЛ.</string>
+    <string name="v7_preference_on">ВКЛ.</string>
+</resources>

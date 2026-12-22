@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">घराकडे नेव्हिगेट करा</string>
+    <string name="abc_action_bar_up_description">वर नेव्‍हिगेट करा</string>
+    <string name="abc_action_menu_overflow_description">आणखी पर्याय</string>
+    <string name="abc_action_mode_done">पूर्ण झाले</string>
+    <string name="abc_activity_chooser_view_see_all">सर्व पहा</string>
+    <string name="abc_activitychooserview_choose_application">अ‍ॅप निवडा</string>
+    <string name="abc_capital_off">बंद</string>
+    <string name="abc_capital_on">सुरू</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">हटवा</string>
+    <string name="abc_menu_enter_shortcut_label">एंटर करा</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">मेनू+</string>
+    <string name="abc_search_hint">शोधा…</string>
+    <string name="abc_searchview_description_clear">क्‍वेरी साफ करा</string>
+    <string name="abc_searchview_description_query">शोध क्वेरी</string>
+    <string name="abc_searchview_description_search">शोधा</string>
+    <string name="abc_searchview_description_submit">क्वेरी सबमिट करा</string>
+    <string name="abc_searchview_description_voice">व्हॉइस शोध</string>
+    <string name="abc_shareactionprovider_share_with">यांच्यासोबत शेअर करा</string>
+    <string name="abc_shareactionprovider_share_with_application">%s सह शेअर करा</string>
+    <string name="abc_toolbar_collapse_description">कोलॅप्स करा</string>
+    <string name="accessibility_work_profile_app_description">Work %s</string>
+    <string name="bottomsheet_action_collapse">कोलॅप्स करा</string>
+    <string name="bottomsheet_action_collapse_description">तळाशी असलेली शीट कोलॅप्स करा</string>
+    <string name="bottomsheet_action_expand">विस्तार करा</string>
+    <string name="bottomsheet_action_expand_description">तळाशी असलेल्या शीटचा विस्तार करा</string>
+    <string name="bottomsheet_action_expand_halfway">पूर्णपणे विस्तृत करा</string>
+    <string name="bottomsheet_action_half_expand_description">तळाशी असलेल्या शीटचा अर्ध्यावर विस्तार करा</string>
+    <string name="bottomsheet_drag_handle_content_description">ड्रॅग हॅंडल</string>
+    <string name="bottomsheet_state_collapsed">कोलॅप्स केली आहे</string>
+    <string name="bottomsheet_state_expanded">विस्तार केला आहे</string>
+    <string name="bottomsheet_state_half_expanded">अर्ध्यावर विस्तार केला आहे</string>
+    <string name="call_notification_answer_action">उत्तर द्या</string>
+    <string name="call_notification_answer_video_action">व्हिडिओ</string>
+    <string name="call_notification_decline_action">नकार द्या</string>
+    <string name="call_notification_hang_up_action">कॉल बंद करा</string>
+    <string name="call_notification_incoming_text">इनकमिंग कॉल</string>
+    <string name="call_notification_ongoing_text">सुरू असलेला कॉल</string>
+    <string name="call_notification_screening_text">इनकमिंग कॉल स्क्रीन करत आहे</string>
+    <string name="character_counter_content_description">%2$d पैकी %1$d वर्ण एंटर केले आहे</string>
+    <string name="character_counter_overflowed_content_description">%2$d पैकी %1$d वर्णमर्यादा ओलांडली आहे</string>
+    <string name="clear_text_end_icon_content_description">मजकूर साफ करा</string>
+    <string name="copy">कॉपी करा</string>
+    <string name="error_a11y_label">एरर: चुकीचा</string>
+    <string name="error_icon_content_description">एरर</string>
+    <string name="expand_button_title">प्रगत</string>
+    <string name="exposed_dropdown_menu_content_description">ड्रॉपडाउन मेनू दाखवा</string>
+    <string name="icon_content_description">डायलॉग आयकन</string>
+    <string name="item_view_role_description">टॅब</string>
+    <string name="m3_loading_indicator_content_description">लोड करत आहे</string>
+    <string name="m3_overflow_linear_layout_button_content_description">ओव्हरफ्लो मेनू</string>
+    <string name="material_clock_toggle_content_description">AM किंवा PM निवडा</string>
+    <string name="material_hour_24h_suffix">%1$s तास</string>
+    <string name="material_hour_selection">वेळ निवडा</string>
+    <string name="material_hour_suffix">%1$s वाजता</string>
+    <string name="material_minute_selection">मिनिटे निवडा</string>
+    <string name="material_minute_suffix">%1$s मिनिटे</string>
+    <string name="material_slider_range_end">रेंजचा शेवट</string>
+    <string name="material_slider_range_start">रेंजची सुरुवात</string>
+    <string name="material_slider_value">मूल्य</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">वेळेच्या इनपुटसाठी घड्याळ मोडवर स्विच करा.</string>
+    <string name="material_timepicker_hour">तास</string>
+    <string name="material_timepicker_minute">मिनिट</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">वेळ निवडा</string>
+    <string name="material_timepicker_text_input_mode_description">वेळ इनपुटसाठी मजकूर इनपुट मोडवर स्विच करा.</string>
+    <string name="mtrl_badge_numberless_content_description">नवीन सूचना</string>
+    <string name="mtrl_checkbox_state_description_checked">निवडलेले</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">अंशतः निवडलेले</string>
+    <string name="mtrl_checkbox_state_description_unchecked">निवडले नाही</string>
+    <string name="mtrl_chip_close_icon_content_description">काढून टाका %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d पेक्षा अधिक नवीन सूचना</string>
+    <string name="mtrl_picker_a11y_next_month">पुढील महिन्यावर बदला</string>
+    <string name="mtrl_picker_a11y_prev_month">मागील महिन्यावर बदला</string>
+    <string name="mtrl_picker_announce_current_range_selection">सुरू होण्याच्या तारखेची निवड: %1$s – संपण्याच्या तारखेची निवड: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">सध्याची निवड: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">काहीही नाही</string>
+    <string name="mtrl_picker_cancel">रद्द करा</string>
+    <string name="mtrl_picker_confirm">ओके</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">तारीख निवडा</string>
+    <string name="mtrl_picker_date_header_unselected">निवडलेली तारीख</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">संपण्याची तारीख %1$s</string>
+    <string name="mtrl_picker_invalid_format">चुकीचा फॉरमॅट.</string>
+    <string name="mtrl_picker_invalid_format_example">उदाहरण: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$s: वापरा</string>
+    <string name="mtrl_picker_invalid_range">चुकीची श्रेणी.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">सध्याचे वर्ष %1$d यावर नेव्हिगेट करा</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d वर्षावर नेव्हिगेट करा</string>
+    <string name="mtrl_picker_out_of_range">रेंजच्या बाहेर: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">कॅलेंडर दृश्य</string>
+    <string name="mtrl_picker_pane_title_year_view">वर्षाचे दृश्य</string>
+    <string name="mtrl_picker_range_header_only_end_selected">सुरू होण्याची तारीख – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – संपण्याची तारीख</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">रेंज निवडा</string>
+    <string name="mtrl_picker_range_header_unselected">सुरू होण्याची तारीख – संपण्याची तारीख</string>
+    <string name="mtrl_picker_save">सेव्ह करा</string>
+    <string name="mtrl_picker_start_date_description">सुरू होण्याची तारीख %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">तारीख</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">संपण्याची तारीख</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">सुरू होण्याची तारीख</string>
+    <string name="mtrl_picker_text_input_day_abbr">दि</string>
+    <string name="mtrl_picker_text_input_month_abbr">म</string>
+    <string name="mtrl_picker_text_input_year_abbr">व</string>
+    <string name="mtrl_picker_today_description">आज %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">कॅलेंडर इनपुट मोडवर स्विच करा</string>
+    <string name="mtrl_picker_toggle_to_day_selection">कॅलेंडर व्ह्यूवर स्विच करा</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">मजकूर इनपुट मोडवर स्विच करा</string>
+    <string name="mtrl_picker_toggle_to_year_selection">वर्ष व्ह्यूवर स्विच करा</string>
+    <string name="mtrl_timepicker_cancel">रद्द करा</string>
+    <string name="mtrl_timepicker_confirm">ओके</string>
+    <string name="not_set">सेट केलेले नाही</string>
+    <string name="password_toggle_content_description">पासवर्ड दाखवा</string>
+    <string name="preference_copied">\"%1$s\" क्लिपबोर्डवर कॉपी केली.</string>
+    <string name="search_menu_title">शोध</string>
+    <string name="searchview_clear_text_content_description">मजकूर साफ करा</string>
+    <string name="searchview_navigation_content_description">मागे जा</string>
+    <string name="settingslib_dismiss_button_content_description">डिसमिस करा</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">कोलॅप्स केले आहे</string>
+    <string name="settingslib_expressive_expanded_state_expanded">पूर्ण विस्तार केलेले</string>
+    <string name="settingslib_expressive_text_collapse">कोलॅप्स करा</string>
+    <string name="settingslib_expressive_text_expand">विस्तार करा</string>
+    <string name="settingslib_spinner_item_not_selected">निवडला नाही</string>
+    <string name="settingslib_spinner_item_selected">निवडला आहे</string>
+    <string name="side_sheet_accessibility_pane_title">साइड शीट</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">मागील पडद्यावर परत जाण्यासाठी आपले बोट स्लाइड करा</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">येथे तुम्ही बारची स्थिती, आकार आणि अपारदर्शकता फाइन ट्युन करू शकता. बार दाबून धरूनही तुम्ही तो थेट हलवू शकता.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">साइड सेन्स बारची जुळणी करा</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"साइड सेन्स बार वापरून मेनू किंवा कार्ये पाहा. मूलनिर्धारितनुसार दुहेरी टॅप केल्याने साइड सेन्स मेनू दाखवला जाईल, वर स्लाइड केल्याने बहुविध-विंडो मेनू दाखवला जाईल आणि खाली स्लाइड केल्याने आपल्याला मागील पडद्यावर परत जाता येईल. 
+बारला स्पर्श करून ठेवला, नंतर तो खेचला की आपण पडद्यावर वर आणि खाली किंवा कुठेही हलवू शकाल."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"पडद्याच्या किनारीला साइड सेन्स बारवर जेश्चर्स करून सहजपणे उपयुक्त कार्यांत प्रवेश करा.
+- दुहेरी टॅप करा: साइड सेन्स मेनू उघडा
+- वर स्लाइड करणे: बहुविध-विंडो मेनू उघडा
+- खाली स्लाइड करा: मागील पडदा (परत जा)
+
+साइड सेन्स मेनूमुळे तुम्हाला पटकन अनुप्रयोग उघडता येतात, तसेच मुख्य पडद्याच्या वरच्या बाजूला पॉप-अप विंडोमध्ये दुसरा अनुप्रयोग प्रदर्शित करू शकता.
+बहुविध-विंडो मेनूमध्ये, केवळ एक किंवा दोन टॅप करून तुम्ही पडदा विभाजित करू शकता आणि एकाचवेळी दोन अनुप्रयोग प्रदर्शित करू शकता."</string>
+    <string name="ss_sl_strings_guidance_txt">"पडद्याच्या बाजूवरील साइड सेन्स बारमुळे आपल्या उपकरणाचा एका हाताने वापर करणे सोपे होते. आपल्या उपकरणाच्या वापरानुसार पूर्वानुमानित अनुप्रयोग दाखविण्यासाठी दुहेरी टॅप करा.
+
+मागील पडद्यावर परत जाण्यासाठी आपले बोट साइड सेन्स बारवर स्लाइड करा."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">स्पर्शपडद्याशी संपर्क साधताना अनपेक्षित परिचालनांना प्रतिबंधित करण्यासाठी बार लपवून साइड सेन्स अक्षम करा</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">साइड सेन्स तात्पुरते अक्षम करा</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[जेश्चर्स]
+आपण कोणत्याही तीन साइड सेन्सवर जेश्चर्स लागू करू शकता (डबल-टॅप करा, वरती स्लाइड करा आणि खालती स्लाइड करा). हे बदलण्यासाठी, सेटिंग्जच्या पडद्यावर जा.
+
+[बहुविध-विंडो]
+हा मेनू आपणास पडदा विभाजित करून एकाच वेळी दोन अनुप्रयोग प्रदर्शित करण्याची परवानगी देतो. आपण हे वैशिष्ट्य साइड सेन्स जेश्चरवर लागू करू शकता किंवा होम स्क्रीनवर त्यामध्ये शीघ्रमार्ग सामील करू शकता."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[जेश्चर्स]
+आपण कोणत्याही तीन साइड सेन्सवर जेश्चर्स लागू करू शकता (डबल-टॅप करा, वरती स्लाइड करा आणि खालती स्लाइड करा). हे बदलण्यासाठी, सेटिंग्जच्या पडद्यावर जा.
+
+[21:9 बहुविध-विंडो]
+हा मेनू आपणास पडदा विभाजित करून एकाच वेळी दोन अनुप्रयोग प्रदर्शित करण्याची परवानगी देतो. आपण हे वैशिष्ट्य साइड सेन्स जेश्चरवर लागू करू शकता किंवा होम स्क्रीनवर त्यामध्ये शीघ्रमार्ग सामील करू शकता."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">साइड सेन्सची नवीन वैशिष्ट्ये</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">तपशील पाहण्यासाठी येथे टॅप करा</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">नवीन वैशिष्ट्ये सामील केली</string>
+    <string name="ss_sl_strings_parameter_title_txt">जेश्चर संवेदनशीलता</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">वाढवा</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">आखूड करा</string>
+    <string name="ss_sl_strings_toucharea_height_txt">लांबी</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">सरकपट्ट्यांना रीसेट करा</string>
+    <string name="ss_sl_strings_toucharea_title_txt">साइड सेन्स बार दाखवा</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">उच्च</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">निम्न</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">पारदर्शकता</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">उच्च</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">निम्न</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">आपण स्पर्श स्थिती मार्गदर्शकास स्पर्श करुन धरुन ठेवून त्यानंतर ते वर आणि खाली ड्रॅग करून किंवा स्क्रीनवर आपल्याला हवे तिथे ते हलवून देखील जुळवू शकता.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">स्थान</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">वाईड</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">अरुंद</string>
+    <string name="ss_sl_strings_toucharea_width_txt">रुंदी</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">हा बार दुहेरी टॅप करण्याचा प्रयत्न करा</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"आपण पडदा विभाजित करून एकाच वेळी दोन अनुप्रयोग प्रदर्शित करू शकता. पडद्याच्या वरच्या आणि खालच्या अर्ध्या भागामध्ये आपणास प्रदर्शित करायचे आहेत असे अनुप्रयोग निवडा.
+पडद्याच्या बाजूच्या साइड सेन्स बारवरून आपण बहुविध-विंडोसाठी मेनू उघडू शकता."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"आपण पडदा विभाजित करून एकाच वेळी दोन अनुप्रयोग प्रदर्शित करू शकता. पडद्याच्या वरच्या आणि खालच्या अर्ध्या भागामध्ये आपणास प्रदर्शित करायचे आहेत असे अनुप्रयोग निवडा. 
+बहुविध-विंडो मेनू उघडण्यासाठी आपले बोट साइड सेन्स बारवर वरती स्लाइड करा."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"पडद्याच्या किनारीवरील साइड सेन्स बारवर दुहेरी टॅप करून किंवा वर/खाली स्लाइड करून तुम्ही उपयुक्त कार्यांमध्ये सहज प्रवेश करू शकता.
+
+तुम्ही बारवर दुहेरी टॅप केल्यावर उघडणाऱ्या साइड सेन्स मेनूमध्ये शिफारस केलेल्या अनुप्रयोगांच्या प्रतिरूपांची यादी आहे ज्यायोगे तुम्हाला अनुप्रयोग पटकन उघडता येतील."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"आपल्या उपकरणाच्या वापरानुसार पूर्वानुमानित अनुप्रयोग दाखविण्यासाठी पडद्याच्या बाजूचा साइड सेन्स बार दुहेरी टॅप करा.
+
+मागील पडद्यावर परत जाण्यासाठी आपले बोट साइड सेन्स बारवर स्लाइड करा."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">बहुविध-विंडोचा खालचा भाग. आता आपण बहुविध-विंडोच्या खालील भागावर प्रदर्शित करण्यासाठी एक अनुप्रयोग निवडू शकता.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">बहुविध-विंडोचा वरचा भाग. आता आपण बहुविध-विंडोच्या वरील भागावर प्रदर्शित करण्यासाठी एक अनुप्रयोग निवडू शकता.</string>
+    <string name="ss_strings_active_side_subheader_txt">सक्रिय बाजू</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">अनुप्रयोग/शीघ्रमार्ग निवडा</string>
+    <string name="ss_strings_add_app_txt">अनुप्रयोग सामील करा</string>
+    <string name="ss_strings_add_widget_txt">संवादमाध्यम सामील करा</string>
+    <string name="ss_strings_already_launched_toast">अनुप्रयोग आधीच उघडलेला आहे</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"या जेश्चरसाठी कोणताही अनुप्रयोग/शीघ्रमार्ग नियुक्त केलेला नाही.
+
+पुढील पडद्यामध्ये हे जेश्चर नियुक्त करण्यासाठी एक अनुप्रयोग/शीघ्रमार्ग निवडा."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">अनुप्रयोग/शीघ्रमार्ग अनुपलब्ध</string>
+    <string name="ss_strings_app_name_txt">साइड सेन्स</string>
+    <string name="ss_strings_app_not_available_txt">अनुप्रयोग उपलब्ध नाही</string>
+    <string name="ss_strings_assist_entry_txt">आपल्या Xperia चा अधिकतम लाभ घेण्यासाठी येथे टॅप करा</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">स्वयंचलित</string>
+    <string name="ss_strings_back_operation_summary_txt">मागील उपखंडावर परत येण्यासाठी पडद्याच्या बाजूवरील सेन्सरवरून आपले बोट स्लाइड करा</string>
+    <string name="ss_strings_back_operation_title_txt">मागे नेव्हिगेट करा</string>
+    <string name="ss_strings_button_activate_txt">सक्षम करा</string>
+    <string name="ss_strings_configure_toucharea_description_txt">उपभोक्त्याकडून स्पर्श केली जाणारी स्थिती साइड सेन्स स्वयंचलितपणे ओळखतो</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">अशी स्थिती सेट करा जेथे साइड सेन्स काम करतो आणि आपला स्पर्श ओळखला जातो</string>
+    <string name="ss_strings_configure_toucharea_title_txt">स्पर्श स्थिती जुळवा</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"आपणास साइड सेन्स बंद करायचा आहे?
+
+आपण सेटिंग्जमधून तो नंतर चालू करू शकता."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">बंद करा</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">साइड सेन्सने दुहेरी टॅपची पुनरावृत्ती शोधली आहे</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"साइड सेन्स सध्या अनुपलब्ध आहे.
+पुन्हा साइड सेन्स वापरण्यासाठी सेटिंग सक्षम करा."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">आता आपण साइड सेन्स मेनू वापरू शकता</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">हे कार्य वापरण्यासाठी, पुढील पडद्यावर \"साइड सेन्स\" > \"इतर अनुप्रयोगांवर प्रदर्शित करा\" सक्षम करा.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">जेव्हा बार लपवलेला असतो, तेव्हाही तुम्ही होम स्क्रीनवर विंडो व्यवस्थापक सारख्या शीघ्रमार्गांतून मेनू प्रदर्शित करू शकता.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">साइड सेन्स बार वापरा</string>
+    <string name="ss_strings_enabled_app_summary_txt">प्रत्येक अनुप्रयोगासाठी साइड सेन्स बार दाखवायचा का लपवायचा याची तुम्ही निवड करू शकता</string>
+    <string name="ss_strings_enabled_app_title_txt">साइड सेन्स बार वापरणारे अनुप्रयोग निवडा</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">पॉप-अप विंडो बंद करा आणि पुन्हा प्रयत्न करा</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">स्पर्श स्थिती</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">व्यक्तिचलित</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">काहीही निवडलेले नाही</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">अनुप्रयोग/शीघ्रमार्ग लॉंच करा</string>
+    <string name="ss_strings_gesture_category_general_txt">सामान्य</string>
+    <string name="ss_strings_gesture_category_menu_txt">मेनू</string>
+    <string name="ss_strings_gesture_category_other_txt">इतर</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">शीघ्रमार्ग</string>
+    <string name="ss_strings_gesture_double_tap_txt">दुहेरी टॅप करा</string>
+    <string name="ss_strings_gesture_dualdrive_txt">बहुविध-विंडो स्विच उघडा</string>
+    <string name="ss_strings_gesture_home_txt">होम स्क्रीनवर जा</string>
+    <string name="ss_strings_gesture_last_used_app_txt">अंतिम वापरलेला अनुप्रयोग उघडा</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">बहुविध-विंडो मेनू उघडा</string>
+    <string name="ss_strings_gesture_navigate_back_txt">आधीच्या पडद्यावर परत जा</string>
+    <string name="ss_strings_gesture_none_txt">काहीही करू नका</string>
+    <string name="ss_strings_gesture_notification_panel_txt">सूचनापत्र फलक उघडा</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">एक-हाती मोड सक्षम करा</string>
+    <string name="ss_strings_gesture_recent_apps_txt">अलीकडे वापरलेले अनुप्रयोग उघडा</string>
+    <string name="ss_strings_gesture_screenshot_txt">स्क्रीनशॉट घ्या</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">साइड सेन्स मेनू उघडा</string>
+    <string name="ss_strings_gesture_slide_down_txt">खालती स्लाइड करा</string>
+    <string name="ss_strings_gesture_slide_up_txt">वरती स्लाइड करा</string>
+    <string name="ss_strings_gesture_summary_txt">जेश्चर्सने सक्रिय करता येणारी उपयुक्त कार्ये सानुकूल करा. उदाहरणार्थ, तुम्ही स्क्रीनशॉट्स घेऊ शकता किंवा एकाच कृतीने अनुप्रयोग उघडू शकता.</string>
+    <string name="ss_strings_gesture_title_txt">जेश्चर कार्य असाईनमेंट्स</string>
+    <string name="ss_strings_guidance_entry_txt">साइड सेन्स विषयी अधिक जाणून घेण्यासाठी येथे टॅप करा</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">पडद्याच्या बाजूच्या सेन्सर्समुळे आपल्या उपकरणाचा एका हाताने वापरणे सोपे होते. मुलनिर्धारितपणे, दुहेरी टॅप केल्यास आपल्या उपकरणाच्या वापरानुसार पूर्वानुमानित अनुप्रयोग दाखविले जातात, वर स्लाइड केल्याने बहुविध-विंडो मोडवर स्विच करता येते, आणि खाली स्लाइड केल्याने मागील पडद्यावर परत जाता येते.</string>
+    <string name="ss_strings_guidance_txt">"पडद्याच्या बाजूवरील सेन्सर्समुळे आपल्या उपकरणाचा एका हाताने वापरणे सोपे होते. आपल्या उपकरणाच्या वापरानुसार पूर्वानुमानित अनुप्रयोग दाखविण्यासाठी दुहेरी टॅप करा.
+
+मागील पडद्यावर परत येण्यासाठी आपले बोट वर किंवा खाली स्लाइड करा."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">आपण सेटिंग्ज > चालन आणि दृश्य > मल्टीटास्किंग वापर मार्गदर्शकांमधून या मार्गदर्शकास कधीही पुन्हा भेट देऊ शकता</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">तुम्ही सेटिंग्ज > स्वरूप > मल्टीटास्किंग वापर मार्गदर्शकमधून या मार्गदर्शकास कधीही पुन्हा भेट देऊ शकता</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">विभाजित पडदा आणि साइड सेन्स कार्यांबाबत स्पष्टीकरणे पाहा</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">विभाजित पडदा, पॉप-अप विंडो आणि साइड सेन्स कार्यांबाबत स्पष्टीकरणे पाहा</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">मल्टीटास्किंग वापर मार्गदर्शक</string>
+    <string name="ss_strings_guide_top_title_txt">मल्टीटास्किंग मार्गदर्शक</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">तुम्ही साइड सेन्स मेनूमधून हेडफोन सेटिंग्ज थेट नियंत्रित करू शकता</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">हेडफोन कंट्रोल्स सामील करा</string>
+    <string name="ss_strings_hpc_notification_content_txt">तुम्ही साइड सेन्स मेनूमधून हेडफोन सेटिंग्ज थेट नियंत्रित करू शकता</string>
+    <string name="ss_strings_hpc_notification_title_txt">तुमची हेडफोन्स सेटिंग सहज समायोजित करा</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">पुढील पडद्यावर साइड सेन्स सुरू करा</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">सामील करा</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">येथे एक हेडफोन कंट्रोल पॅनेल सामील करायचा?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">जेव्हा उपकरण एखाद्या केसमध्ये असते तेव्हा अशा परिस्थितींमध्ये या पर्यायाचा वापर करून पडद्यावर साइड सेन्सला सक्षम केला जातो</string>
+    <string name="ss_strings_inside_toucharea_title_txt">पडद्याच्या आतील बाजूवर परिचालन करा</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">अनुप्रयोग पूर्वानुमानांची अचूकता सुधारण्या. येथे टॅप क.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">साइड सेन्स मेनूमध्ये दाखविल्या जाणाऱ्या अनुप्रयोगांची पूर्वानुमान अचूकता सुधारण्यासाठी स्थान डेटाला प्रवेश परवानगी द्या</string>
+    <string name="ss_strings_intelligence_engine_title_txt">पूर्वानुमानाची अचूकता सुधारा</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">लॉक स्क्रीनवर साइड सेन्स सक्षम करा</string>
+    <string name="ss_strings_lockscreen_txt">लॉक स्क्रीनवर साइड सेन्स मेनू दाखवा</string>
+    <string name="ss_strings_longtouch_timer_long_txt">संथ</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">अगदी संथ</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">मूलनिर्धारित</string>
+    <string name="ss_strings_longtouch_timer_short_txt">जलद</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">बार किंवा फ्लोटिंग प्रतिरूप हलवता येण्यापूर्वी स्पर्श करण्यासाठी आणि होल्ड करण्यासाठी आवश्यक वेळ कमी करण्यासाठी जलद पर्याय निवडा</string>
+    <string name="ss_strings_longtouch_timer_title_txt">स्लाइड गती</string>
+    <string name="ss_strings_main_and_popup_tab_txt">मुख्य आणि पॉप-अप</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"जलद, तात्पुरत्या चालनांसाठी योग्य.
+सूचनापत्रातून तुम्ही मॅक्सिमाइज्ड पॉप-अप विंडो लाँच करू शकता, जसे की खालीलप्रमाणे:
+1. मुख्य पडद्यामध्ये ब्राउझर पाहताना, तुम्हाला एक ईमेल सूचनापत्र मिळते.
+2. पॉप-अप विंडोमध्ये तुम्ही ई-मेल अनुप्रयोग लाँच करू शकता.
+3. हा ईमेल तुम्ही वाचा आणि प्रत्युत्तर द्या.
+4. तुम्ही पॉप-अप विंडो बंद केली आणि मुख्य पडदा त्याच्या मूळ स्थितीत परतला.
+
+*पायरी 1 मध्ये, विभाजित पडद्यामध्ये दोन अनुप्रयोग वापरत असल्यास, जसे की व्हिडिओ आणि ब्राउझर, तर तुम्ही पायरी 4 मध्ये मुख्य पडद्याला परत याल तेव्हा त्या दोन अनुप्रयोगांची स्थिती टिकवून ठेवली जाईल."</string>
+    <string name="ss_strings_menu_all_apps_txt">सर्व अ‍ॅप्स</string>
+    <string name="ss_strings_menu_more_apps_txt">अधिक अनुप्रयोग</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">बहुविध-विंडो</string>
+    <string name="ss_strings_menu_not_available_txt">सध्या साइड सेन्स मेनू वापरणे शक्य नाही</string>
+    <string name="ss_strings_menu_notification_txt">सूचना</string>
+    <string name="ss_strings_menu_onehand_txt">एक-हाती मोड</string>
+    <string name="ss_strings_menu_screenshot_txt">स्क्रीनशॉट घ्या</string>
+    <string name="ss_strings_menu_settings_txt">प्रगत</string>
+    <string name="ss_strings_multi_window_add_pair_txt">जोडी सामील करा</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">कोणताही अनुप्रयोग निवडलेला नाही</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">खालचा</string>
+    <string name="ss_strings_multi_window_cancel_txt">बहुविध-विंडोम.बाहेरप.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">बहुविध-विंडो मेनूमध्ये अनुप्रयोगाच्या तीन जोड्या प्रदर्शित होतील. आपण स्वतःहून या जोड्या तयार करू शकता. त्या तीनपैकी, जी जोडी आपण तयार केली नसेल तीची (जोडी) आपल्या अनुप्रयोगाच्या वापरानुसार बहुविध-विंडोकडून शिफारस केली जाईल.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">आपण वारंवार वापरल्या जाणाऱ्या अनुप्रयोगांच्या जोडीसाठी शीघ्रमार्ग तयार करू शकता. ते बहुविध-विंडो मेनूमध्ये प्रदर्शित होतील.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">जोडण्याची सेटिंग्ज</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">हा बहुविध-विंडो मेनूवर जाणारा शीघ्रमार्ग आहे. हा साइड सेन्स कार्यांमधील एक मेनू असल्याने त्याचा वापर करण्यासाठी साइड सेन्स सेटिंग्जमध्ये सक्षम असणे आवश्यक आहे.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">सेटिंग्ज येथे जा</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">बहुविध-विंडो</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 बहुविध-विंडो</string>
+    <string name="ss_strings_multi_window_done_txt">जतन करा</string>
+    <string name="ss_strings_multi_window_launcher_txt">बहुविध-विंडो</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 बहुविध-विंडो</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">बदला</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">अनुप्रयोग निवडा</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">तुमचे दोन मनपसंत अनुप्रयोग तुम्ही जोडी म्हणून सेट करू शकता, ज्यायोगे एकदा टॅप करून तुम्हाला दोन्ही उघडता येतील</string>
+    <string name="ss_strings_multi_window_menu_title_txt">बहुविध-विंडो मेनू</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s वापरामध्ये असताना हे कार्य वापरता येणार नाही</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">बहुविध-विंडो मेनूमधून निवडक जोडी(ड्या) हटवायची(च्या)?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">जोडी(ड्या) हटवा</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">साइड सेन्स मेनू</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">खालच्या विंडोमध्ये दाखविला जाणारा अनुप्रयोग निवडा</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">वरच्या विंडोमध्ये दाखविला जाणारा अनुप्रयोग निवडा</string>
+    <string name="ss_strings_multi_window_swap_land_txt">विंडोज स्वॅप करा</string>
+    <string name="ss_strings_multi_window_swap_txt">विंडोज स्वॅप करा</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 बहुविध-विंडो</string>
+    <string name="ss_strings_multi_window_top_app_txt">वरचा</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"एकाचवेळी दोन अनुप्रयोग प्रदर्शित आणि नियंत्रत करण्यासाठी तुम्ही पडदा विभाजित करू शकता.
+उदाहरणार्थ, पडद्याच्या वरच्या भागात आडवा व्हिडिओ पाहात असताना, तळाच्या भागात पूर्ण-आकाराच्या वेब पेजवर स्क्रोल करत राहून, तुम्ही उंच पडद्याचा फायदा घेऊ शकता.
+
+*काही अनुप्रयोग विभाजित-पडद्याचे समर्थन करणार नाहीत"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">विभाजित-पडदा (बहुविध-विंडो) विषयी अधिक</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">एकाचवेळी दोन अनुप्रयोग प्रदर्शित करून उंच पडद्याचा फायदा घ्या</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">विभाजित-पडदा (बहुविध-विंडो)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"साइड सेन्स मेन्यू प्रमाणेच शिफारस केलेले अनुप्रयोग दाखवले जातात, ज्यायोगे तुम्हाला विभाजीत पडद्यामध्ये दोन अनुप्रयोग पटकन लाँच करता येतील.
+मेनू शेजारील चौकटीवर टॅप करून आणि नंतर अनुप्रयोग प्रतिरूपावर टॅप करून, तुम्हाला कोणता अनुप्रयोग सर्वात वरती आणि तळाशी प्रदर्शित करायचा आहे हे तुम्ही विनिर्दिष्ट करू शकता."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">साइड सेन्स आणि बहुविध-विंडो मेनूविषयी अधिक</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">बहुविध-विंडो मेनू</string>
+    <string name="ss_strings_mute_dialog_title_txt">साइड सेन्स बार म्यूट करा</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"ठराविक अनुप्रयोगावर फोकस करणे किंवा त्या अनुप्रयोगाकडे दिशानिर्देशित करणे सुलभ करण्यासाठी त्यात साइड सेन्स बार लपवायचा का याची तुम्ही निवड करू शकता.
+
+अनुप्रयोग वापरताना साइड सेन्स लपविण्यासाठी, पुढील पडद्यावर त्या अनुप्रयोगाचा स्विच बंद करा."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">सेटिंग्ज > डिस्प्ले > साइड सेन्स > साइड सेन्स बार वापरणारे अनुप्रयोग निवडा मधून ही सेटिंग्ज तुम्ही कधीही बदलू शकता</string>
+    <string name="ss_strings_mute_title_txt">साइड सेन्स म्यूट करा</string>
+    <string name="ss_strings_not_available_landscape_txt">लँडस्केप मोडमध्ये हे कार्य वापरण्यासाठी, प्रथम ते पोर्ट्रेट मोडमध्ये लाँच करा</string>
+    <string name="ss_strings_notification_content_txt">अधिक जाणून घेण्यासाठी येथे टॅप करा</string>
+    <string name="ss_strings_notification_entry_txt">साइड सेन्स वापरण्याच्या पद्धती</string>
+    <string name="ss_strings_notification_title_txt">आपले उपकरण एका हाताने हाताळा</string>
+    <string name="ss_strings_onehand_not_available_txt">सध्या एक-हाती मोड उपलब्ध नाही</string>
+    <string name="ss_strings_onehand_off_toast_txt">एक-हाती मोड डिस्प्लेमध्ये चालू करून वापरला जाऊ शकतो</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">मूलनिर्धारित</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">संथ</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">अगदी संथ</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">दुहेरी-टॅपची गती जुळवा</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">दुहेरी टॅपची गती</string>
+    <string name="ss_strings_parameter_slide_default_txt">मूलनिर्धारित</string>
+    <string name="ss_strings_parameter_slide_long_txt">वाढवा</string>
+    <string name="ss_strings_parameter_slide_short_txt">आखूड करा</string>
+    <string name="ss_strings_parameter_slide_summary_txt">स्लाइडिंग वर/खाली जेश्चरची लांबी जुळवा</string>
+    <string name="ss_strings_parameter_slide_title_txt">स्लाइडची लांबी</string>
+    <string name="ss_strings_parameter_summary_txt">जेस्चर इनपुट गती आणि स्लाइडची लांबी जुळवा</string>
+    <string name="ss_strings_parameter_title_txt">संवेदनशीलता</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">पॉप-अप विंडोबद्दल आणखी</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">मुख्य पडद्याच्या वरच्या बाजूला आच्छादित विंडोमध्ये तुम्ही दुसरा अनुप्रयोग प्रदर्शित करू शकता आणि वापरू शकता</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">पॉप-अप विंडो</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (इनस्टॉल केलेले नाही)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">साइड सेन्स मेनूमधून निवडक अनुप्रयोग(गांना) हटवायचा(चे)?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">अनुप्रयोग(गांना) हटवा</string>
+    <string name="ss_strings_remove_txt">हटवा</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">%s मेनूमधून निवडक संवादमाध्यम(मे) हटवायचे आहे?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">संवादमाध्यम(मे) हटवा</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"आपल्या उपकरणाच्या वापरावर आधारित पूर्वानुमानित प्रमुख 8 अनुप्रयोग/शीघ्रमार्ग साइड सेन्स मेनूमध्ये दाखवले आहेत.
+आपण आपल्या पसंतीचे अनुप्रयोग/शीघ्रमार्ग दाखवू इच्छित असल्यास, आपण त्यांना खालील यादीमध्ये व्यक्तिचलितरित्या जोडू शकता. बाबींची कमाल संख्या 12 आहे, पण शिफारस केलेले कार्य वापरून अधिक बाबी जोडल्या जाऊ शकतात."</string>
+    <string name="ss_strings_select_app_description_txt">साइड सेन्स मेनू आपल्या उपकरणाच्या वापरानुसार 8 अनुप्रयोग पूर्वानुमाने स्वयंचलितपणे प्रदर्शित करतो. आपण आपल्या स्वतःच्या आवडीचे अनुप्रयोग देखील निवडू शकता. निवडलेल्या अनुप्रयोगांची संख्या 8 पेक्षा कमी असल्यास, साइड सेन्स बाकीचे सूचित करेल.</string>
+    <string name="ss_strings_select_app_txt">दाखविण्यासाठीचे अनुप्रयोग निवडा</string>
+    <string name="ss_strings_select_widget_description_txt">जी संवादमाध्यमे आपल्याला साइड सेन्स मेनूमध्ये दाखवायची आहेत त्यामध्ये आपण सामील करू शकता, हटवू शकता किंवा त्या सर्वांचा क्रम बदलू शकता.</string>
+    <string name="ss_strings_select_widget_txt">संवादमाध्यमे निवडा</string>
+    <string name="ss_strings_settings_off_txt">बंद</string>
+    <string name="ss_strings_settings_on_txt">चालू</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">साइड सेन्स मेनूमध्ये दाखवण्यासाठी शीघ्रमार्ग निवडा</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">शिफारसीकृत</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">हा साइड सेन्स मेनूकडे जाणारा शीघ्रमार्ग आहे. तो वापरण्यासाठी सेटिंग्जमधून साइड सेन्स सक्षम करणे आवश्यक आहे.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">साइड सेन्स</string>
+    <string name="ss_strings_side_sense_menu_header_txt">साइड सेन्स</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">मुख्य विंडोसाठी (पूर्ण पडदा) कोणते अनुप्रयोग दाखवले जातात ते सानुकूल करा</string>
+    <string name="ss_strings_side_sense_menu_title_txt">साइड सेन्स मेनू</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">बहुविध-विंडोमध्ये %s वापरला जाऊ शकत नाही</string>
+    <string name="ss_strings_side_sense_not_available_txt">सध्या हे वैशिष्ट्य वापरले जाऊ शकत नाही</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">अनुप्रयोग निवडण्यासाठी चौकटीत टॅप करा</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">पॉप-अप विंडोमध्ये लाँच करण्यासाठी अनुप्रयोग निवडा</string>
+    <string name="ss_strings_side_sense_turned_off_txt">साइड सेन्स बंद झाला आहे</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"पडद्याच्या किनारीवर दोनदा टॅप करून किंवा वर किंवा खाली स्लाईड करून मेनू आणि कार्यांमध्ये प्रवेश करा.
+अनुप्रयोग वापरत असताना सुद्धा, होम स्क्रीनवर परत यावे न लागता, तुम्ही हे हावभाव एकाहाताने करू शकता.
+
+- दोनदा टॅप: साइड सेन्स मेनू उघडा
+- वर स्लाइड करणे: बहुविध-विंडो मेनू उघडा
+- खाली स्लाइड करणे: मागील पडदा (पर जा)
+प्रत्येक हावभावाला नियुक्त केलेली कृती आपण कस्टमाईज करू शकता."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"पडद्याच्या शेजारील बारवर दोनदा टॅप करून किंवा वर किंवा खाली स्लाईड करून मेनू आणि कार्यांमध्ये प्रवेश करा.
+अनुप्रयोग वापरत असताना सुद्धा, होम स्क्रीनवर परत यावे न लागता, तुम्ही हे हावभाव एकाहाताने करू शकता.
+
+- दोनदा टॅप: साइड सेन्स मेनू उघडा
+- वर स्लाइड करणे: बहुविध-विंडो मेनू उघडा
+- खाली स्लाइड करणे: मागील पडदा (पर जा)
+प्रत्येक हावभावासाठी नियुक्त केलेली कृती तुम्ही सानुकूल करू शकता.
+
+*दाबून धरून आणि नंतर हलवून तुम्ही बारचे स्थान बदलू शकता. पुढे, जर तुम्ही बार पडद्याच्या मधल्या दिशेने हलवला, तर तो गोलाकार होईल जो तुम्हाला हवा तिथे ठेवता येईल. वरील हावभाव वापरून तुम्ही गोलाकाराशी संवाद साधू शकता, ज्याच्या तुम्ही त्याला आधी नियुक्त केलेल्याच कृती असतील."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">साइड सेन्स वापर मार्गदर्शक पाहा</string>
+    <string name="ss_strings_sidesense_guide_link_txt">साइड सेन्स विषयी अधिक माहिती</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">पडद्याच्या किनारीवर दोनदा टॅप करून किंवा वर किंवा खाली स्लाईड करून मेनू आणि कार्यांमध्ये प्रवेश करा</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">पडद्याच्या शेजारील बारवर दोनदा टॅप करून किंवा वर किंवा खाली स्लाईड करून मेनू आणि कार्यांमध्ये प्रवेश करा</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">तुमच्या उपयोग इतिहासाच्या आधारावर शिफारस केलेले अनुप्रयोग सुचवले जातात, ज्यायोगे तुम्हाला एखादा अनुप्रयोग पटकन लाँच करता येईल. आपण सूचनापत्रे सुद्धा प्रदर्शित करू शकता आणि एक-हाती मोडसारखी वैशिष्ट्ये उघडू शकता.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"तुमच्या उपयोग इतिहासाच्या आधारावर शिफारस केलेले अनुप्रयोग सुचवले जातात, ज्यायोगे तुम्हाला एखादा अनुप्रयोग पटकन लाँच करता येईल.
+पूर्ण पडदा अनुप्रयोग लाँच करण्याबरोबरच, दुसऱ्या अनुप्रयोगावर आच्छादित एका लहान पॉप-अप विंडोमध्ये तुम्ही एक स्वतंत्र अनुप्रयोग सुद्धा लाँच करू शकता."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">साइड सेन्स सेटिंग्ज बदला</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">एकल कृतीने आपण कधीही मेनू आणि सोईस्कर कार्यांत प्रवेश करू शकता</string>
+    <string name="ss_strings_subheader_custom_menus_txt">मेनू सानुकूलन</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">विंडो व्यवस्थापक (मेनू)</string>
+    <string name="ss_strings_subheader_txt">जेश्चर्स</string>
+    <string name="ss_strings_toucharea_height_max_txt">वाढवा</string>
+    <string name="ss_strings_toucharea_height_min_txt">आखूड करा</string>
+    <string name="ss_strings_toucharea_height_txt">लांबी</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">सरकपट्ट्यांना रीसेट करा</string>
+    <string name="ss_strings_toucharea_summary_both_txt">दोन्ही बाजूंचा</string>
+    <string name="ss_strings_toucharea_summary_left_txt">डाव्या बाजूचा</string>
+    <string name="ss_strings_toucharea_summary_right_txt">उजव्या बाजूचा</string>
+    <string name="ss_strings_toucharea_title_txt">सक्षम बाजू</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">उच्च</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">निम्न</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">साइड सेन्स स्पर्श स्थिती सूचित करणाऱ्या मार्गदर्शकाची पारदर्शकता जुळवा</string>
+    <string name="ss_strings_toucharea_transparency_txt">पारदर्शकता</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">उच्च</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">निम्न</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">स्थान</string>
+    <string name="ss_strings_transform_popup_title_txt">पॉप-अप विंडो</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">थोडे हळुवर दुहेरी टॅप करा</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">थोडे जलद दुहेरी टॅप करा</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">एकाच जागी दोन वेळा टॅप करा</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">दुहेरी टॅप करण्याचा प्रयत्न करा</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"पुढील पृष्ठावर आपण दुहेरी टॅप करण्याचा सराव करू शकता.
+आपण पडद्याच्या बाजूवर दुहेरी टॅप करून कोणत्याही पडद्यावरून साइड सेन्स मेनू उघडू शकता, तसे केल्याने आपल्याला होम स्क्रीन इत्यादीवर परत न येता अनुप्रयोग स्विच करण्याची परवानगी मिळते."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">दुहेरी टॅप करा</string>
+    <string name="ss_strings_tutorial_finish_button_txt">ट्युटोरिअलमधून बाहेर पडा</string>
+    <string name="ss_strings_tutorial_finish_text_txt">आपण सेटिंग्जमधून दुहेरी टॅपची गती आणि स्लाइडची लांबी जुळवू शकता.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">आपण सर्व सूचनांचे अनुसरण केले आहे</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"पडद्याच्याच्या डाव्या किंवा उजव्या कडेने आपले बोट स्लाइड करून अथवा दुहेरी टॅप करून आपल्याला साइड सेन्स वापरण्याचा सराव करता येईल.
+सूचना: हे ट्युटोरियल आहे आणि साइड सेन्स तसेच इतर वैशिष्ट्ये सक्रिय केलेली नाहीत."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">चला, साइड सेन्स वापरून पाहू</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">शेवटची सूचना</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">उपकरणाच्या नाही तर पडद्याच्या बाजूने स्पर्श करा.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">उपकरणाच्या बाजूवर थोडे जवळ स्पर्श करा</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">पुन्हा सराव करण्यासाठी, हा पडदा बंद करून पुन्हा चालू करा.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">जमले!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">पुढील सूचना</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"साइड सेन्सने आपला स्पर्श कोठे शोधला आहे हे आपल्याला पाहता येईल.
+स्क्रीनच्या कडेचा वापर करा."</string>
+    <string name="ss_strings_tutorial_next_txt">पुढील</string>
+    <string name="ss_strings_tutorial_previous_txt">पूर्वीचे</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">या सुचनेनुसार दुहेरी टॅप करण्याचा सराव करा</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">या सुचनेनुसार खाली स्लाइड करण्याचा सराव करा</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">या सुचनेनुसार वर स्लाइड करण्याचा सराव करा</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">खाली स्लाइड करण्याचा प्रयत्न करा</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"शेवटी, खाली स्लाइड करण्याचा प्रयत्न करा.
+असे केल्याने, जरी आपला बोट मागे बटणावर पोहचू शकले नाही तरी साइड सेन्स वापरून आपण मागील पडद्यावर सहजपणे जाऊ शकता."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">खालती स्लाइड करा</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">आपले बोट थोडे पुढे स्लाइड करा</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">आपले बोट थोडे हळूवार स्लाइड करा</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">वर स्लाइड करण्याचा प्रयत्न करा</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"पुढील पृष्ठावर आपण वर स्लाइड करण्याचा सराव करू शकता.
+हे कार्य बहुविध-विंडो मेनू प्रदर्शित करते, जो साइड सेन्स वापरून कोणत्याही पडद्यावरून उघडला जाऊ शकतो."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">वरती स्लाइड करा</string>
+    <string name="ss_strings_tutorial_start_txt">साइड सेन्स ट्यूटोरियल वापरून पहा</string>
+    <string name="ss_strings_tutorial_try_now_txt">आता वापरून पहा</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">गेम एन्हान्सर मेनूमधून पॉप-अप विंडो लाँच करून तुम्ही मित्रांसह चॅट करू शकता किंवा सोशल मिडिया तपासू शकता. गेम एन्हान्सरसाठी वैशिष्ट्यपूर्ण असलेली वैशिष्ट्ये उपलब्ध होतील.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">गेम एन्हान्सरवरून लाँच करा</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">आपण स्क्रीनच्या किनारीवरती स्लाइड केल्यावर प्रदर्शित होणाऱ्या बहुविध-विंडो मेनूमध्ये, केवळ दोन टॅप करून आपण विभाजित-पडद्यामध्ये दोन अनुप्रयोग पटकन लाँच करू शकता.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">तुम्ही साइड सेन्स बारवर वरती स्लाइड केल्यावर प्रदर्शित होणाऱ्या बहुविध-विंडो मेनूमध्ये, केवळ दोन टॅप करून तुम्ही विभाजित-पडद्यामध्ये दोन अनुप्रयोग पटकन लाँच करू शकता.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">बहुविध-विंडो मेनूतून विभाजित-पडदा सक्रिय करा</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"शिफारस केलेल्या अनुप्रयोग कार्डांतून वरच्या आणि तळाच्या विंडोंसाठी तुम्ही तुमच्या समजुतीनुसार अनुप्रयोग निवडू शकता. तुमच्या उपयोग इतिहासाच्या आधारावर हे अनुप्रयोग दाखवले जातात.
+
+बहुविध-विंडो स्विच प्रदर्शित करण्यासाठी खालील पद्धती वापरा:
+- अलीकडील अनुप्रयोग पडद्याच्या तळाशी बहुविध-विंडो स्विच प्रतिरूप टॅप करा
+- विभाजित-पडद्यामध्ये तुम्ही वरच्या आणि खालच्या विंडोंच्या मधील किनारीवर टॅप केल्यावर दिसणारे बहुविध-विंडो स्विच प्रतिरूप टॅप करा"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">बहुविध-विंडो स्विचमधून विभाजित-पडदा सक्रिय करा</string>
+    <string name="ss_strings_via_recents_guide_description_txt">रिसायजेबल पॉप-अप विंडोमध्ये लाँच करण्यासाठी तुम्ही अलीकडील अनुप्रयोग विनिर्दिष्ट करू शकता.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">अलीकडील अनुप्रयोग पडद्यावरून लाँच करा</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">साइड सेन्स मेनूमधून तुम्ही रिसायजेबल पॉप-अप विंडोमध्ये अनुप्रयोग लाँच करू शकता.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">साइड सेन्स मेनूमधून लाँच करा</string>
+    <string name="ss_strings_welcome_button_txt">सुरू करा</string>
+    <string name="ss_strings_welcome_introduction_txt">पडद्याच्या बाजूच्या सेन्सरवर दुहेरी टॅप करण्याचा प्रयत्न करा</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"आपण पडदा विभाजित करून दोन अनुप्रयोग एकाच वेळी पाहू शकता. वर आणि खाली प्रदर्शित करावयाचे अनुप्रयोग निवडा.
+पडद्याच्या बाजूच्या सेन्सर्सवर आपल्या बोटाने वर स्लाइड करून आपण बहुविध-विंडोसाठी मेनू उघडू शकता."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"आपण पडदा विभाजित करून दोन अनुप्रयोग एकाच वेळी पाहू शकता. वर आणि खाली प्रदर्शित करावयाचे अनुप्रयोग निवडा.
+बहुविध-विंडो मेनू उघडण्यासाठी पडद्याच्या बाजूवर आपल्या बोटाने वर स्लाइड करा."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">बहुविध-विंडो</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 बहुविध-विंडो</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"पडद्याच्या बाजूच्या सेन्सर्समुळे आपल्या उपकरणाचा एका हाताने वापरणे सोपे होते.
+हे (सेन्सर्स) बऱ्याच प्रकारे कार्य करतात, जसे की साइड सेन्स मेनू पाहण्यासाठी दुहेरी टॅप करणे, मागील पडद्यावर परत जाण्यासाठी खाली स्लाइड करणे किंवा बहुविध-विंडो मेनू पाहण्यासाठी वर स्लाइड करणे."</string>
+    <string name="ss_strings_welcome_summary_txt">"आपल्या उपकरणाच्या वापरानुसार पूर्वानुमानित अनुप्रयोग दाखविण्यासाठी पडद्याच्या बाजूचा सेन्सर दुहेरी टॅप करा.
+
+मागील पडद्यावर परत येण्यासाठी आपले बोट वर किंवा खाली स्लाइड करा."</string>
+    <string name="ss_strings_welcome_title_txt">साइड सेन्स</string>
+    <string name="ss_strings_window_manager_launcher_txt">विंडो व्यवस्थापक</string>
+    <string name="status_bar_notification_info_overflow">९९९+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">बंद</string>
+    <string name="v7_preference_on">सुरू</string>
+</resources>

@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Eiti į pagrindinį puslapį</string>
+    <string name="abc_action_bar_up_description">Naršyti aukštyn</string>
+    <string name="abc_action_menu_overflow_description">Daugiau parinkčių</string>
+    <string name="abc_action_mode_done">Atlikta</string>
+    <string name="abc_activity_chooser_view_see_all">Žr. viską</string>
+    <string name="abc_activitychooserview_choose_application">Pasirinkite programą</string>
+    <string name="abc_capital_off">IŠJUNGTI</string>
+    <string name="abc_capital_on">ĮJUNGTI</string>
+    <string name="abc_menu_alt_shortcut_label">„Alt“ +</string>
+    <string name="abc_menu_ctrl_shortcut_label">„Ctrl“ +</string>
+    <string name="abc_menu_delete_shortcut_label">„delete“</string>
+    <string name="abc_menu_enter_shortcut_label">„enter“</string>
+    <string name="abc_menu_function_shortcut_label">„Function“ +</string>
+    <string name="abc_menu_meta_shortcut_label">„Meta“ +</string>
+    <string name="abc_menu_shift_shortcut_label">„Shift“ +</string>
+    <string name="abc_menu_space_shortcut_label">„space“</string>
+    <string name="abc_menu_sym_shortcut_label">„Sym“ +</string>
+    <string name="abc_prepend_shortcut_label">„Menu“ +</string>
+    <string name="abc_search_hint">Ieškoti…</string>
+    <string name="abc_searchview_description_clear">Išvalyti užklausą</string>
+    <string name="abc_searchview_description_query">Paieškos užklausa</string>
+    <string name="abc_searchview_description_search">Ieškoti</string>
+    <string name="abc_searchview_description_submit">Pateikti užklausą</string>
+    <string name="abc_searchview_description_voice">Paieška balsu</string>
+    <string name="abc_shareactionprovider_share_with">Bendrinti su</string>
+    <string name="abc_shareactionprovider_share_with_application">Bendrinti naudojant programą „%s“</string>
+    <string name="abc_toolbar_collapse_description">Sutraukti</string>
+    <string name="accessibility_work_profile_app_description">Darbo „%s“</string>
+    <string name="bottomsheet_action_collapse">Sutraukti</string>
+    <string name="bottomsheet_action_collapse_description">Sutraukti apatinį lapą</string>
+    <string name="bottomsheet_action_expand">Išskleisti</string>
+    <string name="bottomsheet_action_expand_description">Išskleisti apatinį lapą</string>
+    <string name="bottomsheet_action_expand_halfway">Išskleisti iki pusės</string>
+    <string name="bottomsheet_action_half_expand_description">Išskleisti apatinį lapą iki pusės</string>
+    <string name="bottomsheet_drag_handle_content_description">Vilkimo rankenėlė</string>
+    <string name="bottomsheet_state_collapsed">Sutraukta</string>
+    <string name="bottomsheet_state_expanded">Išskleista</string>
+    <string name="bottomsheet_state_half_expanded">Išskleista iki pusės</string>
+    <string name="call_notification_answer_action">Atsakyti</string>
+    <string name="call_notification_answer_video_action">Vaizdo įrašas</string>
+    <string name="call_notification_decline_action">Atmesti</string>
+    <string name="call_notification_hang_up_action">Baigti pok.</string>
+    <string name="call_notification_incoming_text">Gaunamasis skambutis</string>
+    <string name="call_notification_ongoing_text">Vykstantis skambutis</string>
+    <string name="call_notification_screening_text">Gaunamojo skambučio tikrinimas</string>
+    <string name="character_counter_content_description">Įvesta simbolių: %1$d iš %2$d</string>
+    <string name="character_counter_overflowed_content_description">Viršytas simbolių skaičius: %1$d iš %2$d</string>
+    <string name="clear_text_end_icon_content_description">Išvalyti tekstą</string>
+    <string name="copy">Kopijuoti</string>
+    <string name="error_a11y_label">Klaida: netinkama</string>
+    <string name="error_icon_content_description">Klaida</string>
+    <string name="expand_button_title">Išplėstiniai</string>
+    <string name="exposed_dropdown_menu_content_description">Rodyti išskleidžiamąjį meniu</string>
+    <string name="icon_content_description">Dialogo lango piktograma</string>
+    <string name="item_view_role_description">Skirtukas</string>
+    <string name="m3_loading_indicator_content_description">Įkeliama</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Perpildymo meniu</string>
+    <string name="material_clock_toggle_content_description">Pasirinkite „iki pietų“ arba „po pietų“</string>
+    <string name="material_hour_24h_suffix">%1$s val.</string>
+    <string name="material_hour_selection">Pasirinkite valandą</string>
+    <string name="material_hour_suffix">%1$s val.</string>
+    <string name="material_minute_selection">Pasirinkite minutes</string>
+    <string name="material_minute_suffix">%1$s min.</string>
+    <string name="material_slider_range_end">Diapazono pabaiga</string>
+    <string name="material_slider_range_start">Diapazono pradžia</string>
+    <string name="material_slider_value">Vertė</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Laiko įvestį pateikti perjungus į laikrodžio režimą.</string>
+    <string name="material_timepicker_hour">Valanda</string>
+    <string name="material_timepicker_minute">Minutė</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Pasirinkite laiką</string>
+    <string name="material_timepicker_text_input_mode_description">Laiko įvestį pateikti perjungus į teksto įvesties režimą.</string>
+    <string name="mtrl_badge_numberless_content_description">Naujas pranešimas</string>
+    <string name="mtrl_checkbox_state_description_checked">Pažymėta</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Iš dalies pažymėta</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nepažymėta</string>
+    <string name="mtrl_chip_close_icon_content_description">Pašalinti %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Naujų pranešimų: daugiau nei %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Pakeisti į kitą mėnesį</string>
+    <string name="mtrl_picker_a11y_prev_month">Pakeisti į ankstesnį mėnesį</string>
+    <string name="mtrl_picker_announce_current_range_selection">Pradžios datos pasirinkimas: %1$s – Pabaigos datos pasirinkimas: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Dabartinis pasirinkimas: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">nėra</string>
+    <string name="mtrl_picker_cancel">Atšaukti</string>
+    <string name="mtrl_picker_confirm">Gerai</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Pasirinkite datą</string>
+    <string name="mtrl_picker_date_header_unselected">Pasirinkta data</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Pabaigos data %1$s</string>
+    <string name="mtrl_picker_invalid_format">Netinkamas formatas.</string>
+    <string name="mtrl_picker_invalid_format_example">Pavyzdys: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Naudoti: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Netinkamas diapazonas.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Eiti į dabartinius metus %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Eiti į %1$d metus</string>
+    <string name="mtrl_picker_out_of_range">Nepatenka į diapazoną: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendoriaus rodinys</string>
+    <string name="mtrl_picker_pane_title_year_view">Metų rodinys</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Pradžios data–%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–pabaigos data</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Pasirinkite diapazoną</string>
+    <string name="mtrl_picker_range_header_unselected">Pradžios data–pabaigos data</string>
+    <string name="mtrl_picker_save">Išsaugoti</string>
+    <string name="mtrl_picker_start_date_description">Pradžios data %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Data</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Pabaigos data</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Pradžios data</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Šiandien %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Perjungti į kalendoriaus įvesties režimą</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Perjungti į Kalendoriaus rodinį</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Perjungti į teksto įvesties režimą</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Perjungti į metų rodinį</string>
+    <string name="mtrl_timepicker_cancel">Atšaukti</string>
+    <string name="mtrl_timepicker_confirm">Gerai</string>
+    <string name="not_set">Nenustatyta</string>
+    <string name="password_toggle_content_description">Rodyti slaptažodį</string>
+    <string name="preference_copied">Suvestinė „%1$s“ nukopijuota į iškarpinę.</string>
+    <string name="search_menu_title">Ieškoti</string>
+    <string name="searchview_clear_text_content_description">Išvalyti tekstą</string>
+    <string name="searchview_navigation_content_description">Atgal</string>
+    <string name="settingslib_dismiss_button_content_description">Uždaryti</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">sutraukta</string>
+    <string name="settingslib_expressive_expanded_state_expanded">visiškai išskleista</string>
+    <string name="settingslib_expressive_text_collapse">Sutraukti</string>
+    <string name="settingslib_expressive_text_expand">Išskleisti</string>
+    <string name="settingslib_spinner_item_not_selected">nepasirinkta</string>
+    <string name="settingslib_spinner_item_selected">pasirinkta</string>
+    <string name="side_sheet_accessibility_pane_title">Šoninis lapas</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Braukite pirštu, norėdami grįžti į ankstesnį ekraną</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Čia galite tiksliai sureguliuoti juostos padėtį, dydį ir nepermatomumą. Taip pat galite perkelti juostą tiesiogiai, ją paspausdami ir laikydami.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfig. optimiz. šono juostą</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Peržiūrėkite meniu arba funkcijas naudodami optimizuoto šono juostą. Pagal numatytuosius nustatymus dukart bakstelėjus bus rodomas optimizuoto šono meniu, paslinkus aukštyn bus rodomas kelių langų režimas, o paslinkus žemyn – grįžtama į ankstesnį ekraną. 
+Paliesdami ir palaikydami juostą, tada ją nuvilkdami galite slinkti į viršų ir į apačią arba į bet kurią norimą ekrano vietą."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Lengvai pasiekite naudingas atlikdami toliau nurodytus gestus ekrano šone esančioje Optimizuoto šono juostoje.
+– Dukart bakstelėti: atidaryti Optimizuoto šono meniu
+– Slinkti aukštyn: atidaryti Kelių langų meniu
+– Slinkti žemyn: ankstesnis ekranas (eiti atgal)
+
+Optimizuoto šono meniu leidžia greitai atidaryti programas bei rodyti kitą programą kontekstinių pranešimų lange virš pagrindinio ekrano.
+Vis tiek galite perskelti ekraną ir vienu metu rodyti dvi programas vos vienu ar dviem bakstelėjimais iš Kelių langų meniu."</string>
+    <string name="ss_sl_strings_guidance_txt">"Naudodamiesi ekrano šone esančia optimizuoto šono juosta savo įrenginiu galite lengvai naudotis viena ranka. Dukart bakstelėkite, norėdami pamatyti pagal jūsų įrenginio naudojimą numatytas programas.
+
+Slyskite pirštu per juostą norėdami grįžti į ankstesnį ekraną."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Paslėpkite juostą ir išjunkite šoninį jutiklį, kad apsisaugotumėte nuo netikėto jo suveikimo naudodami jutiklinį ekraną</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Laikinai išjungti šoninį jutiklį</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestai]
+Galite priskirti veiksmus bet kuriam iš trijų optimizuoto šono gestų (dukart palieskite, slinkite į viršų ir slinkite į apačią). Norėdami tai pakeisti, eikite į nustatymų ekraną.
+
+[Keli langai]
+Naudodami šį naują meniu galite pasirinkti rodyti dvi programas padalytame ekrane. Šią funkciją galite priskirti optimizuoto šono gestui arba pridėti nuorodą į ją Pagrindiniame ekrane."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestai]
+Galite priskirti veiksmus bet kuriam iš trijų optimizuoto šono gestų (bakstelėjimas dukart, slinkimas aukštyn ir slinkimas žemyn). Norėdami tai pakeisti, eikite į parametrų ekraną.
+
+[21:9 keli langai]
+Naudodami šį naują meniu galite pasirinkti rodyti dvi programas padalytame ekrane. Šią funkciją galite priskirti optimizuoto šono gestui arba pridėti nuorodą į ją Pagrindiniame ekrane."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Naujos optimizuoto šono funkcijos</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Bakstelėkite, kad perž. informaciją</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Pridėtos naujos funkcijos</string>
+    <string name="ss_sl_strings_parameter_title_txt">Gestų jautrumas</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Ilgalaikė</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Trumpalaikė</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Ilgis</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Atkurti šliaužiklius</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Rodyti optimizuoto šono juostą</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Aukštas</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Žemas</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Skaidrumas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Aukštas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Žemas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Taip pat galite pritaikyti lietimo vietos kreipiklį paliesdami ir palaikydami jį, tada nuvilkdami į viršų ar į apačią arba perkeldami jį į bet kurią norimą ekrano vietą.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Vieta</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Platus</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Susiaurinti</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Plotis</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Dukart bakstelėkite šią juostą</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Galite rodyti dvi programas iš karto padaliję ekraną. Pasirinkite programas, kurias norėtumėte rodyti ekrano viršutinėje ir apatinėje pusėje.
+Galite atidaryti kelių langų meniu naudodami šoninę jutiklių juostą ekrano šone."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Galite vienu metu matyti dvi programas padaliję ekraną. Pasirinkite programas, kurias norėtumėte matyti viršutinėje ir apatinėje ekrano pusėje. 
+Stumkite pirštą aukštyn optimizuoto šono juosta norėdami atidaryti kelių langų meniu."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Galite lengvai pasiekti naudingas funkcijas dukart bakstelėdami arba slinkdami aukštyn ar žemyn ekrano šone esančioje optimizuoto šono juostoje.
+
+Optimizuoto šono meniu, kuris atidaromas jums dukart bakstelėjus juostą, rodomas rekomenduojamų programų piktogramų sąrašas, kad galėtumėte greitai atidaryti programas."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Dukart bakstelėkite optimizuoto šono juostą ekrano šone, norėdami pamatyti pagal jūsų įrenginio naudojimą numatytas programas.
+
+Braukite pirštu per optimizuoto šono juostą, norėdami grįžti į ankst. ekraną."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Apatinė kelių langų dalis. Dabar galite pasirinkti programą, kuri bus rodoma apatinėje kelių langų dalyje.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Viršutinė kelių langų dalis. Dabar galite pasirinkti programą, kuri bus rodoma viršutinėje kelių langų dalyje.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktyvintas šonas</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Paleisti programą / nuorodą</string>
+    <string name="ss_strings_add_app_txt">Įtraukti programą</string>
+    <string name="ss_strings_add_widget_txt">Įtraukti valdiklį</string>
+    <string name="ss_strings_already_launched_toast">Programa jau atidaryta</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Šiam gestui nepriskirta jokia programa / nuoroda.
+
+Paskesniame ekrane galėsite pasirinkti programą / nuorodą, kurią priskirsite šiam gestui."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Programa / nuoroda nepasiekiama</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Progr. pal. programos meniu</string>
+    <string name="ss_strings_app_launcher_menu_txt">Progr. pal. programos meniu</string>
+    <string name="ss_strings_app_launcher_txt">Progr. paleid. progr.</string>
+    <string name="ss_strings_app_name_txt">Optimizuotas šonas</string>
+    <string name="ss_strings_app_not_available_txt">Ši programa nepasiekiama</string>
+    <string name="ss_strings_assist_entry_txt">Bakst. čia, kad išnaud. visas „Xperia“ įr. galim.</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatinis</string>
+    <string name="ss_strings_back_operation_summary_txt">Kad grįžtumėte į ankstesnę sritį, slyskite pirštu per ekrano šone esantį jutiklį</string>
+    <string name="ss_strings_back_operation_title_txt">Eiti atgal</string>
+    <string name="ss_strings_button_activate_txt">Aktyvinti</string>
+    <string name="ss_strings_button_later_txt">Vėliau</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Optimizuotas šonas automatiškai aptinka naudotojo liečiamas vietas</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Nustatyti vietą, kurioje veikia optimizuotas šonas, ir kaip aptinkamas jūsų prisilietimas</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigūruoti lietimo vietą</string>
+    <string name="ss_strings_customization_settings_txt">Optimizuoto šono tinkinimas</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Autom. pasukimas</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Prietaisų skydelis leidžia greitai keisti arba peržiūrėti dažniausiai naudojamų nustatymų būseną.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Itin blanku</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Žibintuvėlis</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobilieji duomenys</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Ekrano kopija</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Brūkštelėti žemyn juostoje: grįžti</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Brūkšt. aukštyn: Progr. pal programos meniu</string>
+    <string name="ss_strings_dashboard_txt">Prietaisų skydelis</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Ar norite išjungti optimizuotą šoną?
+
+Vėliau nustatymuose galėsite vėl jį įjungti."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Išjungti</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Optimizuotas šonas aptiko pasikar. dvigubą bakst.</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Naud. prietaisų skydelį</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Norėdami greitai įjungti ar išjungti tinklą, brūkštelėkite optimizuoto šono juostą vidun ekrano link, kad prietaisų skydelis būtų greitai rodomas naudojantis viena ranka.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Nustatymuose galite pakeisti tai, kurie veiksmai priskirti tam tikriems gestams.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Galimas prietaisų skydelis</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Nustatymuose galite pakeisti tai, kurie veiksmai priskirti tam tikriems gestams.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Galite bet kuriuo metu pasiekti meniu ir patogias funkcijas vienu veiksmu atlikdami gestus (brūkštelėti vidun ekrano link / brūkštelėti aukštyn / brūkštelėti žemyn) ekrano krašte esančioje optimizuoto šono juostoje.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Galima optimizuoto šono juosta</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Optimizuotas šonas šiuo metu nepasiekiamas.
+Įjunkite šį nustatymą, kad vėl galėtumėte naudoti Optimizuotą šoną."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Dabar galite naudoti Optimizuotą šoną</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Norėdami naudoti šią funkciją, kitame ekrane įjunkite „Optimizuotas šonas“ > „Rodyti virš kitų programų“.</string>
+    <string name="ss_strings_do_not_show_again_txt">Daugiau neberodyti</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Dukart palieskite meniu juostą, jei norite maksimaliai padidinti kontekstinių pranešimų langą arba atkurti pradinį jo dydį.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Net kai juosta paslėpta, galima rodyti meniu naudojant nuorodas, tokias kaip Programų paleidimo programa ar pagrindinis ekranas.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Net kai juosta paslėpta, galima rodyti meniu naudojant nuorodas, tokias kaip Lango valdymas ar pagrindinis ekranas.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Naudoti Optimizuoto šono juostą</string>
+    <string name="ss_strings_enabled_app_summary_txt">Galite pasirinkti rodyti arba slėpti optimizuoto šono juostą kiekvienai programai</string>
+    <string name="ss_strings_enabled_app_title_txt">Įjungti progr., naudojančias opt. šono juostą</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Uždarykite kontekstinių pranešimų langą ir bandykite dar kartą</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Lietimo vieta</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Rankinis</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Niekas nepasirinkta</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Paleisti programą / nuorodą</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Atidaryti Programų paleidimo programos meniu</string>
+    <string name="ss_strings_gesture_category_general_txt">Bendrieji</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meniu</string>
+    <string name="ss_strings_gesture_category_other_txt">Kita</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Nuoroda</string>
+    <string name="ss_strings_gesture_dashboard_txt">Atidaryti Prietaisų skydelį</string>
+    <string name="ss_strings_gesture_double_tap_txt">Bakstelėti dukart</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Atidaryti kelių langų jungiklį</string>
+    <string name="ss_strings_gesture_flick_down_txt">Brūkštelėti žemyn</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Brūkštelėti vidun ekrano link</string>
+    <string name="ss_strings_gesture_flick_up_txt">Brūkštelėti aukštyn</string>
+    <string name="ss_strings_gesture_home_txt">Eiti į pagrindinį ekraną</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Atidaryti paskutinę naudotą programą</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Atidaryti kelių langų meniu</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Grįžti į ankstesnį ekraną</string>
+    <string name="ss_strings_gesture_none_txt">Nedaryti nieko</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Atidaryti pranešimų sritį</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Įjungti valdymo viena ranka režimą</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Atidaryti neseniai naudotas programas</string>
+    <string name="ss_strings_gesture_screenshot_txt">Padaryti ekrano kopiją</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Atidaryti optimizuoto šono meniu</string>
+    <string name="ss_strings_gesture_slide_down_txt">Braukti žemyn</string>
+    <string name="ss_strings_gesture_slide_up_txt">Braukti aukštyn</string>
+    <string name="ss_strings_gesture_summary_txt">Tinkinkite naudingas funkcijas, kurias galima suaktyvinti gestais. Pavyzdžiui, galite daryti ekrano kopijas ar atidaryti programas vienu veiksmu.</string>
+    <string name="ss_strings_gesture_title_txt">Gestų funkcijos priskyrimai</string>
+    <string name="ss_strings_guidance_desc1_txt">Lengvai pasiekite naudingas funkcijas atlikdami toliau nurodytus gestus ekrano šone esančioje Optimizuoto šono juostoje.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Brūkštelėti vidun ekrano link: atidaryti Prietaisų skydelį</string>
+    <string name="ss_strings_guidance_desc3_txt">- Brūkštelėti aukštyn: atidaryti Programų paleidimo programos meniu</string>
+    <string name="ss_strings_guidance_desc4_txt">- Brūkštelėti žemyn: ankstesnis ekranas (grįžti)</string>
+    <string name="ss_strings_guidance_desc5_txt">Galite greitai keisti arba peržiūrėti dažniausiai naudojamų nustatymų būseną iš Prietaisų skydelio.</string>
+    <string name="ss_strings_guidance_desc6_txt">Programų paleidimo programos meniu leidžia greitai atidaryti programas bei rodyti kitą programą kontekstinių pranešimų lange virš pagrindinio ekrano. Vis tiek galite atverti Kelių langų meniu, kuris padalija ekraną, ir vienu metu rodyti dvi programas.</string>
+    <string name="ss_strings_guidance_desc_txt">Galite paleisti programas, valdyti naršymo juostą ir dar daugiau atlikdami gestus ekrano krašte esančioje optimizuoto šono juostoje.</string>
+    <string name="ss_strings_guidance_entry_txt">Baks. čia, kad suž. daug. apie optimizuotą šoną</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Ekrano šone esantys jutikliai palengvina įrenginio naudojimą viena ranka. Pagal numatytuosius nustatymus dukart bakstelėjus rodomos pagal jūsų įrenginio naudojimą nuspėjamos programos, paslinkus aukštyn perjungiama į kelių langų režimą, o paslinkus žemyn grįžtama į ankstesnį ekraną.</string>
+    <string name="ss_strings_guidance_txt">"Ekrano šone esantys jutikliai leidžia lengvai naudotis įrenginiu viena ranka. Bakstelėkite dukart, kad pamatytumėte pagal jūsų įrenginio naudojimą numatytas programas.
+
+Slyskite pirštu aukštyn arba žemyn, kad grįžtumėte į ankstesnį ekraną."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Galite bet kada vėl peržiūrėti šį vadovą pasirinkę „Nustatymai > Veikimas ir peržiūra > Daugiaprogramio režimo naudojimo vadovai“</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Galite bet kada vėl peržiūrėti šį vadovą pasirinkę „Nustatymai > Išvaizda > Daugiaprogramio režimo naudojimo vadovai“</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Žr. padalytojo ekrano ir optimizuoto šono funkcijų paaiškinimus</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Žr. padalytojo ekrano, kontekstinių pranešimų lango ir optimizuoto šono funkcijų paaiškinimus</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Daugiapr. rež. naud. vadovai</string>
+    <string name="ss_strings_guide_top_title_txt">Daugiapr. rež. vadovai</string>
+    <string name="ss_strings_hpc_desc_txt">Ausinių nustatymus galite valdyti tiesiogiai iš Prietaisų skydelio</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Ausinių nustatymus galite valdyti tiesiogiai iš optimizuoti šono meniu</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Įtraukti ausinių valdiklius</string>
+    <string name="ss_strings_hpc_notification_content_txt">Ausinių nustatymus galite valdyti tiesiogiai iš optimizuoti šono meniu</string>
+    <string name="ss_strings_hpc_notification_title_txt">Lengvai reguliuokite ausinių nust.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Įjungti optimizuoto šono meniu kitame ekrane</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ĮTRAUKTI</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Čia įtraukti ausinių valdymo pultą?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Taip aktyvinama ekrano optimizuoto šono operacija atvejais, kai prietaiso kraštą uždengia dėklas</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Valdyti vidiniame ekrano krašte</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Bakst. čia, kad pager. progr. nuspėj. tikslumą</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Suteikite prieigą prie vietos duomenų, kad pagerintumėte programų, rodomų šoninio jutiklinio meniu, nuspėjimo tikslumą</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Pagerinti nuspėjimo tikslumą</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Paleidimas iš pranešimų</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktyvinti optimizuotą šoną užrakintame ekrane</string>
+    <string name="ss_strings_lockscreen_txt">Rodyti optimizuoto šono meniu užrakintame ekrane</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lėtas</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Labai lėtas</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Numatytasis</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Greitasis</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Pasirinkite greitesnę parinktį, kad prieš perkeldami juostą arba slankiojančią piktogramą galėtumėte sumažinti laiką, reikalingą paliesti ir palaikyti</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Braukimo pirštu greitis</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Pagrindinis ir kontekstiniai pranešimai</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Tinka greitoms, laikinoms operacijoms.
+Pvz., toliau nurodytu atveju, maksimaliai padidintą kontekstinių pranešimų langą galite paleisti iš pranešimo:
+1. Peržiūrėdami naršyklę pagrindiniame ekrane, gausite el. pašto pranešimą.
+2. Paleiskite el. pašto programą kontekstinių pranešimų lange.
+3. Perskaitykite ir atsakykite į el. laišką.
+4. Uždarykite kontekstinių pranešimų langą; pagrindinis ekranas grąžinamas į pradinę būseną.
+
+*1 žingsnyje, jei padalytame ekrane naudojamos dvi programos, pvz., vaizdo įrašas ir naršyklė, tų dviejų programų būsena bus išsaugota jums grįžus į pagrindinį ekraną 4 žingsnyje."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimaliai padidinti</string>
+    <string name="ss_strings_menu_all_apps_txt">Visos programos</string>
+    <string name="ss_strings_menu_more_apps_txt">Daugiau programų</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Keli langai</string>
+    <string name="ss_strings_menu_not_available_txt">Šiuo metu optimizuoto šono meniu naudoti negalima</string>
+    <string name="ss_strings_menu_notification_txt">Pranešimas</string>
+    <string name="ss_strings_menu_onehand_txt">Vald. viena ranka rež.</string>
+    <string name="ss_strings_menu_screenshot_txt">Daryti ekr. kop.</string>
+    <string name="ss_strings_menu_settings_txt">Išplėstiniai</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Norėdami sumažinti kontekstinių pranešimų langą, palieskite sumažinimo mygtuką. Vėl parodykite kontekstinių pranešimų langą, paliesdami jį Naujausių programų ekrane.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Sumažinti</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Vilkite meniu juostą, jei norite perkelti kontekstinių pranešimų langą.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Perkelti</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Įraukti porą</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Nė viena programa nepasirinkta</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Apatinė</string>
+    <string name="ss_strings_multi_window_cancel_txt">Išeiti iš kelių langų</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Keleto langų meniu bus rodomos trys programų poros. Šias poras galite sukurti patys. Jei nesukuriate trijų porų, trūkstamas poras rekomenduos keletas langų atsižvelgiant į jūsų programų naudojimą.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Galite sukurti dažnai naudojamų programų porų nuorodas. Jos bus rodomos keleto langų meniu.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Sujungimo nustatymai</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Tai nuoroda į kelių langų meniu. Šis meniu yra viena iš optimizuoto šono funkcijų, norint jį naudoti reikia nustatymuose aktyvinti optimizuotą šoną.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Eiti į „Nustatymus“</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Keli langai</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 keli langai</string>
+    <string name="ss_strings_multi_window_done_txt">Išsaugoti</string>
+    <string name="ss_strings_multi_window_launcher_txt">Keli langai</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 keli langai</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Keisti</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Pasirinkite programą</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Galite nustatyti dvi iš savo mėgstamiausių programų kaip porą, kad vienu bakstelėjimu galėtumėte atidaryti jas abi</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Kelių langų meniu</string>
+    <string name="ss_strings_multi_window_not_available_txt">Negalima naudoti šios funkcijos, kol naudojamas %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Ištrinti pasirinktą (-as) porą (-as) iš kelių langų meniu?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Trinti porą (-as)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Optim. šono meniu</string>
+    <string name="ss_strings_multi_window_summary1_txt">Galite vienu metu matyti dvi programas padaliję ekraną. Pasirinkite programas, kurias norėtumėte matyti viršutinėje ir apatinėje ekrano pusėje.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Vis tiek galite perjungti į Kelių langų meniu iš Programų paleidimo programos meniu.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Pasirinkite apatiniame lange rodytiną programą</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Pasirinkite viršutiniame lange rodytiną programą</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Sukeisti langus</string>
+    <string name="ss_strings_multi_window_swap_txt">Sukeisti langus</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 keli langai</string>
+    <string name="ss_strings_multi_window_top_app_txt">Viršutinė</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Perž. daugiapr. rež. naudojimo vadovus</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Padaliję ekraną galite vienu metu rodyti ir valdyti dvi programas.
+Pavyzdžiui, galite pasinaudoti aukštu ekranu žiūrėdami horizontalų vaizdo įrašą viršutinėje ekrano dalyje, kol apatinėje dalyje slenkate per viso dydžio žiniatinklio puslapį.
+
+*Kai kurios programos gali nepalaikyti padalytojo ekrano funkcijos"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Daugiau apie padalytąjį ekraną (keli langai)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Pasinaudokite aukštu ekranu, vienu metu rodydami dvi programas</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Padalytasis ekranas (keli langai)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Rekomenduojamos programos rodomos panašiai, kaip ir Programų paleidimo programos meniu, todėl padalytame ekrane galite greitai paleisti dvi programas.
+Bakstelėdami šalia meniu esantį langelį ir paliesdami programos piktogramą galite nurodyti, kurias programas norite rodyti viršuje ir apačioje."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Rekomenduojamos programos rodomos panašiai, kaip ir optimizuoto šono meniu, todėl padalytame ekrane galite greitai paleisti dvi programas.
+Bakstelėdami šalia meniu esantį langelį ir paliesdami programos piktogramą galite nurodyti, kurias programas norite rodyti viršuje ir apačioje."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Daugiau apie optimizuoto šono ir kelių langų meniu</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Kelių langų meniu</string>
+    <string name="ss_strings_mute_dialog_title_txt">Optimizuoto šono juostos nutildymas</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Galite rinktis, ar naudodami tam tikras programas norite paslėpti optimizuoto šono juostą, siekdami geriau sutelkti dėmesį į programą ar palengvinti naršymą joje.
+
+Norėdami paslėpti optimizuotą šoną naudojant programą išjunkite programos jungiklį kitame ekrane esančiame sąraše."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Galite bet kuriuo metu pakeisti šiuos nustatymus pasirinkę „Nustatymai“ > „Sistema“ > „Gestai“ > „Optimizuotas šonas“ > „Optimizuoto šono tinkinimas“ > „Įjungti progr., naudojančias opt. šono juostą“</string>
+    <string name="ss_strings_mute_title_txt">Tildyti optim. šoną</string>
+    <string name="ss_strings_not_available_landscape_txt">Norėdami naudoti funkciją horizontaliuoju režimu, pirmiausia paleiskite vertikaliuoju</string>
+    <string name="ss_strings_notification_content_txt">Bakstelėkite čia, kad sužinotumėte daugiau</string>
+    <string name="ss_strings_notification_entry_txt">Kaip naudoti optimizuotą šoną</string>
+    <string name="ss_strings_notification_title_txt">Dirbkite įrenginiu naudodami tik vieną ranką</string>
+    <string name="ss_strings_onehand_not_available_txt">Režimas vienai rankai šiuo metu negalimas</string>
+    <string name="ss_strings_onehand_off_toast_txt">Režimą vienai rankai galima naudoti įjungiant ją ekrane</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Numatytasis</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lėtas</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Labai lėtas</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Reguliuokite bakstelėjimo du kartus greitį</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Bakstelėjimo dukart greitis</string>
+    <string name="ss_strings_parameter_slide_default_txt">Numatytoji</string>
+    <string name="ss_strings_parameter_slide_long_txt">Ilgalaikė</string>
+    <string name="ss_strings_parameter_slide_short_txt">Trumpalaikė</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Reguliuokite slydimo aukštyn / žemyn gesto ilgį</string>
+    <string name="ss_strings_parameter_slide_title_txt">Braukimo pirštu trukmė</string>
+    <string name="ss_strings_parameter_summary_txt">Reguliuokite įvesties gestu greitį ir braukimo pirštu trukmę</string>
+    <string name="ss_strings_parameter_title_txt">Jautrumas</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Programos inform.</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Norint atlikti šį veiksmą programai reikia toliau nurodyto (-ų) leidimo (-ų).</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Norėdami suteikti leidimų eikite į „Programų informacija“ > „Leidimai“.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Nepavyko tęsti</string>
+    <string name="ss_strings_permission_rationale_location_txt">„Bluetooth“ funkcijoms valdyti</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Šis ekranas pasikeitė „Android 17“. Galite paleisti programą kontekstinių pranešimų lange iš naujausių programų ekrano.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Galite rodyti ir naudoti kitas programas languose, uždengtuose ant pagrindinio ekrano.
+Derindami su padalytuoju ekranu galite vienu metu rodyti kelias programas.
+Kontekstinių pranešimų langas gali būti paleistas kaip maksimaliai padidintas arba keičiamo dydžio.
+
+*Naudojant kai kurias programas kontekstinių pranešimų langas gali būti nepasiekiamas.
+*Kontekstinių pranešimų langas gali būti nepasiekiamas, priklausomai nuo pagrindiniame ekrane esančių programų nustatytų sąlygų."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Daugiau apie kontekstinių pranešimų langus</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Galite rodyti ir naudoti kitą programą lange, uždengtame pagrindinio ekrano viršuje</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Kontekstinių pranešimų langas</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">„au PAY“ (neįdiegta)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Ištrinti pasirinktą (-as) programą (-as) iš optimizuoto šono meniu?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Ištrinti programą (-as)</string>
+    <string name="ss_strings_remove_txt">Trinti</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Ištrinti pasirinktą (-us) valdiklį (-ius) iš „%s“ meniu?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Ištrinti valdiklį (-ius)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Pakeiskite kontekstinių pranešimų lango dydį vilkdami vieną iš keturių kampų.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Keisti dydį</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Pagrindinės 8 programos / nuorodos, numatytos pagal jūsų įrenginio naudojimą, rodomos Programų paleidimo programos meniu (pagrindiniame ekrane ir kontekstiniame pranešime).
+Jei norite, kad būtų rodomos jūsų pageidaujamos programos / nuorodos, galite jas įtraukti rankiniu būdu į toliau pateiktą sąrašą. Maksimalus elementų skaičius yra 12, tačiau naudojant funkciją Rekomenduojama galima įtraukti daugiau elementų."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Pagrindinės 8 programos / nuorodos, numatytos pagal jūsų įrenginio naudojimą, rodomos optimizuoto šono meniu.
+Jei norite, kad būtų rodomos jūsų pageidaujamos programos / nuorodos, galite jas įtraukti rankiniu būdu į toliau pateiktą sąrašą. Maksimalus elementų skaičius yra 12, tačiau naudojant funkciją Rekomenduojama galima įtraukti daugiau elementų."</string>
+    <string name="ss_strings_select_app_description_txt">Šoninis jutiklinis meniu automatiškai rodo 8 programų numatymus pagal įrenginio naudojimą. Taip pat galite patys pasirinkti norimas programas. Jei pasirinktų programų skaičius mažesnis nei 8, likusias pasiūlys šoninis jutiklis.</string>
+    <string name="ss_strings_select_app_txt">Pasirinkite rodytinas programas</string>
+    <string name="ss_strings_select_widget_description_txt">Galite pridėti, ištrinti valdiklių ar pakeisti visų jų rodymo šoniniame jutikliniame meniu tvarką.</string>
+    <string name="ss_strings_select_widget_txt">Pasirinkti valdiklius</string>
+    <string name="ss_strings_settings_off_txt">Išjungta</string>
+    <string name="ss_strings_settings_on_txt">Įjungta</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Pasirinktos nuorodos rodomos optimizuoto šono meniu</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Rekomenduojama</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Tai nuoroda į optimizuoto šono meniu. Kad būtų galima naudoti optimizuotą šoną, jį reikia aktyvinti nustatymuose.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Optimizuotas šonas</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Optimizuotas šonas</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Nustatykite, kurias pagrindinio lango (visas ekranas) programas rodyti</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Optimizuoto šono meniu</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s naudoti kelių langu režimu negalima</string>
+    <string name="ss_strings_side_sense_not_available_txt">Dabar šios funkcijos naudoti negalima</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Bakst. langelį, kad pasir. paleistiną pr.</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Pasir. kontekst. pran. lange paleistiną pr.</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Optimizuotas šonas išjungtas</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Pasiekite meniu ir funkcijas brūkštelėdami vidun ekrano link arba brūkštelėdami aukštyn arba žemyn ekrano šone esančioje juostoje.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Net naudodami programą galite greitai ir lengvai atlikti šiuos gestus viena ranka – nebereikia grįžti į pagrindinį ekraną.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Galite tinkinti veiksmą, priskirtą kiekvienam gestui.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Pasiekite meniu ir funkcijas brūkštelėdami vidun ekrano link arba brūkštelėdami aukštyn arba žemyn ekrano šone esančioje juostoje</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Pasiekite meniu ir funkcijas dukart bakstelėdami arba slinkdami aukštyn ar žemyn ekrano kraštu.
+Net naudodami programą galite greitai ir lengvai atlikti šiuos gestus viena ranka – nebereikia grįžti į pagrindinį ekraną.
+
+– Dukart bakstelėti: atidaryti optimizuoto šono meniu
+– Slinkti aukštyn: atidaryti kelių langų meniu
+– Slinkti žemyn: ankstesnis ekranas („Grįžti“)
+Galite tinkinti veiksmą, priskirtą kiekvienam gestui."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Pasiekite meniu ir funkcijas dukart bakstelėdami arba slinkdami aukštyn ar žemyn ekrano šone esančioje juostoje.
+Net naudodami programą galite greitai ir lengvai atlikti šiuos gestus viena ranka – nebereikia grįžti į pagrindinį ekraną.
+
+– Dukart bakstelėti: atidaryti optimizuoto šono meniu
+– Slinkti aukštyn: atidaryti kelių langų meniu
+– Slinkti žemyn: ankstesnis ekranas („Grįžti“)
+Galite tinkinti kiekvienam gestui priskirtą veiksmą.
+
+*Pakeiskite juostos vietą paspausdami ir laikydami, tada ją perkeldami. Be to, jei perkelsite juostą į ekrano vidurį, ji pavirs apskritimu, kurį galėsite padėti ten, kur jums patinka. Galite sąveikauti su apskritimu naudodami aukščiau esančius gestus, kuriais vis tiek atliekami tie patys jiems priskirti veiksmai."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Peržiūrėti optimiz. šono naud. vadovą</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Daugiau informacijos apie optimizuotą šoną</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Pasiekite meniu ir funkcijas dukart bakstelėdami arba slinkdami aukštyn ar žemyn ekrano kraštu</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Pasiekite meniu ir funkcijas dukart bakstelėdami arba slinkdami aukštyn ar žemyn ekrano šone esančioje juostoje</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Rekomenduojamos programos rodomos pagal jūsų naudojimo istoriją, todėl galite greitai paleisti programą. Taip pat galite matyti pranešimus ir atidaryti funkcijas, tokias kaip režimas vienai rankai.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Rekomenduojamos programos rodomos pagal jūsų naudojimo istoriją, todėl galite greitai paleisti programą.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Keisti optimizuoto šono nustatymus</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Meniu ir patogias funkcijas galite pasiekti bet kuriuo metu vienu veiksmu</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Meniu tinkinimas</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Lango valdymas (meniu)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Meniu nustatymai</string>
+    <string name="ss_strings_subheader_settings_txt">Nustatymai</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Optimizuoto šono juostos nustatymai</string>
+    <string name="ss_strings_subheader_txt">Gestai</string>
+    <string name="ss_strings_toucharea_height_max_txt">Ilgalaikė</string>
+    <string name="ss_strings_toucharea_height_min_txt">Trumpalaikė</string>
+    <string name="ss_strings_toucharea_height_txt">Ilgis</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Atkurti šliaužiklius</string>
+    <string name="ss_strings_toucharea_summary_both_txt">abiejose pusėse</string>
+    <string name="ss_strings_toucharea_summary_left_txt">kairėje pusėje</string>
+    <string name="ss_strings_toucharea_summary_right_txt">dešinėje pusėje</string>
+    <string name="ss_strings_toucharea_title_txt">Aktyvintas šonas</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Aukštas</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Žemas</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Reguliuokite vadovo, kuris nurodo optimizuoto šono palietimo vietą, skaidrumą</string>
+    <string name="ss_strings_toucharea_transparency_txt">Skaidrumas</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Aukštas</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Žemas</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Vieta</string>
+    <string name="ss_strings_transform_popup_title_txt">Kontekst. pran.</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Bakstelėkite du kartus šiek tiek lėčiau</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Bakstelėkite du kartus šiek tiek greičiau</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Bakstelėkite tą pačią vietą dukart</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Bandykite bakstelėti du kartus</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Kitame puslapyje galite pasipraktikuoti dukart bakstelėdami.
+Optim. šono meniu galite atidaryti iš bet kurio ekrano dukart bakstelėdami ekrano kraštą – galėsite perjungti programas negrįždami į pagr. ekraną ir kt."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Bakstelėti dukart</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Išeiti iš mokomosios programos</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Taip pat nustatymuose galite keisti dvigubo bakstelėjimo greitį bei slinkimo ilgį.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Baigėte visas pamokas</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Galite pabandyti naudoti Optimizuotą šoną dukart bakstelėję arba perbraukę pirštu kairiuoju arba dešiniuoju ekrano kraštu.
+Pastaba. Šis vadovėlis, Optimizuoto šono meniu ir kitos funkcijos nebus suaktyvintos."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Pabandykite naudoti optimizuotą šoną</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Baigti pamoką</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Palieskite ekrano, o ne įrenginio kraštą.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Palieskite arčiau įrenginio krašto</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Jei norite treniruotis dar kartą, uždarykite ir vėl atidarykite šį ekraną.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Jums pavyko!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Tolesnė pamoka</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Matysite, kur Optimizuotas šonas aptiko jūsų palietimą.
+Naudokite ekrano kraštą."</string>
+    <string name="ss_strings_tutorial_next_txt">Kitas</string>
+    <string name="ss_strings_tutorial_previous_txt">Ankstesnis</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Pasipraktikuokite dukart bakstelėdami šioje pamokoje</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Pasipraktikuokite slinkdami žemyn šioje pamokoje</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Pasipraktikuokite slinkdami aukštyn šioje pamokoje</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Pabandykite slinkti žemyn</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Galiausiai pabandykite slinkti žemyn.
+Taip darydami galite lengvai grįžti į ankstesnį ekraną naudodami optimizuoto šono funkciją net kai pirštas negali pasiekti grįžimo mygtuko."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Braukti žemyn</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Slinkite pirštu šiek tiek toliau</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Slinkite pirštu šiek tiek lėčiau</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Bandykite slinkti aukštyn</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Kitame puslapyje galite pasipraktikuoti slinkdami aukštyn.
+Ši funkcija rodo kelių langų meniu, kurį galima atidaryti iš bet kurio ekrano naudojant optimizuoto šono funkciją."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Braukti aukštyn</string>
+    <string name="ss_strings_tutorial_start_txt">IŠB. MOKOM. OPT. ŠONO PR.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Bandykite dabar</string>
+    <string name="ss_strings_usage_guides_txt">Galite peržiūrėti patogias optimizuoto šono funkcijas, padalytąjį ekraną ir kontekstinių pranešimų langą.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Galite paleisti programą keičiamo dydžio kontekstinių pranešimų lange iš Programų paleidimo programos meniu.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Paleidimas iš Programų paleidimo programos meniu</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Žaisdami galite bendrauti su draugais arba peržiūrėti socialinę mediją, iš Žaidimų pagerinimo meniu paleidę kontekstinių pranešimų langą. Galėsite naudotis unikaliomis Žaidimų pagerinimo funkcijomis.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Paleisti iš iš Žaidimų pagerinimo</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Kelių langų meniu, rodomame pasirinkus skirtuką Programų paleidimo programos meniu, vos dviem bakstelėjimais padalytame ekrane galima greitai paleisti dvi programas.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Kelių langų meniu, rodomame slenkant aukštyn ekrano kraštu, vos dviem bakstelėjimais padalytame ekrane galima greitai paleisti dvi programas.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Kelių langų meniu, rodomame optimizuoto šono juostoje slenkant aukštyn, vos dviem bakstelėjimais padalytame ekrane galima greitai paleisti dvi programas.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Suaktyvinkite padalytąjį ekraną naudodamiesi kelių langų meniu</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Galite intuityviai pasirinkti viršutinio ir apatinio langų programas iš rekomenduojamų programų kortelių. Rodomos programos rekomenduojamos pagal jūsų naudojimo istoriją.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Bakstelėkite Kelių langų jungiklio piktogramą, esančią Naujausių programų ekrano apačioje, kad būtų rodomas kelių langų jungiklis.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Galite intuityviai pasirinkti viršutinio ir apatinio langų programas iš rekomenduojamų programų kortelių. Rodomos programos rekomenduojamos pagal jūsų naudojimo istoriją.
+
+Norėdami rodyti kelių langų jungiklį, naudokite šiuos būdus:
+– Bakstelėkite kelių langų jungiklio piktogramą, esančią naujausių programų ekrano apačioje
+– Bakstelėkite kelių langų jungiklio piktogramą, kuri pasirodys padalytame ekrane palietus tarp viršutinio ir apatinio langų esančią kraštinę"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Suaktyvinkite padalytąjį ekraną naudodamiesi kelių langų jungikliu</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Galite nurodyti programą naujausių programų ekrane, kad paleistumėte keičiamo dydžio kontekstinių pranešimų langą.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Paleisti iš naujausių programų ekrano</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Galite paleisti programą keičiamo dydžio kontekstinių pranešimų lange iš optimizuoto šono meniu.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Paleisti iš optimizuoto šono meniu</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Programų paleidimo programos meniu, kuris atidaromas brūkštelėįus ekrano šone esančią Optimizuoto šono juostą, rodomas rekomenduojamų programų piktogramų sąrašas, kad galėtumėte greitai atidaryti programas.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Taip pat iš čia galite paleisti programas, kai jas norite naudoti kontekstinių pranešimų lange, uždengtame pagrindinio ekrano viršuje.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Progr. pal. programa</string>
+    <string name="ss_strings_welcome_button_txt">Pradėti</string>
+    <string name="ss_strings_welcome_intro_txt">Pabandykite brūkštelėti juostą vidun ekrano link</string>
+    <string name="ss_strings_welcome_introduction_txt">Pabandykite dukart bakstelėti ekrano šone esantį jutiklį</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Galite padalyti ekraną, kad peržiūrėtumėte dvi programas iš karto. Pasirinkite programą, kuri bus rodoma viršuje ir apačioje.
+Taip pat galite atidaryti kelių langų meniu naudodami optimizuotą šoną ekrano krašte."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Galite padalyti ekraną ir iš karto peržiūrėti dvi programas. Pasirinkite programas, kurios bus rodomos viršuje ir apačioje.
+Pirštu slinkite link ekrano krašto, kad atidarytumėte kelių langų meniu."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Keli langai</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 keli langai</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Ekrano šone esantys jutikliai palengvina įrenginio naudojimą viena ranka.
+Jie naudingi įv. atvejais, pvz., dukart bakstelėjus perž. opt. šono meniu, paslinkus žemyn grįžtama į ankst. ekr., o aukštyn –​ perž. kelių langų meniu."</string>
+    <string name="ss_strings_welcome_summary_txt">"Dukart bakstelėkite ekrano šone esantį jutiklį, kad būtų rodomos numatytos programos, atsižvelgiant į jūsų įrenginio naudojimą.
+
+Slyskite pirštu aukštyn ir žemyn, kad grįžtumėte į ankstesnį ekraną."</string>
+    <string name="ss_strings_welcome_title_txt">Optimizuotas šonas</string>
+    <string name="ss_strings_window_manager_launcher_txt">Lango valdymas</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">IŠJUNGTA</string>
+    <string name="v7_preference_on">ĮJUNGTA</string>
+</resources>

@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">"Navega fins a la pàgina d'inici"</string>
+    <string name="abc_action_bar_up_description">Navega cap amunt</string>
+    <string name="abc_action_menu_overflow_description">Més opcions</string>
+    <string name="abc_action_mode_done">Fet</string>
+    <string name="abc_activity_chooser_view_see_all">Mostra-ho tot</string>
+    <string name="abc_activitychooserview_choose_application">Selecciona una aplicació</string>
+    <string name="abc_capital_off">DESACTIVA</string>
+    <string name="abc_capital_on">ACTIVA</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Supr</string>
+    <string name="abc_menu_enter_shortcut_label">Retorn</string>
+    <string name="abc_menu_function_shortcut_label">Funció+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Maj+</string>
+    <string name="abc_menu_space_shortcut_label">Espai</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menú+</string>
+    <string name="abc_search_hint">Cerca…</string>
+    <string name="abc_searchview_description_clear">Esborra la consulta</string>
+    <string name="abc_searchview_description_query">Consulta de cerca</string>
+    <string name="abc_searchview_description_search">Cerca</string>
+    <string name="abc_searchview_description_submit">Envia la consulta</string>
+    <string name="abc_searchview_description_voice">Cerca per veu</string>
+    <string name="abc_shareactionprovider_share_with">Comparteix amb</string>
+    <string name="abc_shareactionprovider_share_with_application">Comparteix amb %s</string>
+    <string name="abc_toolbar_collapse_description">Replega</string>
+    <string name="accessibility_work_profile_app_description">%s de la feina</string>
+    <string name="bottomsheet_action_collapse">Replega</string>
+    <string name="bottomsheet_action_collapse_description">Replega el full inferior</string>
+    <string name="bottomsheet_action_expand">Desplega</string>
+    <string name="bottomsheet_action_expand_description">Desplega el full inferior</string>
+    <string name="bottomsheet_action_expand_halfway">Desplega fins a la meitat</string>
+    <string name="bottomsheet_action_half_expand_description">Desplega el full inferior fins a la meitat</string>
+    <string name="bottomsheet_drag_handle_content_description">Ansa per arrossegar</string>
+    <string name="bottomsheet_state_collapsed">Replegat</string>
+    <string name="bottomsheet_state_expanded">Desplegat</string>
+    <string name="bottomsheet_state_half_expanded">Desplegat fins a la meitat</string>
+    <string name="call_notification_answer_action">Respon</string>
+    <string name="call_notification_answer_video_action">Vídeo</string>
+    <string name="call_notification_decline_action">Rebutja</string>
+    <string name="call_notification_hang_up_action">Penja</string>
+    <string name="call_notification_incoming_text">Trucada entrant</string>
+    <string name="call_notification_ongoing_text">Trucada en curs</string>
+    <string name="call_notification_screening_text">"S'està filtrant una trucada entrant"</string>
+    <string name="character_counter_content_description">Caràcters introduïts: %1$d de %2$d</string>
+    <string name="character_counter_overflowed_content_description">"S'ha superat el límit de caràcters (%1$d de %2$d)"</string>
+    <string name="clear_text_end_icon_content_description">Esborra el text</string>
+    <string name="copy">Copia</string>
+    <string name="error_a11y_label">Error: no vàlid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="expand_button_title">Opcions avançades</string>
+    <string name="exposed_dropdown_menu_content_description">Mostra el menú desplegable</string>
+    <string name="icon_content_description">Icona del quadre de diàleg</string>
+    <string name="item_view_role_description">Tabulador</string>
+    <string name="m3_loading_indicator_content_description">"S'està carregant"</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menú de desbordament</string>
+    <string name="material_clock_toggle_content_description">Selecciona a. m. o p. m.</string>
+    <string name="material_hour_24h_suffix">%1$s hores</string>
+    <string name="material_hour_selection">"Seleccioneu l'hora"</string>
+    <string name="material_hour_suffix">%1$s en punt</string>
+    <string name="material_minute_selection">Selecciona els minuts</string>
+    <string name="material_minute_suffix">%1$s minuts</string>
+    <string name="material_slider_range_end">"Fi de l'interval"</string>
+    <string name="material_slider_range_start">"Inici de l'interval"</string>
+    <string name="material_slider_value">Valor</string>
+    <string name="material_timepicker_am">a. m.</string>
+    <string name="material_timepicker_clock_mode_description">"Canvia al mode de rellotge per introduir l'hora."</string>
+    <string name="material_timepicker_hour">Hora</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_pm">p. m.</string>
+    <string name="material_timepicker_select_time">"Selecció de l'hora"</string>
+    <string name="material_timepicker_text_input_mode_description">"Canvia al mode d'introducció de text per introduir l'hora."</string>
+    <string name="mtrl_badge_numberless_content_description">Notificació nova</string>
+    <string name="mtrl_checkbox_state_description_checked">Marcat</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Marcat parcialment</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Desmarcat</string>
+    <string name="mtrl_chip_close_icon_content_description">Suprimeix %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Més de %1$d notificacions noves</string>
+    <string name="mtrl_picker_a11y_next_month">Canvia al mes següent</string>
+    <string name="mtrl_picker_a11y_prev_month">Canvia al mes anterior</string>
+    <string name="mtrl_picker_announce_current_range_selection">"Selecció de la data d'inici: %1$s – Selecció de la data de finalització: %2$s"</string>
+    <string name="mtrl_picker_announce_current_selection">Selecció actual: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">cap</string>
+    <string name="mtrl_picker_cancel">Cancel·la</string>
+    <string name="mtrl_picker_confirm">D’acord</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Selecciona una data</string>
+    <string name="mtrl_picker_date_header_unselected">Data seleccionada</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Data de finalització: %1$s</string>
+    <string name="mtrl_picker_invalid_format">El format no és vàlid.</string>
+    <string name="mtrl_picker_invalid_format_example">Exemple: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Utilitza: %1$s</string>
+    <string name="mtrl_picker_invalid_range">"L'interval no és vàlid."</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">"Navega fins a l'any actual %1$d"</string>
+    <string name="mtrl_picker_navigate_to_year_description">"Canvia a l'any %1$d"</string>
+    <string name="mtrl_picker_out_of_range">"La data està fora de l'interval: %1$s"</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Visualització de calendari</string>
+    <string name="mtrl_picker_pane_title_year_view">"Visualització d'any"</string>
+    <string name="mtrl_picker_range_header_only_end_selected">"Data d'inici - %1$s"</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s - Data de finalització</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">Selecciona un interval</string>
+    <string name="mtrl_picker_range_header_unselected">"Data d'inici - Data de finalització"</string>
+    <string name="mtrl_picker_save">Desa</string>
+    <string name="mtrl_picker_start_date_description">"Data d'inici: %1$s"</string>
+    <string name="mtrl_picker_text_input_date_hint">Data</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Data de finalització</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">"Data d'inici"</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">Avui, dia %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">"Canvia al mode d'introducció de dades del calendari"</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Canvia a la visualització de calendari</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">"Canvia al mode d'introducció de text"</string>
+    <string name="mtrl_picker_toggle_to_year_selection">"Canvia a la visualització d'any"</string>
+    <string name="mtrl_timepicker_cancel">Cancel·la</string>
+    <string name="mtrl_timepicker_confirm">D’acord</string>
+    <string name="not_set">No definit</string>
+    <string name="password_toggle_content_description">Mostra la contrasenya</string>
+    <string name="preference_copied">"\"%1$s\" s'ha copiat al porta-retalls"</string>
+    <string name="search_menu_title">Cerca</string>
+    <string name="searchview_clear_text_content_description">Esborra el text</string>
+    <string name="searchview_navigation_content_description">Enrere</string>
+    <string name="settingslib_dismiss_button_content_description">Ignora</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">està replegat</string>
+    <string name="settingslib_expressive_expanded_state_expanded">completament desplegat</string>
+    <string name="settingslib_expressive_text_collapse">Replega</string>
+    <string name="settingslib_expressive_text_expand">Desplega</string>
+    <string name="settingslib_spinner_item_not_selected">no seleccionat</string>
+    <string name="settingslib_spinner_item_selected">seleccionat</string>
+    <string name="side_sheet_accessibility_pane_title">Panell lateral</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Feu lliscar el vostre dit per tornar a la pantalla anterior</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">"Aquí podeu ajustar amb detall la posició, la mida i l'opacitat de la barra. També podeu mantenir premuda directament la barra per moure-la."</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Conf. barra Sensor lateral</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Visualitzeu menús o funcions mitjançant la barra del Sensor lateral. Per defecte, si puntegeu dos cops, es mostrarà el menú del Sensor lateral, si llisqueu amunt, es mostrarà el menú de la finestra múltiple i si llisqueu avall, tornareu a la pantalla anterior. 
+Si manteniu premuda la barra i després l'arrossegueu, la podreu moure amunt i avall, o a qualsevol altra part de la pantalla."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Accediu fàcilment a funcions molt útils per mitjà dels gestos següents a la barra del Sensor lateral situada a la vora de la pantalla.
+- Puntejar dos cops: obre el menú del Sensor lateral
+- Lliscar amunt: obre el menú Finestres múltiples
+- Lliscar avall: pantalla anterior (retrocedir)
+
+Des del menú del Sensor lateral podeu obrir ràpidament les aplicacions, així com mostrar una altra aplicació en una finestra emergent per sobre de la pantalla principal.
+Podeu dividir la pantalla i mostrar dues aplicacions alhora fent només un o dos tocs des del menú Finestres múltiples."</string>
+    <string name="ss_sl_strings_guidance_txt">"La barra del Sensor lateral al costat de la pantalla permet utilitzar el dispositiu fàcilment amb una mà. Puntegeu dos cops perquè es mostrin les aplicacions previstes segons l'ús del dispositiu.
+
+Feu lliscar el dit a la barra del Sensor lateral per tornar a la pantalla anterior."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">"Amagueu la barra i inhabiliteu el sensor lateral per evitar operacions imprevistes mentre s'interactua amb la pantalla tàctil"</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Inhabil. sensor lateral tempor.</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestos]
+Podeu assignar accions a qualsevol dels tres gestos del sensor lateral (puntejar dos cops, fer lliscar amunt i fer lliscar avall). Per canviar-ho, aneu a la pantalla de paràmetres.
+
+[Finestres múltiples]
+Aquest nou menú us permet seleccionar dues aplicacions que es mostraran a la pantalla dividida. Podeu assignar aquesta característica a un gest del sensor lateral o afegir-hi una drecera a la pantalla Inici."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestos]
+Podeu assignar accions a qualsevol dels tres gestos del sensor lateral (puntejar dos cops, fer lliscar amunt i fer lliscar avall). Per canviar-ho, aneu a la pantalla de paràmetres.
+
+[21:9 Finestres múltiples]
+Aquest nou menú us permet seleccionar dues aplicacions que es mostraran a la pantalla dividida. Podeu assignar aquesta característica a un gest del sensor lateral o afegir-hi una drecera a la pantalla Inici."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Noves característiques del sensor lateral</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Puntegeu aquí per veure els detalls</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">"S'han afegit noves característiques"</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensibilitat de gest</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Llarga</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Curta</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Longitud</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Restableix els controls lliscants</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Mostra la barra del Sensor lateral</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Alta</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Baixa</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparència</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Alta</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Baixa</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">També podeu ajustar la guia de la posició tàctil mantenint-la premuda i arrossegant-la amunt i avall, o bé desplaçant-la a qualsevol altra part de la pantalla.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Ubicació</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Ample</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Estret</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Amplada</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Proveu de puntejar dos cops aquesta barra</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Dividiu pantalla perquè apareguin dues aplic. a la vegada. Selecc. aplic. que voleu que apareguin a meitat sup. i meitat inf. de pantalla.
+Podeu obrir menú per a finestra múltiple amb barra del Sensor lateral situada a un costat de pantalla."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Podeu mostrar dues aplicacions simult. dividint pantalla. Seleccioneu aplicacions que voleu que apareguin a meitat superior i inferior de pantalla. 
+Llisqueu dit cap a dalt a barra del Sensor lateral per obrir menú de finestres múltiples."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Per accedir fàcilment a funcions útils, puntegeu dues vegades o feu lliscar amunt o avall la barra del Sensor lateral situada a un lateral de la pantalla.
+
+El menú del Sensor lateral que s'obre quan puntegeu dues vegades la barra conté una llista d'icones d'aplicacions recomanades perquè pugueu obrir ràpidament les aplicacions."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Puntegeu dos cops la barra del Sensor lateral al costat de pantalla perquè apareguin aplic. previstes segons l'ús que feu de dispositiu.
+
+Feu lliscar el vostre dit a la barra del Sensor lateral per tornar a pantalla ant."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Part inferior de la finestra múltiple. Ara podeu seleccionar una aplicació perquè es mostri a la part inferior de la finestra múltiple.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Part superior de la finestra múltiple. Ara podeu seleccionar una aplicació perquè es mostri a la part superior de la finestra múltiple.</string>
+    <string name="ss_strings_active_side_subheader_txt">Costat actiu</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Triar aplicació/drecera</string>
+    <string name="ss_strings_add_app_txt">Afegeix una aplicació</string>
+    <string name="ss_strings_add_widget_txt">Afegeix un giny</string>
+    <string name="ss_strings_already_launched_toast">"L'aplicació ja està oberta"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"No hi ha cap aplicació/drecera assignada a aquest gest.
+
+Seleccioneu l'aplicació/drecera que s'assignarà a aquest gest a la pantalla següent."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplicació/drecera no disponible</string>
+    <string name="ss_strings_app_name_txt">Sensor lateral</string>
+    <string name="ss_strings_app_not_available_txt">Aquesta aplicació no està disponible</string>
+    <string name="ss_strings_assist_entry_txt">"Punteg. aquí per treure el màxim profit de l'Xperia"</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automàtica</string>
+    <string name="ss_strings_back_operation_summary_txt">Feu lliscar el vostre dit pel sensor al costat de la pantalla per tornar al tauler anterior</string>
+    <string name="ss_strings_back_operation_title_txt">Torna enrere</string>
+    <string name="ss_strings_button_activate_txt">Habilita</string>
+    <string name="ss_strings_configure_toucharea_description_txt">"El sensor lateral detecta automàticament les posicions que ha tocat l'usuari."</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">"Defineix una posició on el sensor lateral funcioni i com es detecta la posició que s'ha tocat"</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Configuració de la posició tàctil</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Voleu desactivar el sensor lateral?
+
+El podeu tornar a activar més tard als paràmetres."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Desactiva</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">El sensor lateral ha detectat diversos tocs dobles</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"El sensor lateral no està disponible.
+Habiliteu aquest paràmetre per tornar a utilitzar Sensor lateral."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Ja podeu utilitzar el sensor lateral</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Per utilitzar aquesta funció, a la pantalla següent, habiliteu Sensor lateral > \"Mostra sobre altres aplicacions\".</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Fins i tot quan la barra està amagada, podeu mostrar el menú des de les dreceres, com ara el Gestor de finestres de la pantalla inicial.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Utilitza la barra del Sensor lateral</string>
+    <string name="ss_strings_enabled_app_summary_txt">Podeu triar si amagueu o mostreu la barra del Sensor lateral per a cada aplicació</string>
+    <string name="ss_strings_enabled_app_title_txt">Triar aplics. que usen barra del Sensor lateral</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Tanqueu la finestra emergent i torneu-ho a provar</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Posició tàctil</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Res seleccionat</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Iniciar aplicació/drecera</string>
+    <string name="ss_strings_gesture_category_general_txt">General</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menú</string>
+    <string name="ss_strings_gesture_category_other_txt">Altres</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Drecera</string>
+    <string name="ss_strings_gesture_double_tap_txt">Puntejar dos cops</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Obre Canvi a finestra múltiple</string>
+    <string name="ss_strings_gesture_home_txt">Ves a la pantalla inicial</string>
+    <string name="ss_strings_gesture_last_used_app_txt">"Obre l'última aplicació utilitzada"</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Obre el menú de finestres múltiples</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Torna a la pantalla anterior</string>
+    <string name="ss_strings_gesture_none_txt">No facis res</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Obre el tauler de notificacions</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Habilita el Mode amb una mà</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Obre les aplicacions utilitzades recentment</string>
+    <string name="ss_strings_gesture_screenshot_txt">Fer una captura de pantalla</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Obre el menú del sensor lateral</string>
+    <string name="ss_strings_gesture_slide_down_txt">Fes lliscar avall</string>
+    <string name="ss_strings_gesture_slide_up_txt">Fes lliscar amunt</string>
+    <string name="ss_strings_gesture_summary_txt">Personalitzeu funcions útils que es poden activar amb gestos. Per exemple, podeu fer captures de pantalla o obrir aplicacions amb una sola acció.</string>
+    <string name="ss_strings_gesture_title_txt">Assignacions de funció de gestos</string>
+    <string name="ss_strings_guidance_entry_txt">Punt. aquí per a més info. sobre sensor lat.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">"Els sensors als costats de la pantalla fan que sigui fàcil utilitzar el dispositiu amb una mà. Per defecte, si puntegeu dos cops, es mostraran les aplicacions previstes segons l'ús del dispositiu; si llisqueu a dalt, canviareu al mode de finestra múltiple; i si llisqueu avall, tornareu a la pantalla anterior."</string>
+    <string name="ss_strings_guidance_txt">"Els sensors al costat de la pantalla permeten utilitzar el dispositiu més fàcilment amb una mà. Puntegeu dos cops perquè es mostrin les aplicacions previstes segons l'ús del vostre dispositiu.
+
+Llisqueu el dit cap a dalt o avall per tornar a la pantalla anterior."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">"Per tornar a consultar aquesta guia en qualsevol moment, aneu a Configuració > Operabilitat i visualització > Guies d'ús de multitasca"</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">"Per tornar a consultar aquesta guia en qualsevol moment, aneu a Configuració > Aparença > Guies d'ús de multitasca"</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Vegeu descripcions de les funcions de pantalla dividida i Sensor lateral</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Vegeu descripcions de les funcions de pantalla dividida, finestra emergent i Sensor lateral</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">"Guies d'ús de multitasca"</string>
+    <string name="ss_strings_guide_top_title_txt">Guies de multitasca</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Podeu controlar la configuració dels auriculars directament des del menú Sensor lateral.</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">"Afegeix controls d'auriculars"</string>
+    <string name="ss_strings_hpc_notification_content_txt">Podeu controlar la configuració dels auriculars directament des del menú Sensor lateral.</string>
+    <string name="ss_strings_hpc_notification_title_txt">"Ajusteu fàcilment configuració d'auriculars"</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Activeu el Sensor lateral a la pantalla següent</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">AFEGEIX</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Voleu afegir aquí un tauler de control per als auriculars?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">"Aquesta opció permet l'utilització del sensor lateral a la pantalla per a situacions com quan la vora del dispositiu està tapada per una funda"</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Utilitza a la vora interior de la pantalla</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Punt. aquí per millorar precis. predicció aplic.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">"Permet l'accés de les dades d'ubicació per millorar la precisió de la predicció de les aplicacions que es mostraran al menú Sensor lateral"</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Millora la precisió de la predicció</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Habilita el sensor lateral a la pantalla de bloqueig</string>
+    <string name="ss_strings_lockscreen_txt">Mostra el menú del sensor lateral a la pantalla de bloqueig</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lenta</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Molt lenta</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Per defecte</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Ràpid</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Seleccioneu una opció més ràpida per reduir el temps necessari per puntejar i mantenir premut abans de poder moure la barra o la icona flotant</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Velocitat de lliscament</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Missatge emergent i principal</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Apte per a operacions ràpides i temporals.
+Podeu iniciar una finestra emergent maximitzada des d'una notificació, com en el cas següent:
+1. Mentre consulteu un navegador a la pantalla principal, rebeu una notificació de correu electrònic.
+2. Inicieu l'aplicació de correu electrònic en una finestra emergent.
+3. Llegiu el correu electrònic i el responeu.
+4. Tanqueu la finestra emergent i la pantalla principal recupera el seu estat original.
+
+*Al pas 1, si utilitzeu dues aplicacions en una pantalla dividida, com ara un vídeo o un navegador, l'estat de les dues aplicacions es conservarà quan torneu a la pantalla principal al pas 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Totes les aplicacions</string>
+    <string name="ss_strings_menu_more_apps_txt">Més aplicacions</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Finestres múltiples</string>
+    <string name="ss_strings_menu_not_available_txt">El menú del sensor lateral no es pot utilitzar ara</string>
+    <string name="ss_strings_menu_notification_txt">Notificac.</string>
+    <string name="ss_strings_menu_onehand_txt">Mode amb una mà</string>
+    <string name="ss_strings_menu_screenshot_txt">Fes captura pantalla</string>
+    <string name="ss_strings_menu_settings_txt">Avançada</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Afegeix un parell</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">No hi ha cap aplicació seleccionada</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Inferior</string>
+    <string name="ss_strings_multi_window_cancel_txt">Surt menú fin. múlt.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">"Apareixeran tres parelles d'aplicacions al menú de finestres múltiples. Podeu crear les parelles vosaltres mateixos. D'aquestes tres, les parelles que no creeu es recomanaran mitjançant les finestres múltiples segons l'ús de l'aplicació."</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">"Podeu crear dreceres a les parelles d'aplicacions que feu servir sovint. Apareixeran al menú de finestres múltiples."</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Paràmetres de parelles</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">"És una drecera al menú de finestres múltiples. Com aquest menú és una de les funcions del sensor lateral, el sensor lateral ha d'estar habilitat als paràmetres per poder utilitzar-lo."</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Vés a Paràmetres</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Finestres múltiples</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Finestres múltiples</string>
+    <string name="ss_strings_multi_window_done_txt">Desa</string>
+    <string name="ss_strings_multi_window_launcher_txt">Finestres múltiples</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Finestres múltiples</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Canvia</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">"Selecció d'aplicació"</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Podeu configurar com a parella dues de les vostres aplicacions favorites per obrir-les alhora amb un únic toc</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menú de la finestra múltiple</string>
+    <string name="ss_strings_multi_window_not_available_txt">"No es pot utilitzar aquesta funció mentre s'està utilitzant %s"</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Voleu suprimir el(s) parell(s) seleccionat(s) del menú de la finestra múltiple?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Supressió del(s) parell(s)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menú Sensor lat.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Selecc. apl. que es mostrarà a finestra inf.</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Selecc. aplic. que es mostrarà a finestra sup.</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Canvia de finestra</string>
+    <string name="ss_strings_multi_window_swap_txt">Canvia de finestra</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Finestres múltiples</string>
+    <string name="ss_strings_multi_window_top_app_txt">Superior</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Podeu dividir la pantalla per visualitzar i controlar dues aplicacions alhora.
+Per exemple, gràcies a la pantalla alta, podeu mirar un vídeo horitzontal a la part superior de la pantalla mentre us desplaceu per una pàgina web de mida real a la part inferior.
+
+*És possible que algunes aplicacions no admetin la pantalla dividida"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Més quant a la pantalla dividida (Finestres múltiples)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Gràcies a la pantalla alta és possible visualitzar dues aplicacions alhora</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Pantalla dividida (finestres múltiples)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Les aplicacions recomanades es mostren igual que el menú del Sensor lateral per tal que pugueu iniciar ràpidament dues aplicacions en una pantalla dividida.
+Si puntegeu el quadre situat al costat del menú i, a continuació, puntegeu la icona d'una aplicació, podeu especificar quines aplicacions voleu que es mostrin a la part superior i inferior."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Més informació quant al menú del Sensor lateral i el menú Finestres múltiples.</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menú Finestres múltiples</string>
+    <string name="ss_strings_mute_dialog_title_txt">Silencia la barra del Sensor lateral</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Podeu triar si amagueu la barra del Sensor lateral a algunes aplicacions perquè sigui més fàcil enfocar l'aplicació o navegar-hi.
+
+Per amagar el Sensor lateral quan utilitzeu una aplicació, desactiveu el commutador corresponent a l'aplicació de la llista de la pantalla següent."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Per canviar aquesta configuració en qualsevol moment, aneu a Configuració > Pantalla > Sensor lateral > Triar aplics. que usen barra del Sensor lateral</string>
+    <string name="ss_strings_mute_title_txt">Silencia sensor lat.</string>
+    <string name="ss_strings_not_available_landscape_txt">Per utilitzar-ho al Mode horitzontal, primer llanceu-ho al Mode vertical</string>
+    <string name="ss_strings_notification_content_txt">Toqueu aquí per saber-ne més</string>
+    <string name="ss_strings_notification_entry_txt">"Instruccions d'ús del sensor lateral"</string>
+    <string name="ss_strings_notification_title_txt">Utilitzeu el vostre dispositiu amb una mà</string>
+    <string name="ss_strings_onehand_not_available_txt">El mode amb una mà no està disponible ara</string>
+    <string name="ss_strings_onehand_off_toast_txt">Per utilitzar el Mode amb una mà, activeu-lo a la Pantalla</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Per defecte</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lenta</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Molt lenta</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Ajusta la velocitat quan es punteja dos cops</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Velocitat en fer doble clic</string>
+    <string name="ss_strings_parameter_slide_default_txt">Per defecte</string>
+    <string name="ss_strings_parameter_slide_long_txt">Llarga</string>
+    <string name="ss_strings_parameter_slide_short_txt">Curta</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Ajusta la longitud del gest que llisca amunt/avall</string>
+    <string name="ss_strings_parameter_slide_title_txt">Longitud del lliscament</string>
+    <string name="ss_strings_parameter_summary_txt">"Ajusta la velocitat d'entrada i la longitud de lliscament del gest"</string>
+    <string name="ss_strings_parameter_title_txt">Sensibilitat</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Més quant a les finestres emergents</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Podeu visualitzar i utilitzar una altra aplicació en una finestra superposada a la pantalla principal.</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Finestra emergent</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (no instal·lat)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Voleu suprimir les aplicacions seleccionades del menú del sensor lateral?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Suprimeix aplicacions</string>
+    <string name="ss_strings_remove_txt">Suprimeix</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Voleu suprimir els ginys seleccionats del menú de %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Suprimeix ginys</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Les 8 millors aplicacions/dreceres pronosticades en funció de l'ús del dispositiu es mostren al menú del Sensor lateral.
+Si voleu que es mostrin les vostres aplicacions/dreceres preferides, podeu afegir-les manualment a la llista següent. El nombre màxim d'elements és 12, però en podeu afegir més mitjançant la funció Recomanat."</string>
+    <string name="ss_strings_select_app_description_txt">"El menú Sensor lateral mostra automàticament 8 prediccions d'aplicacions segons l'ús que es fa del dispositiu. També podeu seleccionar les aplicacions que preferiu. Si el nombre d'aplicacions seleccionades és inferior a 8, Sensor lateral suggerirà la resta."</string>
+    <string name="ss_strings_select_app_txt">Selecc. aplic. que es mostraran</string>
+    <string name="ss_strings_select_widget_description_txt">"Podeu afegir, suprimir o canviar l'ordre de tots els ginys que voleu que es mostrin al menú Sensor lateral."</string>
+    <string name="ss_strings_select_widget_txt">Selecció de ginys</string>
+    <string name="ss_strings_settings_off_txt">Desactivada</string>
+    <string name="ss_strings_settings_on_txt">Activada</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Seleccioneu les dreceres que es mostraran al menú del Sensor lateral</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Recomanat</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">"És una drecera al menú Sensor lateral. El sensor lateral ha d'estar habilitat als paràmetres per poder utilitzar-lo."</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sensor lateral</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sensor lateral</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Personalitzeu quines aplicacions de la pantalla (pantalla completa) es mostren</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menú del sensor lateral</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s no es pot utilitzar amb la finestra múltiple</string>
+    <string name="ss_strings_side_sense_not_available_txt">Aquesta característica no es pot utilitzar ara</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Puntegeu quadre per triar aplic. a iniciar</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Trieu aplicació per iniciar en finestra emergent</string>
+    <string name="ss_strings_side_sense_turned_off_txt">"El sensor lateral s'ha desactivat"</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Per accedir als menús i funcions, puntegeu dues vegades o feu lliscar amunt o avall la vora de la pantalla.
+Fins i tot mentre utilitzeu una aplicació, podeu realitzar de manera ràpida i fàcil aquests gestos amb una mà, sense necessitat de tornar a la Pantalla inicial.
+
+- Puntejar dos cops: obre el menú del Sensor lateral
+- Lliscar amunt: obre el menú Finestres múltiples
+- Lliscar avall: pantalla anterior (retrocedir)
+Podeu personalitzar l'acció assignada a cada gest."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Per accedir als menús i funcions, puntegeu dues vegades o feu lliscar amunt o avall la barra situada a un lateral de la pantalla.
+Fins i tot mentre utilitzeu una aplicació, podeu realitzar de manera ràpida i fàcil aquests gestos amb una mà, sense necessitat de tornar a la Pantalla inicial.
+
+- Puntejar dos cops: obre el menú del Sensor lateral
+- Lliscar amunt: obre el menú Finestres múltiples
+- Lliscar avall: pantalla anterior (retrocedir)
+Podeu personalitzar l'acció assignada a cada gest.
+
+*Per canviar la posició de la barra, manteniu-la premuda i després moveu-la. A més, si desplaceu la barra cap al centre de la pantalla, es transformarà en un cercle que podeu col·locar on vulgueu. Podeu interaccionar amb el cercle mitjançant els gestos de més amunt, que continuaran realitzant les mateixes accions que tenen assignades."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">"Mostra la guia d'ús del sensor lateral"</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Més informació quant al menú del Sensor lateral</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Per accedir als menús i funcions, puntegeu dues vegades o feu lliscar amunt o avall la vora de la pantalla</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Per accedir als menús i funcions, puntegeu dues vegades o feu lliscar amunt o avall la barra situada a un lateral de la pantalla</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">"Les aplicacions recomanades es mostren segons el vostre historial d'ús per tal que pugueu iniciar ràpidament una aplicació. També podeu mostrar les notificacions i obrir funcions com ara el Mode amb una mà."</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Les aplicacions recomanades es mostren segons el vostre historial d'ús per tal que pugueu iniciar ràpidament una aplicació.
+A més d'iniciar aplicacions en pantalla completa, també podeu iniciar una altra aplicació en una finestra emergent superposada a una altra aplicació."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Canviar la configuració del Sensor lateral</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Podeu accedir als menús i a les funcions pràctiques en qualsevol moment amb una única acció</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Personalització de menús</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Gestor de finestres (menús)</string>
+    <string name="ss_strings_subheader_txt">Gestos</string>
+    <string name="ss_strings_toucharea_height_max_txt">Llarga</string>
+    <string name="ss_strings_toucharea_height_min_txt">Curta</string>
+    <string name="ss_strings_toucharea_height_txt">Longitud</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Restableix els controls lliscants</string>
+    <string name="ss_strings_toucharea_summary_both_txt">a ambdós costats</string>
+    <string name="ss_strings_toucharea_summary_left_txt">"a l'esquerra"</string>
+    <string name="ss_strings_toucharea_summary_right_txt">a la dreta</string>
+    <string name="ss_strings_toucharea_title_txt">Part habilitada</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Alta</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Baixa</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">"Ajusteu la transparència d'una guia que indiqui la posició tàctil del sensor lateral"</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparència</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Alta</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Baixa</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Ubicació</string>
+    <string name="ss_strings_transform_popup_title_txt">Finestra emergent</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Puntegeu dos cops una mica més lent</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Puntegeu dos cops una mica més ràpid</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Puntegeu dos cops al mateix lloc</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Proveu de puntejar dos cops</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"A la pàgina següent podeu practicar com puntejar dos cops.
+Per obrir el menú del sensor lateral des de qualsevol pantalla, puntegeu dos cops la vora de la pantalla, canvieu d'aplicacions sense tornar a la pantalla d'inici, i molt més."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Puntejar dos cops</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Surt del tutorial</string>
+    <string name="ss_strings_tutorial_finish_text_txt">També podeu canviar la velocitat del doble punteig i la durada del lliscament als paràmetres.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Heu completat totes les lliçons</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Per practicar com utilitzar el sensor lateral, puntegeu dos cops o llisqueu el dit per la vora esquerra o dreta de la pantalla.
+Nota: Això és un tutorial i el menú del sensor lateral i les altres característiques no s'activaran."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">"Provem d'utilitzar el sensor lateral"</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Finalitza la lliçó</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Toqueu la vora de la pantalla, no la vora del dispositiu.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Toqueu una mica més a prop de la vora del dispositiu</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Per tornar a practicar, tanqueu i torneu a obrir aquesta pantalla.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Felicitats!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Lliçó següent</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Veureu on ha detectat el sensor lateral el vostre contacte.
+Utilitzeu la vora de la pantalla."</string>
+    <string name="ss_strings_tutorial_next_txt">Següent</string>
+    <string name="ss_strings_tutorial_previous_txt">Anterior</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Practiqueu com puntejar dos cops en aquesta lliçó</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Practiqueu com lliscar avall en aquesta lliçó</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Practiqueu com lliscar amunt en aquesta lliçó</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Proveu de lliscar avall</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Finalment, proveu de lliscar avall.
+En fer-ho, podeu tornar fàcilment a la pantalla anterior amb el sensor lateral, fins i tot quan el dit no pot arribar al botó Enrere."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Fes lliscar avall</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Llisqueu el dit una mica més lluny</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Llisqueu el dit una mica més lent</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Proveu de lliscar amunt</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"A la pàgina següent podeu practicar com lliscar amunt.
+Aquesta funció mostra el menú de finestra múltiple, que es pot obrir des de qualsevol pantalla mitjançant el sensor lateral."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Fes lliscar amunt</string>
+    <string name="ss_strings_tutorial_start_txt">PROVA TUT. SENSOR LAT.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Prova ara</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">"Per xatejar amb els amics o consultar les xarxes socials mentre jugueu, podeu iniciar una finestra emergent des del menú Optimitzador de jocs. Hi haurà disponibles funcions exclusives de l'Optimitzador de jocs."</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">"Iniciar des de l'Optimitzador de jocs"</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Al menú Finestres múltiples que es mostra quan feu lliscar amunt la vora de la pantalla, només heu de puntejar dues vegades per iniciar ràpidament dues aplicacions a la pantalla dividida.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Al menú Finestres múltiples que es mostra quan feu lliscar amunt la barra del Sensor lateral, només heu de puntejar dues vegades per iniciar ràpidament dues aplicacions a la pantalla dividida.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Activar la pantalla dividida des del menú Finestres múltiples</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Podeu seleccionar intuïtivament aplicacions per a les finestres superior i inferior des de les targetes d'aplicacions recomanades. Les aplicacions que es mostren estan recomanades segons el vostre historial d'ús.
+
+Utilitzeu els mètodes següents per visualitzar el Canvi a finestra múltiple:
+- Puntegeu la icona del Canvi a finestra múltiple de la part inferior de la pantalla Aplicacions recents
+- Puntegeu la icona del Canvi a finestra múltiple que apareix després de puntejar la vora entre les finestres superior i inferior de la pantalla dividida"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Activar la pantalla dividida des del Canvi a finestra múltiple</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Podeu especificar una aplicació a la pantalla Aplicacions recents per iniciar-la en una finestra emergent de mida ajustable.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Iniciar des de la pantalla Aplicacions recents</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Podeu iniciar una aplicació en una finestra emergent de mida ajustable des del menú del Sensor lateral.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Iniciar des del menú del Sensor lateral</string>
+    <string name="ss_strings_welcome_button_txt">Inicia</string>
+    <string name="ss_strings_welcome_introduction_txt">Proveu de puntejar dos cops el sensor al costat de la pantalla</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Podeu dividir pantalla per veure dues aplicacions a la vegada. Selecc. aplicació perquè aparegui a la part superior i una altra a la inferior.
+També podeu obrir un menú per a Finestres múltiples mitjançant sensor lateral a la vora de pantalla."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Podeu dividir la pantalla i veure dues aplicacions a la vegada. Seleccioneu les aplicacions que apareixeran a la part superior i a la part inferior.
+Llisqueu el dit amunt a la vora de la pantalla per obrir el menú de finestra múltiple."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Finestres múltiples</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Finestres múltiples</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Els sensors al costat de pant. fan que sigui fàcil utilitzar disp. amb una mà.
+Aquesta caract. funciona de moltes maneres. Podeu punt. dos cops per veure menú sensor lat., lliscar avall per tornar a pant. ant. o lliscar a dalt per veure menú finestra múlt."</string>
+    <string name="ss_strings_welcome_summary_txt">"Puntegeu dos cops el sensor al costat de la pantalla per veure les aplicacions previstes segons l'ús del vostre dispositiu.
+
+Feu lliscar el vostre dit a dalt i avall per tornar a la pantalla anterior."</string>
+    <string name="ss_strings_welcome_title_txt">Sensor lateral</string>
+    <string name="ss_strings_window_manager_launcher_txt">Gestor de finestres</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">DESACTIVAT</string>
+    <string name="v7_preference_on">ACTIVAT</string>
+</resources>

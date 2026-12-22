@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Naviger hjem</string>
+    <string name="abc_action_bar_up_description">Gå opp</string>
+    <string name="abc_action_menu_overflow_description">Flere alternativer</string>
+    <string name="abc_action_mode_done">Ferdig</string>
+    <string name="abc_activity_chooser_view_see_all">Se alle</string>
+    <string name="abc_activitychooserview_choose_application">Velg en app</string>
+    <string name="abc_capital_off">AV</string>
+    <string name="abc_capital_on">PÅ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">slett</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Funksjon+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">mellomrom</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Meny+</string>
+    <string name="abc_search_hint">Søk</string>
+    <string name="abc_searchview_description_clear">Slett søket</string>
+    <string name="abc_searchview_description_query">Søkeord</string>
+    <string name="abc_searchview_description_search">Søk</string>
+    <string name="abc_searchview_description_submit">Utfør søket</string>
+    <string name="abc_searchview_description_voice">Talesøk</string>
+    <string name="abc_shareactionprovider_share_with">Del med</string>
+    <string name="abc_shareactionprovider_share_with_application">Del med %s</string>
+    <string name="abc_toolbar_collapse_description">Skjul</string>
+    <string name="accessibility_work_profile_app_description">%s for jobb</string>
+    <string name="bottomsheet_action_collapse">Skjul</string>
+    <string name="bottomsheet_action_collapse_description">Skjul feltet nederst</string>
+    <string name="bottomsheet_action_expand">Vis</string>
+    <string name="bottomsheet_action_expand_description">Vis feltet nederst</string>
+    <string name="bottomsheet_action_expand_halfway">Vis halve feltet nederst</string>
+    <string name="bottomsheet_action_half_expand_description">Vis halvparten av feltet nederst</string>
+    <string name="bottomsheet_drag_handle_content_description">Håndtak</string>
+    <string name="bottomsheet_state_collapsed">Skjult</string>
+    <string name="bottomsheet_state_expanded">Vises</string>
+    <string name="bottomsheet_state_half_expanded">Vises halvveis</string>
+    <string name="call_notification_answer_action">Svar</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Avvis</string>
+    <string name="call_notification_hang_up_action">Legg på</string>
+    <string name="call_notification_incoming_text">Innkommende anrop</string>
+    <string name="call_notification_ongoing_text">Pågående samtale</string>
+    <string name="call_notification_screening_text">Filtrerer et innkommende anrop</string>
+    <string name="character_counter_content_description">%1$d av %2$d tegn er skrevet inn</string>
+    <string name="character_counter_overflowed_content_description">Tegngrensen er overskredet – %1$d av %2$d</string>
+    <string name="clear_text_end_icon_content_description">Fjern teksten</string>
+    <string name="copy">Kopiér</string>
+    <string name="error_a11y_label">Feil: ugyldig</string>
+    <string name="error_icon_content_description">Feil</string>
+    <string name="expand_button_title">Avansert</string>
+    <string name="exposed_dropdown_menu_content_description">Vis rullegardinmenyen</string>
+    <string name="icon_content_description">Dialogboksikon</string>
+    <string name="item_view_role_description">Fane</string>
+    <string name="m3_loading_indicator_content_description">Laster inn</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Overflytsmeny</string>
+    <string name="material_clock_toggle_content_description">Velg AM eller PM</string>
+    <string name="material_hour_24h_suffix">%1$s timer</string>
+    <string name="material_hour_selection">Velg time</string>
+    <string name="material_hour_suffix">%1$s null-null</string>
+    <string name="material_minute_selection">Angi minutter</string>
+    <string name="material_minute_suffix">%1$s minutter</string>
+    <string name="material_slider_range_end">Områdeslutt</string>
+    <string name="material_slider_range_start">Områdestart</string>
+    <string name="material_slider_value">Verdi</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Bytt til klokkemodus for tidsinndata.</string>
+    <string name="material_timepicker_hour">Time</string>
+    <string name="material_timepicker_minute">Minutt</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Velg tidspunkt</string>
+    <string name="material_timepicker_text_input_mode_description">Bytt til tekstinndatamodus for tidsinndata.</string>
+    <string name="mtrl_badge_numberless_content_description">Nytt varsel</string>
+    <string name="mtrl_checkbox_state_description_checked">Avmerket</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Delvis avmerket</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ikke avmerket</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjern %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Flere enn %1$d nye varsler</string>
+    <string name="mtrl_picker_a11y_next_month">Endre til neste måned</string>
+    <string name="mtrl_picker_a11y_prev_month">Endre til forrige måned</string>
+    <string name="mtrl_picker_announce_current_range_selection">Valg av startdato: %1$s – Valg av sluttdato: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Gjeldende valg: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ingen</string>
+    <string name="mtrl_picker_cancel">Avbryt</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Velg dato</string>
+    <string name="mtrl_picker_date_header_unselected">Valgt dato</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Sluttdato %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ugyldig format.</string>
+    <string name="mtrl_picker_invalid_format_example">Eksempel: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Bruk: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ugyldig område.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Gå til dette året %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Naviger til år %1$d</string>
+    <string name="mtrl_picker_out_of_range">Utenfor rekkevidde: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendervisning</string>
+    <string name="mtrl_picker_pane_title_year_view">Årsvisning</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Startdato – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–Sluttdato</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Velg periode</string>
+    <string name="mtrl_picker_range_header_unselected">Startdato – Sluttdato</string>
+    <string name="mtrl_picker_save">Lagre</string>
+    <string name="mtrl_picker_start_date_description">Startdato %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dato</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Sluttdato</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Startdato</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">å</string>
+    <string name="mtrl_picker_today_description">I dag %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Bytt til kalenderinndatamodus</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Bytt til kalendervisning</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Bytt til tekstinndatamodus</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Bytt til årsvisning</string>
+    <string name="mtrl_timepicker_cancel">Avbryt</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Ikke angitt</string>
+    <string name="password_toggle_content_description">Vis passordet</string>
+    <string name="preference_copied">«%1$s» er kopiert til utklippstavlen.</string>
+    <string name="search_menu_title">Søk</string>
+    <string name="searchview_clear_text_content_description">Fjern teksten</string>
+    <string name="searchview_navigation_content_description">Tilbake</string>
+    <string name="settingslib_dismiss_button_content_description">Lukk</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">skjules</string>
+    <string name="settingslib_expressive_expanded_state_expanded">vises helt</string>
+    <string name="settingslib_expressive_text_collapse">Skjul</string>
+    <string name="settingslib_expressive_text_expand">Vis</string>
+    <string name="settingslib_spinner_item_not_selected">ikke valgt</string>
+    <string name="settingslib_spinner_item_selected">valgt</string>
+    <string name="side_sheet_accessibility_pane_title">Sideark</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Skyv fingeren for å gå tilbake til det forrige skjermbildet</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Her kan du finjustere posisjonen, størrelsen og opasiteten til linjen. Du kan også flytte linjen ved å trykke og holde på den.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfigurer Sidesans-linjen</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Se menyer eller funksjoner med Sidesans-linjen. Dobbelttrykk for å vise Sidesans-menyen, skyv opp for å se Flervindusmenyen, og skyv ned for å gå tilbake til forrige skjermbilde. 
+Når du trykker og holder på linjen og drar den, kan du flytte den opp og ned eller rundt om på skjermen."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Få tilgang til nyttige funksjoner kjapt ved å bruke bevegelsene nedenfor på Sidesans-linjen på kanten av skjermen.
+- Dobbelttrykk: Åpne Sidesans-menyen
+- Skyv opp: Åpne Flervindu-menyen
+- Skyv ned: Forrige skjerm (gå tilbake)
+
+Med Sidesans-menyen kan du åpne apper kjapt og vise andre apper i popup-vinduer over hovedskjermen.
+Du kan dele skjermen og vise to apper samtidig med bare ett eller to trykk fra Flervindu-menyen."</string>
+    <string name="ss_sl_strings_guidance_txt">"Sidesans-linjen på siden av skjermen gjør det enklere å bruke enheten med én hånd. Dobbelttrykk for å vise forutsette apper basert på bruk av enheten.
+
+Skyv fingeren på Sidesans-linjen for å gå tilbake til forrige skjermbilde."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Skjul linjen og deaktiver Sidesans for å hindre utilsiktet betjening når du samhandler med berøringsskjermen</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Deaktiver Sidesans midlertidig</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Bevegelser]
+Du kan tilordne handlinger til de tre Sidesans-bevegelsene (dobbelttrykking, skyve opp og skyve ned). Gå til innstillingsskjermen for å endre dette.
+
+[Flervindu]
+I denne nye menyen kan du velge to apper som skal vises på den delte skjermen. Du kan tilordne denne funksjonen til en Sidesans-bevegelse eller legge til en snarvei til den på startskjermen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Bevegelser]
+Du kan tilordne handlinger til de tre Sidesans-bevegelsene (dobbelttrykking, skyve opp og skyve ned). Gå til innstillingsskjermen for å endre dette.
+
+[21:9 flervindu]
+I denne nye menyen kan du velge to apper som skal vises på den delte skjermen. Du kan tilordne denne funksjonen til en Sidesans-bevegelse eller legge til en snarvei til den på startskjermen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nye Sidesans-funksjoner</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Trykk her for å vise detaljene</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Ingen nye funksjoner lagt til</string>
+    <string name="ss_sl_strings_parameter_title_txt">Følsomhet for bevegelser</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Lengde</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Tilbakestill glidebrytere</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Vis Sidesans-linjen</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Høy</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Lav</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Gjennomsiktighet</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Høy</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Lav</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Du kan også justere berøringsposisjonsfeltet ved å berøre og holde det nede, og deretter dra det opp eller ned, eller flytte det dit du vil ha det på skjermen.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Posisjon</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Bred</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Smal</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Bredde</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Forsøk å dobbelttrykke på denne linjen</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Du kan vise to apper samtidig ved å dele opp skjermen. Velg appene du vill vise nederst og øverst på skjermen.
+Du kan åpne en meny for flervindu ved å bruke Sidesans-linjen på siden av skjermen."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Du kan vise to apper samtidig ved å dele opp skjermen. Velg appene du vil vise på øvre og nedre del av skjermen. 
+Skyv fingeren opp langs Sidesans-linjen for å åpne Flervindu-menyen."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Du kan få tilgang til nyttige funksjoner ved å dobbelttrykke eller skyve opp og ned på Sidesans-linjen på kanten av skjermen.
+
+Sidesans-menyen som åpnes når du dobbelttrykker på linjen, inneholder en liste over ikoner av anbefalte apper slik at du kan åpne apper raskt."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Dobbelttrykk på Sidesans-linjen på siden av skjermen for å vise forutsette apper basert på bruk av enheten.
+
+Skyv fingeren på Sidesans-linjen for å gå tilbake til forrige skjermbilde."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Nedre del av Flervindu. Du kan nå velge en app som skal vises i nedre del av Flervindu.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Øvre del av Flervindu. Du kan nå velge en app som skal vises i øvre del av Flervindu.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktiv side</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Vel app/snarvei</string>
+    <string name="ss_strings_add_app_txt">Legg til en app</string>
+    <string name="ss_strings_add_widget_txt">Legg til en modul</string>
+    <string name="ss_strings_already_launched_toast">Appen er allerede åpen</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Det er ikke tilordnet noen app/snarvei til denne bevegelsen.
+
+Velg en app/snarvei du vil tilordne til denne bevegelsen på neste skjerm."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">App/snarvei er ikke tilgjengelig</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Appstart-menyen</string>
+    <string name="ss_strings_app_launcher_menu_txt">Appstart-menyen</string>
+    <string name="ss_strings_app_launcher_txt">Appstart</string>
+    <string name="ss_strings_app_name_txt">Sidesans</string>
+    <string name="ss_strings_app_not_available_txt">Denne appen er ikke tilgjengelig</string>
+    <string name="ss_strings_assist_entry_txt">Trykk her for å få mest ut av Xperia-enheten din</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatisk</string>
+    <string name="ss_strings_back_operation_summary_txt">Skyv fingeren langs sensoren på siden av skjermen for å gå tilbake til forrige rute</string>
+    <string name="ss_strings_back_operation_title_txt">Gå tilbake</string>
+    <string name="ss_strings_button_activate_txt">Aktiver</string>
+    <string name="ss_strings_button_later_txt">Senere</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Sidesans registrerer automatisk posisjoner som berøres av en bruker</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Angi en posisjon der Sidesans fungerer og hvordan berøringen registreres</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurer berøringsposisjon</string>
+    <string name="ss_strings_customization_settings_txt">Tilpasning av Sidesans</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Rotér automatisk</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Kontrollpanelet lar deg raskt endre eller sjekke statusen til de mest brukte innstillingene dine.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Ekstra dimmet</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lommelykt</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobildata</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Skjermdump</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Sveip ed på linjen: Gå tilbake</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Sveip opp på linjen: Åpne appstartmenyen</string>
+    <string name="ss_strings_dashboard_txt">Kontrollpanel</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wifi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Vil du slå av Sidesans?
+
+Du kan slå det på igjen senere i innstillingene."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Slå av</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sidesans har registrert gjentatt dobbeltrykking</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Bruk Kontrollpanel</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Om du ønsker å slå av og på nettverket hurtig, kan du dra Sidesans-linjen innover mot skjermen for enkelt å vise kontrollpanelet med én hånd.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Du kan endre bevegelsesfunksjonstilordninger i innstillingene.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Kontrollpanel er tilgjengelig</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Du kan endre hvilke handlinger som er tilordnet hvilke bevegelser fra innstillingene.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Du får tilgang til menyer og praktiske funksjoner når som helst med en enkelt handling gjennom å utføre bevegelser (sveip innover mot skjermen / sveip opp / sveip ned) på sidesans-linjen på kanten av skjermen.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Sidesans-linjen er tilgjengelig</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sidesans er for øyeblikket ikke tilgjengelig.
+Aktiver denne innstillingen for å bruke Sidesans igjen."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Nå kan du bruke Sidesans</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">For å bruke denne funksjonen, aktiveres «Sidesans» > «Vis over andre apper» på neste skjerm.</string>
+    <string name="ss_strings_do_not_show_again_txt">Ikke vis igjen</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Dobbelttrykk på menylinjen for å maksimere popup-vinduet eller gjenopprette det til sin opprinnelige størrelse.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Selv om linjen er skjult, kan du åpne menyen fra snarveier som Appstart på startskjermen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Selv om linjen er skjult, kan du åpne menyen fra snarveier som Vindusbehandling på startskjermen.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Bruk Sidesans-linjen</string>
+    <string name="ss_strings_enabled_app_summary_txt">Du kan velge om Sidesans-linjen skal vises eller skjules for hver app</string>
+    <string name="ss_strings_enabled_app_title_txt">Velg apper som bruker Sidesans-linjen</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Lukk popup-vinduet, og prøv igjen</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Berøringsposisjon</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuell</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ingenting er valgt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Åpne app/snarvei</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Åpne Appstart-menyen</string>
+    <string name="ss_strings_gesture_category_general_txt">Generelt</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meny</string>
+    <string name="ss_strings_gesture_category_other_txt">Andre</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Snarvei</string>
+    <string name="ss_strings_gesture_dashboard_txt">Åpne kontrollpanelet</string>
+    <string name="ss_strings_gesture_double_tap_txt">Ta to ganger på</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Åpne Flervindusbytte</string>
+    <string name="ss_strings_gesture_flick_down_txt">Bla ned</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Bla innover mot skjermen</string>
+    <string name="ss_strings_gesture_flick_up_txt">Bla opp</string>
+    <string name="ss_strings_gesture_home_txt">Gå til startskjermen</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Åpne sist brukte app</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Åpne flervindusmeny</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Gå tilbake til forrige skjermbilde</string>
+    <string name="ss_strings_gesture_none_txt">Gjør ingenting</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Åpne varselpanelet</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktiver énhåndsmodus</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Åpne nylig brukte apper</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ta skjermdump</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Åpne Sidesans-meny</string>
+    <string name="ss_strings_gesture_slide_down_txt">Skyv ned</string>
+    <string name="ss_strings_gesture_slide_up_txt">Skyv opp</string>
+    <string name="ss_strings_gesture_summary_txt">Tilpass nyttige funksjoner som kan aktiveres med bevegelser. Du kan for eksempel ta skjermdumper eller åpne apper med én handling.</string>
+    <string name="ss_strings_gesture_title_txt">Tilordning av bevegelsesfunkjsjoner</string>
+    <string name="ss_strings_guidance_desc1_txt">Få tilgang til nyttige funksjoner kjapt ved å bruke bevegelsene nedenfor på Sidesans-linjen på kanten av skjermen.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Bla innover mot skjermen: Åpne kontrollpanelet</string>
+    <string name="ss_strings_guidance_desc3_txt">- Bla opp: Åpne appstartmenyen</string>
+    <string name="ss_strings_guidance_desc4_txt">- Bla ned: Forrige skjerm (gå tilbake)</string>
+    <string name="ss_strings_guidance_desc5_txt">Du kan raskt endre eller sjekke statusen til de mest brukte innstillingene dine fra kontrollpanelet.</string>
+    <string name="ss_strings_guidance_desc6_txt">Med Appstart-menyen kan du åpne apper kjapt og vise andre apper i popup-vinduer over hovedskjermen. Du kan åpne Flervindu-menyen som deler skjermen og viser to apper samtidig.</string>
+    <string name="ss_strings_guidance_desc_txt">Du kan starte apper, kontrollere navigeringslinjen og mer ved å utføre bevegelser på Sidesans-linjen på kanten av skjermen.</string>
+    <string name="ss_strings_guidance_entry_txt">Trykk her for å lære mer om Sidesans</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensorer på siden av skjermen gjør det enklere å bruke enheten med én hånd. Som standard viser dobbelttrykking forutsette apper basert på bruk av enheten, å skyve opp bytter til flervindusmodus og å skyve ned går tilbake til forrige skjermbilde.</string>
+    <string name="ss_strings_guidance_txt">"Sensorer på siden av skjermen gjør det enklere å bruke enheten med én hånd. Dobbelttrykk for å vise forutsette apper basert på bruk av enheten.
+
+Skyv fingeren opp eller ned for å gå tilbake til forrige skjermbilde."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Du kan se denne veiledningen igjen via Innstillinger > Drift og visning > Veiledninger for multitasking</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Du kan se denne veiledningen igjen via Innstillinger > Utseende > Veiledninger for multitasking</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Se forklaringer om funksjonene delt skjerm og Sidesans</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Se forklaringer om funksjonene delt skjerm, popup-vindu og Sidesans</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Veiledninger for multitasking</string>
+    <string name="ss_strings_guide_top_title_txt">Veiledninger for multitasking</string>
+    <string name="ss_strings_hpc_desc_txt">Du kan kontrollere innstillingene direkte fra kontrollpanelet</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Du kan kontrollere innstillingene for hodetelefoner fra Sidesans-menyen</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Legg til hodetelefonkontr.</string>
+    <string name="ss_strings_hpc_notification_content_txt">Du kan kontrollere innstillingene for hodetelefoner fra Sidesans-menyen</string>
+    <string name="ss_strings_hpc_notification_title_txt">Endre innstillingene for hodetelefonene</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Slå på Sidesans på neste skjerm</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">LEGG TIL</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Vil du legge til et kontrollpanel for hodetelefoner her?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Dette gjør det mulig å betjene Sidesans på skjermen hvis kanten av enheten er dekket av et etui.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Betjen på indre kant av skjermen</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Trykk her for å forbedre forutsigelsen av apper</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Tillat tilgang til stedsdata for å forbedre nøyaktigheten for forutsette apper som vises på Sidesans-menyen</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Forbedre nøyaktigheten for forutsigelser</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Start fra varsler</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktiver Sidesans på låseskjerm</string>
+    <string name="ss_strings_lockscreen_txt">Vis Sidesans-menyen på låseskjermen</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Sakte</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Veldig sakte</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Standard</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rask</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Gjør hastigheten raskere for å redusere hvor lenge du må trykke og holde før du kan flytte linjen eller det flytende ikonet</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Skyvehastighet</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Hoved og pop-up</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Passer for raske, midlertidige handlinger.
+Du kan åpne et maksimert popup-vindu fra et varsel, som for eksempel:
+1. Du får et e-postvarsel mens du bruker en nettleser på hovedskjermen.
+2. Du åpner e-postappen i et popup-vindu.
+3. Du leser og svarer på e-posten.
+4. Du lukker popup-vinduet, og hovedskjermen går tilbake til slik den var.
+
+* Hvis du i trinn 1 bruker to apper i delt skjerm som for eksempel en video og en nettleser, beholdes tilstanden til de to appene når du går tilbake til hovedskjermen i trinn 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimer</string>
+    <string name="ss_strings_menu_all_apps_txt">Alle apper</string>
+    <string name="ss_strings_menu_more_apps_txt">Flere apper</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Flervindu</string>
+    <string name="ss_strings_menu_not_available_txt">Sidesans kan ikke brukes nå</string>
+    <string name="ss_strings_menu_notification_txt">Varsel</string>
+    <string name="ss_strings_menu_onehand_txt">Énhåndsmodus</string>
+    <string name="ss_strings_menu_screenshot_txt">Skjermdump</string>
+    <string name="ss_strings_menu_settings_txt">Avansert</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Trykk på minimer-knappen for å minimere popup-vinduet. Vis popup-vinduet på nytt ved å trykke på det i Nylige apper-skjermen.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimer</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Dra menylinjen for å flytte popup-vinduet.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Flytt</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Legg til et par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Ingen app valgt</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Nedre</string>
+    <string name="ss_strings_multi_window_cancel_txt">Avslutt flervindu</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Tre par med apper vil vises i flervindusmenyen. Du kan lage disse parene selv. Av de tre, vil parene som du ikke oppretter, anbefales av flervindusmenyen basert på bruken din av apper.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Du kan lage snarveier til par med apper som du ofte bruker. De vises i flervindusmenyen.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Parinnstillinger</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Dette er en snarvei til flervindusmenyen. Da denne menyen er en av Sidesans-funksjonen, må Sidesans være aktivert i innstillingene for å bruke den.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Gå til Innstillinger</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Flervindu</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 flervindu</string>
+    <string name="ss_strings_multi_window_done_txt">Lagre</string>
+    <string name="ss_strings_multi_window_launcher_txt">Flervindu</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 flervindu</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Endre</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Velg app</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Du kan angi to av appene du liker best, som et par, slik at du kan åpne begge med ett trykk</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Flervindusmeny</string>
+    <string name="ss_strings_multi_window_not_available_txt">Kan ikke bruke denne funksjonen mens %s er i bruk</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Slette de(t) valgte paret/parene fra flervindusmenyen?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Slett par</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Sidesans-meny</string>
+    <string name="ss_strings_multi_window_summary1_txt">Du kan vise to apper samtidig ved å dele opp skjermen. Velg appene du vil vise på øvre og nedre del av skjermen.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Du kan også bytte til Flervindu-menyen fra Appstart-menyen.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Velg app som skal vises i nedre vindu</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Velg app som skal vises i øvre vindu</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Bytt vinduer</string>
+    <string name="ss_strings_multi_window_swap_txt">Bytt vinduer</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 flervindu</string>
+    <string name="ss_strings_multi_window_top_app_txt">Øvre</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Se Veiledninger for multitasking</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Du kan dele skjermen for å vise og styre to apper samtidig.
+Du kan bruke den høye skjermen til å for eksempel se horisontale videoer øverst og rulle gjennom nettsider i fullskala nederst.
+
+* Enkelte apper støtter ikke delt skjerm"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Mer om delt skjerm (Flervindu)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Vis to apper samtidig på høye skjermer</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Delt skjerm (Flervindu)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Anbefalte apper vises på samme måte som Appstart-menyen slik at du raskt kan åpne to apper i delt skjerm.
+Hvis du trykker på boksen ved siden av menyen og så på et appikon, kan du velge hvilke apper som skal vises øverst og nederst."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Anbefalte apper vises på samme måte som Sidesans-menyen slik at du raskt kan åpne to apper i delt skjerm.
+Hvis du trykker på boksen ved siden av menyen og så på et appikon, kan du velge hvilke apper som skal vises øverst og nederst."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Mer om Sidesans og Flervindu-menyen</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Flervindu-meny</string>
+    <string name="ss_strings_mute_dialog_title_txt">Demp Sidesans-linjen</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Du kan velge om Sidesans-linjen skal skjules i appene for å gjøre det enklere å fokusere på eller navigere i appen.
+
+For å skjule Sidesans når du bruker en app, slå av bryteren for den appen i listen på neste skjerm."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Du kan endre disse innstillingene når som helst fra Innstillinger > System > Bevegelser > Sidesans > Tilpasning av Sidesans > Velg apper som bruker Sidesans-linjen</string>
+    <string name="ss_strings_mute_title_txt">Demp Sidesans</string>
+    <string name="ss_strings_not_available_landscape_txt">Før du kan bruke funksjonen i liggende modus, må du åpne den i stående modus</string>
+    <string name="ss_strings_notification_content_txt">Trykk her for å lære mer</string>
+    <string name="ss_strings_notification_entry_txt">Slik bruker du Sidesans</string>
+    <string name="ss_strings_notification_title_txt">Bruk enheten din med én hånd</string>
+    <string name="ss_strings_onehand_not_available_txt">Énhåndsmodus er ikke tilgjengelig nå</string>
+    <string name="ss_strings_onehand_off_toast_txt">Slå på Énhåndsmodus i Skjerm for å bruke denne modusen</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Standard</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Sakte</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Veldig sakte</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Juster hastigheten for dobbelttrykking</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Hastighet for dobbelttrykking</string>
+    <string name="ss_strings_parameter_slide_default_txt">Standard</string>
+    <string name="ss_strings_parameter_slide_long_txt">Lang</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kort</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Juster skyvelengden for opp/ned-bevegelsen</string>
+    <string name="ss_strings_parameter_slide_title_txt">Skyvelengde</string>
+    <string name="ss_strings_parameter_summary_txt">Juster hastighet for dra og skriv og skyvelengde</string>
+    <string name="ss_strings_parameter_title_txt">Følsomhet</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Info om app</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Appen krever følgende rettighet(er) for å utføre denne handlingen.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Gå til Appinfo > Rettigheter for å gi rettigheter.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Kunne ikke fortsette</string>
+    <string name="ss_strings_permission_rationale_location_txt">For å kontrollere Bluetooth-funksjoner</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Dette skjermbildet har endret seg i Android 17. Du kan åpne en app i et popup-vindu fra skjermbildet «Nylige apper».</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Du kan vise og bruke andre apper i et vindu som overlapper hovedskjermen.
+Ved å kombinere med delt skjerm kan du vise flere apper samtidig.
+Popup-vinduet kan åpnes maksimert eller i en størrelse som kan endres.
+
+*Popup-vindu kan være utilgjengelig med enkelte apper.
+*Popup-vinduer kan være utilgjengelig avhengig av betingelser som er satt av appene på hovedskjermen."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Mer om popup-vinduer</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Du kan vise og bruke en annen app i et vindu som overlapper hovedskjermen</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Popup-vindu</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ikke installert)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Slette de(n) valgte appen(e) fra Sidesans-menyen?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Slett app(er)</string>
+    <string name="ss_strings_remove_txt">Slett</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Slette de(n) valgte modulen(e) fra %s-menyen?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Slett modul(er)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Endre størrelsen på popup-vinduet ved å dra ett av de fire hjørnene.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Endre størrelse</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"De 8 beste appene/snarveiene som er forutsagt basert på enhetsbruken din, vises i Appstart-menyen (hoved og popup-melding).
+Hvis du ønsker å vise dine foretrukne apper/snarveier, kan du legge dem til manuelt i listen nedenfor. Maksimalt antall elementer er 12, men flere kan legges til ved å bruke Anbefalt-funksjonen."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"De åtte mest relevante appene/snarveiene basert på enhetsbruk vises i Sidesans-menyen.
+Hvis du ønsker å se appene/snarveiene du foretrekker, kan du legge dem til i listen nedenfor manuelt. Maksimalt antall elementer er 12, men du kan legge til flere med Anbefalt-funksjonen."</string>
+    <string name="ss_strings_select_app_description_txt">Sidesans-menyen viser automatisk åtte forutsette apper basert på bruk av enheten din. Du kan også velge egne apper. Hvis antallet apper er mindre enn åtte, foreslår Sidesans resten.</string>
+    <string name="ss_strings_select_app_txt">Velg apper som skal vises</string>
+    <string name="ss_strings_select_widget_description_txt">Du kan legge til, slette eller endre rekkefølgen for alle moduler som du vil vise på Sidesans-menyen.</string>
+    <string name="ss_strings_select_widget_txt">Velg moduler</string>
+    <string name="ss_strings_settings_off_txt">Av</string>
+    <string name="ss_strings_settings_on_txt">På</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Velg snarveier som skal vises i Sidesans-menyen</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Anbefalt</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Dette er en snarvei til Sidesans-menyen. Sidesans må være aktivert i innstillingene for å bruke den.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sidesans</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sidesans</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Tilpass hvilke apper som vises for hovedvinduet (fullskjerm)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Sidesans-meny</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s kan ikke brukes med Flervindu</string>
+    <string name="ss_strings_side_sense_not_available_txt">Denne funksjonen kan ikke brukes nå</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Trykk på boksen for å velge en app du vil åpne</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Velg en app som skal åpnes i et popup-vindu</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sidesans har blitt slått av</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Få tilgang til menyer og funksjoner ved å bla innover mot skjermen eller bla opp eller ned på linjen på siden av skjermen.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Du kan bruke disse bevegelsene med én hånd mens du bruker apper, uten å måtte gå tilbake til startskjermen.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Du kan tilpasse handlingen som er tilordnet bevegelsene.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Få tilgang til menyer og funksjoner ved å bla innover mot skjermen eller bla opp eller ned på linjen på siden av skjermen</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Åpne menyer og funksjoner ved å dobbelttrykke eller skyve opp eller ned på kanten av skjermen.
+Du kan bruke disse bevegelsene med én hånd mens du bruker apper, uten å måtte gå tilbake til startskjermen.
+
+- Dobbelttrykk: Åpne Sidesans-menyen
+- Skyv opp: Åpne Flervindu-menyen
+- Skyv ned: Forrige skjerm (gå tilbake)
+Du kan tilpasse handlingen som er tilordnet bevegelsene."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Åpne menyer og funksjoner ved å dobbelttrykke eller skyve opp og ned på linjen på siden av skjermen.
+Du kan bruke disse bevegelsene med én hånd mens du bruker apper, uten å måtte gå tilbake til startskjermen.
+
+- Dobbelttrykk: Åpne Sidesans-menyen
+- Skyv opp: Åpne Flervindu-menyen
+- Skyv ned: Forrige skjerm (gå tilbake)
+Du kan tilpasse hvilke handlinger som er tilordnet bevegelsene.
+
+* Flytt linjen ved å trykke og holde, og flytt den så der du vil ha den. Hvis du flytter linjen mot midten av skjermen, blir den til en sirkel som du kan plassere hvor du vil. Du kan bruke bevegelsene ovenfor på sirkelen. Disse bevegelsene har de samme handlingene som du har tilordnet dem."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Se veiledning for Sidesans</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Mer informasjon om Sidesans</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Åpne menyer og funksjoner ved å dobbelttrykke eller skyve opp eller ned på kanten av skjermen</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Åpne menyer og funksjoner ved å dobbelttrykke eller skyve opp og ned på linjen på siden av skjermen</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Anbefalte apper vises basert på brukshistorikken din slik at du kan åpne apper raskt. Du kan også vise varsler og åpne funksjoner som Énhåndsmodus.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Anbefalte apper vises basert på brukshistorikken din slik at du kan åpne apper raskt.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Endre Sidesans-innstillingene</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Få tilgang til menyer og funksjoner når som helst med én handling</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menytilpassing</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Vindusbehandling (menyer)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menyinnstillinger</string>
+    <string name="ss_strings_subheader_settings_txt">Innstillinger</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Innstillinger for Sidesans-linje</string>
+    <string name="ss_strings_subheader_txt">Bevegelser</string>
+    <string name="ss_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_strings_toucharea_height_txt">Lengde</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Tilbakestill glidebrytere</string>
+    <string name="ss_strings_toucharea_summary_both_txt">på begge sider</string>
+    <string name="ss_strings_toucharea_summary_left_txt">på venstre side</string>
+    <string name="ss_strings_toucharea_summary_right_txt">på høyre side</string>
+    <string name="ss_strings_toucharea_title_txt">Aktivert side</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Høy</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Lav</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Juster gjennomsiktigheten for en veileder for posisjonen for Sidesans-berøring</string>
+    <string name="ss_strings_toucharea_transparency_txt">Gjennomsiktighet</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Høy</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Lav</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Posisjon</string>
+    <string name="ss_strings_transform_popup_title_txt">Popup-vindu</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Dobbelttrykk litt saktere</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Dobbelttrykk litt raskere</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Trykk to ganger på samme sted</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Prøv å dobbelttrykke</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Du kan øve deg på å dobbelttrykke på neste side.
+Du kan åpne Sidesans-menyen fra enhver skjerm ved å dobbelttrykke på kanten av skjermen. Slik kan du bytte mellom apper uten å gå via startskjermen, og mye mer."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Ta to ganger på</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Avslutt opplæring</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Du kan også endre hastigheten for dobbelttrykking og skyvelengden i innstillingene.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Du har fullført alle leksjoner</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Du kan øve deg på å bruke Sidesans ved å dobbelttrykke på eller skyve fingeren langs venstre eller høyre kant av skjermen.
+Merk: Dette er en opplæring, og Sidesans-menyen og andre funksjoner, aktiveres ikke."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">La oss prøve å bruke Sidesans</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Avslutt leksjon</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Berør kanten av skjermen, ikke kanten av enheten.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Berør litt nærmere kanten av enheten</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Hvis du vil øve igjen, lukk og åpne dette skjermbildet på nytt.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Vellykket!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Neste leksjon</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Du vil se hvor Sidesans har registrert berøringen.
+Bruk kanten av skjermen."</string>
+    <string name="ss_strings_tutorial_next_txt">Neste</string>
+    <string name="ss_strings_tutorial_previous_txt">Forrige</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Øv på å dobbelttrykke i denne leksjonen</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Øv på å skyve ned i denne leksjonen</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Øv på å skyve opp i denne leksjonen</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Forsøk å skyve ned</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Prøv så å skyve ned.
+Slik kan du enkelt gå tilbake til forrige skjermbilde ved bruk av Sidesans, selv når fingeren ikke kan nå tilbake-knappen."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Skyv ned</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Skyv fingeren litt til</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Skyv fingeren litt saktere</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Forsøk å skyve opp</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Du kan øve deg på å skyve opp på neste side.
+Denne funksjonen viser flervindusmenyen, som kan åpnes fra enhver skjerm ved bruk av Sidesans."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Skyv opp</string>
+    <string name="ss_strings_tutorial_start_txt">PRØV SIDESANSOPPLÆRING</string>
+    <string name="ss_strings_tutorial_try_now_txt">Prøv nå</string>
+    <string name="ss_strings_usage_guides_txt">Du kan sjekke de praktiske funksjonene til Sidesans, delt skjerm og popup-vindu.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Du kan åpne en app i et skalerbart popup-vindu fra Appstart-menyen.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Start fra Appstart-menyen</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Du kan snakke med venner eller sjekke sosiale medier mens du spiller ved å åpne et popup-vindu fra Spillforbedring-menyen. Unike funksjoner fra Spillforbedring er tilgjengelige.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Åpne fra Spillforbedring</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">I Flervindu-menyen som vises når du velger fanen på Appstart-menyen, kan du raskt starte to apper på delt skjerm med bare to trykk.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">I Flervindu-menyen som vises når du skyver opp på kanten av skjermen, kan du åpne to apper i delt skjerm med bare to trykk.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">I Flervindu-menyen som vises når du skyver opp på Sidesans-linjen, kan du åpne to apper i delt skjerm med bare to trykk.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Slå på delt skjerm i Flervindu-menyen</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Du kan velge apper til øvre og nedre vindu fra kortene med anbefalte apper. Appene som vises er basert på brukshistorikken din.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Trykk på ikonet for Flervindu-veksleren nederst på Nylige apper-skjermen for å vise flervindusbytte.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Du kan velge apper til øvre og nedre vindu fra kortene med anbefalte apper. Appene som vises, er basert på brukshistorikken din.
+
+Bruk disse metodene for å vise Flervindu-veksleren:
+- Trykk på ikonet for Flervindu-veksleren nederst på Nylige apper-skjermen
+- Trykk på ikonet for Flervindu-veksleren som vises når du trykker på grensen mellom øvre og nedre vindu i delt skjerm"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Slå på delt skjerm fra Flervindu-veksleren</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Du kan velge en app på Nylige apper-skjermen som skal åpnes i et popup-vindu du kan endre størrelsen på.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Åpne fra Nylige apper-skjermen</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Du kan åpne en app i et popup-vindu du kan endre størrelsen på, fra Sidesans-menyen.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Åpne fra Sidesans-menyen</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Appstart-menyen som åpnes når du blar opp på Sidesans-linjen på kanten av skjermen, inneholder en liste over ikoner av anbefalte apper slik at du kan åpne apper raskt.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Du kan også starte apper herfra når du vil bruke dem i et popup-vindu som er lagt på toppen av hovedskjermen.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Appstart</string>
+    <string name="ss_strings_welcome_button_txt">Start</string>
+    <string name="ss_strings_welcome_intro_txt">Prøv å bla linjen innover mot skjermen</string>
+    <string name="ss_strings_welcome_introduction_txt">Forsøk å dobbelttrykke på sensoren på siden av skjermen</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Du kan dele skjermen og vise to apper samtidig. Velg appene du vil vise på øverst og nederst.
+Du kan også åpne en meny for Flervindu ved å bruke Sidesans på kanten av skjermen."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Du kan dele skjermen og vise to apper samtidig. Velg appene du vil vise på øverst og nederst.
+Skyv fingeren opp langs kanten av skjermen for å åpne flervindusmenyen."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Flervindu</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 flervindu</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensorer på siden av skjermen gjør det lett å bruke enheten din med én hånd.
+Dette fungerer på mange måter, som f.eks. dobbelttrykk for å vise Sidesans-menyen, skyv ned for å gå til forrige skjermbilde eller skyv opp for å vise flervindusmenyen."</string>
+    <string name="ss_strings_welcome_summary_txt">"Dobbelttrykk på sensoren på siden av skjermen for å vise forutsette apper basert på bruk av enheten.
+
+Skyv fingeren opp eller ned for å gå tilbake til forrige skjermbilde."</string>
+    <string name="ss_strings_welcome_title_txt">Sidesans</string>
+    <string name="ss_strings_window_manager_launcher_txt">Vindusbehandling</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">AV</string>
+    <string name="v7_preference_on">PÅ</string>
+</resources>

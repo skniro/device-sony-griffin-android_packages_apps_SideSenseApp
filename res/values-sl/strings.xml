@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Krmarjenje na začetek</string>
+    <string name="abc_action_bar_up_description">Pomik navzgor</string>
+    <string name="abc_action_menu_overflow_description">Več možnosti</string>
+    <string name="abc_action_mode_done">Končano</string>
+    <string name="abc_activity_chooser_view_see_all">Pokaži vse</string>
+    <string name="abc_activitychooserview_choose_application">Izbira aplikacije</string>
+    <string name="abc_capital_off">IZKLOP</string>
+    <string name="abc_capital_on">VKLOP</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">preslednica</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Meni +</string>
+    <string name="abc_search_hint">Iskanje …</string>
+    <string name="abc_searchview_description_clear">Izbris poizvedbe</string>
+    <string name="abc_searchview_description_query">Iskalna poizvedba</string>
+    <string name="abc_searchview_description_search">Iskanje</string>
+    <string name="abc_searchview_description_submit">Pošiljanje poizvedbe</string>
+    <string name="abc_searchview_description_voice">Glasovno iskanje</string>
+    <string name="abc_shareactionprovider_share_with">Deljenje z:</string>
+    <string name="abc_shareactionprovider_share_with_application">Deljenje z drugimi prek aplikacije %s</string>
+    <string name="abc_toolbar_collapse_description">Strnitev</string>
+    <string name="accessibility_work_profile_app_description">Delovna aplikacija %s</string>
+    <string name="bottomsheet_action_collapse">Strnitev</string>
+    <string name="bottomsheet_action_collapse_description">Strnitev razdelka na dnu zaslona</string>
+    <string name="bottomsheet_action_expand">Razširitev</string>
+    <string name="bottomsheet_action_expand_description">Razširitev razdelka na dnu zaslona</string>
+    <string name="bottomsheet_action_expand_halfway">Razširjanje na pol višine</string>
+    <string name="bottomsheet_action_half_expand_description">Polovična razširitev razdelka na dnu zaslona</string>
+    <string name="bottomsheet_drag_handle_content_description">Ročica za vlečenje</string>
+    <string name="bottomsheet_state_collapsed">Strnjeno</string>
+    <string name="bottomsheet_state_expanded">Razširjeno</string>
+    <string name="bottomsheet_state_half_expanded">Polovično razširjeno</string>
+    <string name="call_notification_answer_action">Sprejmi</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Zavrni</string>
+    <string name="call_notification_hang_up_action">Prekini klic</string>
+    <string name="call_notification_incoming_text">Dohodni klic</string>
+    <string name="call_notification_ongoing_text">Aktivni klic</string>
+    <string name="call_notification_screening_text">Preverjanje dohodnega klica</string>
+    <string name="character_counter_content_description">Število vnesenih znakov je %1$d od %2$d</string>
+    <string name="character_counter_overflowed_content_description">Omejitev števila znakov je presegla %1$d od %2$d</string>
+    <string name="clear_text_end_icon_content_description">Izbris besedila</string>
+    <string name="copy">Kopiraj</string>
+    <string name="error_a11y_label">Napaka: Neveljavno</string>
+    <string name="error_icon_content_description">Napaka</string>
+    <string name="expand_button_title">Dodatno</string>
+    <string name="exposed_dropdown_menu_content_description">Prikaz spustnega menija</string>
+    <string name="icon_content_description">Ikona pogovornega okna</string>
+    <string name="item_view_role_description">Zavihek</string>
+    <string name="m3_loading_indicator_content_description">Nalaganje</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Meni z dodatnimi elementi</string>
+    <string name="material_clock_toggle_content_description">Izberite dopoldanski ali popoldanski čas.</string>
+    <string name="material_hour_24h_suffix">%1$s h</string>
+    <string name="material_hour_selection">Izberite uro</string>
+    <string name="material_hour_suffix">%1$s</string>
+    <string name="material_minute_selection">Izberite minute</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Konec razpona</string>
+    <string name="material_slider_range_start">Začetek razpona</string>
+    <string name="material_slider_value">Vrednost</string>
+    <string name="material_timepicker_am">dop.</string>
+    <string name="material_timepicker_clock_mode_description">Preklopite na način ure, da vnesete čas.</string>
+    <string name="material_timepicker_hour">Ura</string>
+    <string name="material_timepicker_minute">Minuta</string>
+    <string name="material_timepicker_pm">pop.</string>
+    <string name="material_timepicker_select_time">Izberite uro</string>
+    <string name="material_timepicker_text_input_mode_description">Preklopite na način za vnašanje besedila, da vnesete čas.</string>
+    <string name="mtrl_badge_numberless_content_description">Novo obvestilo</string>
+    <string name="mtrl_checkbox_state_description_checked">Potrjeno</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Delno potrjeno</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nepotrjeno</string>
+    <string name="mtrl_chip_close_icon_content_description">Odstranite %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Več kot toliko novih obvestil: %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Spremeni na naslednji mesec</string>
+    <string name="mtrl_picker_a11y_prev_month">Spremeni na prejšnji mesec</string>
+    <string name="mtrl_picker_announce_current_range_selection">Izbira začetnega datuma: %1$s – Izbira končnega datuma: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Trenutna izbira: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">brez</string>
+    <string name="mtrl_picker_cancel">Prekliči</string>
+    <string name="mtrl_picker_confirm">V redu</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Izberite datum</string>
+    <string name="mtrl_picker_date_header_unselected">Izbrani datum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Končni datum %1$s</string>
+    <string name="mtrl_picker_invalid_format">Neveljavna oblika.</string>
+    <string name="mtrl_picker_invalid_format_example">Primer: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Uporabite: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Neveljaven razpon.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Pomik na trenutno leto %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Pomik na leto %1$d</string>
+    <string name="mtrl_picker_out_of_range">Zunaj razpona: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Pogled koledarja</string>
+    <string name="mtrl_picker_pane_title_year_view">Pogled leta</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Začetni datum–%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–Končni datum</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Izberite obseg</string>
+    <string name="mtrl_picker_range_header_unselected">Začetni datum–Končni datum</string>
+    <string name="mtrl_picker_save">Shrani</string>
+    <string name="mtrl_picker_start_date_description">Začetni datum %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Končni datum</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Začetni datum</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">l</string>
+    <string name="mtrl_picker_today_description">Danes %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Preklop na način vnosa v koledar</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Preklopi na pogled koledarja</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Preklop na način vnosa besedila</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Preklopi na pogled leta</string>
+    <string name="mtrl_timepicker_cancel">Prekliči</string>
+    <string name="mtrl_timepicker_confirm">V redu</string>
+    <string name="not_set">Ni nastavljeno</string>
+    <string name="password_toggle_content_description">Prikaz gesla</string>
+    <string name="preference_copied">»%1$s« je bilo kopirano v odložišče.</string>
+    <string name="search_menu_title">Iskanje</string>
+    <string name="searchview_clear_text_content_description">Počisti besedilo</string>
+    <string name="searchview_navigation_content_description">Nazaj</string>
+    <string name="settingslib_dismiss_button_content_description">Opusti</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">strnjeno</string>
+    <string name="settingslib_expressive_expanded_state_expanded">v celoti razširjeno</string>
+    <string name="settingslib_expressive_text_collapse">Strni</string>
+    <string name="settingslib_expressive_text_expand">Razširi</string>
+    <string name="settingslib_spinner_item_not_selected">ni izbrano</string>
+    <string name="settingslib_spinner_item_selected">izbrano</string>
+    <string name="side_sheet_accessibility_pane_title">Stranski list</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Podrsnite s prstom, da se vrnete na prejšnji zaslon</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Tukaj lahko natančno prilagodite položaj, velikost in neprosojnost vrstice. Vrstico lahko tudi neposredno premikate tako, da jo pritisnete in držite.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konf. trak Stran. zaznavanja</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Menije ali funkcije si lahko ogledate prek drsnega traku Stranskega zaznavanja. Z dvojnim tapom privzeto prikažete drsni trak Stranskega zaznavanja, s podrsljajem navzgor prikažete večokenski meni, s podrsljajem navzdol pa se vrnete na prejšnji zaslon. 
+Trak lahko premikate navzgor ali navzdol oziroma na želeno mesto na zaslonu tako, da se ga dotaknete in ga povlečete."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Omogoča enostaven dostop do uporabnih funkcij z izvajanjem spodnjih potez na drsnem traku Stranskega zaznavanja na robu zaslona.
+- Dvojni tap: Odprete meni Stranskega zaznavanja
+- Podrsajte navzgor: Odprete večokenski meni
+- Podrsajte navzdol: Prejšnji zaslon (Pojdi nazaj)
+
+Meni Stranskega zaznavanja vam omogoča hitro odpiranje aplikacij kot tudi prikaz druge aplikacije v pojavnem oknu nad glavnim zaslonom.
+Zaslon lahko razdelite in istočasno prikažete dve aplikaciji s samo enim ali dvema tapoma iz Večokenskega menija."</string>
+    <string name="ss_sl_strings_guidance_txt">"Drsni trak Stranskega zaznavanja ob strani zaslona omogoča lažjo uporabo naprave z eno roko. Dvotapnite, da prikažete previdene aplikacije na podlagi uporabe vaše naprave.
+
+Podrsnite s prstom po drsnem traku Stranskega zaznavanja, da se vrnete na prejšnji zaslon."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Skrijte drsni trak in onemogočite Stransko zaznavanje, da preprečite nepričakovane postopke med uporabo zaslona na dotik</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Začasno onem. Stransko zaznavanje</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Poteze]
+Dejanja lahko dodelite kateri koli od treh potez Stranskega zaznavanja (dvotap, podrsljaj navzgor in podrsljaj navzdol). To lahko spremenite na zaslonu z nastavitvami.
+
+[Več oken]
+V tem novem meniju lahko izberete dve aplikaciji, ki ju želite prikazati na razdeljenem zaslonu. To funkcijo lahko dodelite potezi Stranskega zaznavanja ali pa dodate bližnjico do nje na začetni zaslon."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Poteze]
+Dejanja lahko dodelite kateri koli od treh potez Stranskega zaznavanja (dvotap, podrsljaj navzgor in podrsljaj navzdol). To lahko spremenite na zaslonu z nastavitvami.
+
+[Več oken 21:9]
+V tem novem meniju lahko izberete dve aplikaciji, ki ju želite prikazati na razdeljenem zaslonu. To funkcijo lahko dodelite potezi Stranskega zaznavanja ali pa dodate bližnjico do nje na začetni zaslon."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nove funkcije Stranskega zaznavanja</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tapnite tukaj za ogled podrobnosti</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Nove dodane funkcije</string>
+    <string name="ss_sl_strings_parameter_title_txt">Občutljivost potez</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Dolg</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kratek</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Dolžina</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Ponastavi drsnike</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Pokaži drsni trak Stranskega zaznavanja</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Visoko</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Nizko</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Prosojnost</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Visoko</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Nizko</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Indikator mesta dotika lahko prilagodite tako, da se ga dotaknete in zadržite, nato pa ga povlečete navzgor in navzdol ali pa ga povlečete na želeno mesto na zaslonu.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Položaj</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Široko</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Ozko</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Širina</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Poskusite dvotapniti ta drsni trak</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Aplikaciji lahko hkrati prikažete tako, da razdelite zaslon. Izberite aplikaciji, ki ju želite prikazati v zgornji in spodnji polovici zaslona.
+Meni za več oken lahko odprete tako, da uporabite drsni trak Stranskega zaznavanja ob strani zaslona."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Dve aplikaciji hkrati lahko prikažete tako, da razdelite zaslon. Izberite aplikaciji, ki ju želite prikazati v zgornji in spodnji polovici zaslona. 
+S prstom povlecite po drsnem traku Stranskega zaznavanja, da odprete večokenski meni."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Za enostaven dostop do uporabnih funkcij lahko dvotapnete oziroma podrsate navzgor/navzdol po drsnem traku Stranskega zaznavanja na robu zaslona.
+
+Meni Stranskega zaznavanja, ki se odpre, ko dvotapnete vrstico, vsebuje seznam ikon priporočenih aplikacij, ki omogočajo hitro odpiranje aplikacij."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Dvotapnite drsni trak Stranskega zaznavanja ob strani zaslona za prikaz predvidenih aplikacij na podlagi uporabe naprave.
+
+Podrs. s prstom po traku Stranskega zaznavanja za vrnitev na prej. zasl."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Spodnji del zaslona Več oken. Zdaj lahko izberete aplikacijo, ki jo želite prikazati v spodnjem delu zaslona Več oken.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Zgornji del zaslona Več oken. Zdaj lahko izberete aplikacijo, ki jo želite prikazati v zgornjem delu zaslona Več oken.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktivirana stran</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Izberite aplikacijo/bližnjico</string>
+    <string name="ss_strings_add_app_txt">Dodaj aplikacijo</string>
+    <string name="ss_strings_add_widget_txt">Dodaj gradnik</string>
+    <string name="ss_strings_already_launched_toast">Aplikacija je že odprta</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Tej potezi ni dodeljena nobena aplikacija/bližnjica.
+
+Izberite aplikacijo/bližnjico, ki jo boste dodelili tej potezi na naslednjem zaslonu."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikacija/bližnjica ni na voljo</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Meni zaganjalnika aplikacij</string>
+    <string name="ss_strings_app_launcher_menu_txt">Meni zaganjalnika aplikacij</string>
+    <string name="ss_strings_app_launcher_txt">Zaganjalnik aplikacij</string>
+    <string name="ss_strings_app_name_txt">Stransko zaznavanje</string>
+    <string name="ss_strings_app_not_available_txt">Ta aplikacija ni na voljo</string>
+    <string name="ss_strings_assist_entry_txt">Tapnite, da izkoristite vse, kar ponuja Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Samodejno</string>
+    <string name="ss_strings_back_operation_summary_txt">Podrsnite s prstom po celotnem senzorju ob strani zaslona, da se vrnete v prejšnje podokno</string>
+    <string name="ss_strings_back_operation_title_txt">Pomik nazaj</string>
+    <string name="ss_strings_button_activate_txt">Omogoči</string>
+    <string name="ss_strings_button_later_txt">Pozneje</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Stransko zaznavanje samodejno zazna mesta, ki se jih dotika uporabnik</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Nastavite mesto, kjer stransko zaznavanje deluje in kako naj bo zaznan dotik</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfiguracija mesta dotika</string>
+    <string name="ss_strings_customization_settings_txt">Prilagoditev stranskega zaznavanja</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Samodejno sukanje</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Z nadzorno ploščo lahko hitro spremenite ali preverite stanje najpogosteje uporabljenih nastavitev.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Dod. zatemn.</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Svetilka</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Prenos pod. (mob.)</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Posnetek zaslona</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Pomik navzdol na vrstici: Pojdi nazaj</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Pom. navz. na vrs.: Odpr. meni zag. aplik.</string>
+    <string name="ss_strings_dashboard_txt">Nadzorna plošča</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Ali želite izklopiti Stransko zaznavanje?
+
+Pozneje ga lahko znova vklopite v nastavitvah."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Izklop</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Stransko zaznavanje je zaznalo ponovljen dvotap</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Upor. Nadzorna plošča</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Ko želite hitro vklopiti ali izklopiti omrežje, lahko drsni trak Stranskega zaznavanja potisnete navznoter proti zaslonu, da preprosto prikažete nadzorno ploščo z eno roko.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">V nastavitvah lahko spremenite dodelitev funkcij potez.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Nadzorna plošča je na voljo</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">V nastavitvah lahko spremenite, katera dejanja so dodeljena posameznim gestam.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Do menijev in priročnih funkcij lahko kadar koli dostopate z enim samim dejanjem, tako da izvajate geste (pomaknite se navznoter proti zaslonu/pomaknite se navzgor/pomaknite se navzdol) v vrstici drsnega traku Stranskega zaznavanja na robu zaslona.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Na voljo je drsni trak Stranskega zaznavanja</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Stransko zaznavanje trenutno ni na voljo.
+Omogočite to nastavitev za ponovno uporabo funkcije Stransko zaznavanje."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Zdaj lahko uporabljate Stransko zaznavanje</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Če želite uporabljati to funkcijo, na naslednjem zaslonu omogočite »Stransko zaznavanje« > »Prekrivanje drugih aplikacij«.</string>
+    <string name="ss_strings_do_not_show_again_txt">Ne pokaži več</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Dvojno tapnite menijsko vrstico, da maksimirate pojavno okno ali ga obnovite na začetno velikost.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Četudi je vrstica skrita, lahko meni prikažete prek bližnjic, kot je Zaganjalnik aplikacij na začetnem zaslonu.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Četudi je vrstica skrita, lahko meni prikažete prek bližnjic, kot je Upravitelj oken na začetnem zaslonu.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Uporabi drsni trak Stran. zaznav.</string>
+    <string name="ss_strings_enabled_app_summary_txt">Izberete lahko, ali želite prikazati oziroma skriti drsni trak Stranskega zaznavanja za posamezne aplikacije</string>
+    <string name="ss_strings_enabled_app_title_txt">Izberi aplik., ki upor. drsni trak Stransk. zazn.</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Zaprite pojavno okno in poskusite znova</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Mesto dotika</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Ročno</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nič ni izbrano</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Zaženi aplikacijo/bližnjico</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Odpri meni zaganjalnika aplikacij</string>
+    <string name="ss_strings_gesture_category_general_txt">Splošno</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meni</string>
+    <string name="ss_strings_gesture_category_other_txt">Drugo</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Bližnjica</string>
+    <string name="ss_strings_gesture_dashboard_txt">Odpri nadzorno ploščo</string>
+    <string name="ss_strings_gesture_double_tap_txt">Dvakrat tapniti</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Odpri Preklop v načinu več oken</string>
+    <string name="ss_strings_gesture_flick_down_txt">Pomik navzdol</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Pomaknite se navznoter proti zaslonu</string>
+    <string name="ss_strings_gesture_flick_up_txt">Pomik navzgor</string>
+    <string name="ss_strings_gesture_home_txt">Odpri začetni zaslon</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Zaženi nazadnje uporabljeno aplikacijo</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Odpri večokenski meni</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Nazaj na prejšnji zaslon</string>
+    <string name="ss_strings_gesture_none_txt">Ne naredi ničesar</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Odpri podokno za obvestila</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Omogoči enoročni način</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Zažene nedavno uporabljene aplikacije</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ustvari posnetek zaslona</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Odpri meni Stransko zaznavanje</string>
+    <string name="ss_strings_gesture_slide_down_txt">Podrsni navzdol</string>
+    <string name="ss_strings_gesture_slide_up_txt">Podrsni navzgor</string>
+    <string name="ss_strings_gesture_summary_txt">Prilagodite uporabne funkcije, ki jih lahko aktivirate s potezami. Tako lahko na primer z enim samim dejanjem zajamete posnetek zaslona ali odprete aplikacije.</string>
+    <string name="ss_strings_gesture_title_txt">Dodelitev funkcij potez</string>
+    <string name="ss_strings_guidance_desc1_txt">Omogoča enostaven dostop do uporabnih funkcij z izvajanjem spodnjih potez na drsnem traku Stranskega zaznavanja na robu zaslona.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Pomaknite se navznoter proti zaslonu: Odprite nadzorno ploščo</string>
+    <string name="ss_strings_guidance_desc3_txt">- Pomaknite se navzgor: Odprite meni zaganjalnika aplikacij</string>
+    <string name="ss_strings_guidance_desc4_txt">- Pomik navzdol: Prejšnji zaslon (Pojdi nazaj)</string>
+    <string name="ss_strings_guidance_desc5_txt">Na nadzorni plošči lahko hitro spremenite ali preverite stanje najpogosteje uporabljenih nastavitev.</string>
+    <string name="ss_strings_guidance_desc6_txt">Meni zaganjalnika aplikacij vam omogoča hitro odpiranje aplikacij kot tudi prikaz druge aplikacije v pojavnem oknu nad glavnim zaslonom. Odprete lahko Večokenski meni, ki razdeli zaslon in prikaže dve aplikaciji hkrati.</string>
+    <string name="ss_strings_guidance_desc_txt">Za zagon aplikacij, upravljanje vrstice za krmarjenje in drugo lahko izvajate geste na vrstici drsnega traku Stranskega zaznavanja na robu zaslona.</string>
+    <string name="ss_strings_guidance_entry_txt">Več informacij za Stransko zaznavanje</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Senzorji ob strani zaslona omogočajo preprosto uporabo naprave z eno roko. Z dvojnim tapom privzeto prikažete predvidene aplikacije na podlagi vašega načina uporabe naprave, s podrsljajem navzgor preklopite v načina več oken, s podrsljajem navzdol pa se vrnete na prejšnji zaslon</string>
+    <string name="ss_strings_guidance_txt">"Senzorji ob strani zaslona omogočajo lažjo uporabo naprave z eno roko. Dvotapnite, da prikažete previdene aplikacije na podlagi uporabe vaše naprave.
+
+Podrsnite s prstom navzgor ali navzdol, da se vrnete na prejšnji zaslon."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Ta vodnik si lahko kadarkoli znova ogledate prek možnosti Nastavitve > Delovanje in pogled > Vodniki za uporabo večopravilnosti</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Ta vodnik si lahko kadarkoli znova ogledate prek možnosti Nastavitve > Videz > Vodniki za uporabo večopravilnosti</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Glejte razlage funkcij razdeljenega zaslona in Stranskega zaznavanja</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Glejte razlage funkcij razdeljenega zaslona, pojavnega okna in Stranskega zaznavanja</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Vodniki za uporabo večopravilnosti</string>
+    <string name="ss_strings_guide_top_title_txt">Vodniki za večopravilnost</string>
+    <string name="ss_strings_hpc_desc_txt">Nastavitve naglavnega kompleta lahko nadzorujete neposredno iz nadzorne plošče</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Nastavitve naglavnega kompleta lahko nadzorujete neposredno iz menija Stranskega zaznavanja</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Dodaj kontrolnike za slušalke</string>
+    <string name="ss_strings_hpc_notification_content_txt">Nastavitve naglavnega kompleta lahko nadzorujete neposredno iz menija Stranskega zaznavanja</string>
+    <string name="ss_strings_hpc_notification_title_txt">Enostavna prilagoditev nast. slušalk</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Na naslednjem zaslonu vklopite Stransko zaznavanje</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">DODAJ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Želite tukaj dodati nadzorno ploščo za slušalke?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">S to možnostjo lahko upravljate Stransko zaznavanje na zaslonu v primerih, ko ovitek zakriva rob naprave</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Upravljanje na notran. robu zaslona</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tapnite za izboljš. natan. predvidevanja aplikacij</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Omogočite dostop do podatkov o lokaciji, da izboljšate natančnost predvidevanja aplikacij, ki bodo prikazane v meniju Stransko zaznavanje</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Izboljšaj natančnost predvidevanja</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Zagon iz obvestil</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Omogoči stransko zaznavanje na zaklenjenem zaslonu</string>
+    <string name="ss_strings_lockscreen_txt">Pokaži Stransko zaznavanje na zasl.</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Počasi</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Zelo počasi</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Privzeto</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Hitro</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Če izberete hitrejšo možnost, boste skrajšali zahtevano trajanje dotika in držanja pred premikanjem vrstice ali plavajoče ikone.</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Hitrost podrsljaja</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Glavno in pojavno</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Primerno za hitre, začasne postopke.
+Maksimirano pojavno okno lahko zaženete iz obvestila, kot je ponazorjeno s spodnjim primerom:
+1. Med ogledom brskalnika na začetnem zaslonu prejmete obvestilo o e-pošti.
+2. V pojavnem oknu zaženete e-poštno aplikacijo.
+3. Preberete e-poštno sporočilo in odgovorite nanj.
+4. Zaprete pojavno okno in začetni zaslon se vrne v prvotno stanje.
+
+*Če v 1. koraku uporabljate dve aplikaciji na razdeljenem zaslonu, na primer predvajalnik videoposnetkov in brskalnik, bo stanje teh dveh aplikacij ohranjeno, ko se v 4. koraku vrnete na začetni zaslon."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimiranje</string>
+    <string name="ss_strings_menu_all_apps_txt">Vse aplikacije</string>
+    <string name="ss_strings_menu_more_apps_txt">Več aplikacij</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Več oken</string>
+    <string name="ss_strings_menu_not_available_txt">Stranskega zaznavanja trenutno ni mogoče uporabiti</string>
+    <string name="ss_strings_menu_notification_txt">Obvestilo</string>
+    <string name="ss_strings_menu_onehand_txt">Enoročni način</string>
+    <string name="ss_strings_menu_screenshot_txt">Ustvari posn. zasl.</string>
+    <string name="ss_strings_menu_settings_txt">Dodatno</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Tapnite gumb za minimiziranje, da minimizirate pojavno okno. Znova prikažite pojavno okno tako, da tapnete nanj na zaslonu nedavnih aplikacij.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimiziranje</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Povlecite menijsko vrstico, da premaknete pojavno okno.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Premikanje</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Dodajte par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Izbrana ni nobena aplikacija</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Spodaj</string>
+    <string name="ss_strings_multi_window_cancel_txt">Zapri način več oken</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">V večokenskem meniju bodo prikazani trije pari aplikacij. Te pare lahko ustvarite sami. Od teh treh parov bo večokenski meni pare, ki jih ne ustvarite, priporočil na podlagi vaše uporabe aplikacij.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Ustvarite lahko bližnjice do parov aplikacij, ki jih pogosto uporabljate. Prikazane bodo v večokenskem meniju.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Nastavitve para</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">To je bližnjica do večokenskega menija. Ta meni je ena od funkcij Stranskega zaznavanja, zato morate v nastavitvah omogočiti Stransko zaznavanje, če jo želite uporabljati.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Odpri »Nastavitve«</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Več oken</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Več oken 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Shrani</string>
+    <string name="ss_strings_multi_window_launcher_txt">Več oken</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Več oken 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Spremeni</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Izberi aplikacijo</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Dve priljubljeni aplikaciji lahko nastavite kot par in obe odprete z enim samim tapom</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Večokenski meni</string>
+    <string name="ss_strings_multi_window_not_available_txt">Te funkcije ni mogoče uporabiti, če je v uporabi %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Želite izbrisati izbrani par(-e) v večokenskem meniju?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Brisanje para (parov)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Meni Stran. zaznavanje</string>
+    <string name="ss_strings_multi_window_summary1_txt">Dve aplikaciji hkrati lahko prikažete tako, da razdelite zaslon. Izberite aplikaciji, ki ju želite prikazati v zgornji in spodnji polovici zaslona.</string>
+    <string name="ss_strings_multi_window_summary2_txt">V meni Več oken lahko preklopite tudi iz menija zaganjalnika aplikacij.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Izberite aplikacijo za prikaz v spodnjem oknu</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Izberite aplikacijo za prikaz v zgornjem oknu</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Zamenjaj okni</string>
+    <string name="ss_strings_multi_window_swap_txt">Zamenjaj okni</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Več oken 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Zgoraj</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Prikaži vodnike za upor. večopravilnosti</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Če želite istočasno prikazati in nadzorovati dve aplikaciji, lahko razdelite zaslon.
+Visok zaslon lahko na primer izkoristite tako, da na zgornjem delu zaslona gledate vodoravni videoposnetek, v spodnjem delu pa se pomikate po spletni strani v polni velikosti.
+
+*Nekatere aplikacije morda ne podpirajo razdeljenega zaslona"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Več o razdeljenem zaslonu (več oken)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Visok zaslon lahko izkoristite z istočasnim prikazom dveh aplikacij</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Razdeljen zaslon (več oken)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Priporočene aplikacije so prikazane podobno kot v meniju zaganjalnika aplikacij, tako da lahko v razdeljenem zaslonu hitro zaženete dve aplikaciji.
+Če tapnete polje poleg menija in nato tapnete ikono aplikacije, lahko določite, katere aplikacije želite prikazati spodaj in katere zgoraj."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Priporočene aplikacije so prikazane podobno kot v meniju Stranskega zaznavanja, da lahko hitro zaženete dve aplikaciji na razdeljenem zaslonu.
+Če tapnete polje poleg menija in nato tapnete ikono aplikacije, lahko določite, katere aplikacije želite prikazati spodaj in katere zgoraj."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Več o Stranskem zaznavanju in meniju Več oken</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Večokenski meni</string>
+    <string name="ss_strings_mute_dialog_title_txt">Skrij drsni trak Stranskega zaznavanja</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Izberete lahko, ali želite v določenih aplikacijah skriti drsni trak Stranskega zaznavanja, da se boste lahko lažje osredotočali na to aplikacijo oziroma se pomikali po njej.
+
+Če želite skriti Stransko zaznavanje med uporabo aplikacije, izklopite stikalo te aplikacije s seznama na naslednjem zaslonu."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Te nastavitve lahko kadarkoli spremenite prek možnosti Nastavitve > Sistem > Poteze > Stransko zaznavanje > Prilagoditev stranskega zaznavanja > Izberi aplikacije, ki uporabljajo drsni trak Stranskega zaznavanja</string>
+    <string name="ss_strings_mute_title_txt">Skrij stran. zazn.</string>
+    <string name="ss_strings_not_available_landscape_txt">Če želite to funk. upor. v ležeči usm., jo najprej zaženite v pokončni usmerjenosti</string>
+    <string name="ss_strings_notification_content_txt">Tapnite tukaj za več informacij</string>
+    <string name="ss_strings_notification_entry_txt">Stransko zaznavanje</string>
+    <string name="ss_strings_notification_title_txt">Uporaba naprave z eno roko</string>
+    <string name="ss_strings_onehand_not_available_txt">Enoročni način trenutno ni na voljo</string>
+    <string name="ss_strings_onehand_off_toast_txt">Enoročni način lahko uporabite, tako da ga vklopite v možnosti Zaslon</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Privzeto</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Počasi</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Zelo počasi</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Prilagodite hitrost dvojnega tapa</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Hitrost dvotapa</string>
+    <string name="ss_strings_parameter_slide_default_txt">Privzeto</string>
+    <string name="ss_strings_parameter_slide_long_txt">Dolg</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kratek</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Prilagodite dolžino poteze podrsljaja navzgor/navzdol</string>
+    <string name="ss_strings_parameter_slide_title_txt">Dolžina podsljaja</string>
+    <string name="ss_strings_parameter_summary_txt">Prilagodite hitrost vnosa s potezo in dolžino podrsljaja</string>
+    <string name="ss_strings_parameter_title_txt">Občutljivost</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Informacije o prog.</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Program potrebuje ta dovoljenja za izvedbo tega dejanja.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Dovoljenja podelite tako, da tapnete »Podatki o programu« > »Dovoljenja«.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Ni bilo mogoče nadaljevati</string>
+    <string name="ss_strings_permission_rationale_location_txt">Upravljanje funkcij Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Ta zaslon se je v sistemu Android 17 spremenil. Na zaslonu nedavnih aplikacij lahko aplikacijo zaženete v pojavnem oknu.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Druge aplikacije lahko prikažete in uporabite v oknih, ki prekrivajo začetni zaslon.
+Skupaj z razdeljenim zaslonom lahko istočasno prikažete več aplikacij.
+Pojavno okno lahko zaženete kot maksimirano okno ali kot okno spremenljive velikosti.
+
+*Nekatere aplikacije morda ne bodo na voljo v pojavnem oknu.
+*Pojavno okno morda ne bo na voljo, odvisno od pogojev, ki jih aplikacije nastavijo na začetnem zaslonu."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Več informacij o pojavnih oknih</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Drugo aplikacijo lahko prikažete in uporabite v oknu, ki prekriva začetni zaslon</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Pojavno okno</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ni nameščeno)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Ali želite izbrisati izbrane aplikacije iz menija Stransko zaznavanje?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Brisanje aplikacij</string>
+    <string name="ss_strings_remove_txt">Izbriši</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Ali želite izbrisati izbrane gradnike iz menija aplikacije %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Brisanje gradnikov</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Spremenite velikost pojavnega okna tako, da povlečete enega od štirih robov.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Spreminjanje velikosti</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"V meniju zaganjalnika aplikacij (glavnem in pojavnem) je prikazanih 8 najboljših aplikacij oz. bližnjic, ki so predvidene glede na uporabo vaše naprave.
+Če želite prikazati želene aplikacije/bližnjice, jih lahko ročno dodate na spodnji seznam. Največje število elementov je 12, vendar lahko s funkcijo Priporočeno dodate več elementov."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"V meniju Stranskega zaznavanja je prikazanih najpogosteje uporabljanih 8 aplikacij/predvidene bližnjice na osnovi uporabe naprave.
+Če želite prikazati svoje najljubše aplikacije/bližnjice, jih lahko ročno dodate na spodnji seznam. Največje število elementov je 12, vendar lahko prek funkcije Priporočeno dodate še več elementov."</string>
+    <string name="ss_strings_select_app_description_txt">V meniju Stransko zaznavanje je samodejno prikazanih 8 predvidevanj aplikacij glede na uporabo naprave. Izberete lahko tudi svoje aplikacije. Če izberete manj kot 8 aplikacij, preostale doda aplikacija Stransko zaznavanje.</string>
+    <string name="ss_strings_select_app_txt">Izberite programe za prikaz</string>
+    <string name="ss_strings_select_widget_description_txt">Dodate ali izbrišete lahko vse gradnike, ki bodo prikazani v meniju aplikacije Stransko zaznavanje, oziroma spremenite njihov vrstni red.</string>
+    <string name="ss_strings_select_widget_txt">Izberi gradnike</string>
+    <string name="ss_strings_settings_off_txt">Izklopljeno</string>
+    <string name="ss_strings_settings_on_txt">Vklopljeno</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Izberite bližnjice za prikaz v meniju Stranskega zaznavanja</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Priporočeno</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">To je bližnjica do menija Stransko zaznavanje. Stransko zaznavanje mora biti omogočeno v nastavitvah, če ga želite uporabljati.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Stransko zaznavanje</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Stransko zaznavanje</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Prilagodite, katere aplikacije so prikazane v glavnem oknu (celoten zaslon)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Meni Stransko zaznavanje</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Aplikacije %s ni mogoče uporabljati v načinu več oken</string>
+    <string name="ss_strings_side_sense_not_available_txt">Te funkcije trenutno ne morete uporabiti</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tapnite polje in izberite aplikacijo za zagon</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Izberite aplikacijo za zagon v pojavnem oknu</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Stransko zaznavanje je izklopljeno</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Do menijev in funkcij lahko dostopate s pomikom navznoter proti zaslonu ali s pomikom navzgor ali navzdol po vrstici na strani zaslona.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Tudi med uporabo aplikacije lahko hitro in enostavno opravite te poteze z eno roko, ne da bi se morali vrniti na Začetni zaslon.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Prilagodite lahko dejanje, ki je dodeljeno posameznemu gibu.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Do menijev in funkcij lahko dostopate s pomikom navznoter proti zaslonu ali s pomikom navzgor ali navzdol po vrstici na strani zaslona</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Če želite odpreti menije in funkcije, dvotapnite oziroma podrsajte navzgor ali navzdol po robu zaslona.
+Tudi med uporabo aplikacije lahko hitro in enostavno opravite te poteze z eno roko, ne da bi se morali vrniti na Začetni zaslon.
+
+- Dvojni tap: Odprete meni Stranskega zaznavanja
+- Podrsajte navzgor: Odprete večokenski meni
+- Podrsajte navzdol: Prejšnji zaslon (nazaj)
+Prilagodite lahko dejanje, ki je dodeljeno posameznemu gibu."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Če želite odpreti menije in funkcije, dvotapnite oziroma podrsajte navzgor ali navzdol po vrstici na stranskem delu zaslona.
+Tudi med uporabo aplikacije lahko hitro in enostavno opravite te poteze z eno roko, ne da bi se morali vrniti na Začetni zaslon.
+
+- Dvojni tap: Odprete meni Stranskega zaznavanja
+- Podrsajte navzgor: Odprete večokenski meni
+- Podrsajte navzdol: Prejšnji zaslon (nazaj)
+Dejanje, ki je dodeljeno posameznim potezam, lahko tudi prilagodite.
+
+*Če želite spremeniti položaj vrstice, jo pritisnite in držite, nato pa jo premaknite. Če vrstico poleg tega premaknete proti sredini zaslona, se bo spremenila v krog, ki ga lahko premaknete, kamorkoli želite. Krog lahko uporabljate s pomočjo zgoraj opisanih potez, ki jim bodo ostala dodeljena enaka dejanja."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Ogled vodnika za Stransko zaznavanje</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Več informacij o Stranskem zaznavanju</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Če želite odpreti menije in funkcije, dvotapnite oziroma podrsajte navzgor ali navzdol po robu zaslona</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Če želite odpreti menije in funkcije, dvotapnite oziroma podrsajte navzgor ali navzdol po vrstici na stranskem delu zaslona</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Priporočene aplikacije so prikazane na osnovi vaše zgodovine uporabe, da lahko hitro zaženete aplikacijo. Prav tako lahko prikažete obvestila in odprte funkcije, kot je Enoročni način.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Priporočene aplikacije so prikazane na osnovi vaše zgodovine uporabe, da lahko hitro zaženete aplikacijo.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Spremenite nastavitve Stranskega zaznavanja</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Do menijev in priročnih funkcij lahko kadarkoli dostopate z enim dejanjem</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Prilagajanje menija</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Upravitelj oken (meniji)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Nastavitve menija</string>
+    <string name="ss_strings_subheader_settings_txt">Nastavitve</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Nastav. drsn. traku Stranskega zaznavanja</string>
+    <string name="ss_strings_subheader_txt">Poteze</string>
+    <string name="ss_strings_toucharea_height_max_txt">Dolg</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kratek</string>
+    <string name="ss_strings_toucharea_height_txt">Dolžina</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Ponastavi drsnike</string>
+    <string name="ss_strings_toucharea_summary_both_txt">na obeh straneh</string>
+    <string name="ss_strings_toucharea_summary_left_txt">na levi strani</string>
+    <string name="ss_strings_toucharea_summary_right_txt">na desni strani</string>
+    <string name="ss_strings_toucharea_title_txt">Omogočena stran</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Visoko</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Nizko</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Prilagodite prosojnost vodila, ki prikazuje mesto dotika Stranskega zaznavanja</string>
+    <string name="ss_strings_toucharea_transparency_txt">Prosojnost</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Visoko</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Nizko</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Položaj</string>
+    <string name="ss_strings_transform_popup_title_txt">Pojavno okno</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Dvakrat tapnite nekoliko počasneje</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Dvakrat tapnite nekoliko hitreje</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Dvakrat tapnite isto mesto</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Poskusite dvakrat tapniti</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Na naslednji strani lahko vadite potezo dvotapa.
+Meni Stranskega zaznavanja lahko odprete na poljubnem zaslonu z dvotapom roba zaslona, da preklopite med aplikacijami brez vrnitve na začetni zaslon in izvajate druga dejanja."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Dvakrat tapniti</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Zapri vadnico</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Hitrost dvotapa in dolžino podrsljaja lahko spremenite tudi v nastavitvah.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Zaključili ste vse vaje</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Uporabo Stranskega zaznavanja lahko vadite tako, da dvakrat tapnete ali podrsnete s prstom po levem ali desnem robu zaslona.
+Opomba: to je vadnica, zato meni aplikacije Stransko zaznavanje in druge funkcije ne bodo aktivirani."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Poskusimo uporabiti Stransko zaznavanje</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Končaj vajo</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Dotaknite se roba zaslona in ne roba naprave.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Dotaknite se nekoliko bližje robu naprave</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Za ponovno vajo zaprite in znova odprite ta zaslon.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Uspelo je!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Naslednja vaja</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Prikaže se mesto, kjer je Stransko zaznavanje zaznalo vaš dotik.
+Uporabite rob zaslona."</string>
+    <string name="ss_strings_tutorial_next_txt">Naprej</string>
+    <string name="ss_strings_tutorial_previous_txt">Nazaj</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">V tej vaji vadite potezo dvotapa</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">V tej vaji vadite potezo podrsljaja navzdol</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">V tej vaji vadite potezo podrsljaja navzgor</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Poskusite podrsniti navzdol</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Zdaj pa poskusite še podrsniti navzdol.
+Tako se preprosto vrnete na prejšnji zaslon z uporabo aplikacije Stransko zaznavanje, tudi če s prstom ne dosežete gumba »Nazaj«."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Podrsni navzdol</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">S prstom podrsnite nekoliko dlje</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Podrsnite s prstom nekoliko počasneje</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Poskusite podrsniti navzgor</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Na naslednji strani lahko vadite podrsljaj navzgor.
+Ta funkcija prikaže večokenski meni, ki ga lahko odprete na poljubnem zaslonu z aplikacijo Stransko zaznavanje."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Podrsni navzgor</string>
+    <string name="ss_strings_tutorial_start_txt">PRES. VAD. STRAN. ZAZNAV.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Preskusite zdaj</string>
+    <string name="ss_strings_usage_guides_txt">Preizkusite lahko priročne funkcije stranskega zaznavanja, razdeljenega zaslona in pojavnega okna.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Aplikacijo lahko zaženete v pojavnem oknu s spremenljivo velikostjo iz menija zaganjalnika aplikacij.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Zagon iz menija zaganjalnika aplikacij</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Med igranjem lahko zaženete pojavno okno iz menija Optimizatorja iger in klepetate s prijatelji ali pa spremljate družabna omrežja. Na voljo bodo funkcije, ki so edinstvene za Optimizator iger.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Zagon iz Optimizatorja iger</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">V meniju Več oken, ki se prikaže, ko izberete zavihek v meniju zaganjalnika aplikacij, lahko z dvema dotikoma hitro zaženete dve aplikaciji v razdeljenem zaslonu.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">V meniju Več oken, ki se prikaže, ko podrsate navzgor po robu zaslona, lahko s samo dvema tapoma hitro zaženete dve aplikaciji.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">V meniju Več oken, ki se prikaže, ko podrsate navzgor v drsnem traku Stranskega zaznavanja, lahko s samo dvema tapoma hitro zaženete dve aplikaciji.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Iz zaslona Več oken aktivirajte razdeljen zaslon</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Iz kartic priporočenih aplikacij lahko intuitivno izbirate aplikacije za zgornje in spodnje okno. Prikazane aplikacije priporočamo na podlagi vaše zgodovine uporabe.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Tapnite ikono Preklop v načinu več oken na dnu zaslona z zadnjimi aplikacijami, da prikažete Preklop v načinu več oken.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Iz kartic priporočenih aplikacij lahko intuitivno izbirate aplikacije za zgornje in spodnje okno. Prikazane aplikacije priporočamo na podlagi vaše zgodovine uporabe.
+
+Za prikaz Preklopa v načinu več oken lahko uporabite naslednje metode:
+- Tapnite ikono Preklopa v načinu več oken na dnu zaslona nedavnih aplikacij
+- Tapnite ikono Preklopa v načinu več oken, ki se prikaže po tem, ko tapnete na razdelilno črto med zgornjim in spodnjim oknom na razdeljenem zaslonu"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktiviranje razdeljenega zaslona iz Preklopa v načinu več oken</string>
+    <string name="ss_strings_via_recents_guide_description_txt">V zaslonu nedavnih aplikacij lahko določite aplikacijo, ki jo boste zagnali v pojavnem oknu spremenljive velikosti.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Zagon iz zaslona nedavnih aplikacij</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Aplikacijo lahko v pojavnem oknu spremenljive velikosti zaženete prek menija Stranskega zaznavanja.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Zagon iz menija Stranskega zaznavanja</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Meni zaganjalnika aplikacij, ki se odpre, ko se pomaknete navzgor po drsnem traku Stranskega zaznavanja na robu zaslona, vsebuje seznam priporočenih ikon aplikacij, da lahko hitro odprete aplikacije.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Od tu lahko zaženete tudi aplikacije, ko jih želite uporabljati v pojavnem oknu, ki je prekrito na vrhu glavnega zaslona.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Zaganjalnik aplikacij</string>
+    <string name="ss_strings_welcome_button_txt">Zaženi</string>
+    <string name="ss_strings_welcome_intro_txt">Poskusite pomakniti vrstico navznoter proti zaslonu</string>
+    <string name="ss_strings_welcome_introduction_txt">Poskusite dvotapniti senzor ob strani zaslona</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Razdelite zaslon, da boste lahko uporabljali dve aplikaciji hkrati. Izberite aplikacijo, ki jo želite prikazati na vrhu in dnu.
+Meni za Več oken lahko odprete tako, da uporabite Stransko zaznavanje na robu zaslona."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Zaslon lahko razdelite in prikažete dve aplikaciji hkrati. Izberite aplikaciji, ki ju želite prikazati v zgornji in spodnji polovici zaslona.
+S prstom povlecite po robu zaslona, da odpret večokenski meni."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Več oken</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Več oken 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Senzorji ob strani zaslona omogočajo preprosto uporabo naprave z eno roko.
+Podpirajo več potez, npr. dvojni tap za ogled menija Stran. zaznav., podrsljaj navzdol za prejšnji zas. ali podrsljaj navzgor za ogled večoken. menija."</string>
+    <string name="ss_strings_welcome_summary_txt">"Dvotapnite senzor ob strani zaslona, da prikažete previdene aplikacije na podlagi uporabe vaše naprave.
+
+Podrsnite s prstom navzgor ali navzdol, da se vrnete na prejšnji zaslon."</string>
+    <string name="ss_strings_welcome_title_txt">Stransko zaznavanje</string>
+    <string name="ss_strings_window_manager_launcher_txt">Upravitelj oken</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">IZKLOPLJENO</string>
+    <string name="v7_preference_on">VKLOPLJENO</string>
+</resources>

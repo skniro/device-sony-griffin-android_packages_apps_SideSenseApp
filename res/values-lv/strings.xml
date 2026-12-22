@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Pārvietoties uz sākuma ekrānu</string>
+    <string name="abc_action_bar_up_description">Pārvietoties uz augšu</string>
+    <string name="abc_action_menu_overflow_description">Citas opcijas</string>
+    <string name="abc_action_mode_done">Gatavs</string>
+    <string name="abc_activity_chooser_view_see_all">Skatīt visu</string>
+    <string name="abc_activitychooserview_choose_application">Izvēlieties lietotni</string>
+    <string name="abc_capital_off">IZSLĒGT</string>
+    <string name="abc_capital_on">IESLĒGT</string>
+    <string name="abc_menu_alt_shortcut_label">Alternēšanas taustiņš +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Vadīšanas taustiņš +</string>
+    <string name="abc_menu_delete_shortcut_label">dzēšanas taustiņš</string>
+    <string name="abc_menu_enter_shortcut_label">ievadīšanas taustiņš</string>
+    <string name="abc_menu_function_shortcut_label">Funkcijas taustiņš +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta taustiņš +</string>
+    <string name="abc_menu_shift_shortcut_label">Pārslēgšanas taustiņš +</string>
+    <string name="abc_menu_space_shortcut_label">atstarpes taustiņš</string>
+    <string name="abc_menu_sym_shortcut_label">Simbolu taustiņš +</string>
+    <string name="abc_prepend_shortcut_label">Poga Izvēlne +</string>
+    <string name="abc_search_hint">Meklējiet…</string>
+    <string name="abc_searchview_description_clear">Notīrīt vaicājumu</string>
+    <string name="abc_searchview_description_query">Meklēšanas vaicājums</string>
+    <string name="abc_searchview_description_search">Meklēt</string>
+    <string name="abc_searchview_description_submit">Iesniegt vaicājumu</string>
+    <string name="abc_searchview_description_voice">Meklēt ar balsi</string>
+    <string name="abc_shareactionprovider_share_with">Kopīgot ar:</string>
+    <string name="abc_shareactionprovider_share_with_application">Kopīgot ar lietojumprogrammu %s</string>
+    <string name="abc_toolbar_collapse_description">Sakļaut</string>
+    <string name="accessibility_work_profile_app_description">Darba lietotne %s</string>
+    <string name="bottomsheet_action_collapse">Sakļaut</string>
+    <string name="bottomsheet_action_collapse_description">Sakļaut ekrāna apakšdaļas lapu</string>
+    <string name="bottomsheet_action_expand">Izvērst</string>
+    <string name="bottomsheet_action_expand_description">Izvērst ekrāna apakšdaļas lapu</string>
+    <string name="bottomsheet_action_expand_halfway">Izvērst līdz pusei</string>
+    <string name="bottomsheet_action_half_expand_description">Izvērst ekrāna apakšdaļas lapu līdz pusei</string>
+    <string name="bottomsheet_drag_handle_content_description">Vilkšanas turis</string>
+    <string name="bottomsheet_state_collapsed">Sakļauts</string>
+    <string name="bottomsheet_state_expanded">Izvērsts</string>
+    <string name="bottomsheet_state_half_expanded">Izvērsts līdz pusei</string>
+    <string name="call_notification_answer_action">Atbildēt</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Noraidīt</string>
+    <string name="call_notification_hang_up_action">Pārtraukt</string>
+    <string name="call_notification_incoming_text">Ienākošais zvans</string>
+    <string name="call_notification_ongoing_text">Pašreizējais zvans</string>
+    <string name="call_notification_screening_text">Ienākošā zvana filtrēšana</string>
+    <string name="character_counter_content_description">Ievadītās rakstzīmes: %1$d no %2$d</string>
+    <string name="character_counter_overflowed_content_description">Pārsniegts rakstzīmju skaita ierobežojums (%1$d no %2$d)</string>
+    <string name="clear_text_end_icon_content_description">Notīrīt tekstu</string>
+    <string name="copy">Kopēt</string>
+    <string name="error_a11y_label">Kļūda: nederīga</string>
+    <string name="error_icon_content_description">Kļūda</string>
+    <string name="expand_button_title">Papildu iestatījumi</string>
+    <string name="exposed_dropdown_menu_content_description">Rādīt nolaižamo izvēlni</string>
+    <string name="icon_content_description">Dialoglodziņa ikona</string>
+    <string name="item_view_role_description">Cilne</string>
+    <string name="m3_loading_indicator_content_description">Notiek ielāde…</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Pārpildes izvēlne</string>
+    <string name="material_clock_toggle_content_description">Atlasiet “AM” (priekšpusdienā) vai “PM” (pēcpusdienā).</string>
+    <string name="material_hour_24h_suffix">%1$s stundas</string>
+    <string name="material_hour_selection">Atlasiet stundu</string>
+    <string name="material_hour_suffix">plkst. %1$s</string>
+    <string name="material_minute_selection">Atlasiet minūtes.</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Diapazona beigas</string>
+    <string name="material_slider_range_start">Diapazona sākums</string>
+    <string name="material_slider_value">Vērtība</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Lai ievadītu laiku, ieslēdziet pulksteņa režīmu.</string>
+    <string name="material_timepicker_hour">Stunda</string>
+    <string name="material_timepicker_minute">Minūte</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Laika atlasīšana</string>
+    <string name="material_timepicker_text_input_mode_description">Lai ievadītu laiku, ieslēdziet teksta ievades režīmu.</string>
+    <string name="mtrl_badge_numberless_content_description">Jauns paziņojums</string>
+    <string name="mtrl_checkbox_state_description_checked">Atzīmēta</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Daļēji atzīmēta</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nav atzīmēta</string>
+    <string name="mtrl_chip_close_icon_content_description">Noņemt: %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Vairāk nekā %1$d jauni paziņojumi</string>
+    <string name="mtrl_picker_a11y_next_month">Pāriet uz nākamo mēnesi</string>
+    <string name="mtrl_picker_a11y_prev_month">Pāriet uz iepriekšējo mēnesi</string>
+    <string name="mtrl_picker_announce_current_range_selection">Sākuma datuma atlase: %1$s; beigu datuma atlase: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Pašreizējā atlase: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">nav</string>
+    <string name="mtrl_picker_cancel">Atcelt</string>
+    <string name="mtrl_picker_confirm">Labi</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Atlasiet datumu</string>
+    <string name="mtrl_picker_date_header_unselected">Atlasītais datums</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Beigu datums: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Nederīgs formāts.</string>
+    <string name="mtrl_picker_invalid_format_example">Piemērs: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Izmantojiet: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Nederīgs diapazons.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Pāriet uz pašreizējo gadu (%1$d)</string>
+    <string name="mtrl_picker_navigate_to_year_description">Pāriet uz šo gadu: %1$d</string>
+    <string name="mtrl_picker_out_of_range">Ārpus diapazona: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendāra skats</string>
+    <string name="mtrl_picker_pane_title_year_view">Gada skats</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Sākuma datums–%1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s–beigu datums</string>
+    <string name="mtrl_picker_range_header_selected">%1$s–%2$s</string>
+    <string name="mtrl_picker_range_header_title">Atlasiet diapazonu</string>
+    <string name="mtrl_picker_range_header_unselected">Sākuma datums–beigu datums</string>
+    <string name="mtrl_picker_save">Saglabāt</string>
+    <string name="mtrl_picker_start_date_description">Sākuma datums: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datums</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Beigu datums</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Sākuma datums</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">g</string>
+    <string name="mtrl_picker_today_description">Šodien (%1$s)</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Pārslēgties uz kalendāra ievades režīmu</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Pārslēgties uz Kalendāra skatu</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Pārslēgties uz teksta ievades režīmu</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Pārslēgties uz gada skatu</string>
+    <string name="mtrl_timepicker_cancel">Atcelt</string>
+    <string name="mtrl_timepicker_confirm">Labi</string>
+    <string name="not_set">Nav iestatīts</string>
+    <string name="password_toggle_content_description">Rādīt paroli</string>
+    <string name="preference_copied">Preference “%1$s” ir kopēta starpliktuvē.</string>
+    <string name="search_menu_title">Meklēt</string>
+    <string name="searchview_clear_text_content_description">Notīrīt tekstu</string>
+    <string name="searchview_navigation_content_description">Atpakaļ</string>
+    <string name="settingslib_dismiss_button_content_description">Nerādīt</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">sakļauts</string>
+    <string name="settingslib_expressive_expanded_state_expanded">pilnībā izvērsts</string>
+    <string name="settingslib_expressive_text_collapse">Sakļaut</string>
+    <string name="settingslib_expressive_text_expand">Izvērst</string>
+    <string name="settingslib_spinner_item_not_selected">nav atlasīts</string>
+    <string name="settingslib_spinner_item_selected">atlasīts</string>
+    <string name="side_sheet_accessibility_pane_title">Sānu lapa</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Lai atgrieztos iepriekšējā ekrānā, bīdiet pirkstu</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Šeit varat precīzi noregulēt joslas pozīciju, izmēru un necaurredzamību. Varat arī pārvietot joslu tieši, nospiežot un turot to.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfig. Sānu palaišanas joslu</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Skatiet izvēlnes vai funkcijas, izmantojot sānu palaišanas izvēlnes joslu. Pēc noklusējuma divreiz piesitot, parādās sānu palaišanas izvēlne, bīdīšana uz augšu ieslēdz vairāklogu režīmu, bīdīšana uz leju atgriež ekrānu iepriekšējā izmērā. 
+Pieskaroties un turot joslu, varat to pavilkt uz augšu vai uz leju vai pārvietot jebkurā ekrāna vietā."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Ērti piekļūstiet noderīgām funkcijām, izpildot tālāk norādītās kustības Sānu palaišanas izvēlnes joslā ekrāna malā.
+- Dubultais piesitiens: atvērt sānu palaišanas izvēlni
+- Slidināt augšup: atvērt vairāklogu izvēlni
+- Slidināt lejup: iepriekšējais ekrāns (Doties atpakaļ)
+
+Sānu palaišanas izvēlne ļauj ātri atvērt lietotnes, kā arī parādīt citu lietotni uznirstošajā logā virs galvenā ekrāna.
+Varat sadalīt ekrānu un vienlaicīgi parādīt divas lietotnes, veicot tikai vienu vai divus piesitienus Vairāklogu izvēlnē."</string>
+    <string name="ss_sl_strings_guidance_txt">"Ekrāna sānā esošā Sānu palaišanas izvēlnes josla ļauj viegli lietot ierīci ar vienu roku. Divreiz piesitiet, lai parādītu ieteiktās lietotnes atbilstoši ierīces izmantošanas paradumiem.
+
+Lai atgrieztos iepriekšējā ekrānā, bīdiet pirkstu pa Sānu palaišanas izvēlnes joslu."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Paslēpiet joslu un atspējojiet Sānu palaišanas izvēlni, lai novērstu neparedzētas darbības, mijiedarbojoties ar skārienekrānu</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Uz laiku atspējot Sānu palaišanas izv.</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Žesti]
+Varat piešķirt darbības jebkuram no trim Sānu palaišanas izvēlnes žestiem (divreizējais piesitiens, vilkšana uz augšu un uz leju). Lai to mainītu, pārejiet uz iestatījumu ekrānu.
+
+[Vairāklogu]
+Šajā jaunajā izvēlnē varat atlasīt divas lietotnes parādīšanai sadalītajā ekrānā. Varat piešķirt šo funkciju kādam Sānu palaišanas izvēlnes žestam vai pievienot īsceļu Sākuma ekrānā."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Žesti]
+Varat piesaistīt darbības kādam no trim sānu palaišanas izvēlnes žestiem (piesišana divreiz, bīdīšana uz augšu un bīdīšana uz leju). Lai to mainītu, pārejiet uz iestatījumu ekrānu.
+
+[21:9 vairāklogu]
+Šī jaunā izvēlne sniedz iespēju atlasīt divas lietotnes, ko attēlot dalītajā ekrānā. Varat šo funkciju piesaistīt sānu palaišanas izvēlnes žestam vai pievienot īsceļu uz to sākuma ekrānā."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Sānu palaišanas izvēlnes jaunās funkcijas</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Piesitiet šeit, lai skatītu det. inf.</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Pievienotas jaunas funkcijas</string>
+    <string name="ss_sl_strings_parameter_title_txt">Kustību jutīgums</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Garš</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Īss</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Garums</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Atiestatīt slīdņus</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Parādīt Sānu palaišanas izvēlnes joslu</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Augstu</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Zemu</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Caurspīdīgums</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Augstu</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Zemu</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Jūs varat arī pielāgot pieskāriena pozīcijas vadīklu, tai pieskaroties un to turot, bet pēc tam to pavelkot uz augšu vai uz leju vai pārvietojot to jebkurā ekrāna vietā.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Pozīcija</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Plats</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Šaurs</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Platums</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Pamēģiniet divreiz piesist šai joslai</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Varat attēlot divas lietotnes vienlaikus, sadalot ekrānu. Atlasiet lietotnes, ko vēlaties attēlot ekrāna augšpusē un apakšpusē.
+Varat atvērt vairāklogu režīma izvēlni, izmantojot Sānu palaišanas izvēlnes joslu ekrāna sānos."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Jūs varat attēlot divas lietotnes vienlaikus, sadalot ekrānu. Atlasiet lietotnes, kuras vēlaties attēlot ekrāna augšējā un apakšējā daļā. 
+Lai atvērtu vairāklogu izvēlni, bīdiet pirkstu uz augšu pa Sānu palaišanas izvēlnes joslu."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Varat viegli piekļūt noderīgām funkcijām, divreiz piesitot vai bīdot uz augšu/uz leju Sānu palaišanas izvēlnes joslu ekrāna malā.
+
+Sānu palaišanas izvēlnē, kas tiek atvērta, veicot dubultu piesitienu joslai, ir iekļauts ieteicamo lietotņu ikonu saraksts, lai jūs varētu ātri atvērt programmas."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Divreiz piesitiet ekrāna sānos esošajai Sānu palaišanas izvēlnes joslai, lai parādītu ieteiktās lietotnes atbilstoši ierīces izmantošanas paradumiem.
+
+Lai atgrieztos iepriekšējā ekrānā, bīdiet pirkstu pa Sānu palaiš. izvēlnes joslu."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Vairāklogu režīma apakšdaļa. Tagad varat atlasīt lietotni, kas jāattēlo vairāklogu režīma apakšdaļā.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Vairāklogu režīma augšdaļa. Tagad varat atlasīt lietotni, kas jāattēlo vairāklogu režīma augšdaļā.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktīvā puse</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Atlasiet lietotni/īsceļu</string>
+    <string name="ss_strings_add_app_txt">Pievienot lietotni</string>
+    <string name="ss_strings_add_widget_txt">Pievienot logrīku</string>
+    <string name="ss_strings_already_launched_toast">Lietotne jau ir atvērta</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Šai kustībai nav piešķirta lietotne/īsceļš.
+
+Nākamajā ekrānā atlasiet lietotni/īsceļu, ko piešķirt šai kustībai."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Lietotne/īsceļš nav pieejams</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Lietotņu palaidēja izvēlne</string>
+    <string name="ss_strings_app_launcher_menu_txt">Lietotņu palaidēja izvēlne</string>
+    <string name="ss_strings_app_launcher_txt">Lietotņu palaidējs</string>
+    <string name="ss_strings_app_name_txt">Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_app_not_available_txt">Šī lietotne nav pieejama</string>
+    <string name="ss_strings_assist_entry_txt">Piesitiet, lai iegūtu visu no savas Xperia ierīces</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automātiski</string>
+    <string name="ss_strings_back_operation_summary_txt">Bīdiet pirkstu līdz ar sānu sensoru ekrāna malā, lai atgrieztos iepriekšējā rūtī</string>
+    <string name="ss_strings_back_operation_title_txt">Pāriet atpakaļ</string>
+    <string name="ss_strings_button_activate_txt">Iespējot</string>
+    <string name="ss_strings_button_later_txt">Vēlāk</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Sānu palaišanas izvēlne automātiski nosaka pozīcijas, kurām lietotājs pieskaras</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Iestatiet pozīciju, kurā darbojas sānu palaišanas izvēlne un kā tiek noteikts jūsu pieskāriens</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Pieskāriena pozīcijas konfigurēšana</string>
+    <string name="ss_strings_customization_settings_txt">Sānu palaišanas izvēlnes pielāgošana</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Automātiski pagriezt</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Informācijas panelī varat ātri mainīt vai pārbaudīt savu visbiežāk lietoto iestatījumu statusu.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Īpaši tumšs</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lukturītis</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobilie dati</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Ekrānuzņēmums</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Joslā slidināt lejup: doties atpakaļ</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Joslā slidināt augšup: atvērt liet. pal. izvēlni</string>
+    <string name="ss_strings_dashboard_txt">Informācijas panelis</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Vai vēlaties izslēgt sānu palaišanas izvēlni?
+
+Vēlāk varēsit to atkārtoti ieslēgt iestatījumu sadaļā."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Izslēgt</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sānu palaišanas izvēlne noteica atk. dubultskārienu</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Lietojiet info. paneli</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Ja vēlaties ātri ieslēgt vai izslēgt tīklu, varat pabīdīt sānu palaišanas izvēlnes joslu uz iekšu ekrāna virzienā, lai ar vienu roku ērti parādītu informācijas paneli.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Iestatījumos varat mainīt kustību funkciju uzdevumus.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Informācijas panelis ir pieejams</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Iestatījumos varat mainīt, kuras darbības ir piešķirtas kuriem žestiem.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Jūs jebkurā laikā varat piekļūt izvēlnēm un ērtām funkcijām ar vienu darbību, veicot žestus (slidinot uz iekšu ekrāna virzienā/slidinot uz augšu/slidinot uz leju) sānu palaišanas izvēlnes joslā ekrāna malā.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Pieejama sānu palaišanas izvēlnes josla</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sānu palaišanas izvēlne pašlaik nav pieejama.
+Iespējojiet šo iestatījumu, lai atkal izmantotu funkciju Sānu palaišanas izvēlne."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Tagad varat izmantot funkciju Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Lai izmantotu šo funkciju, nākamajā ekrānā iespējojiet \"Sānu palaišanas izvēlne\" > \"Parādīt virs citām lietotnēm\".</string>
+    <string name="ss_strings_do_not_show_again_txt">Vairs nerādīt</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Veiciet dubulto piesitienu izvēlnes joslai, lai maksimizētu uznirstošo logu vai atjaunotu tā sākotnējo izmēru.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Pat ja josla ir paslēpta, sākuma ekrānā varat parādīt izvēlni, izmantojot īsceļus, piemēram, Lietotņu palaidēju.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Pat ja josla ir paslēpta, sākuma ekrānā varat parādīt izvēlni, izmantojot īsceļus, piemēram, Logu pārvaldnieku.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Izmantojiet Sānu palaiš. izvēl. joslu</string>
+    <string name="ss_strings_enabled_app_summary_txt">Varat izvēlēties, vai katrai lietotnei rādīt vai slēpt Sānu palaišanas izvēlnes joslu</string>
+    <string name="ss_strings_enabled_app_title_txt">Lietotnes, kas lieto Sānu palaiš. izvēl. joslu</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Aizveriet uznirstošo logu un mēģiniet vēlreiz</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Pieskāriena pozīcija</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuāli</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nekas nav atlasīts</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Lietotnes/īsceļa palaišana</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Atvērt Lietotņu palaidēja izvēlni</string>
+    <string name="ss_strings_gesture_category_general_txt">Vispārīgi</string>
+    <string name="ss_strings_gesture_category_menu_txt">Izvēlne</string>
+    <string name="ss_strings_gesture_category_other_txt">Citi</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Īsceļš</string>
+    <string name="ss_strings_gesture_dashboard_txt">Atvērt informācijas paneli</string>
+    <string name="ss_strings_gesture_double_tap_txt">Divreiz piesist</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Atvērt vairāku logu slēdzi</string>
+    <string name="ss_strings_gesture_flick_down_txt">Slidināt lejup</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Slidināt uz iekšu, virzienā uz ekrānu</string>
+    <string name="ss_strings_gesture_flick_up_txt">Slidināt augšup</string>
+    <string name="ss_strings_gesture_home_txt">Doties uz sākuma ekrānu</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Atvērt pēdējo izmantoto lietotni</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Atvērt vairāklogu izvēlni</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Atgriezties iepriekšējā ekrānā</string>
+    <string name="ss_strings_gesture_none_txt">Neveikt nekādu darbību</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Atvērt paziņojumu paneli</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Iespējot vienas rokas režīmu</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Atvērt nesen izmantotās lietotnes</string>
+    <string name="ss_strings_gesture_screenshot_txt">Veikt ekrānuzņēmumu</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Atveriet sānu palaišanas izvēlni</string>
+    <string name="ss_strings_gesture_slide_down_txt">Bīdīt uz leju</string>
+    <string name="ss_strings_gesture_slide_up_txt">Bīdīt uz augšu</string>
+    <string name="ss_strings_gesture_summary_txt">Pielāgojiet noderīgas funkcijas, kuras var aktivizēt ar kustībām. Piemēram, varat uzņemt ekrānuzņēmumus vai atvērt lietotnes ar vienu darbību.</string>
+    <string name="ss_strings_gesture_title_txt">Kustību funkciju uzdevumi</string>
+    <string name="ss_strings_guidance_desc1_txt">Ērti piekļūstiet noderīgām funkcijām, izpildot tālāk norādītos žestus Sānu palaišanas izvēlnes joslā ekrāna malā.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Slidināt uz iekšu, virzienā uz ekrānu: atvērt informācijas paneli</string>
+    <string name="ss_strings_guidance_desc3_txt">- Slidināt augšup: atvērt lietotņu palaidēja izvēlni</string>
+    <string name="ss_strings_guidance_desc4_txt">- Slidināt lejup: iepriekšējais ekrāns (Doties atpakaļ)</string>
+    <string name="ss_strings_guidance_desc5_txt">Jūs varat ātri mainīt vai pārbaudīt savu visbiežāk lietoto iestatījumu statusu Informācijas panelī.</string>
+    <string name="ss_strings_guidance_desc6_txt">Lietotņu palaidēja izvēlne dod iespēju ātri atvērt lietotnes, kā arī parādīt citu lietotni uznirstošajā logā virs galvenā ekrāna. Jūs varat atvērt Vairāklogu izvēlni, kas sadala ekrānu un vienlaicīgi rāda divas lietotnes.</string>
+    <string name="ss_strings_guidance_desc_txt">Veicot žestus sānu palaišanas izvēlnes joslā ekrāna malā, varat palaist lietotnes, vadīt navigācijas joslu un veikt citas darbības.</string>
+    <string name="ss_strings_guidance_entry_txt">Piesitiet, lai uzzinātu vēl par sānu palaiš. izv.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensori ekrāna sānos ļauj ērti lietot ierīci ar vienu roku. Pēc noklusējuma divreiz piesitot, parādās visbiežāk izmantotās lietotnes, bīdīšana uz augšu ieslēdz vairāklogu režīmu, bīdīšana uz leju atgriež ekrānu iepriekšējā izmērā.</string>
+    <string name="ss_strings_guidance_txt">"Sensors ierīces sānā ļauj to ērti lietot ar vienu roku. Divreiz piesitiet, lai parādītu ieteiktās lietotnes, kas pamatojas uz jūru ierīces izmantošanas paradumiem.
+
+Bīdiet ar pirkstu uz augšu vai uz leju, lai atgrieztos iepriekšējā ekrānā."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Jūs jebkurā laikā varat atkārtoti atvērt šo rokasgrāmatu sadaļā Iestatījumi > Darbība un izskats > Vairākuzdevumu režīma lietošanas rokasgrāmatas</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Jūs varat atkārtoti atvērt šo rokasgrāmatu jebkurā laikā, noklikšķinot uz Iestatījumi > Izskats > Vairākuzd. rež. liet. rokasgr.</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Skatīt skaidrojumus par dalītā ekrāna un sānu palaišanas funkcijām</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Skatīt skaidrojumus par dalītā ekrāna, uznirstošā loga un sānu palaišanas funkcijām</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Vairākuzd. rež. liet. rokasgr.</string>
+    <string name="ss_strings_guide_top_title_txt">Vairākuzd. rež. rokasgr.</string>
+    <string name="ss_strings_hpc_desc_txt">Austiņu iestatījumus varat pārvaldīt tieši Informācijas panelī</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Austiņu iestatījumus varat pārvaldīt sānu palaišanas izvēlnē</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Pievienot austiņu vadīklas</string>
+    <string name="ss_strings_hpc_notification_content_txt">Austiņu iestatījumus varat pārvaldīt sānu palaišanas izvēlnē</string>
+    <string name="ss_strings_hpc_notification_title_txt">Viegli pielāgojiet austiņu iestatījumus</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Ieslēgt sānu palaišanas izvēlni nākamajā ekrānā</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">PIEVIENOT</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Pievienot austiņu vadības paneli?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Tas iespējo Sānu palaišanas izvēlnes darbību ekrānā gadījumos, kad ierīces malu nosedz futrālis</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Operēt ekrāna iekšējā malā</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Piesitiet, lai uzlabotu liet. ieteikumu precizitāti</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Atļauj piekļuvi atrašanās vietas datiem, lai uzlabotu prognozēšanas precizitāti lietotnēm, kuras tiks parādītas Sānu palaišanas izvēlnē</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Uzlabot prognozēšanas precizitāti</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Palaist no paziņojumiem</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Iespējot sānu palaišanas izvēlni bloķēšanas ekrānā</string>
+    <string name="ss_strings_lockscreen_txt">Rādīt sānu palaišanas izvēlni slēgšanas ekrānā</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lēns</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Ļoti lēns</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Noklusējuma</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Ātri</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Izvēlieties ātrāku iespēju, lai samazinātu laiku, kas nepieciešams, lai pieskartos un turētu, pirms ir iespējams pārvietot joslu vai peldošo ikonu</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Bīdīšanas ātrums</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Galvenais un uznirstošais logs</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Piemērots ātrām, īslaicīgām darbībām.
+Maksimāla izmēra uznirstošo logu var palaist no paziņojuma, piemēram, šādā gadījumā:
+1. Skatot pārlūku galvenajā ekrānā, jūs saņemat e-pasta paziņojumu.
+2. Jūs palaižat e-pasta lietotni uznirstošajā logā.
+3. Jūs lasāt e-pasta ziņojumu un atbildat uz to.
+4. Jūs aizverat uznirstošo logu, un galvenais ekrāns tiek atgriezts sākotnējā stāvoklī.
+
+*1. darbībā, ja dalītajā ekrānā tiek izmantotas divas lietotnes, piemēram, video un pārlūks, šo divu lietotņu stāvoklis tiks saglabāts, 4. darbībā atgriežoties galvenajā ekrānā."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimizēt</string>
+    <string name="ss_strings_menu_all_apps_txt">Visas lietotnes</string>
+    <string name="ss_strings_menu_more_apps_txt">Citas lietotnes</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Vairāklogu</string>
+    <string name="ss_strings_menu_not_available_txt">Sānu palaišanas izvēlni šobrīd nevar izmantot</string>
+    <string name="ss_strings_menu_notification_txt">Paziņojums</string>
+    <string name="ss_strings_menu_onehand_txt">Vienas rokas režīms</string>
+    <string name="ss_strings_menu_screenshot_txt">Ekrānuzņēmums</string>
+    <string name="ss_strings_menu_settings_txt">Papildu</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Piesitiet minimizēšanas pogai, lai minimizētu uznirstošo logu. Atkārtoti parādīt uznirstošo logu, piesitot tam ekrānā Nesen izmantotās lietotnes.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimizēt</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Velciet izvēlnes joslu, lai pārvietotu uznirstošo logu.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Pārvietot</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Pievienot pāri</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Neviena lietotne netika atlasīta</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Apakšējā</string>
+    <string name="ss_strings_multi_window_cancel_txt">Iziet no vairākl. rež.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Vairāklogu izvēlnē tiks parādīti trīs lietotņu pāri. Jūs varat izveidot šos pārus pats. Ja no šiem trim pāriem kādus pārus neizveidojat pats, tie jums tiks ieteikti vairāklogu izvēl., pamatojoties uz jūsu lietotņu lietoj.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Jūs varat izveidot īsceļus bieži izmantojamo lietotņu pāriem. Tie tiks parādīti vairāklogu izvēlnē.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Lietotņu pāru iestatījumi</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Šis ir īsceļš uz vairāklogu izvēlni. Tā kā šī izvēlne ir viena no sānu palaišanas izvēlnes funkcijām, sānu palaišanas izvēlne ir jāiespējo iestatījumos, lai to lietotu.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Uz sad. Iestatījum</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Vairāklogu</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 vairāklogu</string>
+    <string name="ss_strings_multi_window_done_txt">Saglabāt</string>
+    <string name="ss_strings_multi_window_launcher_txt">Vairāklogu</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 vairāku logu</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Mainīt</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Lietotnes atlase</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Varat iestatīt divas savas iecienītākās lietotnes kā pāri, lai abas varētu atvērt ar vienu piesitienu</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Vairāklogu izvēlne</string>
+    <string name="ss_strings_multi_window_not_available_txt">Šo funkciju nevar lietot, kamēr tiek izmantots %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Vai dzēst atlasīto(-os) pāri(-us) no vairāklogu izvēlnes?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Dzēst pāri(-us)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Sānu palaiš. izv.</string>
+    <string name="ss_strings_multi_window_summary1_txt">Jūs varat rādīt divas lietotnes vienlaikus, sadalot ekrānu. Atlasiet lietotnes, kuras vēlaties rādīt ekrāna augšējā un apakšējā daļā.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Jūs varat pārslēgties uz Vairāklogu izvēlni arī no Lietotņu palaidēja izvēlnes.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Izvēlēties lietotni, ko rādīt apakšējā logā</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Izvēlēties lietotni, ko rādīt augšējā logā</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Pārslēgt logus</string>
+    <string name="ss_strings_multi_window_swap_txt">Pārslēgt logus</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 vairāku logu</string>
+    <string name="ss_strings_multi_window_top_app_txt">Augšējā</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Skatīt Vairākuzd. rež. liet. rokasgr.</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Varat sadalīt ekrānu, lai vienlaikus parādītu un vadītu divas lietotnes.
+Piemēram, augsto ekrānu var izmantot, ekrāna augšējā daļā skatoties horizontāli orientētu video, bet apakšējā daļā ritinot pilna izmēra tīmekļa lapu.
+
+*Dažas lietnes var neatbalstīt dalīto ekrānu"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Plašāka informācija par dalīto ekrānu (vairāklogu)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Izmantojiet augstā ekrāna priekšrocības, vienlaikus parādot divas lietotnes</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Dalītais ekrāns (vairāklogu)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Ieteicamās lietotnes tiek rādītas līdzīgi kā Lietotņu palaidēja izvēlnē, lai jūs varētu ātri palaist divas lietotnes dalītā ekrānā.
+Pieskaroties lodziņam, kas atrodas blakus izvēlnei, un pēc tam pieskaroties lietotnes ikonai, jūs varat norādīt, kuras lietotnes jārāda augšā un apakšā."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Ieteicamās programmas tiek rādītas līdzīgi sānu palaišanas izvēlnei, lai jūs varētu ātri palaist divas lietotnes dalītā ekrānā.
+Pieskaroties lodziņam, kas atrodas blakus izvēlnei, un pēc tam pieskaroties lietotnes ikonai, jūs varat norādīt, kuras lietotnes jārāda augšā un apakšā."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Plašāka informācija par sānu palaišanas un vairāklogu izvēlni</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Vairāklogu izvēlne</string>
+    <string name="ss_strings_mute_dialog_title_txt">Izsl. Sānu palaiš. izvēl. joslu</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Varat izvēlēties, vai noteiktās lietotnēs paslēpt Sānu palaišanas izvēlnes joslu, lai atvieglotu fokusēšanu vai navigāciju tajā.
+
+Lai lietotnes lietošanas laikā paslēptu Sānu palaišanas izvēlni, izslēdziet šīs lietotnes slēdzi no saraksta nākamajā ekrānā."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Šos iestatījumus jebkurā laikā varat mainīt sadaļā Iestatījumi > Sistēma > Žesti > Sānu palaišanas izvēlne > Sānu palaišanas izvēlnes pielāgošana > Lietotnes, kas lieto Sānu palaiš. izvēl. joslu</string>
+    <string name="ss_strings_mute_title_txt">Izsl. Sānu palaiš.izvēl.</string>
+    <string name="ss_strings_not_available_landscape_txt">Lai lietotu šo funkciju Ainavas režīmā, vispirms palaidiet to Portreta režīmā</string>
+    <string name="ss_strings_notification_content_txt">Piesitiet šeit, lai uzzinātu vairāk</string>
+    <string name="ss_strings_notification_entry_txt">Kā izmantot sānu palaišanas izvēlni</string>
+    <string name="ss_strings_notification_title_txt">Izmantojiet ierīci ar vienu roku</string>
+    <string name="ss_strings_onehand_not_available_txt">Vienas rokas režīms šobrīd nav pieejams</string>
+    <string name="ss_strings_onehand_off_toast_txt">Vienas rokas režīmu var izmantot, ieslēdzot to Displejā</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Noklusējuma</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lēns</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Ļoti lēns</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Pielāgot dubultā piesitiena ātrumu</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Dubultā piesitiena ātrums</string>
+    <string name="ss_strings_parameter_slide_default_txt">Noklusējuma</string>
+    <string name="ss_strings_parameter_slide_long_txt">Garš</string>
+    <string name="ss_strings_parameter_slide_short_txt">Īss</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Pielāgot bīdīšanas garumu, kas nepieciešams,lai virzītos uz augšu/leju</string>
+    <string name="ss_strings_parameter_slide_title_txt">Bīdīšanas garums</string>
+    <string name="ss_strings_parameter_summary_txt">Pielāgot žesta ievades ātrumu un bīdīšanas garumu</string>
+    <string name="ss_strings_parameter_title_txt">Jutīgums</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Lietotnes inf.</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Lai veiktu šo darbību, lietotnei ir nepieciešamas tālāk norādītās atļaujas.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Lai piešķirtu atļaujas, pārejiet uz sadaļu Informācija par lietotni > Atļaujas.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Nevarēja turpināt</string>
+    <string name="ss_strings_permission_rationale_location_txt">Kontrolēt piekļuvi Bluetooth funkcijām</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Šis ekrāns tika mainīts Android 17. Ekrānā Nesen izmantotās lietotnes varat palaist lietotni uznirstošajā logā.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Jūs varat parādīt un lietot citas lietotnes logos, kas pārklāj galveno ekrānu.
+Izmantojot dalīto ekrānu, vienlaikus varat parādīt vairākas lietotnes.
+Uznirstošo logu var palaist maksimālā vai maināmā izmērā.
+
+*Dažām lietotnēm uznirstošais logs, iespējams, nav pieejams.
+*Uznirstošais logs var nebūt pieejams atkarībā no lietotņu iestatītajiem nosacījumiem galvenajā ekrānā."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Plašāka informācija par uznirstošajiem logiem</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Jūs varat parādīt un lietot citu lietotni logā, kas pārklāj galveno ekrānu</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Uznirstošais logs</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nav instalēta)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Vai dzēst atlasīto(-ās) lietotni(-es) no sānu palaišanas izvēlnes?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Dzēst lietotni(-es)</string>
+    <string name="ss_strings_remove_txt">Dzēst</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Vai dzēst atlasīto(-os) logrīku(-us) no %s izvēlnes?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Dzēst logrīku(-us)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Mainīt uznirstošā loga izmēru, velkot vienu no četriem stūriem.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Mainīt izmēru</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Lietotņu palaidēja izvēlnē (galvenais un uznirstošais logs) tiek rādītas 8 lietotnes/īsceļi, kas tiek prognozēti, ņemot vērā jūsu ierīces lietošanas paradumus.
+Ja gribat, lai tiktu rādītas vēlamās lietotnes/saīsnes, varat manuāli tās pievienot sarakstā apakšā. Maksimālais vienumu skaits ir 12, bet papildu vienumus varat pievienot, izmantojot funkciju Ieteicamie."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Sānu palaišanas izvēlnē tiek rādītas 8 populārākās lietotnes/īsceļi atbilstoši uz jūsu ierīces izmantošanas paradumiem.
+Ja vēlaties, lai tiktu rādītas lietotnes/īsceļi, kuriem dodat priekšroku, tos var manuāli pievienot tālāk esošajā sarakstā. Maksimālais vienumu skaits ir 12, bet, izmantojot funkciju Ieteikumi, var pievienot vairāk vienumu."</string>
+    <string name="ss_strings_select_app_description_txt">Sānu palaišanas izvēlne automātiski parāda 8 lietotnes, pamatojoties uz jūsu ierīces izmantošanas paradumiem. Tāpat jūs varat atlasīt paša izvēlētas lietotnes. Ja atlasīto lietotņu skaits ir mazāks par 8, trūkstošās iesaka lietotne.</string>
+    <string name="ss_strings_select_app_txt">Atlasīt lietotnes, kuras rādīt</string>
+    <string name="ss_strings_select_widget_description_txt">Jūs varat pievienot un dzēst logrīkus, kas tiek rādīti Sānu palaišanas izvēlne izvēlnē, tāpat varat mainīt arī to secību.</string>
+    <string name="ss_strings_select_widget_txt">Atlasīt logrīkus</string>
+    <string name="ss_strings_settings_off_txt">Izslēgts</string>
+    <string name="ss_strings_settings_on_txt">Ieslēgts</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Atlasiet īsceļus, ko rādīt sānu palaišanas izvēlnē</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Ieteikumi</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Šis ir īsceļš uz Sānu palaišanas izvēlni. Lai to izmantotu, iestatījumos jābūt iespējotai Sānu palaišanas izvēlnei.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Pielāgojiet, kuras programmas tiek rādītas galvenajam logam (pa visu ekrānu)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s nevar izmantot vairāklogu režīmā</string>
+    <string name="ss_strings_side_sense_not_available_txt">Šo funkciju šobrīd nevar izmantot</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Piesitiet pie lauka, lai atlasītu lietotni, ko atvērt</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Izvēlieties lietotni, ko atvērt uznirstošajā logā</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sānu palaišanas izvēlne ir izslēgta</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Piekļūstiet izvēlnēm un funkcijām, slidinot uz iekšu, virzienā uz ekrānu vai slidinot augšup vai lejup joslā, kas atrodas ekrāna malā.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Pat lietotnes izmantošanas laikā varat ātri un vienkārši izpildīt šos žestus ar vienu roku, neatgriežoties sākuma ekrānā.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Jūs varat pielāgot katram žestam piešķirto darbību.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Piekļūstiet izvēlnēm un funkcijām, slidinot uz iekšu, virzienā uz ekrānu vai slidinot augšup vai lejup joslā, kas atrodas ekrāna malā</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Piekļūstiet izvēlnēm un funkcijām, divreiz pieskaroties vai slidinot uz augšu vai uz leju joslā ekrāna sānos.
+Pat izmantojot lietotni, jūs varat ātri un vienkārši izpildīt šos žestus ar vienu roku, bez nepieciešamības atgriezties sākuma ekrānā.
+
+- Dubultais piesitiens: atvērt sānu palaišanas izvēlni
+- Slidināt augšup: atvērt vairāklogu izvēlni
+- Slidināt lejup: iepriekšējais ekrāns (Doties atpakaļ)
+Jūs varat pielāgot katram žestam piešķirto darbību."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Piekļūstiet izvēlnēm un funkcijām, divreiz pieskaroties vai slidinot uz augšu vai uz leju joslā ekrāna sānos.
+Pat izmantojot lietotni, jūs varat ātri un vienkārši izpildīt šos žestus ar vienu roku, bez nepieciešamības atgriezties sākuma ekrānā.
+
+- Dubultais piesitiens: atvērt sānu palaišanas izvēlni 
+- Slidināt augšup: atvērt vairāklogu izvēlni 
+- Slidināt lejup: iepriekšējais ekrāns (Doties atpakaļ)
+Varat pielāgot katram žestam piešķirto darbību.
+
+*Mainiet joslas atrašanās vietu, nospiežot un turot, pēc tam pārvietojot to. Turklāt, pārvietojot joslu ekrāna vidū, tā pārvēršas aplī, ko varat novietot, kur vien vēlaties. Varat rīkoties ar apli, izmantojot iepriekš parādītos žestus, kuriem joprojām būs tādas pašas darbības, kādas tiem piešķīrāt."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Skat. sānu palaiš. izvēlnes liet.rokasgr.</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Plašāka informācija par sānu palaišanas izvēlni</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Piekļūstiet izvēlnēm un funkcijām, divreiz pieskaroties vai slidinot uz augšu vai uz leju joslā ekrāna sānos</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Piekļūstiet izvēlnēm un funkcijām, divreiz pieskaroties vai slidinot uz augšu vai uz leju joslā ekrāna sānos</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Ieteicamās lietotnes tiek rādītas, ņemot vērā jūsu lietošanas vēsturi, lai jūs varētu ātri palaist lietotni. Jūs varat arī attēlot paziņojumus un atvērt funkcijas, piemēram, vienas rokas režīmu.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Ieteicamās lietotnes tiek rādītas, ņemot vērā jūsu lietošanas vēsturi, lai jūs varētu ātri palaist lietotni.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Mainīt sānu palaišanas izvēlnes iestatījumus</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Jūs jebkurā brīdī ar vienu darbību varat piekļūt izvēlnēm un ērtām funkcijām</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Izvēlnes pielāgošana</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Logu pārvaldnieks (izvēlnes)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Izvēlnes iestatījumi</string>
+    <string name="ss_strings_subheader_settings_txt">Iestatījumi</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Sānu palaiš. izvēl. joslas iestatījumi</string>
+    <string name="ss_strings_subheader_txt">Kustības</string>
+    <string name="ss_strings_toucharea_height_max_txt">Garš</string>
+    <string name="ss_strings_toucharea_height_min_txt">Īss</string>
+    <string name="ss_strings_toucharea_height_txt">Garums</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Atiestatīt slīdņus</string>
+    <string name="ss_strings_toucharea_summary_both_txt">abās pusēs</string>
+    <string name="ss_strings_toucharea_summary_left_txt">kreisajā pusē</string>
+    <string name="ss_strings_toucharea_summary_right_txt">labajā pusē</string>
+    <string name="ss_strings_toucharea_title_txt">Iespējots sānu iestatījums</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Augstu</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Zemu</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Pielāgojiet vadotnes caurredzamību, kas norāda sānu palaišanas izvēlnes pieskāriena pozīciju</string>
+    <string name="ss_strings_toucharea_transparency_txt">Caurspīdīgums</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Augstu</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Zemu</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Pozīcija</string>
+    <string name="ss_strings_transform_popup_title_txt">Uznirstošais logs</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Piesitiet divreiz nedaudz lēnāk</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Piesitiet divreiz nedaudz ātrāk</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Piesitiet vienā un tajā pašā vietā divreiz</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Pamēģiniet divreiz piesist</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Nākamajā lapā varat divreiz piesist.
+Sānu palaišanas izvēlni varat atvērt jebkurā ekrānā, divreiz piesitot ekrāna malai, kas ļauj jums pārslēgt lietotnes, neatgriežoties sākuma ekrānā, un vēl daudz ko citu."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Divreiz piesist</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Iziet no apmācības</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Jūs varat arī mainīt dubultā piesitiena ātrumu un bīdīšanas garumu iestatījumos.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Esat izpildījis visas nodarbības</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Lai vingrinātos lietot Side sense, divreiz pieskarieties vai velciet pirkstu gar ekrāna kreiso vai labo malu.
+Piezīme. Šī ir pamācība, un Side sense izvēlne un citas funkcijas netiks aktivizētas."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Pamēģināsim sānu palaišanas izvēlni</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Pabeigt apmācību</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Pieskarieties ekrāna malai, nevis ierīces malai.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Pieskarieties nedaudz tuvāk ierīces malai</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Lai mēģinātu vēlreiz, aizveriet šo ekrānu un vēlreiz atveriet to.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Veiksmīgi!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Nākamā pamācība</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Jūs redzēsiet, kur Side sense funkcija ir noteikusi jūsu pieskārienu.
+Izmantojiet ekrāna malu."</string>
+    <string name="ss_strings_tutorial_next_txt">Tālāk</string>
+    <string name="ss_strings_tutorial_previous_txt">Atpakaļ</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Praktizējiet dubulto piesitienu šajā apmācībā</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Praktizējiet bīdīšanu uz leju šajā apmācībā</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Praktizējiet bīdīšanu uz augšu šajā apmācībā</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Mēģiniet bīdīt uz leju</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Un visbeidzot pamēģiniet bīdīt uz leju.
+Tādā veidā jūs varat viegli atgriezties iepriekšējā ekrānā, izmantojot sānu palaišanas izvēlni, pat tad, ja pirksts nevar sasniegt atpakaļiešanas pogu."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Bīdīt uz leju</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Bīdiet pirkstu nedaudz ātrāk</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Bīdiet pirkstu nedaudz lēnāk</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Mēģiniet bīdīt uz augšu</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Nākamajā lapā varat mēģināt bīdīt uz augšu.
+Šī funkcija parāda vairāklogu izvēlni, ko var atvērt no jebkura ekrāna, izmantojot sānu palaišanas izvēlni."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Bīdīt uz augšu</string>
+    <string name="ss_strings_tutorial_start_txt">MĒĢ. SĀNU PALAIŠ. APM.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Pamēģiniet tagad</string>
+    <string name="ss_strings_usage_guides_txt">Varat izmēģināt ērtas sānu palaišanas izvēlnes funkcijas, dalīto ekrānu un uznirstošo logu.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Jūs varat palaist lietotni maināma izmēra uznirstošajā logā no Lietotņu palaidēja izvēlnes.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Palaišana no Lietotņu palaidēja izvēlnes</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Spēles laikā varat tērzēt ar draugiem vai skatīt sociālos medijus, palaižot uznirstošo logu no izvēlnes Spēles uzlabotājs. Jums būs pieejamas Spēles uzlabotājam unikālas funkcijas.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Palaišana no Spēles uzlabotāja</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Vairāklogu izvēlnē, kas tiek parādīta, kad atlasāt cilni Lietotņu palaidēja izvēlnē, jūs varat ātri palaist divas lietotnes dalītā ekrānā ar tikai diviem piesitieniem.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Vairāklogu izvēlnē, kas tiek parādīta, slidinot uz augšu ekrāna sānos, jūs varat ātri palaist divas lietotnes dalītā ekrānā ar tikai diviem piesitieniem.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Vairāklogu izvēlnē, kas tiek parādīta, slidinot augšup sānu palaišanas izvēlnes joslā, varat ātri palaist divas lietotnes dalītā ekrānā ar tikai diviem piesitieniem.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivizējiet dalīto ekrānu vairāklogu izvēlnē</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Ieteicamajās lietotņu kartēs varat intuitīvi atlasīt lietotnes augšējiem un apakšējiem logiem. Parādītās lietotnes tiek ieteiktas, ņemot vērā jūsu lietošanas vēsturi.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Piesitiet vairāku logu slēdža ikonai ekrāna Nesen izmantotās lietotnes apakšā, lai parādītu Vairāklogu slēdzi.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Ieteicamajās lietotņu kartēs varat intuitīvi atlasīt lietotnes augšējiem un apakšējiem logiem. Parādītās lietotnes tiek ieteiktas, ņemot vērā jūsu lietošanas vēsturi.
+
+Lai parādītu vairāklogu slēdzi, izmantojiet šādas metodes:
+- Pieskarieties vairāklogu slēdža ikonai ekrāna Nesen izmantotās lietotnes apakšā
+- Pieskarieties vairāklogu slēdža ikonai, kas parādās pēc tam, kad pieskaraties robežai starp augšējo un apakšējo logu dalītajā ekrānā"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivizējiet dalīto ekrānu ar vairāklogu slēdzi</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Ekrānā Nesen izmantotās lietotnes varat norādīt lietotni, kura tiks palaista maināma izmēra uznirstošajā logā.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Palaišana no ekrāna Nesen izmantotās lietotnes</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Varat palaist lietotni maināma izmēra uznirstošajā logā no sānu palaišanas izvēlnes.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Palaišana no sānu palaišanas izvēlnes</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Lietotņu palaidēja izvēlnē, kas tiek atvērta, kad slidināt augšup Sānu palaišanas izvēlnes joslā ekrāna malā, ir iekļauts ieteicamo lietotņu ikonu saraksts, lai jūs varētu ātri atvērt lietotnes.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Tajā varat arī palaist lietotnes, ja vēlaties tās izmantot uznirstošā logā virs galvenā ekrāna.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Lietotņu palaidējs</string>
+    <string name="ss_strings_welcome_button_txt">Sākt</string>
+    <string name="ss_strings_welcome_intro_txt">Mēģiniet slidināt uz iekšu, virzienā uz ekrānu</string>
+    <string name="ss_strings_welcome_introduction_txt">Mēģiniet divreiz piesist sensoru ekrāna malā</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Varat sadalīt ekrānu, lai skatītu divas lietotnes vienlaikus. Atlasiet lietotni, ko attēlot augšdaļā un apakšdaļā.
+Varat arī atvērt vairāklogu režīma izvēlni, izmantojot sānu palaišanas izvēlni ekrāna malā."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Jūs varat sadalīt ekrānu un vienlaikus apskatīt divas lietotnes. Atlasiet lietotnes, kas tiks rādītas augšā un apakšā.
+Lai atvērtu vairāklogu izvēlni, pabīdiet pirkstu uz augšu pa ekrāna malu."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Vairāklogu</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 vairāku logu</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensori ekrāna sānā ļauj ērti lietot ierīci ar vienu roku.
+Paveikt var daudz - divreiz piesitiet, lai skatītu sānu palaišanas izvēlni, bīdiet uz leju, lai atgrieztos iepriekšējā ekrāna izmērā, bīdiet uz augšu, lai skatītu vairāklogu režīma izvēlni."</string>
+    <string name="ss_strings_welcome_summary_txt">"Divreiz piesitiet pie sensora ekrāna malā, lai parādītu ieteiktās lietotnes, kas pamatojas uz jūsu ierīces lietošanas paradumiem.
+
+Lai atgrieztos iepriekšējā ekrānā, pabīdiet ar pirkstu."</string>
+    <string name="ss_strings_welcome_title_txt">Sānu palaišanas izvēlne</string>
+    <string name="ss_strings_window_manager_launcher_txt">Logu pārvaldnieks</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">IZSLĒGTS</string>
+    <string name="v7_preference_on">IESLĒGTS</string>
+</resources>

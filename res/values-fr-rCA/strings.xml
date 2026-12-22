@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">"Revenir à l'accueil"</string>
+    <string name="abc_action_bar_up_description">Revenir en arrière</string>
+    <string name="abc_action_menu_overflow_description">Autres options</string>
+    <string name="abc_action_mode_done">Terminé</string>
+    <string name="abc_activity_chooser_view_see_all">Tout afficher</string>
+    <string name="abc_activitychooserview_choose_application">Sélectionner une appli</string>
+    <string name="abc_capital_off">DÉSACTIVER</string>
+    <string name="abc_capital_on">ACTIVER</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">supprimer</string>
+    <string name="abc_menu_enter_shortcut_label">entrée</string>
+    <string name="abc_menu_function_shortcut_label">Fonction+</string>
+    <string name="abc_menu_meta_shortcut_label">Méta+</string>
+    <string name="abc_menu_shift_shortcut_label">Maj+</string>
+    <string name="abc_menu_space_shortcut_label">espace</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Rechercher…</string>
+    <string name="abc_searchview_description_clear">Effacer la requête</string>
+    <string name="abc_searchview_description_query">Requête de recherche</string>
+    <string name="abc_searchview_description_search">Rechercher</string>
+    <string name="abc_searchview_description_submit">Envoyer la requête</string>
+    <string name="abc_searchview_description_voice">Recherche vocale</string>
+    <string name="abc_shareactionprovider_share_with">Partager avec</string>
+    <string name="abc_shareactionprovider_share_with_application">Partager avec %s</string>
+    <string name="abc_toolbar_collapse_description">Réduire</string>
+    <string name="accessibility_work_profile_app_description">%s dans le profil professionnel</string>
+    <string name="bottomsheet_action_collapse">Réduire</string>
+    <string name="bottomsheet_action_collapse_description">"Réduire la zone de contenu dans le bas de l'écran"</string>
+    <string name="bottomsheet_action_expand">Développer</string>
+    <string name="bottomsheet_action_expand_description">"Développer la zone de contenu dans le bas de l'écran"</string>
+    <string name="bottomsheet_action_expand_halfway">Développer à moitié</string>
+    <string name="bottomsheet_action_half_expand_description">"Développer de moitié la zone de contenu dans le bas de l'écran"</string>
+    <string name="bottomsheet_drag_handle_content_description">Faire glisser la poignée</string>
+    <string name="bottomsheet_state_collapsed">Réduite</string>
+    <string name="bottomsheet_state_expanded">Développée</string>
+    <string name="bottomsheet_state_half_expanded">Développée de moitié</string>
+    <string name="call_notification_answer_action">Répondre</string>
+    <string name="call_notification_answer_video_action">Vidéo</string>
+    <string name="call_notification_decline_action">Refuser</string>
+    <string name="call_notification_hang_up_action">Raccrocher</string>
+    <string name="call_notification_incoming_text">Appel entrant</string>
+    <string name="call_notification_ongoing_text">Appel en cours</string>
+    <string name="call_notification_screening_text">Filtrer un appel entrant</string>
+    <string name="character_counter_content_description">Caractères entrés : %1$d sur %2$d</string>
+    <string name="character_counter_overflowed_content_description">Limite de caractère dépassée : %1$d sur %2$d</string>
+    <string name="clear_text_end_icon_content_description">Effacer le texte</string>
+    <string name="copy">Copier</string>
+    <string name="error_a11y_label">Erreur : incorrecte</string>
+    <string name="error_icon_content_description">Erreur</string>
+    <string name="expand_button_title">Paramètres avancés</string>
+    <string name="exposed_dropdown_menu_content_description">Afficher le menu déroulant</string>
+    <string name="icon_content_description">Icône de boîte de dialogue</string>
+    <string name="item_view_role_description">Onglet</string>
+    <string name="m3_loading_indicator_content_description">Chargement en cours…</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menu à développer</string>
+    <string name="material_clock_toggle_content_description">Sélectionner AM ou PM</string>
+    <string name="material_hour_24h_suffix">%1$s heure(s)</string>
+    <string name="material_hour_selection">"Sélectionner l'heure"</string>
+    <string name="material_hour_suffix">%1$s heures</string>
+    <string name="material_minute_selection">Sélectionnez les minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_slider_range_end">Fin de la plage</string>
+    <string name="material_slider_range_start">Début de la plage</string>
+    <string name="material_slider_value">Valeur</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">"Passer au mode Horloge pour entrer l'heure."</string>
+    <string name="material_timepicker_hour">Heure</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">"Sélectionner l'heure"</string>
+    <string name="material_timepicker_text_input_mode_description">"Passer au mode Entrée de texte pour entrer l'heure."</string>
+    <string name="mtrl_badge_numberless_content_description">Nouvelle notification</string>
+    <string name="mtrl_checkbox_state_description_checked">Cochée</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partiellement cochée</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Non cochée</string>
+    <string name="mtrl_chip_close_icon_content_description">Supprimer %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Plus de %1$d nouvelles notifications</string>
+    <string name="mtrl_picker_a11y_next_month">Passer au mois suivant</string>
+    <string name="mtrl_picker_a11y_prev_month">Passer au mois précédent</string>
+    <string name="mtrl_picker_announce_current_range_selection">Sélection de la date de début : %1$s – Sélection de la date de fin : %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Sélection actuelle : %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">aucune</string>
+    <string name="mtrl_picker_cancel">Annuler</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Sélectionnez la date</string>
+    <string name="mtrl_picker_date_header_unselected">Date sélectionnée</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Date de fin : %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format incorrect</string>
+    <string name="mtrl_picker_invalid_format_example">Exemple : %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Utiliser : %1$s</string>
+    <string name="mtrl_picker_invalid_range">Plage incorrecte.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">"Naviguer à l'année en cours %1$d"</string>
+    <string name="mtrl_picker_navigate_to_year_description">"Naviguer vers l'année %1$d"</string>
+    <string name="mtrl_picker_out_of_range">Hors de la plage : %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">"Vue de l'agenda"</string>
+    <string name="mtrl_picker_pane_title_year_view">Vue annuelle</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Du (date de début) au %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Date de fin</string>
+    <string name="mtrl_picker_range_header_selected">Du %1$s au %2$s</string>
+    <string name="mtrl_picker_range_header_title">Sélectionnez la plage</string>
+    <string name="mtrl_picker_range_header_unselected">Date de début – Date de fin</string>
+    <string name="mtrl_picker_save">Enregistrer</string>
+    <string name="mtrl_picker_start_date_description">Date de début : %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Date de fin</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Date de début</string>
+    <string name="mtrl_picker_text_input_day_abbr">j</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">"%1$s Aujourd'hui"</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">"Passer au mode d'entrée Agenda"</string>
+    <string name="mtrl_picker_toggle_to_day_selection">"Passer à l'affichage de l'agenda"</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">"Passer au mode d'entrée Texte"</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Passer à la vue annuelle</string>
+    <string name="mtrl_timepicker_cancel">Annuler</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Non défini</string>
+    <string name="password_toggle_content_description">Afficher le mot de passe</string>
+    <string name="preference_copied">« %1$s » copié dans le presse-papiers.</string>
+    <string name="search_menu_title">Rechercher</string>
+    <string name="searchview_clear_text_content_description">Effacez le texte</string>
+    <string name="searchview_navigation_content_description">Retour</string>
+    <string name="settingslib_dismiss_button_content_description">Fermer</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">réduit</string>
+    <string name="settingslib_expressive_expanded_state_expanded">entièrement développé</string>
+    <string name="settingslib_expressive_text_collapse">Réduire</string>
+    <string name="settingslib_expressive_text_expand">Développer</string>
+    <string name="settingslib_spinner_item_not_selected">non sélectionné</string>
+    <string name="settingslib_spinner_item_selected">sélectionné</string>
+    <string name="side_sheet_accessibility_pane_title">Feuille latérale</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">"Faites glisser votre doigt pour revenir à l'écran précédent"</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">"Ici, vous pouvez affiner la position, la taille et l'opacité de la barre. Vous pouvez également déplacer la barre directement en appuyant dessus et en la maintenant enfoncée."</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Config. barre capteur latéral</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Affichez les menus ou fonctions à l'aide de la barre du Capteur latéral. Par défaut, lorsque vous tapez deux fois dessus, le menu du Capteur latéral apparaît; lorsque vous faites glisser votre doigt vers le haut, vous ouvrez le Menu Multi-fenêtre; et lorsque vous faites glisser votre doigt vers le bas, vous revenez à l'écran précédent. 
+En touchant la barre et en la maintenant enfoncée, puis en la glissant vers le haut et vers le bas, ou n'importe où dans l'écran."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Accédez facilement aux fonctions utiles en effectuant les gestes ci-dessous sur la barre du Capteur latéral au bord de l'écran.
+- Taper deux fois : ouvre le menu Capteur latéral
+- Glisser vers le haut : ouvre le menu Fenêtre multiple
+- Glisser vers le bas : écran précédent (retour)
+
+Le menu du Capteur latéral vous permet d'ouvrir rapidement des applis, ainsi que d'afficher une autre appli dans une fenêtre contextuelle au-dessus de l'écran principal.
+Vous pouvez diviser l'écran et afficher deux applis à la fois en tapant une ou deux fois dans le menu Fenêtre multiple."</string>
+    <string name="ss_sl_strings_guidance_txt">"La barre du capteur latéral située sur le côté de l'écran facilite l'utilisation de l'appareil d'une seule main. Tapez deux fois dessus pour afficher les prédictions d'applications basées sur votre utilisation de l'appareil.
+
+Faites glisser votre doigt sur la barre du capteur latéral pour revenir à l'écran précédent."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">"Masquer la barre et désactiver le Capteur latéral pour éviter les manipulations accidentelles lors de l'interaction avec l'écran tactile"</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Désact. temp. Capteur latéral</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gestes]
+Vous pouvez affecter des actions à n'importe lequel des trois gestes du capteur latéral (taper deux fois, glisser vers le haut et glisser vers le bas). Pour les modifier, accédez à l'écran des paramètres.
+
+[Mode fenêtre multiple]
+Ce nouveau menu vous permet de sélectionner deux applications à afficher sur l'écran partagé. Vous pouvez affecter cette fonction à un geste du capteur latéral ou lui créer un raccourci sur l'écran d'accueil."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gestes]
+Vous pouvez affecter des actions à n'importe lequel des trois gestes du capteur latéral (taper deux fois, glisser vers le haut et glisser vers le bas). Pour les modifier, accédez à l'écran des paramètres.
+
+[Mode fenêtre multiple 21:9]
+Ce nouveau menu vous permet de sélectionner deux applications à afficher sur l'écran partagé. Vous pouvez affecter cette fonction à un geste du capteur latéral ou lui créer un raccourci sur l'écran d'accueil."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nouvelles fonctionnalités de Capteur latéral</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tapez ici pour voir les détails</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Nouvelles fonctionnalités ajoutées</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensibilité aux gestes</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Long</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Court</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Longueur</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Réinitialiser les glissières</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Afficher la barre du capteur latéral</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Haut</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Bas</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparence</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Haut</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Bas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">"Vous pouvez également ajuster le guide de la zone tactile en le touchant et en le maintenant enfoncé, puis en le faisant glisser de haut en bas, ou en le déplaçant à l'endroit souhaité dans l'écran."</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Large</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Étroit</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Largeur</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Tapez deux fois sur cette barre</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Vous pouvez afficher deux applis en partageant l'écran. Sélectionnez les applis à afficher dans les parties supérieure et inférieure de l'écran.
+Vous pouvez ouvrir le menu Fenêtre multiple en utilisant la barre du Capteur latéral sur le côté de l'écran."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Vous pouvez afficher deux applis en partageant l'écran. Sélectionnez les applis à afficher dans les parties supérieure et inférieure de l'écran.
+Faites glisser votre doigt vers le haut sur la barre du capteur latéral pour ouvrir le menu Fenêtre multiple."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Vous pouvez facilement accéder à des fonctions utiles en tapant deux fois sur la barre du Capteur latéral au bord de l'écran ou en la glissant vers le haut/bas.
+
+Le menu du Capteur latéral qui s'ouvre lorsque vous tapez deux fois sur la barre contient une liste d'icônes d'applis recommandées afin que vous puissiez ouvrir rapidement des applis."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Tapez deux fois sur la barre du capteur latéral sur le côté de l'écran pour voir les prédictions d'applis selon votre utilisation de l'appareil.
+
+Glissez votre doigt sur la barre du cap-teur latéral pour aller à l'écran préc."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Partie inférieure de la fenêtre multiple. Vous pouvez maintenant sélectionner une application à afficher dans la partie inférieure de la fenêtre multiple.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Partie supérieure de la fenêtre multiple. Vous pouvez maintenant sélectionner une application à afficher dans la partie supérieure de la fenêtre multiple.</string>
+    <string name="ss_strings_active_side_subheader_txt">Côté actif</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Sélectionner appli/raccourci</string>
+    <string name="ss_strings_add_app_txt">Ajoutez une appli</string>
+    <string name="ss_strings_add_widget_txt">Ajouter un gadget</string>
+    <string name="ss_strings_already_launched_toast">Appli déjà ouverte</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Aucune appli ni aucun raccourci ne sont attribués à ce geste.
+
+Sélectionnez une appli ou un raccourci pour attribuer ce geste dans l'écran suivant."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Appli/raccourci non disponible</string>
+    <string name="ss_strings_app_name_txt">Capteur latéral</string>
+    <string name="ss_strings_app_not_available_txt">Application non disponible</string>
+    <string name="ss_strings_assist_entry_txt">Tapez ici pour utiliser au mieux votre Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatique</string>
+    <string name="ss_strings_back_operation_summary_txt">"Faites glisser votre doigt le long du Capteur latéral sur le côté de l'écran pour revenir à la sous-fenêtre précédente"</string>
+    <string name="ss_strings_back_operation_title_txt">"Naviguer vers l'arrière"</string>
+    <string name="ss_strings_button_activate_txt">Activer</string>
+    <string name="ss_strings_configure_toucharea_description_txt">"Le Capteur latéral détecte automatiquement les positions touchées par l'utilisateur"</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Définir une position à laquelle le Capteur latéral fonctionne et comment votre toucher est détecté</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Configurer la position tactile</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Voulez-vous désactiver Capteur latéral?
+
+Vous pourrez le réactiver ultérieurement dans les paramètres."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Désactiver</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Capteur latéral a détecté des doubles tapotements répétés</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Le capteur latéral est actuellement désactivé.
+Activez ce paramètre pour utiliser à nouveau la fonction Capteur latéral."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">"Il est désormais possible d'utiliser le Capteur latéral"</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">"Pour utiliser cette fonction, activez « Capteur latéral » > « Afficher par-dessus autres applis » dans l'écran suivant."</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">"Même lorsque la barre est masquée, vous pouvez afficher le menu à partir de raccourcis tels que le Gestionnaire de fenêtres sur l'écran d'accueil."</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Utiliser la barre du Capteur latéral</string>
+    <string name="ss_strings_enabled_app_summary_txt">"Vous pouvez choisir d'afficher ou de masquer la barre du Capteur latéral pour chaque appli"</string>
+    <string name="ss_strings_enabled_app_title_txt">Sélect. applis utilisant barre du Capteur latéral</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Fermez la fenêtre contextuelle et réessayez</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Position tactile</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuel</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Aucune sélection</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Lancer appli/raccourci</string>
+    <string name="ss_strings_gesture_category_general_txt">Généralités</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Autre</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Raccourci</string>
+    <string name="ss_strings_gesture_double_tap_txt">Taper deux fois</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Ouvrir le commutateur fenêtres multiples</string>
+    <string name="ss_strings_gesture_home_txt">"Aller à l'écran d'accueil"</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Ouvrir la dernière application utilisée</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Ouvrir le menu du Mode fenêtre multiple</string>
+    <string name="ss_strings_gesture_navigate_back_txt">"Retour à l'écran précédent"</string>
+    <string name="ss_strings_gesture_none_txt">Ne rien faire</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Ouvrir le volet des notifications</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Activer le Mode à une main</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Ouvrir les applications récemment utilisées</string>
+    <string name="ss_strings_gesture_screenshot_txt">"Faire une capture d'écran"</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Ouvrir le menu du Capteur latéral</string>
+    <string name="ss_strings_gesture_slide_down_txt">Faire glisser vers le bas</string>
+    <string name="ss_strings_gesture_slide_up_txt">Faire glisser vers le haut</string>
+    <string name="ss_strings_gesture_summary_txt">"Personnalisez les fonctions utiles qui peuvent être activées par gestes. Par exemple, vous pouvez prendre des captures d'écran ou ouvrir des applis en une seule action."</string>
+    <string name="ss_strings_gesture_title_txt">Affectations des fonctions gestuelles</string>
+    <string name="ss_strings_guidance_entry_txt">Tapez ici pour en savoir plus sur Capteur latéral</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">"Des capteurs situés sur le côté de l'écran facilitent l'utilisation de votre appareil avec une seule main. Par défaut, les applications prévues en fonction de l'utilisation de votre appareil s'affichent lorsque vous tapez deux fois dessus. Lorsque vous faites glisser votre doigt vers le haut sur les commutateurs, vous ouvrez le mode Fenêtre multiple et lorsque vous faites glisser votre doigt vers le bas sur les commutateurs, vous revenez à l'écran précédent."</string>
+    <string name="ss_strings_guidance_txt">"Les capteurs situés sur le côté de l'écran facilitent l'utilisation de l'appareil d'une seule main. Tapez deux fois dessus pour afficher les prédictions d'applications basées sur votre utilisation de votre appareil.
+
+Faites glisser votre doigt vers le haut ou vers le bas pour revenir à l'écran précédent."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">"Vous pouvez revisiter ce guide à tout moment depuis Paramètres > Fonctionnement et affichage > Guides d'utilisation de multitâche"</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">"Vous pouvez revisiter ce guide à tout moment depuis Paramètres > Apparence > Guides d'utilisation de multitâche"</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Affichez les explications des fonctions écran partagé et capteur latéral</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Affichez les explications des fonctions écran partagé, fenêtre contextuelle et capteur latéral</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">"Guides d'utilisation de multitâche"</string>
+    <string name="ss_strings_guide_top_title_txt">Guides multitâches</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">"Vous pouvez contrôler les paramètres du casque d'écoute directement depuis le menu du Capteur latéral"</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Ajouter comm. de casque</string>
+    <string name="ss_strings_hpc_notification_content_txt">"Vous pouvez contrôler les paramètres du casque d'écoute directement depuis le menu du Capteur latéral"</string>
+    <string name="ss_strings_hpc_notification_title_txt">Régler aisément les param. du casque</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">"Activez Capteur latéral sur l'écran suivant"</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">AJOUTER</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">"Ajouter un tableau de commande de casque d'écoute ici?"</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">"Cela permet d'utiliser Capteur latéral sur l'écran dans des situations où, par exemple, le bord de l'appareil est couvert par un boîtier."</string>
+    <string name="ss_strings_inside_toucharea_title_txt">"Utiliser le bord intérieur de l'écran"</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">"Tapez ici pour améliorer précision prédict. d'appli"</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">"Permettre l'accès aux données de localisation pour améliorer la précision des prédictions des applications affichées dans le menu Capteur latéral"</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Améliorer la précision des prédictions</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">"Activer Capteur latéral sur l'écran de verrouillage"</string>
+    <string name="ss_strings_lockscreen_txt">"Afficher  le menu Capteur latéral sur l'écran de verrouillage"</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lent</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Très lent</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Valeur par défaut</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rapide</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">"Sélectionnez une option pour réduire le temps requis du Toucher sans relâcher avant de pouvoir déplacer la barre ou l'icône flottante"</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Vitesse du geste Glisser</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Principale et contextuelle</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Convient aux opérations rapides et temporaires.
+Vous pouvez lancer une fenêtre contextuelle maximisée depuis une notification, comme dans le cas suivant :
+1. Lorsque vous recevez une notification par courriel alors qu'un navigateur est affiché dans l'écran principal.
+2. Vous lancez une appli de courriel dans une fenêtre contextuelle.
+3. Vous lisez et répondez au courriel.
+4. Vous fermez la fenêtre contextuelle et l'écran principal retourne à son état d'origine.
+
+*Dans l'étape 1, si vous utilisez deux applis en écran partagé, par exemple pour visionner une vidéo et afficher un navigateur, l'état de ces deux applis sera préservé lorsque vous retournerez à l'écran principal dans l'étape 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Toutes les applications</string>
+    <string name="ss_strings_menu_more_apps_txt">"Plus d'appli"</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Fenêtre multiple</string>
+    <string name="ss_strings_menu_not_available_txt">"Il n'est pas possible d'utiliser le menu du Capteur latéral actuellement"</string>
+    <string name="ss_strings_menu_notification_txt">Notification</string>
+    <string name="ss_strings_menu_onehand_txt">Mode à une main</string>
+    <string name="ss_strings_menu_screenshot_txt">"Faire capt. d'écran"</string>
+    <string name="ss_strings_menu_settings_txt">Paramètres avancés</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Ajouter une paire</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Aucune application sélectionnée</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Inférieur</string>
+    <string name="ss_strings_multi_window_cancel_txt">Quitter Fen. multiple</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">"Trois paires d'applications seront affichées dans le menu Fenêtre multiple. Vous pouvez créer ces paires vous-même. Parmi ces trois paires, celles que vous ne créez pas seront recommandées par la fonction Fenêtre multiple en fonction de votre utilisation de l'application."</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">"Vous pouvez créer des raccourcis vers des paires d'applications que vous utilisez fréquemment. Ils seront affichés dans le menu Fenêtre multiple."</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Configuration des paires</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ceci est un raccourci vers le menu de Fenêtre multiple. Comme ce menu fait partie des fonctions de Capteur latéral, ce dernier doit être activé dans les paramètres pour pouvoir l’utiliser.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Acc. à Paramètres</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Fenêtre multiple</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">Fenêtre multiple 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">Enregistrer</string>
+    <string name="ss_strings_multi_window_launcher_txt">Fenêtre multiple</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Mode fenêtre multiple 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Modifier</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Sélectionnez une application</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Vous pouvez définir deux de vos applis favorites comme une paire afin de pouvoir les ouvrir toutes les deux en tapant une seule fois</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menu Fenêtre multiple</string>
+    <string name="ss_strings_multi_window_not_available_txt">"Impossible d'utiliser cette fonction lorsque %s est en cours d'utilisation"</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Supprimer les paires sélectionnées du menu Fenêtre multiple?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Supprimer les paires</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menu Capt. latéral</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Sélectionnez appli à aff. dans fenêtre inf.</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Sélectionnez appli à aff. dans fenêtre sup.</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Échanger les fenêtres</string>
+    <string name="ss_strings_multi_window_swap_txt">Échanger les fenêtres</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Mode fen. multiple 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Supérieur</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Vous pouvez diviser l'écran pour afficher et commander deux applis en même temps.
+Par exemple, vous pouvez tirez avantage du grand écran en visionnant une vidéo horizontale dans la partie supérieure de l'écran, tout en faisant défiler une page Web pleine grandeur dans la partie inférieure.
+
+*Certaines applis pourraient ne pas prendre en charge l'écran partagé"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">"En savoir plus sur l'écran partagé (fenêtre multiple)"</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">"Profitez de la grande taille de l'écran en affichant deux applis en même temps"</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Écran partagé (fenêtre multiple)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Les applis recommandées sont affichées de façon semblable sur le menu du Capteur latéral, de façon à pouvoir lancer rapidement deux applis dans l'écran partagé.
+En tapant sur la case près du menu, puis en tapant sur une icône d'appli, vous pouvez choisir quelles applis afficher dans le haut et le bas."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">En savoir plus sur le capteur latéral et le menu Fenêtre multiple</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menu Fenêtre multiple</string>
+    <string name="ss_strings_mute_dialog_title_txt">Barre Sourdine Capteur lat.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Vous pouvez choisir si vous voulez masquer la barre du Capteur latéral dans certaines applis pour améliorer la concentration ou naviguer plus facilement dans l'appli.
+
+Pour masquer le Capteur latéral lorsque vous utilisez une appli, désactivez l'interrupteur de cette appli depuis la liste apparaissant sur l'écran suivant."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Vous pouvez modifier ces paramètres à tout moment depuis Paramètres > Affichage > Capteur latéral > Sélectionner les applis qui utilisent la barre du Capteur latéral</string>
+    <string name="ss_strings_mute_title_txt">Sourdine Capteur lat.</string>
+    <string name="ss_strings_not_available_landscape_txt">"Pour utiliser cette fonction en Mode paysage, lancez d'abord en Mode portrait"</string>
+    <string name="ss_strings_notification_content_txt">Tapez ici pour en savoir plus</string>
+    <string name="ss_strings_notification_entry_txt">"Guide d'utilisation du Capteur latéral"</string>
+    <string name="ss_strings_notification_title_txt">"Utilisez votre appareil d'une seule main"</string>
+    <string name="ss_strings_onehand_not_available_txt">Mode à une main non disponible maintenant</string>
+    <string name="ss_strings_onehand_off_toast_txt">"Le mode à une main peut être utilisé en l'activant dans Affichage"</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Valeur par défaut</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lent</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Très lent</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Régler la vitesse du geste Taper deux fois</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Vitesse du geste Taper deux fois</string>
+    <string name="ss_strings_parameter_slide_default_txt">Valeur par défaut</string>
+    <string name="ss_strings_parameter_slide_long_txt">Long</string>
+    <string name="ss_strings_parameter_slide_short_txt">Court</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Régler la durée du geste Glisser vers le haut/vers le bas</string>
+    <string name="ss_strings_parameter_slide_title_txt">Durée du geste Glisser</string>
+    <string name="ss_strings_parameter_summary_txt">Régler la vitesse du geste et la durée du geste Glisser</string>
+    <string name="ss_strings_parameter_title_txt">Sensibilité</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">En savoir plus sur les fenêtres contextuelles</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">"Vous pouvez afficher et utiliser une autre appli dans une fenêtre superposée à l'écran principal"</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Fenêtre contextuelle</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (non installée)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Supprimer la ou les applications sélectionnées du menu Capteur latéral?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Supprimer une ou des applications</string>
+    <string name="ss_strings_remove_txt">Supprimer</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Supprimer le ou les gadgets sélectionnés du menu %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Supprimer le ou les gadgets</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Une prédiction des 8 applis/raccourcis les plus utilisés, selon l'usage de votre appareil s'affiche sur le menu du Capteur latéral.
+Si vous voulez afficher vos applis/raccourcis favoris, vous pouvez les ajouter manuellement à la liste ci-dessous. Le nombre maximum d'éléments est 12, mais d'autres peuvent être ajoutés à l'aide de la fonction « Recommandé »."</string>
+    <string name="ss_strings_select_app_description_txt">"Le menu Capteur latéral affiche automatiquement 8 prédictions d'applications basées sur l'utilisation de l'appareil. Vous pouvez également sélectionner les applications de votre choix. Si le nombre d'applications choisies est inférieur à 8, Capteur latéral en suggérera d'autres."</string>
+    <string name="ss_strings_select_app_txt">Sélectionner applications à afficher</string>
+    <string name="ss_strings_select_widget_description_txt">Vous pouvez ajouter et supprimer des gadgets à afficher dans le menu Capteur latéral ou encore modifier leur ordre.</string>
+    <string name="ss_strings_select_widget_txt">Sélectionner les gadgets</string>
+    <string name="ss_strings_settings_off_txt">Désactivé</string>
+    <string name="ss_strings_settings_on_txt">Activé</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Sélectionnez les raccourcis à afficher dans le menu du Capteur latéral</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Recommandé</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">"Il s'agit d'un raccourci vers le menu de Capteur latéral. Le Capteur latéral doit être activée dans les réglages pour pouvoir l'utiliser."</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Capteur latéral</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Capteur latéral</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Personnaliser les applis à afficher dans la fenêtre principale (plein écran)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu du capteur latéral</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s ne peut pas être utilisé avec le mode fenêtre multiple</string>
+    <string name="ss_strings_side_sense_not_available_txt">"Impossible d'utiliser cette fonctionnalité maintenant"</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tapez sur la case pour choisir une appli à lancer</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Choisiss. appli à lancer dans fenêtre context.</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Capteur latéral a été désactivé</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Accédez aux menus et fonctions en tapant deux fois ou en glissant vers le haut ou vers le bas sur le bord de l'écran.
+Même en utilisant une appli, vous pouvez rapidement et facilement effectuer ces gestes d'une main, sans revenir à l'écran d'accueil.
+
+- Taper deux fois : ouvrir le menu Capteur latéral
+- Glisser vers le haut : ouvrir le menu Fenêtre multiple
+- Glisser vers le bas : écran précédent (retour)
+Vous pouvez personnaliser l'action attribuée à chaque geste."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Accédez aux menus et fonctions en tapant deux fois ou en glissant vers le haut ou vers le bas la barre sur le côté de l'écran.
+Même en utilisant une appli, vous pouvez rapidement et facilement effectuer ces gestes d'une main, sans revenir à l'écran d'accueil.
+
+- Taper deux fois : ouvrir le menu Capteur latéral
+- Glisser vers le haut : ouvrir le menu Fenêtre multiple
+- Glisser vers le bas : écran précédent (retour)
+Vous pouvez personnaliser l'action attribuée à chaque geste.
+
+*Changez la position de la barre en appuyant dessus et en la maintenant, puis en la déplaçant. En outre, si vous déplacez la barre vers le milieu de l'écran, elle se transformera en cercle pouvant être placé où bon vous semble. Utilisez les gestes détaillés ci-dessus pour effectuer les actions que vous avez assignées afin d'interagir avec le cercle."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">"Visionner guide d'util. Capteur latéral"</string>
+    <string name="ss_strings_sidesense_guide_link_txt">En savoir plus sur le capteur latéral</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">"Accédez aux menus et fonctions en tapant deux fois ou en glissant vers le haut ou vers le bas sur le bord de l'écran"</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">"Accédez aux menus et fonctions en tapant deux fois ou en glissant vers le haut ou vers le bas la barre sur le côté de l'écran"</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">"Les applis recommandées sont affichées en fonction de votre historique d'utilisation. Vous pouvez ainsi lancer une appli rapidement. Vous pouvez aussi afficher des notifications et ouvrir des fonctions comme le Mode à une main."</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Les applis recommandées sont affichées en fonction de votre historique d'utilisation. Vous pouvez ainsi lancer une appli rapidement.
+En plus de lancer des applis en plein écran, vous pouvez également lancer une appli distincte dans une petite fenêtre contextuelle superposée à une autre appli."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Changez les paramètres du capteur latéral</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">"Vous pouvez accéder aux menus et aux fonctions pratiques à tout moment d'un simple geste"</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Personnalisation du menu</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Gestionnaire de fenêtres (menus)</string>
+    <string name="ss_strings_subheader_txt">Gestes</string>
+    <string name="ss_strings_toucharea_height_max_txt">Long</string>
+    <string name="ss_strings_toucharea_height_min_txt">Court</string>
+    <string name="ss_strings_toucharea_height_txt">Longueur</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Réinitialiser les glissières</string>
+    <string name="ss_strings_toucharea_summary_both_txt">sur les deux côtés</string>
+    <string name="ss_strings_toucharea_summary_left_txt">sur le côté gauche</string>
+    <string name="ss_strings_toucharea_summary_right_txt">sur le côté droit</string>
+    <string name="ss_strings_toucharea_title_txt">Côté activé</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Haut</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Bas</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">"Régler la transparence d'un guide qui indique la zone tactile du Capteur latéral"</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparence</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Haut</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Bas</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Position</string>
+    <string name="ss_strings_transform_popup_title_txt">Fenêtre context.</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tapez deux fois un peu plus lentement</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tapez deux fois un peu plus rapidement</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tapez deux fois au même endroit</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Essayez de taper deux fois</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Sur la page suivante, vous pouvez vous entraîner à taper deux fois.
+Vous pouvez ouvrir le menu de Capteur latéral à partir de n’importe quel écran; tapez deux fois sur le bord de l’écran pour changer d’appli sans revenir à l’écran d’accueil et plus."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Taper deux fois</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Quitter le tutoriel</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Vous pouvez également modifier la vitesse du geste Taper deux fois ainsi que la durée du geste Glisser dans les paramètres.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Vous avez terminé toutes les leçons</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Exercez-vous à utiliser Capteur latéral en tapant deux fois ou en faisant glisser votre doigt sur le bord gauche ou droit de l'écran.
+Remarque : il s'agit d'un didacticiel. Le menu Capteur latéral et les autres fonctionnalités ne seront pas activés."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">"Essayons d'utiliser le Capteur latéral"</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Terminer la leçon</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">"Touchez le bord de l'écran, pas le bord de l'appareil."</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">"Touchez un peu plus près du bord de l'appareil"</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Pour vous exercer à nouveau, fermez puis rouvrez cet écran.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Bravo!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Leçon suivante</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Vous verrez où Capteur a détecté votre touché.
+Utilisez le bord de l'écran."</string>
+    <string name="ss_strings_tutorial_next_txt">Suivant</string>
+    <string name="ss_strings_tutorial_previous_txt">Précédent</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Entraînez-vous à taper deux fois dans cette leçon</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Entraînez-vous à balayer vers le bas dans cette leçon</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Entraînez-vous à balayer vers le haut dans cette leçon</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Essayez de glisser votre doigt vers le bas</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Enfin, essayez de faire glisser votre doigt vers le bas.
+Grâce à ce geste, vous pouvez facilement revenir à l'écran précédent en utilisant Capteur latéral, même lorsque votre doigt ne peut pas atteindre la touche Retour."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Faire glisser vers le bas</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Essayez de glisser votre doigt un peu plus loin</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Glissez votre doigt un peu plus lentement</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Essayez de glisser votre doigt vers le haut</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Sur la page suivante, vous pouvez vous entraîner à faire glisser votre doigt vers le haut.
+Cette fonction affiche le menu Fenêtre multiple, qui peut être ouvert à partir de n’importe quel écran grâce au Capteur latéral."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Faire glisser vers le haut</string>
+    <string name="ss_strings_tutorial_start_txt">ESSAYEZ TUTO. CAPT. LAT.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Essayez maintenant</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">"Vous pouvez clavarder avec des amis ou consulter les médias sociaux durant le jeu en lançant une fenêtre contextuelle depuis le menu de l'Améliorateur des jeux. Des fonctions uniques à l'Améliorateur des jeux seront disponibles."</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">"Lancement depuis l'Améliorateur des jeux!"</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">"Dans le menu Fenêtre multiple, affiché lorsque vous glissez vers le haut sur le bord de l'écran, vous pouvez rapidement lancer deux applis en écran partagé en tapant simplement deux fois."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">"Dans le menu Fenêtre multiple, affiché lorsque vous glissez vers le haut à l'aide de la barre du Capteur latéral, vous pouvez rapidement lancer deux applis en écran partagé en tapant simplement deux fois."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">"Activer l'écran partagé depuis le menu Fenêtre multiple"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Vous pouvez intuitivement sélectionner des applis pour les fenêtres du haut et du bas depuis les cartes d'appli recommandées. Les applis affichées sont des recommandations basées sur votre historique d'utilisation.
+
+Utilisez les méthodes suivantes pour afficher le commutateur fenêtres multiples :
+- Tapez sur l'icône du commutateur fenêtres multiples dans le bas de l'écran des applis récentes
+- Tapez sur l'icône du commutateur fenêtres multiples qui apparaît après avoir tapé sur la bordure entre les fenêtres du haut et du bas de l'écran séparé"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">"Activer l'écran partagé depuis le commutateur fenêtres multiples"</string>
+    <string name="ss_strings_via_recents_guide_description_txt">"Vous pouvez spécifier une appli à lancer dans une fenêtre contextuelle redimensionnable dans l'écran Applis récentes."</string>
+    <string name="ss_strings_via_recents_guide_title_txt">"Lancement depuis l'écran Applis récentes"</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Vous pouvez lancer une appli dans une fenêtre contextuelle redimensionnable depuis le menu du Capteur latéral.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Lancement depuis le menu du Capteur latéral</string>
+    <string name="ss_strings_welcome_button_txt">Démarrer</string>
+    <string name="ss_strings_welcome_introduction_txt">"Essayez de taper deux fois sur le capteur situé sur le côté de l'écran"</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Vous pouvez diviser l'écran pour afficher deux applications à la fois. Sélectionnez une application à afficher en haut et en bas.
+Vous pouvez également ouvrir le menu de Fenêtre multiple grâce au Capteur latéral sur le bord de l'écran."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Vous pouvez partager l'écran et afficher deux applications à la fois. Sélectionnez les applications à afficher en haut et en bas.
+Faites glisser votre doigt vers le haut sur le bord de l'écran pour ouvrir le menu Fenêtre multiple."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Fenêtre multiple</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Mode fenêtre multiple 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Des capteurs sur le côté de l'écran facilitent l'utilisation de votre appareil avec une seule main.
+Par exemple tapez 2 fois pour aff. menu Capteur latéral, faites glisser vers le bas pour Écran préc. Faites glisser vers le haut pour Fenêtre mult."</string>
+    <string name="ss_strings_welcome_summary_txt">"Tapez deux fois sur le capteur situé sur le côté de l'écran pour afficher les prédictions d'applications en fonction de l'utilisation de votre appareil.
+
+Glissez votre doigt sur l'écran vers le haut/bas pour revenir à l'écran préc."</string>
+    <string name="ss_strings_welcome_title_txt">Capteur latéral</string>
+    <string name="ss_strings_window_manager_launcher_txt">Gestionnaire de fenêtres</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">DÉSACTIVÉ</string>
+    <string name="v7_preference_on">ACTIVÉ</string>
+</resources>

@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Негізгі бетке өту</string>
+    <string name="abc_action_bar_up_description">Жоғары қарай өту</string>
+    <string name="abc_action_menu_overflow_description">Басқа опциялар</string>
+    <string name="abc_action_mode_done">Дайын</string>
+    <string name="abc_activity_chooser_view_see_all">Барлығын көру</string>
+    <string name="abc_activitychooserview_choose_application">Қолданбаны таңдау</string>
+    <string name="abc_capital_off">ӨШІРУ</string>
+    <string name="abc_capital_on">ҚОСУ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">бос орын</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Іздеу…</string>
+    <string name="abc_searchview_description_clear">Сұрауды өшіру</string>
+    <string name="abc_searchview_description_query">Іздеу сұрауы</string>
+    <string name="abc_searchview_description_search">Іздеу</string>
+    <string name="abc_searchview_description_submit">Сұрауды жіберу</string>
+    <string name="abc_searchview_description_voice">Дауыспен іздеу</string>
+    <string name="abc_shareactionprovider_share_with">Бөлісу</string>
+    <string name="abc_shareactionprovider_share_with_application">%s қолданбасымен бөлісу</string>
+    <string name="abc_toolbar_collapse_description">Жию</string>
+    <string name="accessibility_work_profile_app_description">Жұмысқа арналған %s</string>
+    <string name="bottomsheet_action_collapse">Жию</string>
+    <string name="bottomsheet_action_collapse_description">Төменгі парақшаны жию</string>
+    <string name="bottomsheet_action_expand">Жаю</string>
+    <string name="bottomsheet_action_expand_description">Төменгі парақшаны жаю</string>
+    <string name="bottomsheet_action_expand_halfway">Жартылай кеңейту</string>
+    <string name="bottomsheet_action_half_expand_description">Төменгі парақшаны жартылай жаю</string>
+    <string name="bottomsheet_drag_handle_content_description">Сүйрейтін тетік</string>
+    <string name="bottomsheet_state_collapsed">Жиылды</string>
+    <string name="bottomsheet_state_expanded">Жайылды</string>
+    <string name="bottomsheet_state_half_expanded">Жартылай жайылды</string>
+    <string name="call_notification_answer_action">Жауап беру</string>
+    <string name="call_notification_answer_video_action">Бейне</string>
+    <string name="call_notification_decline_action">Қабылдамау</string>
+    <string name="call_notification_hang_up_action">Тұтқаны қою</string>
+    <string name="call_notification_incoming_text">Кіріс қоңырау</string>
+    <string name="call_notification_ongoing_text">Қоңырау</string>
+    <string name="call_notification_screening_text">Келген қоңырауды сүзу</string>
+    <string name="character_counter_content_description">%1$d/%2$d таңба енгізілді</string>
+    <string name="character_counter_overflowed_content_description">Таңба саны шегінен асты: %1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Мәтінді өшіру</string>
+    <string name="copy">Көшіру</string>
+    <string name="error_a11y_label">Қате: жарамсыз</string>
+    <string name="error_icon_content_description">Қате</string>
+    <string name="expand_button_title">Қосымша</string>
+    <string name="exposed_dropdown_menu_content_description">Ашылмалы мәзірді көрсету</string>
+    <string name="icon_content_description">Диалог белгішесі</string>
+    <string name="item_view_role_description">Қойынды</string>
+    <string name="m3_loading_indicator_content_description">Жүктеліп жатыр</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Қосымша мәзір</string>
+    <string name="material_clock_toggle_content_description">\"AM\" немесе \"PM\" форматын таңдау</string>
+    <string name="material_hour_24h_suffix">Сағат: %1$s</string>
+    <string name="material_hour_selection">Сағатты таңдау</string>
+    <string name="material_hour_suffix">Сағат: %1$s</string>
+    <string name="material_minute_selection">Минут таңдау</string>
+    <string name="material_minute_suffix">%1$s минут</string>
+    <string name="material_slider_range_end">Аралықтың соңы</string>
+    <string name="material_slider_range_start">Аралықтың басы</string>
+    <string name="material_slider_value">Мәні</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Уақытты енгізу үшін сағат режиміне өтіңіз.</string>
+    <string name="material_timepicker_hour">Сағат</string>
+    <string name="material_timepicker_minute">Mинут</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Уақытты таңдау</string>
+    <string name="material_timepicker_text_input_mode_description">Уақытты енгізу үшін мәтін енгізу режиміне өтіңіз.</string>
+    <string name="mtrl_badge_numberless_content_description">Жаңа хабарландыру</string>
+    <string name="mtrl_checkbox_state_description_checked">Құсбелгі қойылды.</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Құсбелгі жартылай қойылды.</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Құсбелгі қойылмады.</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s контентін өшіру</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d санынан көп жаңа хабарландыру</string>
+    <string name="mtrl_picker_a11y_next_month">Келесі айға өту</string>
+    <string name="mtrl_picker_a11y_prev_month">Алдыңғы айға өту</string>
+    <string name="mtrl_picker_announce_current_range_selection">Таңдалған басталу уақыты: %1$s – Таңдалған аяқталу уақыты: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Ағымдағы таңдау: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ешқандай</string>
+    <string name="mtrl_picker_cancel">Бас тарту</string>
+    <string name="mtrl_picker_confirm">Жарайды</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Күнді таңдау</string>
+    <string name="mtrl_picker_date_header_unselected">Таңдалған күн</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Аяқталу күні: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Формат жарамсыз.</string>
+    <string name="mtrl_picker_invalid_format_example">Мысал: %1$s.</string>
+    <string name="mtrl_picker_invalid_format_use">Жарамды формат: %1$s.</string>
+    <string name="mtrl_picker_invalid_range">Ауқым жарамсыз.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Қазіргі жылға өту %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d жылына жылжу</string>
+    <string name="mtrl_picker_out_of_range">Ауқымнан тыc: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Күнтізбе көрінісі</string>
+    <string name="mtrl_picker_pane_title_year_view">Жыл көрінісі</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Басталу күні – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Аяқталу күні</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Аралықты таңдау</string>
+    <string name="mtrl_picker_range_header_unselected">Басталу күні – Аяқталу күні</string>
+    <string name="mtrl_picker_save">Сақтау</string>
+    <string name="mtrl_picker_start_date_description">Басталу күні: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Күні</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Аяқталу күні</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Басталу күні</string>
+    <string name="mtrl_picker_text_input_day_abbr">к</string>
+    <string name="mtrl_picker_text_input_month_abbr">а</string>
+    <string name="mtrl_picker_text_input_year_abbr">ж</string>
+    <string name="mtrl_picker_today_description">Бүгін %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Күнтізбенің енгізу режиміне ауысу</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Күнтізбе көрінісіне ауысу</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Мәтін енгізу режиміне ауысу</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Жыл көрінісіне ауысу</string>
+    <string name="mtrl_timepicker_cancel">Бас тарту</string>
+    <string name="mtrl_timepicker_confirm">Жарайды</string>
+    <string name="not_set">Орнатылмаған</string>
+    <string name="password_toggle_content_description">Құпия сөзді көрсету</string>
+    <string name="preference_copied">\"%1$s\" қорытындысы буферге көшірілді</string>
+    <string name="search_menu_title">Іздеу</string>
+    <string name="searchview_clear_text_content_description">Мәтінді өшіру</string>
+    <string name="searchview_navigation_content_description">Артқа</string>
+    <string name="settingslib_dismiss_button_content_description">Жабу</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">жиылды</string>
+    <string name="settingslib_expressive_expanded_state_expanded">толықтай жайылды</string>
+    <string name="settingslib_expressive_text_collapse">Жию</string>
+    <string name="settingslib_expressive_text_expand">Жаю</string>
+    <string name="settingslib_spinner_item_not_selected">таңдалмады</string>
+    <string name="settingslib_spinner_item_selected">таңдалды</string>
+    <string name="side_sheet_accessibility_pane_title">Бүйірлік парақ</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Алдыңғы экранға оралу үшін саусақты сырғытыңыз</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">«Мұнда сіз жолақтың орнын, өлшемін және бұлыңғырлығын дәл реттей аласыз.» Сондай-ақ, жолақты басып тұру арқылы тікелей жылжытуыңызға болады.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Бүйір. сенсор тақт. конфиг.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Бүйірлік сенсорлық панель көмегімен мәзірлерді немесе функцияларды қараңыз. Әдепкі күйде екі рет түрту Бүйірлік сенсорлық мәзірді көрсетеді, жоғары қарай сырғыту Көп терезелі мәзірді көрсетеді, ал төмен қарай сырғыту сізді алдыңғы экранға қайтарады. 
+Панельді түрту және ұстап тұру, одан кейін оны сүйреу арқылы оны жоғары және төмен немесе экранның өзіңізге ұнайтын кез келген жеріне жылжыта аласыз."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Экранның шетіндегі Бүйірлік сенсор тақтасының төмен жағындағы қимылдарды орындау арқылы пайдалы функцияларға оңай қол жеткізе аласыз.
+- Екі рет түрту: Бүйірлік сенсор мәзірін ашады
+- Жоғары қарай сырғыту: Бірнеше терезе мәзірін ашады
+- Төмен қарай сырғыту: Алдыңғы экран (Артқа қайту)
+
+Бүйірлік сенсор мәзірі қолданбаларды жылдам ашуға, сонымен қатар негізгі экранның жоғарғы жағында орналасқан қалқымалы терезеде басқа қолданбаны көрсетуге мүмкіндік береді.
+Бірнеше терезелі мәзірден бір немесе екі рет қана түрту арқылы экранды бөліп, бірден екі қолданбаны қарауыңызға болады."</string>
+    <string name="ss_sl_strings_guidance_txt">"Экран бүйіріндегі Бүйірлік сенсор тақтасы құрылғыны бір қолмен пайдалануды жеңілдетеді. Құрылғы пайдалануы негізінде болжанған қолданб. көрсету үшін екі рет түрт.
+
+Алдыңғы экранға оралу үшін Бүйірлік сенсор жолағ. саусақты сырғ."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Сенсорлық экранмен өзара әрекеттесу кезінде күтпеген әрекеттерді болдырмау үшін жолақты жасыру және «Бүйірлік сенсор» қолданбасын өшіру</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Бүйірлік сенсорды уақытша өшіру</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Қимылдар]
+Бүйірлік сенсордың үш қимылына (екі рет түрту, жоғары сырғыту және төмен сырғыту) әрекеттер тағайындай аласыз. Бұны өзгерту үшін параметрлер экранына өтіңіз.
+
+[Көп терезелі]
+Бұл жаңа мәзір бөлінген экранда көрсетілетін екі қолданбаны таңдау мүмкіндігін береді. Бұл мүмкіндікті Бүйірлік сенсор қимылына тағайындай не Негізгі экранда оған төте жол қоса аласыз."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Қимылдар]
+Бүйірлік сенсордың үш қимылына әрекеттер тағайындай аласыз (екі рет түрту, жоғары сырғыту және төмен сырғыту). Бұны өзгерту үшін параметрлер экранына өтіңіз.
+
+[21:9 Көп терезелі]
+Бұл жаңа мәзір бөлінген экранда көрсетілетін екі қолданбаны таңдау мүмкіндігін береді. Бұл мүмкіндікті Бүйірлік сенсор қимылына тағайындай не Негізгі экранда оған төте жолды қоса аласыз."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Бүйірлік сенсордың жаңа мүмкіндіктері</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Осында түртіп, мәліметтерді көріңіз</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Жаңа мүмкіндіктер қосылды</string>
+    <string name="ss_sl_strings_parameter_title_txt">Қимыл сезімталдығы</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Ұзақ</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Қысқа</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Ұзындық</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Слайдерлерді қалпына келтіру</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Бүйірлік сенсор тақтасын көрсету</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Жоғары</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Төмен</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Транспаренттік</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Жоғары</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Төмен</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Сондай-ақ, түрту позициясының бағыттауышын түрту және ұстап тұру, одан кейін оны жоғары және төмен қарай сүйреу немесе оны экранда өзіңізге ұнайтын кез келген орынға жылжыту арқылы оны реттей аласыз.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Орын</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Кең</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Енсіз</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Ені</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Осы жолақты екі рет түртіп көріңіз</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Экранды бөліп, екі қолданбаны бірден көрсете аласыз. Экранның жоғарғы және төменгі бөлігінде көрсетілетін қолданбаларды таңда.
+Экран бүйіріндегі Бүйірлік сенсор тақтасымен Көп терезелі режим мәзірін аша аласыз."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Экранды бөліп, екі қолданбаны бірге көрсете аласыз. Экранның жоғарғы және төменгі бөлігінде көрсетілетін қолданбаларды таңда. 
+Көп терезелі режим мәзірін ашу үшін саусағыңызды Бүйірлік сенсор тақтасы үстіне сырғыт."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Экранның шетіндегі Бүйірлік сенсор тақтасын екі рет түрту немесе жоғары/төмен сырғыту арқылы пайдалы функцияларға оңай қол жеткізе аласыз.
+
+Жолақты екі рет түрткенде ашылатын Бүйірлік сенсор мәзірі ұсынылатын қолданба белгішелерінің тізімін қамтиды, солайша сіз қолданбаларды жылдам аша аласыз."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Құрылғы пайдалануы негізінде болжанған қолданбаларды көрсету үшін экран бүйіріндегі Бүйірлік сенсор тақтасын екі рет түртіңіз.
+
+Алдыңғы экранға оралу үшін осы тақтада саусақты сырғытыңыз."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Көп терезелі режимнің төменгі бөлігі. Енді Көп терезелі режимнің астында көрсетілетін қолданбаны таңдай аласыз.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Көп терезелі режимнің жоғарғы бөлігі. Енді Көп терезелі режимнің үстінде көрсетілетін қолданбаны таңдай аласыз.</string>
+    <string name="ss_strings_active_side_subheader_txt">Белсенді жағы</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Қолд./төте жол таңдау</string>
+    <string name="ss_strings_add_app_txt">Қолданба қосу</string>
+    <string name="ss_strings_add_widget_txt">Виджет қосу</string>
+    <string name="ss_strings_already_launched_toast">Қолданба әлдеқашаннан бері ашық</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Бұл қимылға ешбір қолданба/төте жол тағайындалмаған.
+
+Бұл қимылды келесі экранда тағайындау үшін қолданбаны/төте жолды таңдаңыз."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Қолданба/төте жол қолжетімді емес</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Қолданбаларды іске қосу мәзірі</string>
+    <string name="ss_strings_app_launcher_menu_txt">Қолданбаларды іске қосу мәзірі</string>
+    <string name="ss_strings_app_launcher_txt">Қолд. іске қосу құр.</string>
+    <string name="ss_strings_app_name_txt">Бүйірлік сенсор</string>
+    <string name="ss_strings_app_not_available_txt">Бұл қолданба қолжетімді емес</string>
+    <string name="ss_strings_assist_entry_txt">Xperia барынша пайд. осында түртіңіз</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Автоматты</string>
+    <string name="ss_strings_back_operation_summary_txt">Алдыңғы тақтаға оралу үшін саусақты экран бүйіріндегі сенсор бойымен сырғытыңыз</string>
+    <string name="ss_strings_back_operation_title_txt">Артқа қайту</string>
+    <string name="ss_strings_button_activate_txt">Қосу</string>
+    <string name="ss_strings_button_later_txt">Кейінірек</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Бүйірлік сенсор пайдаланушы түртетін орындарды автоматты түрде анықтайды</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Бүйірлік сенсор жұмыс істейтін орынды және түртудің анықталу әдісін орнатыңыз</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Түрту орнын конфиг.</string>
+    <string name="ss_strings_customization_settings_txt">Бүйірлік сенсорды баптау</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Автоматты түрде бұру</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Бақылау тақтасы ең жиі қолданылатын параметрлердің күйін жылдам өзгертуге немесе тексеруге мүмкіндік береді.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Экранды қарайту</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Қолшам</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Мобильді деректер</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Скриншот</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Жолақты төм.қарай жанау: Артқа қайту</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Жол.жоғ.қарай жан.: Қолд. қосу мәз. Ашады</string>
+    <string name="ss_strings_dashboard_txt">Бақылау тақтасы</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Бүйірлік сенсорды өшіргіңіз келе ме?
+
+Оны кейін параметрлерде қайта қосуға болады."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Өшіру</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Бүйірлік сенсор қайта-қайта екі рет түрт. анық.</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Бақ.тақ.пайдалану</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Желіні жылдам қосқыңыз немесе өшіргіңіз келсе, Бақылау тақтасын бір қолмен оңай көру үшін Бүйірлік сенсор тақтасын экранға қарай ішке жанап өтуге болады.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Қимыл функциясының тағайындалуын параметрлерден өзгертуге болады.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Бақылау тақтасы қолжетімді</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Параметрлерден әр қимылға тағайындалған әрекетті өзгерте аласыз.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Экранның шетіндегі Бүйірлік сенсор тақтасында қимылдарды орындау (экранға қарай ішке жанап өту/жоғары қарай жанап өту/төменге қарай жанап өту) орындау арқылы мәзірлерге және ыңғайлы функцияларға кез келген уақытта бір әрекетпен қатынаса аласыз.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Бүйірлік сенсор тақтасы қолжетімді</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Бүйірлік сенсор қазір қолжетімсіз.
+Бүйірлік сенсорды қайта пайдалану үшін осы параметрді іске қосыңыз."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Енді Бүйірлік сенсорды пайдалануыңызға болады</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Бұл функцияны пайдалану үшін келесі экранда «Бүйірлік сенсор» > «Басқа қолданбалардың үстінен көрсету» опциясын қосыңыз.</string>
+    <string name="ss_strings_do_not_show_again_txt">Бұдан былай көрсетпеу</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Қалқымалы терезені үлкейту немесе бастапқы өлшемін қалпына келтіру үшін мәзір жолағын екі рет түртіңіз.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Жолақ жасырылған болса да, мәзірді негізгі экрандағы қ-Қолданбаларды іске қосу құралы сияқты төте жол таңбашалар көмегімен көруге болады.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Жолақ жасырылған болса да, негізгі экрандағы Терезе диспетчері сияқты төте жолдармен мәзірді көруіңізге болады.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Бүйір.сенс.тақт. пайдалану</string>
+    <string name="ss_strings_enabled_app_summary_txt">Әр қолданба үшін Бүйірлік сенсор тақтасын көрсетуді немесе жасыруды таңдауыңызға болады</string>
+    <string name="ss_strings_enabled_app_title_txt">Бүйір.сенс.тақт. пайд. қолданб. таңдаңыз</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Қалқымалы терезені жауып, әрекетті қайталаңыз</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Түрту орны</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Қол</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Ешнәрсе таңдалмады</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Қолданбаны/төте жолды іске қосу</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Қолданбаларды іске қосу мәзірін ашу</string>
+    <string name="ss_strings_gesture_category_general_txt">Жалпы</string>
+    <string name="ss_strings_gesture_category_menu_txt">Мәзір</string>
+    <string name="ss_strings_gesture_category_other_txt">Басқа</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Төте жол</string>
+    <string name="ss_strings_gesture_dashboard_txt">Бақылау тақтасын ашу</string>
+    <string name="ss_strings_gesture_double_tap_txt">Екі рет түрту</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Көп терезелі ауыстырып-қосқышты ашу</string>
+    <string name="ss_strings_gesture_flick_down_txt">Төменге қарай жанап өту</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Экранға қарай ішке жанап өтіңіз</string>
+    <string name="ss_strings_gesture_flick_up_txt">Жоғары қарай жанап өту</string>
+    <string name="ss_strings_gesture_home_txt">Негізгі экранға өту</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Соңғы пайдаланылған қолданбаны ашу</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Көп терезелі мәзірді ашу</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Алдыңғы экранға оралу</string>
+    <string name="ss_strings_gesture_none_txt">Ешбір нәрсе істемеу</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Хабарландыру панелін ашу</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Бір қолмен пайдалану режимін қосу</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Жақында пайдаланылған қолданбаларды ашу</string>
+    <string name="ss_strings_gesture_screenshot_txt">Скриншот түсіру</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Бүйірлік сенсор мәзірін ашу</string>
+    <string name="ss_strings_gesture_slide_down_txt">Төмен сырғыту</string>
+    <string name="ss_strings_gesture_slide_up_txt">Жоғары сырғыту</string>
+    <string name="ss_strings_gesture_summary_txt">Қимылдармен іске қосуға болатын пайдалы функцияларды теңшеңіз. Мысалы, бір әрекетпен ғана скриншоттарды түсіруіңізге немесе қолданбаларды ашуыңызға болады.</string>
+    <string name="ss_strings_gesture_title_txt">Қимыл функц. тағайындалуы</string>
+    <string name="ss_strings_guidance_desc1_txt">Экранның шетіндегі Бүйірлік сенсор тақтасының төмен жағындағы қимылдарды орындау арқылы пайдалы функцияларға оңай қатынаса аласыз.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Экранға қарай ішке жанап өту: Бақылау тақтасын ашады</string>
+    <string name="ss_strings_guidance_desc3_txt">- Жоғары қарай жанап өту: Қолданбаларды іске қосу мәзірін ашады</string>
+    <string name="ss_strings_guidance_desc4_txt">- Төмен қарай жанап өту: Алдыңғы экран (Артқа қайту)</string>
+    <string name="ss_strings_guidance_desc5_txt">Бақылау тақтасынан ең жиі қолданылатын параметрлердің күйін жылдам өзгертуге немесе тексеруге болады.</string>
+    <string name="ss_strings_guidance_desc6_txt">Қолданбаларды іске қосу мәзірі қолданбаларды жылдам ашуға, сонымен қатар негізгі экранның жоғарғы жағындағы қалқымалы терезеде басқа қолданбаны қарауға мүмкіндік береді. Экранды бөлетін және бірден екі қолданбаны көрсететін Бірнеше терезелі мәзірді ашуға болады.</string>
+    <string name="ss_strings_guidance_desc_txt">Экран шетінде орналасқан Бүйірлік сенсор тақтасында қимылдарды орындап, қолданбаларды ашуға, шарлау тақтасын басқаруға және тағы басқаларды орындауға болады.</string>
+    <string name="ss_strings_guidance_entry_txt">Бүйірлік сенсор мәл. алу үшін осы жерді түр.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Экран бүйіріндегі сенсорлар құрылғыны бір қолмен пайдалануды жеңілдетеді. Әдепкі бойынша, екі рет түрткенде құрылғыны пайдалану негізінде болжамды қолданбалар көрсетіледі, жоғары сырғытқанда Көп терезелі режимге ауысады және төмен сырғытқанда алдыңғы экранға оралады.</string>
+    <string name="ss_strings_guidance_txt">"Экран бүйіріндегі сенсорлар құрылғыны бір қолмен пайдалануды оңай етеді. Құрылғыны пайдалануыңыз негізінде болжанған қолданбаларды көрсету үшін екі рет түртіңіз.
+
+Алдыңғы экранға оралу үшін саусақты жоғары немесе төмен сырғытыңыз."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">«Параметрлер > Пайдалану және көру > Бірнеше тапсырманы орындау бойынша пайдалану нұсқаулықтары» тармағынан өту арқылы бұл нұсқаулыққа кез келген уақытта қайта кіруіңізге болады</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Параметрлер > Сыртқы түр > Бірнеше тапсырманы орындау бойынша пайдалану нұсқаулықтары тармағынан кез келген уақытта осы нұсқаулыққа қайта кіруіңізге болады</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Бөлінген экран және «‎Бүйірлік сенсор» функцияларының түсіндірмелерін қараңыз</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Бөлінген экран, қалқымалы терезе және Бүйірлік сенсор функцияларының түсіндірмелерін қараңыз.</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Бірн. тапс. ор. пайд. нұсқаулары</string>
+    <string name="ss_strings_guide_top_title_txt">Бірн. тапс. ор. нұсқаулары</string>
+    <string name="ss_strings_hpc_desc_txt">Құлақтық параметрлерін тікелей бақылау тақтасынан басқаруға болады</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Құлаққап параметрлерін Бүйірлік сенсор мәзірінен тікелей басқара аласыз</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Құлаққ. басқ. элем. қосу</string>
+    <string name="ss_strings_hpc_notification_content_txt">Құлаққап параметрлерін Бүйірлік сенсор мәзірінен тікелей басқара аласыз</string>
+    <string name="ss_strings_hpc_notification_title_txt">Құлаққап параметрлерін оңай реттеңіз</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Келесі экранда Бүйірлік сенсорды қосыңыз</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ҚОСУ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Құлаққаптың басқару тақтасын осында қосу керек пе?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Бұл құрылғы жиегінің қабымен жабылуы сияқты жағдайларда Бүйірлік сенсорды экранда пайдалану мүмкіндігін береді</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Экранның ішкі жиегінде пайдалану</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Қолданба болж. дәлд. жақс. осында түрт.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Бүйірлік сенсор мәзірінде көрсетілетін қолданбалардың болжау дәлдігін жақсарту үшін орын деректеріне қатынасуға рұқсат ету</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Болжау дәлдігін жақсарту</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Хабарландырулардан іске қосыңыз</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Құлыптау экранында Бүйірлік сенсорды қосу</string>
+    <string name="ss_strings_lockscreen_txt">Құлыптау экранында бүйірлік сенсор мәзірін көрсету</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Баяу</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Өте баяу</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Әдепкі</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Жылдам</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Жолақты немесе қалқымалы белгішені жылжытпастан бұрын түртіп ұстап тұруға қажетті уақытты азайту үшін жылдамырақ опцияны таңдаңыз</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Сырғыту жылдамдығы</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Негізгі және қалқымалы</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Жылдам, уақытша операцияларға үйлесімді.
+Төменде көрсетілгендей жағдайларда қандай да бір хабарландырудан үлкейтілген қалқымалы терезені іске қосуыңызға болады:
+1. Негізгі экранда қандай да бір браузерді қараған кезде электрондық пошта арқылы хабарландыру аласыз.
+2. Қалқымалы терезеде электрондық пошта қолданбасын іске қоса аласыз.
+3. Электрондық хатты оқып, оған жауап бере аласыз.
+4. Қалқымалы терезені жабасыз және негізгі экран өзінің бастапқы күйіне қайтады.
+
+*1-қадамда, егер бөлінген экранда бейне және браузер секілді екі қолданбаны пайдаланып жатқан болсаңыз, 4-қадамда негізгі экранға қайтқан кезде сол қолданбалардың күйі сақталады."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Үлкейту</string>
+    <string name="ss_strings_menu_all_apps_txt">Барлық қолд.</string>
+    <string name="ss_strings_menu_more_apps_txt">Басқа қолд.</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Көп терезелі</string>
+    <string name="ss_strings_menu_not_available_txt">Бүйірлік сенсор мәзірін қазір пайдалану мүмкін емес</string>
+    <string name="ss_strings_menu_notification_txt">Ескертпе</string>
+    <string name="ss_strings_menu_onehand_txt">Бір қолмен пайд. реж.</string>
+    <string name="ss_strings_menu_screenshot_txt">Скриншот түсіру</string>
+    <string name="ss_strings_menu_settings_txt">Кеңейтілген</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Қалқымалы терезені кішірейту үшін кішірейту түймесін түртіңіз. «Соңғы қолданбалар» экранында қалқымалы терезені түрту арқылы оны қайта көруге болады.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Кішірейту</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Қалқымалы терезені жылжыту үшін мәзір жолағын сүйреңіз.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Жылжыту</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Жұп қосу</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Таңдалған қолданба жоқ</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Төменгі</string>
+    <string name="ss_strings_multi_window_cancel_txt">Көп тер. реж. шығу</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Қолданбалардың үш жұбы Көп терезелі режим мәзірінде көрсетіледі. Осы жұптарды өзіңіз жасай аласыз. Көп терезелі режим осы үшеуінен басқа жұптаспаған қолданбаларды пайдалану негізінде ұсынады.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Жиі пайдаланылатын қолданбалар жұптарына төте жолдар жасай аласыз. Олар Көп терезелі режим мәзірінде көрсетіледі.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Жұп параметрлері</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Бұл — Көп терезелі мәзірдің төте жолы. Бұл мәзір Бүйірлік сенсор функцияларының біреуі болғасын, оны пайдалану үшін параметрлерде Бүйірлік сенсорды қосу керек.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Параметр-ге өту</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Көп терезелі</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Көп терезелі</string>
+    <string name="ss_strings_multi_window_done_txt">Сақтау</string>
+    <string name="ss_strings_multi_window_launcher_txt">Көп терезелі</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Көп терезелі</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Өзгерту</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Қолданбаны таңдау</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Ең таңдаулы екі қолданбаңызды жұп ретінде орнатуыңызға болады, солайша олардың екеуін де бір рет түрту арқылы аша аласыз</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Көп терезелі мәзір</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s пайдаланылған кезде бұл функцияны пайдалану мүмкін емес</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Таңдалған жұп(тар) Көп терезелі мәзірден жойылсын ба?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Жұпт(ард)ы жою</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Бүй. сенс. мәзірі</string>
+    <string name="ss_strings_multi_window_summary1_txt">Экранды бөлу арқылы екі қолданбаны бір уақытта көруге болады. Экранның жоғарғы және төменгі жартысында көргіңіз келетін қолданбаларды таңдаңыз.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Сондай-ақ, «Қолданбаларды іске қосу» мәзірінен Бірнеше терезелі мәзірге ауысуға болады.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Төменгі терезедегі қолданбаны таңдаңыз</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Жоғарғы терезедегі қолданбаны таңдаңыз</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Терез. ауыстыру</string>
+    <string name="ss_strings_multi_window_swap_txt">Терез. ауыстыру</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Көп терезелі</string>
+    <string name="ss_strings_multi_window_top_app_txt">Жоғарғы</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Бірн. тапс. ор. пайд. нұсқ-н көру</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Бір уақытта екі қолданбаны қарау және басқару үшін экранды бөлуіңізге болады.
+Мысалы, экранның төменгі жағында толық өлшемді веб-бетті сырғыта отырып, жоғарғы жағында көлденең бейнені қарау арқылы ұзын экранның артықшылығын пайдалануыңызға болады.
+
+*Кейбір қолданбалар бөлінген экранға қолдау көрсетпеуі мүмкін"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">бБөлінген экран туралы қосымша мәлімет (Бірнеше терезе)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Бір уақытта екі қолданбаны көрсету арқылы ұзын экранның артықшылығын пайдаланыңыз</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Бөлінген экран (Бірнеше экран)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Ұсынылатын қолданбалар Қолданбаларды іске қосу мәзіріне ұқсас түрде көрсетіледі, осылайша екі қолданбаны бөлінген экранда жылдам іске қосуға болады.
+Мәзірдің жанындағы ұяшықты түртіп, одан кейін қолданба белгішесін түрту арқылы жоғарғы және төменгі жақтарда қай қолданбаларды қарағыңыз келетінін көрсете аласыз."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"бҰсынылатын қолданбалар Бүйірлік сенсор мәзіріне бірдей түрде көрсетіледі, солайша бөлінген экранда екі қолданбаны жылдам іске қосуыңызға болады.
+рМәзірдің жанындағы ұяшықты түртіп, одан кейін қолданба белгішесін түрту арқылы жоғарғы және төменгі жақтарда қай қолданбаларды қарағыңыз келетінін көрсете аласыз."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Бүйірлік сенсор және Бірнеше терезелі мәзір туралы қосымша мәлімет</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Бірнеше терезелі мәзір</string>
+    <string name="ss_strings_mute_dialog_title_txt">Бүй.сенсор тақт. дыб. өшіру</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Белгілі бір қолданбаға фокусталуды немесе оны шарлауды жеңілдету үшін ондай қолданбаларда Бүйірлік сенсор тақтасын жасырып-жасырмауды таңдауыңызға болады.
+
+Қолданбаны пайдаланған кезде Бүйірлік сенсорды жасыру үшін келесі экрандағы тізімнен сол қолданба қосқышын өшіріңіз."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Бұл параметрлерді «Параметрлер > Жүйе > Қимылдар > Бүйірлік сенсор > Бүйірлік сенсорды баптау > Бүйірлік сенсор тақтасын пайдаланатын қолданбаларды таңдау» тармағынан кез келген уақытта өзгерте аласыз</string>
+    <string name="ss_strings_mute_title_txt">Бүй.сенсор дыб. өшіру</string>
+    <string name="ss_strings_not_available_landscape_txt">Осы функц-ны Пейзаж реж-де қолд. үшін оны Портрет реж-де іске қосыңыз</string>
+    <string name="ss_strings_notification_content_txt">Қосымша мәл. алу үшін осы жерді түр-з</string>
+    <string name="ss_strings_notification_entry_txt">Бүйірлік сенсорды пайдалану әдісі</string>
+    <string name="ss_strings_notification_title_txt">Құрылғыны бір қолмен пайдалану</string>
+    <string name="ss_strings_onehand_not_available_txt">Бір қолмен пайдалану режимі қазір қолжетімді емес</string>
+    <string name="ss_strings_onehand_off_toast_txt">Бір қолмен пайдалану режимін Дисплейде қосу арқылы пайдалануға болады</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Әдепкі</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Баяу</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Өте баяу</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Екі рет түрту жылдамдығын реттеу</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Екі рет түрту жылдамдығы</string>
+    <string name="ss_strings_parameter_slide_default_txt">Әдепкі</string>
+    <string name="ss_strings_parameter_slide_long_txt">Ұзақ</string>
+    <string name="ss_strings_parameter_slide_short_txt">Қысқа</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Жоғары/төмен сырғыту қимылының ұзақтығын реттеу</string>
+    <string name="ss_strings_parameter_slide_title_txt">Сырғыту ұзақтығы</string>
+    <string name="ss_strings_parameter_summary_txt">Қимылдың кіріс жылдамдығы мен сырғу ұзындығын реттеу</string>
+    <string name="ss_strings_parameter_title_txt">Сезімталдық</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Бағ-ма ақпараты</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Қолданба осы әрекетті орындау үшін келесі рұқсатт(ард)ы қажет етеді.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Рұқсаттарды беру үшін «Қолданба туралы ақпарат» > «Рұқсаттар» тармағына өтіңіз.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Жалғастыру мүмкін болмады</string>
+    <string name="ss_strings_permission_rationale_location_txt">Bluetooth функцияларын басқару үшін</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Бұл экран Android 17 жүйесінде ауысты. Қолданбаны Соңғы қолданбалар экранындағы қалқымалы терезеде іске қосуға болады.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Басқа қолданбаларды негізгі экранның жоғарғы жағында орналасқан терезелерде көруге және пайдалануға болады.
+Бөлінген экранмен біріктіру арқылы бір уақытта бірнеше қолданбаны көруге болады.
+Қалқымалы терезені үлкейтілген немесе өлшемін өзгертуге болатын түрде іске қосуға болады.
+
+*Кейбір қолданбаларда қалқымалы терезе қолжетімсіз болуы мүмкін.
+*Қалқымалы терезе негізгі экранда қолданбалар орнатқан жағдайларға қарай қолжетімді болмауы мүмкін."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Қалқымалы терезелер туралы қосымша мәлімет</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Негізгі экранның жоғарғы жағында орналасқан терезеде басқа қолданбаны қарауыңызға және пайдалануыңызға болады</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Қалқымалы терезе</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (орнатылмаған)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Таңдалған қолданбаларды бүйірлік сенсор мәзірінен жою керек пе?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Қолданбаларды жою</string>
+    <string name="ss_strings_remove_txt">Жою</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Таңдалған виджеттерід %s мәзірінен жою керек пе?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Виджеттерді жою</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Төрт бұрыштың бірін сүйреу арқылы қалқымалы терезенің өлшемін өзгертіңіз.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Өлшемін өзгерту</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Құрылғыны пайдалану негізінде болжанған ең жақсы 8 қолданба/төте жол таңбашасы Қолданбаларды іске қосу мәзірінде (негізгі және қалқымалы терезе) көрсетіледі.
+Қалаған қолданбаларды/төте жол таңбашаларын көргіңіз келсе, оларды төмендегі тізімге қолмен қосуға болады. Элементтердің максималды саны — 12, бірақ Ұсынылатын функцияның көмегімен тағы басқа элементтерді қосуға болады."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Сіздің құрылғыңыздың негізінде болжанған ең негізгі 8 қолданба/төте жол Бүй. сенс. мәзірінде көрсетілген.
+Егер қалаулы қолданбаларды/төте жолдарды көрсеткіңіз келсе, оларды төмендегі тізімге қолмен қосуыңызға болады. Максималды элементтер саны – 12, бірақ «Ұсынылады» функциясының көмегімен тағы басқа элементтерді қосуға болады."</string>
+    <string name="ss_strings_select_app_description_txt">Бүйірлік сенсор мәзірі құрылғыны пайдалану негізінде 8 қолданба болжамын автоматты түрде көрсетеді. Сондай-ақ қолданбаларды өзіңіз таңдай аласыз. Таңдалған қолданбалардың саны 8-ден азырақ болса, бүйірлік сенсор қалғанын ұсынады.</string>
+    <string name="ss_strings_select_app_txt">Көрсетілетін қолдан-ларды таңдау</string>
+    <string name="ss_strings_select_widget_description_txt">Бүйірлік сенсор мәзірінде көрсету керек барлық виджеттерді қосуға, жоюға немесе олардың ретін өзгертуге болады.</string>
+    <string name="ss_strings_select_widget_txt">Виджеттерді таңдау</string>
+    <string name="ss_strings_settings_off_txt">Өшірулі</string>
+    <string name="ss_strings_settings_on_txt">Қосулы</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Бүй. сенс. мәзірінде көрсетілетін төте жолдарды таңдаңыз</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Ұсынылады</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Бұл — Бүйірлік сенсор мәзіріне төте жол. Оны пайдалану үшін параметрлерде Бүйірлік сенсорды қосу керек.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Бүйірлік сенсор</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Бүйірлік сенсор</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Негізгі терезеде (толық экран режимі) қандай қолданбалардың көрсетілетінін теңшеңіз</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Бүйірлік сенсор мәзірі</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s Көп терезелі режиммен пайдаланылмайды</string>
+    <string name="ss_strings_side_sense_not_available_txt">Бұл мүмкіндікті қазір пайдалану мүмкін емес</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Іске қос. қолд. таңдау үшін өрісті түртіңіз</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Қалқ. терезеде іске қос. қолд. таңдаңыз</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Бүйірлік сенсор өшірілген</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Экранның бүйіріндегі жолақты екі рет түрту немесе жоғары не төмен сырғыту арқылы мәзірлер мен функцияларға қатынасыңыз.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Тіпті қандай да бір қолданбаны пайдаланып жатқан кезде Негізгі экранға қайту қажеттілігінсіз осы қимылдарды бір қолмен жылдам әрі оңай орындай аласыз.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Әр қимылға тағайындалған әрекетті теңшей аласыз.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Экранға қарай ішке жанап өту немесе экранның бүйіріндегі жолақта жоғары немесе төмен қарай жанап өту арқылы мәзірлер мен функцияларға қатынасыңыз</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Экранның жиегін екі рет түрту немесе жоғары не төмен сырғыту арқылы мәзірлер мен функцияларға қатынасыңыз.
+Тіпті қандай да бір қолданбаны пайдаланып жатқан кезде Негізгі экранға қайту қажеттілігінсіз осы қимылдарды бір қолмен жылдам әрі оңай орындай аласыз.
+
+- Екі рет түрту: Бүйірлік сенсор мәзірін ашады
+- Жоғары қарай сырғыту: Бірнеше терезе мәзірін ашады
+- Төмен қарай сырғыту: Алдыңғы экран (Артқа қайту)
+Әр қимылға тағайындалған әрекетті теңшей аласыз."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Экранның бүйіріндегі жолақты екі рет түрту немесе жоғары не төмен сырғыту арқылы мәзірлер мен функцияларға қатынасыңыз.
+Тіпті қандай да бір қолданбаны пайдаланып жатқан кезде Негізгі экранға қайту қажеттілігінсіз осы қимылдарды бір қолмен жылдам әрі оңай орындай аласыз.
+
+- Екі рет түрту: Бүйірлік сенсор мәзірін ашады
+- Жоғары қарай сырғыту: Бірнеше терезе мәзірін ашады
+- Төмен қарай сырғыту: Алдыңғы экран (Артқа қайту)
+Әр қимылға тағайындалған әрекетті теңшеуіңізге болады.
+
+*Басып ұстап тұрып, одан кейін жылжыту арқылы жолақтың орналасуын өзгертіңіз. Сонымен қатар, егер сіз жолақты экранның ортасына қарай жылжытсаңыз, ол шеңберге айналады да, оны өзіңіздің қалаған жеріңізге орналастыруыңызға болады. Жоғарыдағы қимылдар арқылы шеңбермен өзара әрекеттесуіңізге болады, бұл қимылдар әлі де сіз оларға тағайындаған әрекеттерге ие болады."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Бүйірлік сенсорды пайд. нұсқ. қарау</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Бүйірлік сенсор туралы қосымша ақпарат</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Экранның жиегін екі рет түрту немесе жоғары не төмен сырғыту арқылы мәзірлер мен функцияларға қатынасыңыз</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Экранның бүйіріндегі жолақты екі рет түрту немесе жоғары не төмен сырғыту арқылы мәзірлер мен функцияларға қатынасыңыз</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Ұсынылатын қолданбалар сіздің пайдалану тарихыңыздың негізінде көрсетіледі, солайша сіз қолданбаны жылдам іске қоса аласыз. Сондай-ақ, сіз ескертулерді қарап, «Бір қолмен басқару» режимі сияқты мүмкіндіктерді аша аласыз.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Ұсынылатын қолданбалар сіздің пайдалану тарихыңыздың негізінде көрсетіледі, солайша сіз қолданбаны жылдам іске қоса аласыз.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Бүйірлік сенсор параметрлерін өзгерту</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Мәзірлер мен ыңғайлы функцияларға кез келген уақытта бір әрекетпен қатынаса аласыз</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Мәзірді реттеу</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Терезе диспетчері (мәзірлер)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Мәзір параметрлері</string>
+    <string name="ss_strings_subheader_settings_txt">Параметрлер</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Бүй. сенсор тақтасының параметрлері</string>
+    <string name="ss_strings_subheader_txt">Қимылдар</string>
+    <string name="ss_strings_toucharea_height_max_txt">Ұзақ</string>
+    <string name="ss_strings_toucharea_height_min_txt">Қысқа</string>
+    <string name="ss_strings_toucharea_height_txt">Ұзындық</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Слайдерлерді қалпына келтіру</string>
+    <string name="ss_strings_toucharea_summary_both_txt">екі жақта</string>
+    <string name="ss_strings_toucharea_summary_left_txt">сол жақта</string>
+    <string name="ss_strings_toucharea_summary_right_txt">оң жақта</string>
+    <string name="ss_strings_toucharea_title_txt">Жағы қосылды</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Жоғары</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Төмен</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Бүйірлік сенсордың түрту орнын көрсететін бағыттауыш мөлдірлігін реттеу</string>
+    <string name="ss_strings_toucharea_transparency_txt">Транспаренттік</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Жоғары</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Төмен</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Орын</string>
+    <string name="ss_strings_transform_popup_title_txt">Қалқымалы терезе</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Аздап баяуырақ екі рет түртіңіз</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Сәл жылдамдау екі рет түртіңіз</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Бір жерді екі рет түртіңіз</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Екі рет түртіп көру</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Келесі бетте екі рет түртуді үйренуге болады.
+Экран жиегін екі рет түртіп, кез келген экраннан Негізгі экранға оралмай қолданб. ауыстыру мүмкіндігін беретін Бүйірлік сенсор мәзірін аша аласыз."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Екі рет түрту</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Оқулықтан шығу</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Әрі параметрлерде екі рет түрту жылдамдығын және сырғыту ұзақтығын өзгерте аласыз.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Барлық сабақтарды аяқтадыңыз</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Екі рет түртіп немесе саусақты экранның сол не оң жиегінде сырғытып, Бүйірлік сенсорды пайдалануды үйренуге болады.
+Ескертпе: бұл оқулық және Бүйірлік сенсор мәзірі мен басқа мүмкіндіктер іске қосылмайды."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Бүйірлік сенсорды пайдаланып көрейік!</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Сабақты аяқтау</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Құрылғы жиегін емес, экран жиегін түртіңіз.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Құрылғы жиегіне сәл жақын түртіңіз</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Қайта жаттығу үшін осы экранды жауып, қайта ашыңыз.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Сәтті орындалды!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Келесі сабақ</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Бүйірлік сенсордың түрткеніңізді анықтаған орынды көресіз.
+Экран жиегін пайдаланыңыз."</string>
+    <string name="ss_strings_tutorial_next_txt">Келесі</string>
+    <string name="ss_strings_tutorial_previous_txt">Алдыңғы</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Осы сабақта екі рет түртуді үйреніңіз</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Осы сабақта төмен сырғытуды үйреніңіз</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Осы сабақта жоғары сырғытуды үйреніңіз</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Төмен сырғытып көру</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Соңында, төмен сырғытып көріңіз.
+Бұл әрекетпен тіпті артқа түймесіне саусағыңыз жетпеген кезде де Бүйірлік сенсормен алдыңғы экранға оңай орала аласыз."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Төмен сырғыту</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Саусағыңызды сәл қашығырақ сырғытыңыз</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Саусағыңызды сәл баяуырақ сырғытыңыз</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Жоғары сырғытып көру</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Келесі бетте жоғары сырғытуды үйренуге болады.
+Бұл функция Бүйірлік сенсормен кез келген экраннан ашуға болатын Көп терезелі режим мәзірін көрсетеді."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Жоғары сырғыту</string>
+    <string name="ss_strings_tutorial_start_txt">БҮЙІР. СЕНСОР ОҚУЛ. ҚОС.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Қазір істеп көру</string>
+    <string name="ss_strings_usage_guides_txt">Бүйірлік сенсордың, бөлінген экранның және қалқымалы терезенің ыңғайлы мүмкіндіктерін тексере аласыз.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Қолданбаны Қолданбаларды іске қосу мәзірінен өлшемін өзгертуге болатын қалқымалы терезеде іске қосуға болады.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Қолданбаларды іске қосу мәзірінен іске қосу</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Ойын жетілдіргіш мәзіренен қандай да бір қалқымалы терезені іске қосу арқылы ойын кезінде достарыңызбен чат арқылы сөйлесуіңізге немесе әлеуметтік желіні тексеруіңізге болады. Ойын жетілдіргіштің бірегей мүмкіндіктері қолжетімді болады.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Ойын жетілдіргіштен іске қосу</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Қолданбаларды іске қосу мәзіріндегі қойындыны таңдаған кезде көрсетілетін Көп терезелі мәзірде екі рет түрту арқылы бөлінген экранда екі қолданбаны жылдам іске қосуға болады.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Экран жиегін жоғары қарай сырғытқан кезде көрсетілетін «Бірнеше терезелі мәзірде» бөлінген экранда тек екі рет түрту арқылы екі қолданбаны жылдам іске қосуыңызға болады.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Сіз Бүйірлік сенсор жолағын жоғары қарай сырғытқан кезде көрсетілетін Бірнеше терезелі мәзірде бөлінген экранда тек екі рет түрту арқылы екі қолданбаны жылдам іске қосуыңызға болады.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Бірнеше терезе мәзірінен бөлінген экранды белсендіріңіз</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Жоғарғы және төменгі терезелер үшін қолданбаларды ұсынылатын қолданба карталарынан интуитивті түрде таңдауыңызға болады. Көрсетілген қолданбалар сіздің пайдалану тарихыңыздың негізінде ұсынылады.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Көп терезелі ауыстырып-қосқышты көру үшін «Соңғы қолданбалар» экранының төменгі жағындағы Көп терезелі ауыстырып-қосқыш белгішесін түртіңіз.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Ұсынылатын қолданба карталарынан жоғарғы және төменгі терезелер үшін қолданбаларды интуитивті түрде таңдауыңызға болады. Көрсетілген қолданбалар сіздің пайдалану тарихыңыздың негізінде ұсынылады.
+
+Бірнеше терезе қосқышын қарау үшін келесі әдістерді пайдаланыңыз:
+- Соңғы қолданбалар экранының төменгі жағындағы Бірнеше терезе қосқышы белгішесін түртіңіз
+- Бөлінген экранда жоғарғы және төменгі терезелер арасындағы шекараны түрткеннен кейін пайда болатын Бірнеше терезе қосқышы белгішесін түртіңіз."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Бірнеше терезе қосқышынан бөлінген экранды белсендіріңіз</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Өлшемін өзгертуге болатын қалқымалы терезеде іске қосу үшін Соңғы қолданбалар экранында қандай да бір қолданбаны көрсетуіңізге болады.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Соңғы қолданбалар экранынан іске қосу</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Бүйірлік сенсор мәзіренен өлшемін өзгертуге болатын қалқымалы терезеде қандай да бір қолданбаны іске қосуыңызға болады.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Бүйірлік сенсор мәзірінен іске қосу</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Қолданбаларды жылдам аша алу үшін экранның шетіндегі Бүйірлік сенсор тақтасын түрткенде ашылатын Қолданбаларды іске қосу мәзірі ұсынылатын қолданба белгішелерінің тізімін қамтиды.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Сондай-ақ, қолданбаларды негізгі экранның жоғарғы жағында орналасқан қалқымалы терезеде пайдаланғыңыз келсе, оларды осы жерден іске қосуға болады.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Қолд. іске қосу құр.</string>
+    <string name="ss_strings_welcome_button_txt">Бастау</string>
+    <string name="ss_strings_welcome_intro_txt">Жолақты экранға қарай ішке жанап көріңіз</string>
+    <string name="ss_strings_welcome_introduction_txt">Экран бүйіріндегі сенсорды екі рет түртіп көріңіз</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Бірден екі қолданбаны көру үшін экранды бөлуге болады. Үсті мен астында көрсетілетін қолданбаны таңдаңыз.
+Экран жиегіндегі Бүйірлік сенсорды пайдаланып, Көп терезелі мәзірін аша аласыз."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Экранды бөліп, бірден екі қолданбаны көруге болады. Үстіде және төменде көрсетілетін қолданбаларды таңдаңыз.
+Көп терезелі режим мәзірін ашу үшін саусағыңызды экран жиегінен жоғары сырғытыңыз."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Көп терезелі</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Көп терезелі</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Экран бүйіріндегі сенсор. құрылғ. бір қолмен пайдалан. жеңілдетеді.
+Бұның бірнеше әдісі бар, мысалы, Бүйірлік сенсор мәз. көру үшін екі рет түрт., алдыңғы экран. оралу үшін төм. сырғ. немесе Көп терез. режим мәзірін көру үшін жоғ. сырғ."</string>
+    <string name="ss_strings_welcome_summary_txt">"Құрылғыны пайдалануыңыз негізінде болжанған қолданбаларды көрсету үшін экран бүйіріндегі сенсорды екі рет түрт-з.
+
+Алд. экр. оралу үшін саусақпен жоғ. немесе төмен сырғытыңыз."</string>
+    <string name="ss_strings_welcome_title_txt">Бүйірлік сенсор</string>
+    <string name="ss_strings_window_manager_launcher_txt">Терезе диспетчері</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ӨШІРУЛІ</string>
+    <string name="v7_preference_on">ҚОСУЛЫ</string>
+</resources>

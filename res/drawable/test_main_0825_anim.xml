@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$test_main_0825_anim__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="sub_bg" android:animation="@drawable/$test_main_0825_anim__1" />
+    <target android:name="sub_frame" android:animation="@drawable/$test_main_0825_anim__2" />
+</animated-vector>

@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Navighează la ecranul de pornire</string>
+    <string name="abc_action_bar_up_description">Navighează în sus</string>
+    <string name="abc_action_menu_overflow_description">Mai multe opțiuni</string>
+    <string name="abc_action_mode_done">Gata</string>
+    <string name="abc_activity_chooser_view_see_all">Afișează tot</string>
+    <string name="abc_activitychooserview_choose_application">Alege o aplicație</string>
+    <string name="abc_capital_off">DEZACTIVAT</string>
+    <string name="abc_capital_on">ACTIVAT</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Meniu+</string>
+    <string name="abc_search_hint">Caută…</string>
+    <string name="abc_searchview_description_clear">Șterge interogarea</string>
+    <string name="abc_searchview_description_query">Termen de căutare</string>
+    <string name="abc_searchview_description_search">Caută</string>
+    <string name="abc_searchview_description_submit">Trimite interogarea</string>
+    <string name="abc_searchview_description_voice">Căutare vocală</string>
+    <string name="abc_shareactionprovider_share_with">Trimite la</string>
+    <string name="abc_shareactionprovider_share_with_application">Trimite folosind %s</string>
+    <string name="abc_toolbar_collapse_description">Restrânge</string>
+    <string name="accessibility_work_profile_app_description">%s pentru lucru</string>
+    <string name="bottomsheet_action_collapse">Restrângeți</string>
+    <string name="bottomsheet_action_collapse_description">Restrângeți foaia din partea de jos</string>
+    <string name="bottomsheet_action_expand">Extindeți</string>
+    <string name="bottomsheet_action_expand_description">Extindeți foaia din partea de jos</string>
+    <string name="bottomsheet_action_expand_halfway">Extinde pe ecran complet</string>
+    <string name="bottomsheet_action_half_expand_description">Extindeți pe jumătate foaia din partea de jos</string>
+    <string name="bottomsheet_drag_handle_content_description">Ghidaj de tragere</string>
+    <string name="bottomsheet_state_collapsed">Restrânsă</string>
+    <string name="bottomsheet_state_expanded">Extinsă</string>
+    <string name="bottomsheet_state_half_expanded">Extinsă pe jumătate</string>
+    <string name="call_notification_answer_action">Răspunde</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Respinge</string>
+    <string name="call_notification_hang_up_action">Închide</string>
+    <string name="call_notification_incoming_text">Apel primit</string>
+    <string name="call_notification_ongoing_text">Apel în desfășurare</string>
+    <string name="call_notification_screening_text">Se filtrează un apel primit</string>
+    <string name="character_counter_content_description">Caractere introduse: %1$d din %2$d</string>
+    <string name="character_counter_overflowed_content_description">Limita de caractere a depășit %1$d din %2$d</string>
+    <string name="clear_text_end_icon_content_description">Ștergeți textul</string>
+    <string name="copy">Copiază</string>
+    <string name="error_a11y_label">Eroare: nevalidă</string>
+    <string name="error_icon_content_description">Eroare</string>
+    <string name="expand_button_title">Avansat</string>
+    <string name="exposed_dropdown_menu_content_description">Afișați meniul drop-down</string>
+    <string name="icon_content_description">Pictogramă de dialog</string>
+    <string name="item_view_role_description">Filă</string>
+    <string name="m3_loading_indicator_content_description">Se încarcă</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Meniu suplimentar</string>
+    <string name="material_clock_toggle_content_description">Selectați ora</string>
+    <string name="material_hour_24h_suffix">%1$s ore</string>
+    <string name="material_hour_selection">Selectați ora</string>
+    <string name="material_hour_suffix">Ora %1$s</string>
+    <string name="material_minute_selection">Selectați minutele</string>
+    <string name="material_minute_suffix">%1$s minute</string>
+    <string name="material_slider_range_end">Sfârșit de interval</string>
+    <string name="material_slider_range_start">Început de interval</string>
+    <string name="material_slider_value">Valoare</string>
+    <string name="material_timepicker_am">a.m.</string>
+    <string name="material_timepicker_clock_mode_description">Pentru a introduce ora, comutați la modul ceas.</string>
+    <string name="material_timepicker_hour">Ora</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_pm">p.m.</string>
+    <string name="material_timepicker_select_time">Selectați ora</string>
+    <string name="material_timepicker_text_input_mode_description">Pentru a introduce ora, comutați la modul de introducere a textului.</string>
+    <string name="mtrl_badge_numberless_content_description">Notificare nouă</string>
+    <string name="mtrl_checkbox_state_description_checked">Bifată</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Bifată parțial</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nebifată</string>
+    <string name="mtrl_chip_close_icon_content_description">Eliminați %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Peste %1$d notificări noi</string>
+    <string name="mtrl_picker_a11y_next_month">Treceți la luna următoare</string>
+    <string name="mtrl_picker_a11y_prev_month">Treceți la luna anterioară</string>
+    <string name="mtrl_picker_announce_current_range_selection">Selectarea datei de începere: %1$s – Selectarea datei de încheiere: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Selecția actuală: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">niciuna</string>
+    <string name="mtrl_picker_cancel">Anulați</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Selectați data</string>
+    <string name="mtrl_picker_date_header_unselected">Data selectată</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Data de încheiere: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format nevalid.</string>
+    <string name="mtrl_picker_invalid_format_example">Exemplu: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Folosiți: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Interval nevalid.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigați la anul actual %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigați la anul %1$d</string>
+    <string name="mtrl_picker_out_of_range">Fără acoperire: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Afișare calendar</string>
+    <string name="mtrl_picker_pane_title_year_view">Afișare pe ani</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Data de începere – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Data de încheiere</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Selectați intervalul</string>
+    <string name="mtrl_picker_range_header_unselected">Data de începere – Data de încheiere</string>
+    <string name="mtrl_picker_save">Salvați</string>
+    <string name="mtrl_picker_start_date_description">Data de începere: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dată</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Data de încheiere</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Data de începere</string>
+    <string name="mtrl_picker_text_input_day_abbr">z</string>
+    <string name="mtrl_picker_text_input_month_abbr">l</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">Astăzi, la %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Comutați la modul introducere în calendar</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Treceți la afișarea Calendar</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Comutați la modul de introducere a textului</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Treceți la afișarea pe ani</string>
+    <string name="mtrl_timepicker_cancel">Anulați</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Nesetată</string>
+    <string name="password_toggle_content_description">Afișați parola</string>
+    <string name="preference_copied">„%1$s” a fost copiat în clipboard.</string>
+    <string name="search_menu_title">Caută</string>
+    <string name="searchview_clear_text_content_description">Ștergeți textul</string>
+    <string name="searchview_navigation_content_description">Înapoi</string>
+    <string name="settingslib_dismiss_button_content_description">Închide</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">restrâns</string>
+    <string name="settingslib_expressive_expanded_state_expanded">complet extins</string>
+    <string name="settingslib_expressive_text_collapse">Restrânge</string>
+    <string name="settingslib_expressive_text_expand">Extinde</string>
+    <string name="settingslib_spinner_item_not_selected">neselectat</string>
+    <string name="settingslib_spinner_item_selected">selectat</string>
+    <string name="side_sheet_accessibility_pane_title">Foaie laterală</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Glisaţi degetul pentru a reveni la ecranul precedent</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Aici puteți efectua ajustări de precizie ale poziției, dimensiunii și opacității barei. De asemenea, puteți deplasa bara direct apăsând și menținând pe aceasta.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Config. bara Detecţie laterală</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Vizualizați meniuri sau funcții utilizând bara Detecție laterală. În mod implicit, atingerea de două ori arată meniul Detecție laterală, glisarea în sus afișează Meniu multi-fereastră și glisarea în jos revine la ecranul precedent. 
+Atingeți și țineți bara, apoi trageți-o, pentru a o muta în sus și în jos sau oriunde pe ecran."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Accesați cu ușurință funcții utile cu gesturile de mai jos, de pe bara Detecție laterală, de la marginea ecranului.
+- Atingeți dublu: se deschide meniul Detecție laterală
+- Glisați în sus: se deschide Meniul Ferestre multiple
+- Glisați în jos: ecranul anterior (înapoi)
+
+Meniu Detecție laterală vă permite să deschideți rapid aplicații și să afișați o altă aplicație într-o fereastră popup, deasupra ecranului principal.
+Puteți împărți ecranul și puteți afișa simultan două aplicații cu doar una sau două atingeri din meniul Ferestre multiple."</string>
+    <string name="ss_sl_strings_guidance_txt">"Bara Detecţie laterală din partea laterală a ecranului permite utilizarea uşoară, cu o singură mână, a dispozitivului. Atingeţi uşor de două ori pentru a afişa aplicaţii anticipate în funcţie de cum utilizaţi dispozitivul.
+
+Glisaţi degetul pe bara Detecţie laterală pentru a reveni la ecranul anterior."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Ascundeţi bara şi dezactivaţi funcţia Detecţie laterală pentru a preveni operaţiunile neaşteptate în timpul interacţionării cu ecranul tactil</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Dezact. temp. Detecţie laterală</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gesturi]
+Puteţi să atribuiţi acţiuni oricăruia dintre cele trei gesturi Detecţie laterală (atingere uşoară de două ori, glisare în sus şi glisare în jos). Pentru a le schimba, mergeţi la ecranul cu setări.
+
+[Mod ferestre multiple]
+Acest meniu nou vă permite să selectaţi două aplicaţii de afişat în ecranul divizat. Puteţi să atribuiţi această funcţie unui gest Detecţie laterală sau să adăugaţi în ecranul principal o comandă rapidă către aceasta."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gesturi]
+Puteţi să atribuiţi acţiuni oricăruia dintre cele trei gesturi Detecţie laterală (atingere uşoară de două ori, glisare în sus şi glisare în jos). Pentru a le schimba, mergeţi la ecranul cu setări.
+
+[Mod ferestre multiple 21:9]
+Acest meniu nou vă permite să selectaţi două aplicaţii de afişat în ecranul divizat. Puteţi să atribuiţi această funcţie unui gest Detecţie laterală sau să adăugaţi în ecranul principal o comandă rapidă către aceasta."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Funcţii noi pentru Detecţie laterală</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Atingeţi uşor aici pentru a vedea detaliile</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Au fost adăugate funcţii noi</string>
+    <string name="ss_sl_strings_parameter_title_txt">Sensibilitate gesturi</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Lungă</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Scurtă</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Lungime</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Resetare cursoare</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Afişaţi bara Detecţie laterală</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Maximă</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Minimă</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Transparenţă</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Maximă</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Minimă</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">De asemenea, puteți să reglați poziția atingerii atingând-o continuu și apoi trăgând-o în sus și în jos sau mutând-o oriunde doriți pe ecran.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Poziţie</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Lat</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Îngust</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Lăţime</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Încercaţi să atingeţi uşor de două ori această bară</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Puteţi să afişaţi două aplicaţii simultan divizând ecranul. Selectaţi aplicaţiile care doriţi să fie afişate în jumătatea de sus şi în cea de jos a ecranului.
+Puteţi deschide un meniu Ferestre multiple utilizând bara Detecţie laterală de pe latura ecranului."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Puteţi afişa simultan două aplicaţii prin divizarea ecranului. Selectaţi aplicaţiile care doriţi să fie afişate în jumătăţile superioară şi inferioară ale ecranului. 
+Glisaţi în sus pe bara Detecţie laterală pt. a desch. meniul Ferestre multiple."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Puteți accesa cu ușurință funcții utile, atingând dublu sau glisând în sus/în jos pe bara Detecție laterală de pe marginea ecranului.
+
+Meniul Detecție laterală, care se poate deschide prin atingerea de două ori a barei, conține o listă de pictograme a aplicațiilor recomandate, pentru a putea deschide rapid aplicațiile."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Atingeţi de două ori bara Detecţie laterală de pe latura ecranului pentru a afişa aplicaţii anticipate în funcţie de cum utilizaţi dispozitivul.
+
+Glisaţi degetul pe bara Detecţie laterală pt. a reveni la ecranul anterior."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Partea inferioară a Ferestrelor multiple. Acum, puteţi selecta o aplicaţie care să fie afişată în partea inferioară a Ferestrelor multiple.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Partea superioară a Ferestrelor multiple. Acum, puteţi selecta o aplicaţie care să fie afişată în partea superioară a Ferestrelor multiple.</string>
+    <string name="ss_strings_active_side_subheader_txt">Parte laterală activată</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Selectare aplicație</string>
+    <string name="ss_strings_add_app_txt">Adăugaţi o aplicaţie</string>
+    <string name="ss_strings_add_widget_txt">Adăugaţi un widget</string>
+    <string name="ss_strings_already_launched_toast">Aplicație deja deschisă</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Nicio aplicație/comandă rapidă nu este alocată acestui gest.
+
+Selectați o aplicație/comandă rapidă pentru a o aloca acestui gest în ecranul următor."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplicație/comandă rapidă indisponibilă</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Meniul Lansator de aplicații</string>
+    <string name="ss_strings_app_launcher_menu_txt">Meniul Lansator de aplicații</string>
+    <string name="ss_strings_app_launcher_txt">Lansator de aplicații</string>
+    <string name="ss_strings_app_name_txt">Detecţie laterală</string>
+    <string name="ss_strings_app_not_available_txt">Această aplicație nu este disponibilă</string>
+    <string name="ss_strings_assist_entry_txt">Atingeţi aici pt. a profita din plin de dispoz. Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automat</string>
+    <string name="ss_strings_back_operation_summary_txt">Glisați degetul de-a lungul senzorului de pe partea laterală a ecranului pentru a reveni la panoul precedent</string>
+    <string name="ss_strings_back_operation_title_txt">Navigați înapoi</string>
+    <string name="ss_strings_button_activate_txt">Activaţi</string>
+    <string name="ss_strings_button_later_txt">Ulterior</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Funcţia Detecţie laterală detectează automat poziţiile atinse de utilizator.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Setaţi o poziţie în care va funcţiona funcţia Detecţie laterală şi modul în care este detectată atingerea dvs.</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Configurare poziţie atingere</string>
+    <string name="ss_strings_customization_settings_txt">Personalizare Detecție laterală</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Rotire automată</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Tabloul de bord vă permite să modificați sau să verificați starea celor mai utilizate setări.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Întunecare supl.</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lanternă</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Date telefonie mobilă</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Captură de ecran</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Atingeți scurt în jos pe bară: Înapoi</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Atingeți scurt în sus: Lansator de aplicații</string>
+    <string name="ss_strings_dashboard_txt">Tablou de bord</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Doriţi să dezactivaţi funcţia Detecţie laterală?
+
+O puteţi reactiva din setări."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Dezactivare</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Detecţie lat. a detectat ating. uşoare duble repetate</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Utilizați Tablou de bord</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Când doriți să porniți sau să opriți rapid rețeaua, puteți atinge scurt bara de Detecție laterală spre interior, spre ecran, pentru a afișa cu ușurință Tabloul de bord cu o singură mână.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Modificați alocările funcțiilor gesturilor din setări.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Tabloul de bord este disponibil</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Modificați acțiunile atribuite gesturilor din setări.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Puteți accesa meniu și funcții convenabile în orice moment cu o singură acțiune prin efectuarea de gesturi (Atingeți scurt spre interior spre ecran/Atingeți scurt în sus/Atingeți scurt în jos) pe Bară detecție laterală de pe marginea ecranului.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Bară Detecție laterală disponibilă</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Detecție laterală este indisponibilă momentan.
+Activați acestă setare pentru a utiliza din nou Detecție laterală."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Puteți utiliza acum Detecție laterală</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Pentru a utiliza această funcție, activați „Detecţie laterală” > „Afișare peste alte aplicații” din următorul ecran.</string>
+    <string name="ss_strings_do_not_show_again_txt">Nu se mai afişează</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Atingeți de două ori bara de meniu pentru a maximiza fereastra popup sau pentru a o restabili la dimensiunea inițială.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Chiar dacă bara este ascunsă, puteți afișa meniul din comenzi rapide, precum Lansator de aplicații, de pe ecranul principal.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Chiar dacă bara este ascunsă, puteți afișa meniul din comenzi rapide, precum Manager ferestre, de pe ecranul principal.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Utilizați bara Detecție laterală</string>
+    <string name="ss_strings_enabled_app_summary_txt">Puteți alege dacă veți afișa sau ascunde bara Detecție laterală pentru fiecare aplicație</string>
+    <string name="ss_strings_enabled_app_title_txt">Select. aplic. care utilizează bara Det. laterală</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Închideți fereastra popup și încercați din nou</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Poziţie atingere</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nimic selectat</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Lansare aplicație</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Deschideți meniul Lansator de aplicații</string>
+    <string name="ss_strings_gesture_category_general_txt">General</string>
+    <string name="ss_strings_gesture_category_menu_txt">Meniu</string>
+    <string name="ss_strings_gesture_category_other_txt">Altele</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Comandă rapidă</string>
+    <string name="ss_strings_gesture_dashboard_txt">Deschideți Tablou de bord</string>
+    <string name="ss_strings_gesture_double_tap_txt">A atinge uşor de două ori</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Deschidere Comutator Ferestre multiple</string>
+    <string name="ss_strings_gesture_flick_down_txt">Atingeți scurt în jos</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Atingeți scurt spre interior, spre ecran</string>
+    <string name="ss_strings_gesture_flick_up_txt">Atingeți scurt în sus</string>
+    <string name="ss_strings_gesture_home_txt">Accesați ecranul principal</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Deschideți ultima aplicație utilizată</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Deschideți meniul Ferestre multiple</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Reveniți la ecranul principal</string>
+    <string name="ss_strings_gesture_none_txt">Nu faceți nimic</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Deschideți panoul de notificare</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Activați modul O singură mână</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Deschideți aplicațiile utilizate recent</string>
+    <string name="ss_strings_gesture_screenshot_txt">Faceţi o captură de ecran</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Deschideți meniul Detecție laterală</string>
+    <string name="ss_strings_gesture_slide_down_txt">Glisare în jos</string>
+    <string name="ss_strings_gesture_slide_up_txt">Glisare în sus</string>
+    <string name="ss_strings_gesture_summary_txt">Personalizați funcții utile care se pot activa prin gesturi. De exemplu, puteți face capturi de ecran sau deschide aplicații cu o singură acțiune.</string>
+    <string name="ss_strings_gesture_title_txt">Alocări funcții gesturi</string>
+    <string name="ss_strings_guidance_desc1_txt">Accesați cu ușurință funcții utile cu gesturile de mai jos, de pe bara Detecție laterală, de la marginea ecranului.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Atingeți scurt spre interior, spre ecran: deschideți Tablou de bord</string>
+    <string name="ss_strings_guidance_desc3_txt">- Atingeți scurt în sus: deschideți meniul Lansator de aplicații</string>
+    <string name="ss_strings_guidance_desc4_txt">- Atingeți scurt în jos: ecranul anterior (înapoi)</string>
+    <string name="ss_strings_guidance_desc5_txt">Puteți schimba sau verifica starea celor mai utilizate setări din Tablou de bord.</string>
+    <string name="ss_strings_guidance_desc6_txt">Meniu Lansator de aplicații vă permite să deschideți rapid aplicații precum și să afișați o altă aplicație într-o fereastră popup, deasupra ecranului principal. Puteți deschide meniul Ferestre multiple care împarte ecranul și puteți afișa simultan două aplicații.</string>
+    <string name="ss_strings_guidance_desc_txt">Puteți lansa aplicații, controla bara de navigare și multe altele prin efectuarea de gesturi pe Bară detecție laterală pe marginea ecranului.</string>
+    <string name="ss_strings_guidance_entry_txt">Atingeți aici pentru inf. despre Detecţie laterală</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Senzorii din partea laterală a ecranului facilitează utilizarea dispozitivului cu o singură mână. În mod implicit, atingerea uşoară de două ori arată aplicaţiile anticipate pe baza utilizării dispozitivului, glisarea în sus comută la modul ferestre multiple şi glisarea în jos revine la ecranul precedent.</string>
+    <string name="ss_strings_guidance_txt">"Senzorii din partea laterală a ecranului simplifică utilizarea dispozitivului cu o singură mână. Atingeţi uşor de două ori pentru a afişa aplicaţii anticipate pe baza modului în care folosiţi telefonul.
+
+Glisaţi degetul în sus sau în jos pentru a reveni la ecranul precedent."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Puteți revizita prezentul ghid în orice moment din Setări > Funcționare și vizualizare > Ghiduri de utilizare multitasking</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Puteți revizita acest ghid în orice moment din Setări > Aspect > Ghiduri de utilizare multitasking</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Consultați explicațiile ecranului divizat și ale funcțiilor Detecție laterală</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Consultați explicațiile ecranului divizat, ferestrei popup și funcțiilor Detecție laterală</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Ghiduri de utilizare multitasking</string>
+    <string name="ss_strings_guide_top_title_txt">Ghiduri multitasking</string>
+    <string name="ss_strings_hpc_desc_txt">Puteți controla setările căștilor direct din Tabloul de bord</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Puteți controla setările căștilor direct din meniul Detecție laterală</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Adăugare comenzi căști</string>
+    <string name="ss_strings_hpc_notification_content_txt">Puteți controla setările căștilor direct din meniul Detecție laterală</string>
+    <string name="ss_strings_hpc_notification_title_txt">Reglați ușor setările căștilor dvs.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Porniți Detecție laterală în ecranul următor</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ADĂUGARE</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Adăugați un panou de control căști aici?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Aceasta permite acţionarea funcţiei Detecţie laterală de pe ecran în situaţiile în care laturile dispozitivului sunt acoperite de o carcasă</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Acţionare de pe margine inter. ecran</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Atingeţi aici pt. a îmbun. precizia anticipării apl.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Permiteţi accesul la datele despre locaţie pentru a îmbunătăţi precizia anticipării aplicaţiilor afişate în meniul Detecţie laterală</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Se îmbunătăţeşte precizia anticipării</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Lansare din notificări</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Activaţi Detecţie laterală în ecranul de blocare</string>
+    <string name="ss_strings_lockscreen_txt">Afișaţi meniul Detecţie laterală în ecranul de blocare</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lentă</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Foarte lentă</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Implicită</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rapid</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Selectați o opțiune mai rapidă pentru a reduce timpul necesar atingerii și menținerii apăsate înainte de a putea mișca bara sau pictograma mobilă</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Viteză de glisare</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Principal și popup</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Potrivită pentru operațiuni rapide și temporare.
+Puteți lansa o fereastră popup maximizată dintr-o notificare, cum ar fi în cazul de mai jos:
+1. În timp ce vizualizați un browser în ecranul principal, primiți o notificare prin e-mail.
+2. Lansați aplicația de e-mail într-o fereastră pop-up.
+3. Citiți și răspundeți la e-mail.
+4. Închideți fereastra popup și ecranul principal revine la starea inițială.
+
+*La pasul 1, dacă utilizați două aplicații în ecranul divizat, cum ar fi video și un browser, starea celor două aplicații va fi păstrată când reveniți la ecranul principal din pasul 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximizare</string>
+    <string name="ss_strings_menu_all_apps_txt">Toate aplicațiile</string>
+    <string name="ss_strings_menu_more_apps_txt">Mai multe aplicaţii</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Ferestre multiple</string>
+    <string name="ss_strings_menu_not_available_txt">Meniul asociat detecţiei laterale nu poate fi utilizat momentan</string>
+    <string name="ss_strings_menu_notification_txt">Notificare</string>
+    <string name="ss_strings_menu_onehand_txt">Mod Cu o sing. mână</string>
+    <string name="ss_strings_menu_screenshot_txt">Captură ecran</string>
+    <string name="ss_strings_menu_settings_txt">Avansate</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Atingeți butonul de minimizare pentru a minimiza fereastra popup. Afișați din nou fereastra popup, atingând-o în ecranul Aplicații recente.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimizare</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Trageți bara de meniu pentru a muta fereastra popup.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Mutare</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Adăugaţi o pereche</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Nicio aplicație selectată</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Partea de jos</string>
+    <string name="ss_strings_multi_window_cancel_txt">Ieş. din Fer. multiple</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Trei perechi de aplicaţii vor fi afişate în meniul Ferestre multiple. Puteţi crea aceste perechi dvs. înşivă. Dintre cele trei perechi, cele pe care nu le creaţi dvs. vor fi recomandate de meniul Ferestre multiple pe baza utilizării aplicaţiilor.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Puteţi crea comenzi rapide la perechi de aplicaţii pe care le utilizaţi frecvent. Acestea vor fi afişate în meniul Ferestre multiple.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Setări perechi</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Aceasta este o comandă rapidă către meniul multi-fereastră. Deoarece acest meniu este una dintre funcţiile caracteristicii Detecţie laterală, aceasta trebuie activată din setări pentru a o utiliza.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Mergeţi la Setări</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Ferestre multiple</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Ferestre multiple</string>
+    <string name="ss_strings_multi_window_done_txt">Salvare</string>
+    <string name="ss_strings_multi_window_launcher_txt">Ferestre multiple</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">Mod ferestre multiple 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Schimbare</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Selectaţi aplicaţia</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Puteți selecta două dintre aplicațiile dvs. preferate, drept pereche, pentru a le deschide pe ambele cu o singură atingere</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Meniu multi-fereastră</string>
+    <string name="ss_strings_multi_window_not_available_txt">Această funcţie nu poate fi utilizată simultan cu %s</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Ştergeţi perechea(ile) selectată(e) din meniul Multi-fereastră?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Ştergere pereche(i)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Meniu Det. laterală</string>
+    <string name="ss_strings_multi_window_summary1_txt">Puteți afișa simultan două aplicații prin divizarea ecranului. Selectați aplicațiile care doriți să fie afișate în jumătătatea superioară și inferioară a ecranului.</string>
+    <string name="ss_strings_multi_window_summary2_txt">De asemenea, puteți comuta la meniul Ferestre multiple din meniul Lansator de aplicații.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Sel. aplicaţia care doriţi să apară în fer. de jos</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Sel. aplicaţia care doriţi să apară în fer. de sus</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Inversare ferestre</string>
+    <string name="ss_strings_multi_window_swap_txt">Inversare ferestre</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">Mod feres. multiple 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">Partea de sus</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Afișare Ghiduri de utilizare multitasking</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Puteți împărți ecranul pentru a afișa și controla două aplicații în același timp.
+De exemplu, puteți beneficia de ecranul înalt vizionând un clip video orizontal în partea de sus a ecranului, în timp ce navigați pe o pagină web de dimensiune completă în partea de jos.
+
+*Este posibil ca unele aplicații să nu accepte ecranul divizat"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Mai multe despre ecran divizat (Ferestre multiple)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Beneficiați de ecranul înalt afișând două aplicații în același timp</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Ecran divizat (Ferestre multiple)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Aplicațiile recomandate sunt afișate similar în meniul Lansator de aplicații, astfel încât să puteți lansa rapid două aplicații în ecran divizat.
+Atingând caseta de lângă meniu și apoi atingând pictograma unei aplicații, puteți specifica aplicațiile pe care doriți să le afișați în partea de sus și partea de jos."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Aplicațiile recomandate sunt afișate similar în meniul Detecție laterală, astfel încât să puteți lansa rapid două aplicații în ecranul divizat.
+Atingând caseta de lângă meniu și apoi atingând pictograma unei aplicații, puteți specifica aplicațiile pe care doriți să le afișați în partea de sus și partea de jos."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Mai multe despre Detecție laterală și meniul Ferestre multiple</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Meniu Ferestre multiple</string>
+    <string name="ss_strings_mute_dialog_title_txt">Dezact. bară Detecție lat.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Puteți alege să ascundeți bara Detecție laterală în anumite aplicații pentru a vă concentra sau a naviga mai ușor în aplicația respectivă.
+
+Pentru a ascunde bara Detecție laterală atunci când utilizați o aplicație, opriți comutatorul aplicației din lista de pe următorul ecran."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Puteți modifica oricând aceste setări din Setări > Sistem > Gesturi > Detecție laterală > Personalizare Detecție laterală > Selectare aplicații care utilizează bara Detecție laterală</string>
+    <string name="ss_strings_mute_title_txt">Dezact. Detecție lat.</string>
+    <string name="ss_strings_not_available_landscape_txt">Pentru a utiliza această funcție în mod Peisaj, lansați-o mai întâi în mod Portret</string>
+    <string name="ss_strings_notification_content_txt">Atingeți ușor aici pentru a afla mai multe</string>
+    <string name="ss_strings_notification_entry_txt">Cum se utilizează Detecţie laterală</string>
+    <string name="ss_strings_notification_title_txt">Utilizaţi dispozitivul cu o singură mână</string>
+    <string name="ss_strings_onehand_not_available_txt">Mod Cu o singură mână nu este disponibil acum</string>
+    <string name="ss_strings_onehand_off_toast_txt">Modul Cu o singură mână poate fi utilizat prin activarea acestuia din Afișaj</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Implicită</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lentă</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Foarte lentă</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Ajustați viteza atingerii duble</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Viteză atingere uşoară dublă</string>
+    <string name="ss_strings_parameter_slide_default_txt">Implicită</string>
+    <string name="ss_strings_parameter_slide_long_txt">Lungă</string>
+    <string name="ss_strings_parameter_slide_short_txt">Scurtă</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Ajustați lungimea gestului de glisare în sus/în jos</string>
+    <string name="ss_strings_parameter_slide_title_txt">Lungime glisare</string>
+    <string name="ss_strings_parameter_summary_txt">Ajustați viteza introducerii prin gesturi și lungimea glisării</string>
+    <string name="ss_strings_parameter_title_txt">Sensibilitate</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Informaţii aplicaţie</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Aplicaţia are nevoie de permisiunile următoare pentru a efectua această acţiune.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Pentru a acorda permisiuni, mergeţi la Informaţii aplicaţie > Permisiuni.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Nu s-a putut continua</string>
+    <string name="ss_strings_permission_rationale_location_txt">Pentru a controla funcțiile Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Acest ecran s-a schimbat în Android 17. Puteți lansa o aplicație într-o fereastră popup din ecranul Aplicații recente.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Puteți afișa și utiliza alte aplicații într-o fereastră suprapusă pe ecranul principal.
+Combinând cu ecranul divizat, puteți afișa mai multe aplicații în același timp.
+Fereastra popup poate fi lansată ca maximizată sau redimensionabilă.
+
+*Fereastra popup poate fi indisponibilă pentru unele aplicații.
+*Fereastra popup poate fi indisponibilă în funcție de condițiile setate de aplicații pe ecranul principal."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Mai multe despre ferestrele popup</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Puteți afișa și utiliza altă aplicație într-o fereastră suprapusă pe ecranul principal</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Fereastră popup</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (neinstalată)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Ştergeţi aplicaţiile selectate din meniul Detecţie laterală?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Ştergere aplicaţii</string>
+    <string name="ss_strings_remove_txt">Ştergere</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Ştergeţi widgeturile selectate din meniul %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Ştergere widgeturi</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Redimensionați fereastra popup trăgând unul dintre cele patru colțuri.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Redimensionare</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Cele mai importante 8 aplicații/comenzi rapide prezise pe baza utilizării dispozitivului sunt afișate în meniul Lansator de aplicații (principal și popup).
+Dacă doriți să afișați aplicațiile/comenzile rapide preferate, le puteți adăuga manual la lista de mai jos. Numărul maxim de elemente este 12, dar pot fi adăugate mai multe elemente folosind funcția Recomandate."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"În meniul Detecție laterală sunt afișate cele mai importante 8 aplicații/comenzi rapide anticipate pe baza utilizării dispozitivului dvs.
+Dacă doriți să afișați aplicațiile/comenzile rapide preferat, le puteți adăuga manual în lista de mai jos. Numărul maxim de elemente este de 12, dar pot fi adăugate mai multe elemente utilizând funcția Recomandate."</string>
+    <string name="ss_strings_select_app_description_txt">Meniul Detecţie laterală afişează automat 8 aplicaţii anticipate pe baza utilizării de către dvs. a dispozitivului. Puteţi, de asemenea, să selectaţi aplicaţiile pe care le doriţi. Dacă numărul de aplicaţii selectat este mai mic de 8, funcţia Detecţie laterală le va sugera pe restul.</string>
+    <string name="ss_strings_select_app_txt">Selectare aplicaţii de afişat</string>
+    <string name="ss_strings_select_widget_description_txt">Puteţi adăuga, şterge sau modifica ordinea tuturor widgeturilor pe care doriţi să le afişaţi în meniul Detecţie laterală.</string>
+    <string name="ss_strings_select_widget_txt">Selectare widgeturi</string>
+    <string name="ss_strings_settings_off_txt">Dezactivat</string>
+    <string name="ss_strings_settings_on_txt">Activat</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Selectați comenzi rapide de afișate în meniul Detecție laterală</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Recomandate</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Aceasta este o comandă rapidă către meniul Detecţie laterală. Detecţia laterală trebuie activată din setări pentru a o putea utiliza.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Detecţie laterală</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Detecţie laterală</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Personalizați aplicațiile care se vor afișa pentru fereastra principală (tot ecranul)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Meniu Detecţie laterală</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s nu se poate utiliza cu modul ferestre multiple</string>
+    <string name="ss_strings_side_sense_not_available_txt">În acest moment nu se poate folosi această funcţie</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Atingeți căsuța și selectați apl. de lansat</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Selectați apl. de lansat în fereastra pop-up</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Funcţia Detecţie laterală a fost dezactivată</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Accesați meniuri și funcții atingând scurt spre interior, spre ecran sau atingând scurt în sus sau în jos pe bara de pe partea laterală a ecranului.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Chiar și în timp ce utilizați o aplicație, puteți efectua rapid și ușor aceste gesturi cu o mână, fără a fi necesar să reveniți la Ecran principal.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Puteți personaliza acțiunea alocată fiecărui gest.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Accesați meniuri și funcții atingând scurt spre interior, spre ecran sau atingând scurt în sus sau în jos pe bara de pe partea laterală a ecranului</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Accesați meniuri și funcții atingând dublu sau glisând în sus sau în jos pe marginea ecranului.
+Chiar și în timp ce utilizați o aplicație, puteți efectua rapid și ușor aceste gesturi cu o mână, fără a fi necesar să reveniți la Ecran principal.
+
+- Atingeți dublu: se deschide meniul Detecție laterală
+- Glisați în sus: se deschide meniul Ferestre multiple
+- Glisați în jos: ecranul anterior (înapoi)
+Puteți personaliza acțiunea alocată fiecărui gest."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Accesați meniuri și funcții atingând dublu sau glisând în sus sau în jos pe bară de pe partea laterală a ecranului.
+Chiar și în timp ce utilizați o aplicație, puteți efectua rapid și ușor aceste gesturi cu o mână, fără a fi necesar să reveniți la Ecran principal.
+
+- Atingeți dublu: se deschide meniul Detecție laterală
+- Glisați în sus: se deschide meniul Ferestre multiple
+- Glisați în jos: ecranul anterior (înapoi)
+Puteți personaliza acțiunea alocată fiecărui gest.
+
+*Apăsați și mențineți, apoi deplasați pentru a schimba poziția barei. În plus, dacă deplasați bara spre mijlocul ecranului, aceasta se va transforma într-un cerc care poate fi amplasat oriunde doriți. Puteți interacționa cu cercul utilizând gesturile de mai sus, care au în continuare aceleași acțiuni pe care le-ați alocat acestora."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Vizualizare ghid Detecție laterală</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Mai multe informații despre Detecție laterală</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Accesați meniuri și funcții atingând dublu sau glisând în sus sau în jos pe marginea ecranului</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Accesați meniuri și funcții atingând dublu sau glisând în sus sau în jos pe bară de pe partea laterală a ecranului</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Aplicațiile recomandate sunt afișate pe baza istoricului utilizării astfel încât să lansați rapid o aplicație. De asemenea, puteți afișa notificări și deschide funcții, precum modul Cu o singură mână.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Aplicațiile recomandate sunt afișate pe baza istoricului utilizării astfel încât să lansați rapid o aplicație.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Modificați setările Detecție laterală</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Puteți accesa meniurile și funcțiile convenabile în orice moment cu o singură acțiune</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Particularizare meniuri</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Manager ferestre (meniuri)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Setări de meniu</string>
+    <string name="ss_strings_subheader_settings_txt">Setări</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Setări Bară detecție laterală</string>
+    <string name="ss_strings_subheader_txt">Gesturi</string>
+    <string name="ss_strings_toucharea_height_max_txt">Lungă</string>
+    <string name="ss_strings_toucharea_height_min_txt">Scurtă</string>
+    <string name="ss_strings_toucharea_height_txt">Lungime</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Resetare cursoare</string>
+    <string name="ss_strings_toucharea_summary_both_txt">pe ambele părţi</string>
+    <string name="ss_strings_toucharea_summary_left_txt">pe partea stângă</string>
+    <string name="ss_strings_toucharea_summary_right_txt">pe partea dreaptă</string>
+    <string name="ss_strings_toucharea_title_txt">Latură activată</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Maximă</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Minimă</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Ajustați transparența unui ghid care indică poziția atingerii pentru funcția Detecție laterală</string>
+    <string name="ss_strings_toucharea_transparency_txt">Transparenţă</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Maximă</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Minimă</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Poziţie</string>
+    <string name="ss_strings_transform_popup_title_txt">Fereastră popup</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Atingeţi uşor de două ori puţin mai lent</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Atingeţi uşor de două ori puţin mai rapid</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Atingeţi uşor în acelaşi loc de două ori</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Încercaţi să atingeţi uşor de două ori</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Pe pagina următoare, puteţi să exersaţi atingerea uşoară de două ori.
+Puteţi să deschideţi meniul Detecţie laterală din orice ecran at. de două ori marginea ecranului. Astfel, veţi putea inclusiv să treceţi de la o apl. la alta fără a reveni la ecr. princ."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">A atinge uşor de două ori</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Ieşiţi din ghid</string>
+    <string name="ss_strings_tutorial_finish_text_txt">În setări, puteţi inclusiv să schimbaţi viteza atingerii uşoare de două ori şi lungimea glisării.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Aţi finalizat toate lecţiile</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Puteţi să exersaţi utilizarea funcţiei Detecţie laterală atingând uşor de două ori sau glisând degetul de-a lungul marginii din stânga sau din dreapta a ecranului.
+Notă: acesta fiind un ghid, meniul Detecţie laterală şi alte funcţii nu se vor activa."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Să încercăm să utilizăm Detecţie laterală</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Sfârşit lecţie</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Atingeţi marginea ecranului, nu marginea dispozitivului.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Atingeţi puţin mai aproape de marginea dispozitivului</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Pentru a exersa din nou, închideţi şi redeschideţi acest ecran.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Succes!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Lecţia următoare</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Veţi vedea locul în care funcţia Detecţie laterală v-a detectat atingerea.
+Utilizaţi marginea ecranului."</string>
+    <string name="ss_strings_tutorial_next_txt">Următorul</string>
+    <string name="ss_strings_tutorial_previous_txt">Înapoi</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Exersaţi atingerea uşoară de două ori în această lecţie</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Exersaţi glisarea în jos în această lecţie</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Exersaţi glisarea în sus în această lecţie</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Încercaţi să glisaţi în jos</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"În cele din urmă, încercaţi glisarea în jos.
+Cu ajutorul acesteia, puteţi să reveniţi uşor la ecranul anterior utilizând funcţia Detecţie laterală, chiar dacă nu puteţi ajunge cu degetul la butonul Înapoi."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Glisare în jos</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Glisaţi degetul puţin mai departe</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Glisaţi degetul puţin mai lent</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Încercaţi să glisaţi în sus</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Pe pagina următoare, puteţi să exersaţi glisarea în sus.
+Această funcţie afişează meniul multi-fereastră, care poate fi deschis din orice ecran utilizând funcţia Detecţie laterală."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Glisare în sus</string>
+    <string name="ss_strings_tutorial_start_txt">ÎNCERCAŢI GHIDUL DET. LAT.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Încercați acum</string>
+    <string name="ss_strings_usage_guides_txt">Puteți consulta funcțiile convenabile ale Detecției laterale, ecranului divizat și ferestrei popup.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Puteți lansa o aplicație într-o fereastră popup redimensionabilă din meniul Lansator de aplicații.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Lansați din meniul Lansator de aplicații</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Puteți vorbi cu prietenii sau verifica mediile de socializare din joc lansând o fereastră popup din meniul Optimizare jocuri. Vor fi disponibile caracteristici unice pentru Optimizare jocuri.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Lansați din Optimizare jocuri</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">În meniul Ferestre multiple afișat când selectați fila din meniul Lansator de aplicații, puteți lansa rapid două aplicații în ecranul divizat cu doar două atingeri.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">În meniul Ferestre multiple afișat, când glisați în sus pe marginea ecranului, puteți lansa rapid două aplicații în ecranul divizat cu doar două atingeri.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">În meniul Ferestre multiple afișat când glisați în sus pe bara Detecție laterală, puteți lansa rapid două aplicații în ecranul divizat cu doar două atingeri.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Activați ecranul divizat din meniul Ferestre multiple</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Puteți selecta intuitiv aplicații pentru ferestrele sus și jos din cardurile aplicațiilor recomandate. Aplicațiile afișate sunt recomandate pe baza istoricului utilizării.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Atingeți pictograma Comutator Ferestre multiple în partea de jos a ecranului Aplicații recente pentru a afișa Comutator Ferestre multiple.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Puteți selecta intuitiv aplicații pentru ferestrele sus și jos din cardurile aplicațiilor recomandate. Aplicațiile afișate sunt recomandate pe baza istoricului utilizării.
+
+Utilizați următoarele metode pentru a afișa comutatorul Ferestre multiple:
+- Atingeți pictograma Comutator Ferestre multiple în partea de jos a ecranului Aplicații recente
+- Atingeți pictograma Comutator Ferestre multiple care apare după ce atingeți marginea dintre ferestrele superioară și inferioară în ecranul divizat"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Activați ecran divizat cu comutatorul Ferestre multiple</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Puteți specifica o aplicație din ecranul Aplicații recente pentru a lansa o fereastră popup redimensionabilă.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Lansați din ecranul Aplicații recente</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Puteți lansa o aplicație într-o fereastră popup redimensionabilă din meniul Detecție laterală.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Lansați din meniul Detecție laterală</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Meniul Lansator de aplicații, care se deschide atingând scurt în sus bara Detecție laterală de pe marginea ecranului, conține o listă de pictograme a aplicațiilor recomandate, pentru a putea deschide rapid aplicațiile.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">De asemenea, puteți lansa aplicații de aici atunci când doriți să le utilizați într-o fereastră popup suprapusă pe ecranul principal.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Lansator de aplicații</string>
+    <string name="ss_strings_welcome_button_txt">Începeți</string>
+    <string name="ss_strings_welcome_intro_txt">Încercați să atingeți scurt bara spre interior, spre ecran</string>
+    <string name="ss_strings_welcome_introduction_txt">Atingeți de două ori senzorul din partea lat. a ecranului</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Puteţi diviza ecranul pentru a vedea simultan două aplicaţii. Selectaţi aplicaţiile de afişat sus şi jos.
+În plus, puteţi deschide un meniu pentru multi-fereastră utilizând Detecţie laterală de pe marginea ecranului."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Puteţi să divizaţi ecranul şi să vedeţi simultan două aplicaţii. Selectaţi aplicaţiile de afişat în partea de sus şi în cea de jos.
+Glisaţi degetul până la marginea ecranului pentru a deschide meniul multi-fereastră."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Ferestre multiple</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">Mod ferestre multiple 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Senz. din partea lat. a ecr. permit utilizarea disp. cu o singură mână.
+Funcţioneză în mai multe feluri: atingere uşoară de două ori pt. viz. meniu Detecţie laterală, glisare jos pt. revenire la ecran anterior, glisare sus pt. viz. meniu pt. mod fer. multiple."</string>
+    <string name="ss_strings_welcome_summary_txt">"Atingeţi uşor de două ori senzorul de pe partea laterală a ecranului pentru a afişa aplicaţii anticipate pe baza modului în care folosiţi dispozitivul.
+
+Glisaţi degetul în sus sau în jos pentru a reveni la ecranul precedent."</string>
+    <string name="ss_strings_welcome_title_txt">Detecţie laterală</string>
+    <string name="ss_strings_window_manager_launcher_txt">Manager ferestre</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">DEZACTIVAT</string>
+    <string name="v7_preference_on">ACTIVAT</string>
+</resources>

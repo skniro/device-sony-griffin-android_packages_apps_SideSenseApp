@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Ugrás a főoldalra</string>
+    <string name="abc_action_bar_up_description">Fel</string>
+    <string name="abc_action_menu_overflow_description">További lehetőségek</string>
+    <string name="abc_action_mode_done">Kész</string>
+    <string name="abc_activity_chooser_view_see_all">Az összes megtekintése</string>
+    <string name="abc_activitychooserview_choose_application">Válasszon alkalmazást</string>
+    <string name="abc_capital_off">KI</string>
+    <string name="abc_capital_on">BE</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Szóköz</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Keresés…</string>
+    <string name="abc_searchview_description_clear">Lekérdezés törlése</string>
+    <string name="abc_searchview_description_query">Keresési lekérdezés</string>
+    <string name="abc_searchview_description_search">Keresés</string>
+    <string name="abc_searchview_description_submit">Lekérdezés küldése</string>
+    <string name="abc_searchview_description_voice">Hangalapú keresés</string>
+    <string name="abc_shareactionprovider_share_with">Megosztás a következővel:</string>
+    <string name="abc_shareactionprovider_share_with_application">Megosztás a következő alkalmazással: %s</string>
+    <string name="abc_toolbar_collapse_description">Összecsukás</string>
+    <string name="accessibility_work_profile_app_description">Munkahelyi %s</string>
+    <string name="bottomsheet_action_collapse">Összecsukás</string>
+    <string name="bottomsheet_action_collapse_description">Az alsó lap összecsukása</string>
+    <string name="bottomsheet_action_expand">Kibontás</string>
+    <string name="bottomsheet_action_expand_description">Az alsó lap kibontása</string>
+    <string name="bottomsheet_action_expand_halfway">Kibontás félig</string>
+    <string name="bottomsheet_action_half_expand_description">Az alsó lap kibontása félig</string>
+    <string name="bottomsheet_drag_handle_content_description">Csúszka</string>
+    <string name="bottomsheet_state_collapsed">Összecsukva</string>
+    <string name="bottomsheet_state_expanded">Kibontva</string>
+    <string name="bottomsheet_state_half_expanded">Félig kibontva</string>
+    <string name="call_notification_answer_action">Fogadás</string>
+    <string name="call_notification_answer_video_action">Videó</string>
+    <string name="call_notification_decline_action">Elutasítás</string>
+    <string name="call_notification_hang_up_action">Befejezés</string>
+    <string name="call_notification_incoming_text">Bejövő hívás</string>
+    <string name="call_notification_ongoing_text">Hívás folyamatban</string>
+    <string name="call_notification_screening_text">Bejövő hívás szűrése</string>
+    <string name="character_counter_content_description">Begépelt karakterszám: %2$d/%1$d</string>
+    <string name="character_counter_overflowed_content_description">Maximális karakterszám túllépve: %2$d/%1$d</string>
+    <string name="clear_text_end_icon_content_description">Szöveg törlése</string>
+    <string name="copy">Másolás</string>
+    <string name="error_a11y_label">Hiba: érvénytelen</string>
+    <string name="error_icon_content_description">Hiba</string>
+    <string name="expand_button_title">Speciális</string>
+    <string name="exposed_dropdown_menu_content_description">Legördülő menü megjelenítése</string>
+    <string name="icon_content_description">Párbeszédpanel ikonja</string>
+    <string name="item_view_role_description">Lap</string>
+    <string name="m3_loading_indicator_content_description">Betöltés</string>
+    <string name="m3_overflow_linear_layout_button_content_description">További elemeket tartalmazó menü</string>
+    <string name="material_clock_toggle_content_description">Válassza ki, hogy délelőtt vagy délután</string>
+    <string name="material_hour_24h_suffix">%1$s óra</string>
+    <string name="material_hour_selection">Óra kiválasztása</string>
+    <string name="material_hour_suffix">%1$s óra</string>
+    <string name="material_minute_selection">Perc kiválasztása</string>
+    <string name="material_minute_suffix">%1$s perc</string>
+    <string name="material_slider_range_end">Tartomány vége</string>
+    <string name="material_slider_range_start">Tartomány kezdete</string>
+    <string name="material_slider_value">Érték</string>
+    <string name="material_timepicker_am">de.</string>
+    <string name="material_timepicker_clock_mode_description">Időbevitelhez váltson óramódba.</string>
+    <string name="material_timepicker_hour">Óra</string>
+    <string name="material_timepicker_minute">Perc</string>
+    <string name="material_timepicker_pm">du.</string>
+    <string name="material_timepicker_select_time">Időpont kiválasztása</string>
+    <string name="material_timepicker_text_input_mode_description">Időbevitelhez váltson szövegbeviteli módba.</string>
+    <string name="mtrl_badge_numberless_content_description">Új értesítés</string>
+    <string name="mtrl_checkbox_state_description_checked">Bejelölve</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Részlegesen bejelölve</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nincs bejelölve</string>
+    <string name="mtrl_chip_close_icon_content_description">Eltávolítás (%1$s)</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Több mint %1$d új értesítés</string>
+    <string name="mtrl_picker_a11y_next_month">Váltás a következő hónapra</string>
+    <string name="mtrl_picker_a11y_prev_month">Váltás az előző hónapra</string>
+    <string name="mtrl_picker_announce_current_range_selection">Kiválasztott kezdő dátum: %1$s – Kiválasztott befejező dátum: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Jelenleg kiválasztva: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">egyik sem</string>
+    <string name="mtrl_picker_cancel">Mégse</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Válasszon dátumot</string>
+    <string name="mtrl_picker_date_header_unselected">Kiválasztott dátum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Befejezés dátuma: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Érvénytelen formátum.</string>
+    <string name="mtrl_picker_invalid_format_example">Példa: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Használja ezt: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Érvénytelen tartomány.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Ugrás az aktuális évre %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Ugrás ehhez az évhez: %1$d</string>
+    <string name="mtrl_picker_out_of_range">Tartományon kívül: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Calendar view</string>
+    <string name="mtrl_picker_pane_title_year_view">Year view</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Kezdés dátuma – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Befejezés dátuma</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Válasszon dátumtartományt</string>
+    <string name="mtrl_picker_range_header_unselected">Kezdés dátuma – Befejezés dátuma</string>
+    <string name="mtrl_picker_save">Mentés</string>
+    <string name="mtrl_picker_start_date_description">Kezdés dátuma: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dátum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Befejezés dátuma</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Kezdés dátuma</string>
+    <string name="mtrl_picker_text_input_day_abbr">N</string>
+    <string name="mtrl_picker_text_input_month_abbr">H</string>
+    <string name="mtrl_picker_text_input_year_abbr">É</string>
+    <string name="mtrl_picker_today_description">Ma %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Váltás naptárbeviteli módra</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Váltás naptárnézetre</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Váltás szövegbeviteli módra</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Váltás éves nézetre</string>
+    <string name="mtrl_timepicker_cancel">Mégse</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Nincs beállítva</string>
+    <string name="password_toggle_content_description">Jelszó megjelenítése</string>
+    <string name="preference_copied">„%1$s” a vágólapra lett másolva.</string>
+    <string name="search_menu_title">Keresés</string>
+    <string name="searchview_clear_text_content_description">Szöveg törlése</string>
+    <string name="searchview_navigation_content_description">Vissza</string>
+    <string name="settingslib_dismiss_button_content_description">Elvetés</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">összecsukva</string>
+    <string name="settingslib_expressive_expanded_state_expanded">teljesen kibontva</string>
+    <string name="settingslib_expressive_text_collapse">Összecsukás</string>
+    <string name="settingslib_expressive_text_expand">Kibontás</string>
+    <string name="settingslib_spinner_item_not_selected">nincs kiválasztva</string>
+    <string name="settingslib_spinner_item_selected">kiválasztva</string>
+    <string name="side_sheet_accessibility_pane_title">Oldalsáv</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Az ujját csúsztatva visszaléphet az előző képernyőre</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Itt finomhangolhatja a sáv pozícióját, méretét és átlátszóságát. A sávot annak megnyomásával és lenyomva tartásával közvetlenül is mozgathatja.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Oldalérzékelő sáv konfig.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Menük és funkciók megtekintése az oldalérzékelő sáv használatával. Alapértelmezés szerint a dupla koppintás megjeleníti az oldalérzékelő sávot, a felfelé lapozás megjeleníti a többablakos menüt, a lefelé lapozás pedig visszavisz az előző képernyőre.
+A sáv nyomva tartásával, majd felfelé és lefelé húzásával áthelyezheti azt a képernyő Önnek tetsző részére."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Könnyen hozzáférhet hasznos funkciókhoz, ha a képernyő szélén található Oldalérzékelő sávon végrehajtja az alábbi ujjmozdulatokat.
+- Dupla koppintás: megnyitja az Oldalérzékelő menüt
+- Pöccintés felfelé: megnyitja a Többablakos menüt
+- Pöccintés lefelé: Előző képernyő (Visszalépés)
+
+Az Oldalérzékelő menü lehetővé teszi az alkalmazások gyors megnyitását, valamint egy másik alkalmazás megjelenítését a főképernyő feletti előugró ablakban.
+A Többablakos menüből egy vagy két koppintással kettéoszthatja a képernyőt, és egyszerre két alkalmazást jeleníthet meg."</string>
+    <string name="ss_sl_strings_guidance_txt">"A képernyő szélén lévő Oldalérzékelő sáv megkönnyíti a készülék egy kézzel való használatát. Duplán koppintva megjelenítheti a készülékhasználat alapján előre jelzett alkalmazásokat.
+
+Az ujját az Oldalérzékelő sávon csúsztatva visszaléphet az előző képernyőre."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Elrejtheti a sávot és letilthatja az Oldalérzékelőt, hogy megakadályozza a váratlan műveleteket az érintőképernyő használata során</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Az Oldalérzékelő ideiglenes letiltása</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Ujjmozdulatok]
+Hozzárendelhet műveleteket az Oldalérzékelő mindhárom ujjmozdulatához (dupla koppintás, csúsztatás felfelé és csúsztatás lefelé). Ha ezt módosítani szeretné, nyissa meg a beállítási képernyőt.
+
+[Többablakos]
+Ez az új menü lehetővé teszi két alkalmazás kiválasztását az osztott képernyőn való megjelenítéshez. Hozzárendelheti ezt a funkciót egy Oldalérzékelő-ujjmozdulathoz, illetve felvehet hozzá egy parancsikont a kezdőképernyőn."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Ujjmozdulatok]
+Hozzárendelhet műveleteket az Oldalérzékelő mindhárom ujjmozdulatához (dupla koppintás, csúsztatás felfelé és csúsztatás lefelé). Ha ezt módosítani szeretné, nyissa meg a beállítási képernyőt.
+
+[21:9 Többablakos]
+Ez az új menü lehetővé teszi két alkalmazás kiválasztását az osztott képernyőn való megjelenítéshez. Hozzárendelheti ezt a funkciót egy Oldalérzékelő-ujjmozdulathoz, illetve felvehet hozzá egy parancsikont a kezdőképernyőn."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Az Oldalérzékelő új funkciói</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Koppintson ide a részletekért</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Új funkciók hozzáadva</string>
+    <string name="ss_sl_strings_parameter_title_txt">Ujjmozdulatok érzékenysége</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Hosszú</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Rövid</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Hossz</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Csúszkák alaphelyzetbe állítása</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Az Oldalérzékelő sáv megjelenítése</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Magas</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Alacsony</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Átlátszóság</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Magas</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Alacsony</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Az érintési pozíció jelölőjét módosíthatja úgy is, hogy megérinti és lenyomva tartja, majd felfelé és lefelé húzza azt, vagy áthelyezi a képernyő bármelyik területére.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Pozíció</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Szélesség</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Keskeny</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Szélesség</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Koppintson duplán erre a sávra</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"A képernyőt felosztva egyszerre megjeleníthet két alkalmazást. Válassza ki a felső és alsó részen megjelenítendő alkalmazásokat.
+A képernyő szélén az Oldalérzékelő sávot használva megnyithat egy Többablakos menüt."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"A képernyőt megosztva egyidejűleg megjeleníthet két alkalmazást. Jelölje ki a képernyő tetején és alján megjelenítendő alkalmazásokat. 
+A Többablakos menü megnyitásához csúsztassa az ujját felfelé az Oldalérzékelő sávon."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"A hasznos funkciókat dupla koppintással vagy a képernyő oldalán található Oldalérzékelő sáv felfelé vagy lefelé pöccintésével érheti el.
+
+A sáv dupla koppintásakor megnyíló Oldalérzékelő menü tartalmazza az ajánlott alkalmazások ikonjainak listáját, így gyorsan megnyithatja az alkalmazásokat."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Kopp. duplán az Oldalérzékelő sávra a kép. szélén a készülékhasz. al. előre jelzett gyakori alk. megjelenítéséhez.
+
+Az ujját az Oldalérzékelő sávon csúsztatva visszaléphet az előző képernyőre."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">A Többablakos képernyő alsó része. Mostantól kiválaszthatja a Többablakos képernyő alsó részén megjelenítendő alkalmazásokat.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">A Többablakos képernyő felső része. Mostantól kiválaszthatja a Többablakos képernyő felső részén megjelenítendő alkalmazásokat.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktív dia</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Alkalmazás kiválasztása</string>
+    <string name="ss_strings_add_app_txt">Alkalmazás hozzáadása</string>
+    <string name="ss_strings_add_widget_txt">Alkalmazásfelület hozzáadása</string>
+    <string name="ss_strings_already_launched_toast">Az alkalmazás már meg van nyitva.</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Ehhez a kézmozdulathoz nincs alkalmazás/parancsikon hozzárendelve.
+
+A következő képernyőn válassza ki a kézmozdulathoz hozzárendelni kívánt alkalmazást/parancsikont."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Az alkalmazás/parancsikon nem érhető el</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Az alkalmazás indító menüje</string>
+    <string name="ss_strings_app_launcher_menu_txt">Az alkalmazás indító menüje</string>
+    <string name="ss_strings_app_launcher_txt">Alkalmazásindító</string>
+    <string name="ss_strings_app_name_txt">Oldalérzékelő</string>
+    <string name="ss_strings_app_not_available_txt">Ez az alkalmazás nem érhető el</string>
+    <string name="ss_strings_assist_entry_txt">Kopp. ide az Xperia legjobb kihasználásához</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatikus</string>
+    <string name="ss_strings_back_operation_summary_txt">Az ujját a képernyő szélén az érzékelő mentén csúsztatva visszatérhet az előző panelre</string>
+    <string name="ss_strings_back_operation_title_txt">Vissza</string>
+    <string name="ss_strings_button_activate_txt">Engedélyezés</string>
+    <string name="ss_strings_button_later_txt">Később</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Az Oldalérzékelő automatikusan észleli a felhasználók által megérintett pozíciókat</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Adjon meg egy pozíciót, ahol az Oldalérzékelő működik, és állítsa be, hogy miként észlelje az érintését</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Érintési pozíció beállítása</string>
+    <string name="ss_strings_customization_settings_txt">Oldalérzékelő testreszabása</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Automatikus elforgatás</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">A Vezérlőpult segítségével módosíthatja vagy ellenőrizheti a leggyakrabban használt beállítások állapotát.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Extrasötét</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Zseblámpa</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobilhálózati adatok</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Képernyőkép</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Pöccintés lefelé a sávon: Visszalépés</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Pöccintés felfelé: Alkalmazás-indítómenü</string>
+    <string name="ss_strings_dashboard_txt">Vezérlőpult</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Ki szeretné kapcsolni az Oldalérzékelőt?
+
+Később újra bekapcsolhatja a beállítások között."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Kikapcsolás</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Az Oldalérzékelő ismétlődő dupla koppintást észlelt</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Vezérlőpult használata</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Ha gyorsan szeretné be- vagy kikapcsolni a hálózatot, az Oldalérzékelő sávot befelé a képernyő felé pöccintheti, így egy kézzel is könnyedén megjelenítheti a Vezérlőpultot.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">A beállítások között módosíthatja, hogy mely műveletek milyen ujjmozdulathoz legyenek hozzárendelve.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">A Vezérlőpult elérhető</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">A beállítások között módosíthatja, hogy mely műveletek milyen gesztusokhoz vannak hozzárendelve.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">A képernyő szélén található oldalérzékelő sávon végzett gesztusokkal (pöccintés befelé a képernyő felé/felfelé pöccintés/lefelé pöccintés) bármikor egyetlen mozdulattal elérheti a menüket és a kényelmi funkciókat.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Oldalérzékelő sáv elérhető</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Az oldalérzékelő jelenleg nem elérhető.
+Engedélyezze ezt a beállítást, ha újra használni szeretné az oldalérzékelőt."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Most már használhatja az oldalérzékelőt</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">A funkció használatához engedélyezze az „Oldalérzékelő” > „A többi alkalmazás fölött” opciót a következő képernyőn.</string>
+    <string name="ss_strings_do_not_show_again_txt">Ne jelenjen meg újra</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">A menüsávra való dupla koppintással teljes méretűvé teheti az előugró ablakot, vagy visszaállíthatja eredeti méretére.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">A Kezdőképernyőn található parancsikonokból, például az Alkalmazásindítóból akkor is megjelenítheti a menüt, ha a sáv el van rejtve.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">A kezdőképernyőn található parancsikonokból, például az Ablakkezelőből akkor is megjelenítheti a menüt, ha a sáv el van rejtve.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Az Oldalérzékelő sáv használata</string>
+    <string name="ss_strings_enabled_app_summary_txt">Kiválaszthatja, hogy az egyes alkalmazásoknál megjelenítse vagy elrejtse az Oldalérzékelő sávot</string>
+    <string name="ss_strings_enabled_app_title_txt">Az Oldalérzékelő sávot használó alk.</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Zárja be az előugró ablakot, és próbálkozzon újból</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Érintési pozíció</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Kézi</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nincs kijelölés</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Alkalmazás/parancsikon indítása</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Az alkalmazás indító menüjének megnyitása</string>
+    <string name="ss_strings_gesture_category_general_txt">Általános</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menü</string>
+    <string name="ss_strings_gesture_category_other_txt">Egyéb</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Gyorsmenü</string>
+    <string name="ss_strings_gesture_dashboard_txt">Vezérlőpult megnyitása</string>
+    <string name="ss_strings_gesture_double_tap_txt">Duplán koppint</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Többablakos mód kapcsolójának megnyitása</string>
+    <string name="ss_strings_gesture_flick_down_txt">Pöccintés lefelé</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Pöccintés befelé a képernyő felé</string>
+    <string name="ss_strings_gesture_flick_up_txt">Pöccintés felfelé</string>
+    <string name="ss_strings_gesture_home_txt">Ugrás a kezdőképernyőre</string>
+    <string name="ss_strings_gesture_last_used_app_txt">A legutóbb használt alkalmazás megnyitása</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Többablakos menü megnyitása</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Vissza az előző képernyőre</string>
+    <string name="ss_strings_gesture_none_txt">Nincs művelet</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Az értesítési panel megnyitása</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Egykezes mód engedélyezése</string>
+    <string name="ss_strings_gesture_recent_apps_txt">A legutóbb használt alkalmazások megnyitása</string>
+    <string name="ss_strings_gesture_screenshot_txt">Képernyőkép készítése</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Az Oldalérzékelő menüjének megnyitása</string>
+    <string name="ss_strings_gesture_slide_down_txt">Csúsztatás lefelé</string>
+    <string name="ss_strings_gesture_slide_up_txt">Csúsztatás felfelé</string>
+    <string name="ss_strings_gesture_summary_txt">Testreszabhatja az ujjmozdulatokkal aktiválható hasznos funkciókat. Például egyetlen művelettel készíthet képernyőképeket vagy nyithat meg alkalmazásokat.</string>
+    <string name="ss_strings_gesture_title_txt">Funkció hozzárend. ujjmozdulathoz</string>
+    <string name="ss_strings_guidance_desc1_txt">Könnyen hozzáférhet hasznos funkciókhoz, ha a képernyő szélén található Oldalérzékelő sávon elvégzi az alábbi ujjmozdulatokat.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Pöccintés befelé a képernyő felé: Vezérlőpult megnyitása</string>
+    <string name="ss_strings_guidance_desc3_txt">- Pöccintés felfelé: Az alkalmazás indító menüjének megnyitása</string>
+    <string name="ss_strings_guidance_desc4_txt">- Pöccintés lefelé: Előző képernyő (Visszalépés)</string>
+    <string name="ss_strings_guidance_desc5_txt">A Vezérlőpulton belül gyorsan módosíthatja vagy ellenőrizheti a leggyakrabban használt beállítások állapotát.</string>
+    <string name="ss_strings_guidance_desc6_txt">Az alkalmazás indító menüje lehetővé teszi az alkalmazások gyors megnyitását, valamint egy másik alkalmazás megjelenítését a főképernyő feletti előugró ablakban. Megnyithatja a többablakos menüt, amely kettéosztja a képernyőt, és így egyszerre két alkalmazást is megjeleníthet.</string>
+    <string name="ss_strings_guidance_desc_txt">A képernyő szélén található Oldalérzékelő sávon végzett gesztusokkal egyebek mellett alkalmazásokat indíthat el és vezérelheti a navigációs sávot.</string>
+    <string name="ss_strings_guidance_entry_txt">További információ az Oldalérzékelő funkcióról</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">A képernyő szélén található érzékelők megkönnyítik a készülék használatát egy kézzel. Alapértelmezés szerint a dupla koppintással előre jelzett alkalmazásokat jelenít meg a készülékhasználat alapján, felfelé csúsztatással Többablakos üzemmódra vált, lefelé csúsztatással pedig az előző képernyőre lép.</string>
+    <string name="ss_strings_guidance_txt">"A képernyő szélén található érzékelők megkönnyítik a készülék egy kézzel való használatát. Duplán koppintva megjelenítheti a készülékhasználat alapján előre jelzett gyakori alkalmazásokat.
+
+Az ujját felfelé vagy lefelé csúsztatva visszaléphet az előző képernyőre."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Ezt az útmutatót bármikor újra megnyithatja a Beállítások > Működés és megtekintés > Párhuzamos műveletek használati útmutatója menüpontban</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Ezt az útmutatót bármikor újra megnyithatja a Beállítások > Megjelenés > „Útmutatók párhuzamos műveletek használatához” menüpontban.</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Megismerkedhet az osztott képernyővel és az Oldalérzékelő funkcióival</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Megismerkedhet az osztott képernyővel, az előugró ablakokkal és az Oldalérzékelő funkcióival</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Párhuz. műv. haszn. útmutató</string>
+    <string name="ss_strings_guide_top_title_txt">Párhuz. művelet. útmutató</string>
+    <string name="ss_strings_hpc_desc_txt">A Vezérlőpulton belül közvetlenül kezelheti a fejhallgató beállításait</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Az Oldalérzékelő menüből bármikor közvetlenül kezelheti a fejhallgató beállításait</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Fejhallgató-vezérlők hozzáadása</string>
+    <string name="ss_strings_hpc_notification_content_txt">Az Oldalérzékelő menüből bármikor közvetlenül kezelheti a fejhallgató beállításait</string>
+    <string name="ss_strings_hpc_notification_title_txt">Módosítshatja a fejhallgatója beállításait</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Kapcsolja be az Oldalérzékelőt a következő képernyőn</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">HOZZÁADÁS</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Hozzáad egy fejhallgatókezelő-panelt itt?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Ez lehetővé teszi az Oldalérzékelő működését a képernyőn olyan esetekben, amikor a készülék szélét tok fedi</string>
+    <string name="ss_strings_inside_toucharea_title_txt">A képernyő belső szélén működik</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Kopp. az alk.-előrejelzési pontos. javításához</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Hozzáférés engedélyezése a helyadatokhoz az oldalérzékelő menüjében látható gyakori alkalmazások előrejelzési pontosságának fejlesztéséhez</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Előrejelzési pontosság javítása</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Indítás az értesítésekből</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Oldalérzékelő engedélyezése a lezárt képernyőn</string>
+    <string name="ss_strings_lockscreen_txt">Oldalérzékelő menüjének megjelenítése lezárt képernyőn</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Lassú</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Nagyon lassú</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Alapértelmezett</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Gyors</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Ha gyorsabb lehetőséget választ, akkor rövidebb ideig kell nyomva tartania az adott sávot vagy lebegőikont, mielőtt mozgatni tudná</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Csúsztatás sebessége</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Fő és előugró ablak</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Leginkább a gyors, átmeneti műveletekhez hasznos.
+Teljes méretű előugró ablakot nyithat meg az értesítések területéről, például az alábbi esetben:
+1. Miközben a főképernyőn a böngészőt nézi, értesítést kap beérkező e-mailre vonatkozóan.
+2. Elindíthatja az e-mailkezelő alkalmazást előugró ablakban.
+3. Elolvassa és megválaszolja az e-mailt.
+4. Bezárja az előugró ablakot, és a főképernyő ismét az eredeti állapotába kerül.
+
+*Az 1. lépésben, ha két alkalmazást (például egy videólejátszót és egy böngészőt) használ osztottképernyős módban, a két futó alkalmazás pillanatnyi állapotát megőrzi a rendszer mindaddig, amíg Ön vissza nem tér a főképernyőre a 4. lépésben."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Teljes méretűvé tétel</string>
+    <string name="ss_strings_menu_all_apps_txt">Az összes alkalmazás</string>
+    <string name="ss_strings_menu_more_apps_txt">Tov. appok</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Többablakos</string>
+    <string name="ss_strings_menu_not_available_txt">Az Oldalérzékelő menü most nem használható</string>
+    <string name="ss_strings_menu_notification_txt">Értesítés</string>
+    <string name="ss_strings_menu_onehand_txt">Egykezes üzemmód</string>
+    <string name="ss_strings_menu_screenshot_txt">Képernyőkép</string>
+    <string name="ss_strings_menu_settings_txt">Speciális</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Érintse meg a kicsinyítés gombot az előugró ablak kis méretűvé tételéhez. Az előugró ablakot a Legutóbbi alkalmazások képernyőre koppintva jelenítheti meg újra.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Kis méretűvé tétel</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Az előugró ablakot a menüsáv húzásával helyezheti át.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Áthelyezés</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Pár hozzáadása</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Nincs kijelölve alkalmazás</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Alsó</string>
+    <string name="ss_strings_multi_window_cancel_txt">Többablakos bezárása</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">A Többablakos menüben három alkalmazáspár jelenik meg. Ezeket a párokat saját maga is létrehozhatja. Ha nem hozza létre mind a három párt, a fennmaradókra a Többablakos funkció tesz javaslatot az alkalmazáshasználata alapján.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">A gyakran használt alkalmazáspárokhoz létrehozhat parancsikonokat, amelyek a Többablakos menüben fognak megjelenni.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Párok beállításai</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ez a Többablakos menüre mutató parancsikon. Mivel ez a menü az Oldalérzékelő funkcióinak egyike, az Oldalérzékelőt a beállítások között engedélyezni kell a használathoz.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Ugrás: Beállítások</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Többablakos</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Többablakos</string>
+    <string name="ss_strings_multi_window_done_txt">Mentés</string>
+    <string name="ss_strings_multi_window_launcher_txt">Többablakos</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Többablakos</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Módosítás</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Alkalmazás kiválasztása</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Két kedvenc alkalmazását párként állíthatja be, így mindkettőt egyetlen koppintással megnyithatja</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Többablakos menü</string>
+    <string name="ss_strings_multi_window_not_available_txt">Ez a funkció nem használható a(z) %s használata közben</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Törli a kijelölt pár(oka)t a Többablakos menüből?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Pár(ok) törlése</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Oldalérzékelő-menü</string>
+    <string name="ss_strings_multi_window_summary1_txt">A képernyőt megosztva egyidejűleg megjeleníthet két alkalmazást. Jelölje ki a képernyő tetején és alján megjelenítendő alkalmazásokat.</string>
+    <string name="ss_strings_multi_window_summary2_txt">A többablakos menübe az alkalmazás indító menüjéből is átkapcsolhat.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Válassza ki az alsó ablakban megjel. alk.-t</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Válassza ki a felső ablakban megjel. alk.-t</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Ablakok cseréje</string>
+    <string name="ss_strings_multi_window_swap_txt">Ablakok cseréje</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Többablakos</string>
+    <string name="ss_strings_multi_window_top_app_txt">Felső</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Párhuz. műv. haszn. útmut. megtekint.</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Lehetősége van kettéosztani a képernyőt, majd egyszerre két alkalmazást megjeleníteni és kezelni.
+Például élhet a képernyő magasságából fakadó előnyökkel úgy, ha egy vízszintes formátumú videót néz a képernyő felső részén, eközben az alsón pedig egy teljes méretű weboldalt görget végig.
+
+*Előfordulhat, hogy egyes alkalmazások nem támogatják az osztott képernyős megjelenítést."</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">További tudnivalók az osztott képernyőről (többablakos)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Éljen a magas képernyő előnyeivel, és jelenítsen meg egyszerre két alkalmazást.</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Osztott képernyő (többablakos)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"A javasolt alkalmazások az alkalmazás indító menüjéhez hasonlóan jelennek meg, így két alkalmazást is gyorsan elindíthat osztott képernyőn.
+A menü melletti jelölődobozra, majd egy alkalmazás ikonjára koppintva megadhatja, hogy mely alkalmazásokat szeretné fent megjeleníteni, és melyeket lent."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"A javasolt alkalmazások az Oldalérzékelő menühöz hasonlóan jelennek meg, így két alkalmazást is gyorsan elindíthat osztott képernyőn.
+A menü melletti jelölődobozra, majd egy alkalmazás ikonjára koppintva megadhatja, hogy mely alkalmazásokat szeretné fent megjeleníteni, és melyeket lent."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">További részletek az Öldalérzékelő és a Többablakos menüről</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Többablakos menü</string>
+    <string name="ss_strings_mute_dialog_title_txt">Oldalérzékelő sáv némítása</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Kiválaszthatja, hogy bizonyos alkalmazásokban elrejtse-e az Oldalérzékelő sávját, hogy könnyebbé tegye az adott alkalmazásra való fókuszálást vagy navigálást.
+
+Ahhoz, hogy kikapcsolja az Oldalérzékelőt egy alkalmazás haszálatakor, kapcsolja ki az adott alkalmazás kapcsolóját a következő képernyőn található listából."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Bármikor módosíthatja ezeket a beállításokat a következő menüpontban: Beállítások > Rendszer > Kézmozdulatok > Oldalérzékelő > Oldalérzékelő testreszabása > Az Oldalérzékelő sávot használó alkalmazás kiválasztása</string>
+    <string name="ss_strings_mute_title_txt">Oldalérzékelő némítása</string>
+    <string name="ss_strings_not_available_landscape_txt">Ha ezt a funkciót fekvő tájolásban használná, akkor álló tájolásban indítsa el</string>
+    <string name="ss_strings_notification_content_txt">További tudnivalókért koppintson ide</string>
+    <string name="ss_strings_notification_entry_txt">Az Oldalérzékelő használata</string>
+    <string name="ss_strings_notification_title_txt">A készülék használata egy kézzel</string>
+    <string name="ss_strings_onehand_not_available_txt">Az egykezes üzemmód most nem érhető el</string>
+    <string name="ss_strings_onehand_off_toast_txt">Az egykezes üzemmód akkor használható, ha bekapcsolja a Megjelenítés menüben</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Alapértelmezett</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Lassú</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Nagyon lassú</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">A dupla koppintás sebességének módosítása</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Dupla koppintás hossza</string>
+    <string name="ss_strings_parameter_slide_default_txt">Alapértelmezett</string>
+    <string name="ss_strings_parameter_slide_long_txt">Hosszú</string>
+    <string name="ss_strings_parameter_slide_short_txt">Rövid</string>
+    <string name="ss_strings_parameter_slide_summary_txt">A felfelé/lefelé csúsztatás hosszának módosítása</string>
+    <string name="ss_strings_parameter_slide_title_txt">Csúsztatás hossza</string>
+    <string name="ss_strings_parameter_summary_txt">Az ujjmozdulatos bevitel sebességének és a csúsztatás hosszának módosítása</string>
+    <string name="ss_strings_parameter_title_txt">Érzékenység</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Alkalmazásadatok</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Az alkalmazásnak szüksége van az alábbi engedély(ek)re a művelet végrehajtásához.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Az engedélyek megadásához lépjen az Alkalmazásinformáció > Engedélyek részre.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Nem sikerült folytatni</string>
+    <string name="ss_strings_permission_rationale_location_txt">A Bluetooth-funkciók vezérléséhez</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Ez a képernyő megváltozott az Android 17 rendszeren. A Legutóbbi alkalmazások képernyőről egy alkalmazást egy előugró ablakban is elindíthat.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Lehetősége van megjeleníteni és használni más alkalmazásokat is a főképernyőt fedő ablakokban.
+Az osztott képernyővel kombinálva így egyszerre akár több alkalmazást is meg tud jeleníteni.
+Az előugró ablakot vagy teljes méretűként, vagy átméretezhetőként nyithatja meg.
+
+*Előfordulhat, hogy egyes alkalmazások esetében az előugró ablak nem érhető el.
+*Előfordulhat, hogy az előugró ablak lehetősége nem érhető el a főképernyőn megjelenő alkalmazások támasztotta követelmények miatt."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">További tudnivalók az előugró ablakokról</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Lehetősége van megjeleníteni és használni egy másik alkalmazást is egy, a főképernyőt fedő ablakban</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Előugró ablak</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nincs telepítve)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Törli a kijelölt alkalmazás(oka)t az Oldalérzékelő menüjéből?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Alkalmazás(ok) törlése</string>
+    <string name="ss_strings_remove_txt">Törlés</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Törli a kijelölt alkalmazásfelülete(ke)t az %s menüjéből?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Alkalmazásfelület(ek) törlése</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Az előugró ablak méretét a négy sarok egyikének húzásával módosíthatja.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Átméretezés</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"A készülék használata során legtöbbet használt 8 alkalmazás/parancsikon megjelenik az alkalmazás indító menüjében (fő és előugró üzenetként).
+Ha meg szeretné jeleníteni az Ön által leginkább kedvelt alkalmazásokat/parancsikonokat, akkor manuálisan hozzáadhatja őket az alábbi listához. Legfeljebb 12 elem adható hozzá, de az Ajánlott funkcióval több elemet is hozzáadhat."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Az Oldalérzékelő menüje megjeleníti a készülékhasználat alapján előre jelzett 8 gyakori alkalmazást/parancsikont.
+Ha meg szeretné jeleníteni az Ön által preferált alkalmazásokat/parancsikonokat, manuálisan hozzáadhatja őket az alábbi listához. Az elemek maximális száma 12, de az Ajánlott funkcióval több elem is hozzáadható."</string>
+    <string name="ss_strings_select_app_description_txt">Az Oldalérzékelő menüje automatikusan megjeleníti a készülékhasználat alapján előre jelzett 8 gyakori alkalmazást. Tetszés szerint is kijelölhet alkalmazásokat. Ha a kijelölt alkalmazások száma nem éri el a 8-at, az Oldalérzékelő javaslatot ad a többire.</string>
+    <string name="ss_strings_select_app_txt">Megjelenítendő appok kijelölése</string>
+    <string name="ss_strings_select_widget_description_txt">Hozzáadhatja és törölheti az Oldalérzékelő menüjében megjelenítendő összes alkalmazásfelületet, valamint módosíthatja a sorrendjüket is.</string>
+    <string name="ss_strings_select_widget_txt">Alkalmazásfelületek kijelölése</string>
+    <string name="ss_strings_settings_off_txt">Ki</string>
+    <string name="ss_strings_settings_on_txt">Be</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Válassza ki azokat a parancsikonokat, amelyeket meg szeretne jeleníteni az Oldalérzékelő menüben</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Ajánlott</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Ez az Oldalérzékelő menü parancsikonja. Ha használni szeretné, az Oldalérzékelőt a beállítások között engedélyezni kell.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Oldalérzékelő</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Oldalérzékelő</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Annak testreszabása, hogy a (teljes képernyős) főablakban mely alkalmazások jelenjenek meg</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Az Oldalérzékelő menüje</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">A(z) %s nem használható Többablakos móddal</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ez a funkció most nem használható</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">A panelen válassza ki az az indítandó alkalmazást</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Válassza ki az előugró ablakban indítandó alkalmazást</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Az Oldalérzékelő ki lett kapcsolva</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">A menüket és a funkciókat a képernyő felé történő befelé pöccintéssel vagy a képernyő oldalán található sáv felfelé vagy lefelé pöccintésével érheti el.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Akár valamely alkalmazás használata közben is gyorsan és egyszerűen végrehajthatja ezeket a mozdulatokat egy kézzel, és nem kell visszatérnie a kezdőképernyőre.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Testre szabhatja a gesztusokhoz hozzárendelt műveleteket.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">A menüket és a funkciókat a képernyő felé történő befelé pöccintéssel vagy a képernyő oldalán található sáv felfelé vagy lefelé pöccintésével érheti el</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"A menüket és a funkciókat dupla koppintással vagy a képernyő szélén található sáv felfelé vagy lefelé csúsztatásával érheti el.
+Akár valamely alkalmazás használata közben is gyorsan és egyszerűen végrehajthatja ezeket a mozdulatokat egy kézzel, és nem kell visszatérnie a kezdőképernyőre.
+
+- Dupla koppintás: megnyitja az Oldalérzékelő menüt.
+- Pöccintés felfelé: megnyitja a Többablakos menüt.
+- Pöccintés lefelé: Előző képernyő (Vissza)
+Testre szabhatja a gesztusokhoz hozzárendelt műveleteket."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"A menüket és a funkciókat dupla koppintással vagy a képernyő oldalán található sáv felfelé vagy lefelé pöccintésével érheti el.
+Akár valamely alkalmazás használata közben is gyorsan és egyszerűen végrehajthatja ezeket a mozdulatokat egy kézzel, és nem kell visszatérnie a kezdőképernyőre.
+
+- Dupla koppintás: megnyitja az Oldalérzékelő menüt.
+- Pöccintés felfelé: megnyitja a Többablakos menüt.
+- Pöccintés lefelé: Előző képernyő (Vissza)
+Lehetősége van testre szabni az egyes ujjmozdulatokhoz társított műveleteket.
+
+*A sáv helyét is módosíthatja, ha nyomva tartva mozgatja. Továbbá ha a sávot a képernyő közepe felé mozgatja, akkor annak alakja körré változik, és tetszőleges helyre helyezheti. A körrel a fenti ujjmozdulatok segítségével tud interakcióba lépni, és az ujjmozdulatok az Ön által hozzájuk rendelt műveleteket indítják el."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Útmutató az Oldalérzékelőhöz</string>
+    <string name="ss_strings_sidesense_guide_link_txt">További tudnivalók az Oldalérzékelő funkcióról</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">A menüket és a funkciókat dupla koppintással vagy a képernyő szélén található sáv felfelé vagy lefelé csúsztatásával érheti el</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">A menüket és a funkciókat dupla koppintással vagy a képernyő oldalán található sáv felfelé vagy lefelé pöccintésével érheti el.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">A készülék a használati előzmények alapján megjeleníti a javasolt alkalmazásokat, hogy Ön gyorsan elindíthassa a kívánt alkalmazást. Továbbá megjeleníthet értesítéseket, és megnyithat olyan beállításokat, mint az Egykezes üzemmód.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">A készülék a használati előzmények alapján megjeleníti a javasolt alkalmazásokat, hogy Ön gyorsan elindíthassa a kívánt alkalmazását.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Oldalérzékelő beállításainak módosítása</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Egyetlen művelettel bármikor hozzáférhet a menükhöz és a kényelmes funkciókhoz</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menü testreszabása</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Ablakkezelő (menük)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menübeállítások</string>
+    <string name="ss_strings_subheader_settings_txt">Beállítások</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Oldalérzékelő sáv beállításai</string>
+    <string name="ss_strings_subheader_txt">Ujjmozdulatok</string>
+    <string name="ss_strings_toucharea_height_max_txt">Hosszú</string>
+    <string name="ss_strings_toucharea_height_min_txt">Rövid</string>
+    <string name="ss_strings_toucharea_height_txt">Hossz</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Csúszkák alaphelyzetbe állítása</string>
+    <string name="ss_strings_toucharea_summary_both_txt">mindkét oldalon</string>
+    <string name="ss_strings_toucharea_summary_left_txt">a bal oldalon</string>
+    <string name="ss_strings_toucharea_summary_right_txt">a jobb oldalon</string>
+    <string name="ss_strings_toucharea_title_txt">Engedélyezett oldal</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Magas</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Alacsony</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Az Oldalérzékelő érintési pozícióját jelző vezérlőelem átlátszóságának módosítása</string>
+    <string name="ss_strings_toucharea_transparency_txt">Átlátszóság</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Magas</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Alacsony</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Pozíció</string>
+    <string name="ss_strings_transform_popup_title_txt">Előugró ablak</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Koppintson duplán egy kicsit lassabban</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Koppintson duplán egy kicsit gyorsabban</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Koppintson ugyanazon a helyen kétszer</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Dupla koppintás kipróbálása</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"A következő lapon gyakorolhatja a dupla koppintást.
+Bármelyik képernyő szélén duplán koppintva megnyithatja az Oldalérzékelő menüjét, így válthat például az alkalmazások között anélkül, hogy visszalépne a kezdőképernyőre."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Duplán koppint</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Kilépés az oktatóanyagból</string>
+    <string name="ss_strings_tutorial_finish_text_txt">A beállítások között módosíthatja a dupla koppintás sebességét és a csúsztatás hosszát is.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Elvégezte az összes leckét</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Az Oldalérzékelő használatát gyakorolhatja, ha duplán koppint vagy az ujját csúsztatja a képernyő bal vagy jobb szélén.
+Megjegyzés: Ez oktatóanyag, ezért az Oldalérzékelő menüje és egyéb funkciók nem használhatók."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Próbáljuk ki az Oldalérzékelő használatát</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Lecke bezárása</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Ne a készülék, hanem a képernyő szélét érintse meg.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">A készülék széléhez kicsit közelebb érintse meg</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Az ismételt gyakorláshoz zárja be, majd újra nyissa meg ezt a képernyőt.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Sikeres!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Következő lecke</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Látni fogja, hogy az Oldalérzékelő hol észlelte az érintését.
+Használja a képernyő szélét."</string>
+    <string name="ss_strings_tutorial_next_txt">Tovább</string>
+    <string name="ss_strings_tutorial_previous_txt">Előző</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Gyakorolja a dupla koppintást a leckében</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Gyakorolja a lefelé csúsztatást a leckében</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Gyakorolja a felfelé csúsztatást a leckében</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Lefelé csúsztatás kipróbálása</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Végül próbálja ki a lefelé csúsztatást.
+Így az Oldalérzékelő használatával még akkor is egyszerűen visszaléphet az előző képernyőre, ha az ujja nem éri el a Vissza gombot."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Csúsztatás lefelé</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Csúsztassa az ujját egy kicsit távolabb</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Csúsztassa az ujját egy kicsit lassabban</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Felfelé csúsztatás kipróbálása</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"A következő lapon a felfelé csúsztatást gyakorolhatja.
+Ez a funkció megjeleníti a Többablakos menüt, amely az Oldalérzékelő segítségével bármelyik képernyőről megnyitható."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Csúsztatás felfelé</string>
+    <string name="ss_strings_tutorial_start_txt">OLDALÉRZ.-OKTATÓANYAG</string>
+    <string name="ss_strings_tutorial_try_now_txt">Kipróbálás</string>
+    <string name="ss_strings_usage_guides_txt">Ellenőrizheti az Oldalérzékelő, az osztott képernyő és az előugró ablak kényelmes funkcióit.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Alkalmazást elindíthat átméretezhető előugró ablakban az Alkalmazás indító menüjéből.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Indítás az alkalmazás indító menüjéből</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Lehetősége van csevegni az ismerőseivel vagy böngészni a közösségi médiát játék közben, ha előugró ablakot nyit meg a Játékoptimalizáló menüjéből. Kizárólag a Játékoptimalizálóhoz tartozó funkciók is elérhetővé válnak.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Indítás a Játékoptimalizálóból</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Az alkalmazás indító menüjében a lap kiválasztása után megjelenő többablakos menüben két alkalmazást gyorsan, mindössze két koppintással indíthat osztott képernyős módban.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">A képernyő szélén lévő sáv felfelé csúsztatásával megnyitható Többablakos menüben gyorsan, mindössze két koppintással elindíthat két alkalmazást osztott képernyős módban.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Az Oldalérzékelő sáv felfelé pöccintésével megnyitható Többablakos menüben gyorsan, mindössze két koppintással elindíthat két alkalmazást osztott képernyős módban.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Az osztott képernyőt a Többablakos menüben tudja aktiválni</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Könnyen, magától értetődően választhat alkalmazást a felső és az alsó ablakban a javasolt alkalmazások kártyái segítségével. A megjelenített alkalmazásokat az Ön használati előzményei alapján javasolja a készülék.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">A többablakos mód kapcsolójának megjelenítéséhez koppintson a Többablakos mód kapcsolójának ikonjára a „Legutóbbi alkalmazások” képernyő alján.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Könnyen, magától értetődően választhat alkalmazást a felső és az alsó ablakban a javasolt alkalmazások kártyái segítségével. A megjelenített alkalmazásokat az Ön használati előzményei alapján javasolja a készülék.
+
+A következő módszerekkel jelenítheti meg a Többablakos mód kapcsolóját:
+- Koppintson a Többablakos mód kapcsolójának ikonjára a „Legutóbbi alkalmazások” képernyő alján.
+- Koppintson a Többablakos mód kapcsolójának ikonjára, amely azt követően jelenik meg, hogy osztott képernyős módban a felső és az alsó ablak közös szélére koppint."</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Osztott képernyő aktiválása a Többablakos mód kapcsolójával</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Lehetősége van megadni azt az alkalmazást a „Legutóbbi alkalmazások” képernyőn, amelyet átméretezhető ablakban kíván megnyitni.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Indítás a „Legutóbbi alkalmazások” képernyőről</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Alkalmazást elindíthat átméretezhető előugró ablakban az Oldalérzékelő menüből.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Indítás az Oldalérzékelő menüből</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Az alkalmazás indító menüje, amely akkor nyílik meg, ha felfelé pöccint a képernyő szélén lévő Oldalérzékelő sávon, az ajánlott alkalmazások ikonjainak listáját tartalmazza, így gyorsan meg tudja nyitni az alkalmazásokat.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Az alkalmazásokat innen is elindíthatja, ha a főképernyőt fedő felugró ablakban szeretné használni azokat.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Alkalmazásindító</string>
+    <string name="ss_strings_welcome_button_txt">Indítás</string>
+    <string name="ss_strings_welcome_intro_txt">Próbálja meg befelé pöccinteni a sávot a képernyő felé</string>
+    <string name="ss_strings_welcome_introduction_txt">Koppintson duplán az érzékelőre a képernyő szélén</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"A képernyőt felosztva egyszerre megjeleníthet két alkalmazást. Válassza ki a felső és alsó részen megjelenítendő alkalmazásokat.
+A képernyő szélén az Oldalérzékelő sávot használva megnyithat egy Többablakos menüt."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"A képernyőt felosztva megjeleníthet egyszerre két alkalmazást. Jelölje ki a felső/alsó részen megjelenítendő alkalmazásokat.
+A Többablakos menü megnyitásához csúsztassa az ujját a képernyő szélén felfelé."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Többablakos</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Többablakos</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"A képernyő szélén lévő érzékelők megkönnyítik a készülék használatát egy kézzel.
+Működése: duplán kopp. megjel. az Oldalérzékelő menüjét, lefelé csúszt. az előző képernyőre lép, felfelé csúszt. megjel. a Többablakos menüt."</string>
+    <string name="ss_strings_welcome_summary_txt">"Koppintson duplán az érzékelőre a képernyő szélén a készülékhasználat alapján előre jelzett gyakori alkalmazások megjelenítéséhez.
+
+Az ujját felfelé vagy lefelé csúsztatva visszaléphet az előző képernyőre."</string>
+    <string name="ss_strings_welcome_title_txt">Oldalérzékelő</string>
+    <string name="ss_strings_window_manager_launcher_txt">Ablakkezelő</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">KI</string>
+    <string name="v7_preference_on">BE</string>
+</resources>

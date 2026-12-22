@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Find hjem</string>
+    <string name="abc_action_bar_up_description">Gå op</string>
+    <string name="abc_action_menu_overflow_description">Flere valgmuligheder</string>
+    <string name="abc_action_mode_done">Udfør</string>
+    <string name="abc_activity_chooser_view_see_all">Se alle</string>
+    <string name="abc_activitychooserview_choose_application">Vælg en app</string>
+    <string name="abc_capital_off">FRA</string>
+    <string name="abc_capital_on">TIL</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">slet</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">mellemrum</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Søg…</string>
+    <string name="abc_searchview_description_clear">Ryd forespørgsel</string>
+    <string name="abc_searchview_description_query">Søgeforespørgsel</string>
+    <string name="abc_searchview_description_search">Søg</string>
+    <string name="abc_searchview_description_submit">Indsend forespørgsel</string>
+    <string name="abc_searchview_description_voice">Talesøgning</string>
+    <string name="abc_shareactionprovider_share_with">Del med</string>
+    <string name="abc_shareactionprovider_share_with_application">Del med %s</string>
+    <string name="abc_toolbar_collapse_description">Skjul</string>
+    <string name="accessibility_work_profile_app_description">%s – arbejde</string>
+    <string name="bottomsheet_action_collapse">Skjul</string>
+    <string name="bottomsheet_action_collapse_description">Skjul feltet i bunden</string>
+    <string name="bottomsheet_action_expand">Udvid</string>
+    <string name="bottomsheet_action_expand_description">Udvid feltet i bunden</string>
+    <string name="bottomsheet_action_expand_halfway">Udvid halvdelen</string>
+    <string name="bottomsheet_action_half_expand_description">Udvid feltet i bunden halvt</string>
+    <string name="bottomsheet_drag_handle_content_description">Håndtag</string>
+    <string name="bottomsheet_state_collapsed">Skjult</string>
+    <string name="bottomsheet_state_expanded">Udvidet</string>
+    <string name="bottomsheet_state_half_expanded">Halvt udvidet</string>
+    <string name="call_notification_answer_action">Besvar</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Afvis</string>
+    <string name="call_notification_hang_up_action">Læg på</string>
+    <string name="call_notification_incoming_text">Indgående opkald</string>
+    <string name="call_notification_ongoing_text">Igangværende opkald</string>
+    <string name="call_notification_screening_text">Et indgående opkald screenes</string>
+    <string name="character_counter_content_description">Du har brugt %1$d ud af %2$d tegn</string>
+    <string name="character_counter_overflowed_content_description">Du har brugt %1$d tegn og dermed overskredet tegnbegrænsningen på %2$d.</string>
+    <string name="clear_text_end_icon_content_description">Ryd tekst</string>
+    <string name="copy">Kopiér</string>
+    <string name="error_a11y_label">Fejl: ugyldig</string>
+    <string name="error_icon_content_description">Fejl</string>
+    <string name="expand_button_title">Avanceret</string>
+    <string name="exposed_dropdown_menu_content_description">Vis rullemenuen</string>
+    <string name="icon_content_description">Ikon for dialogboks</string>
+    <string name="item_view_role_description">Fane</string>
+    <string name="m3_loading_indicator_content_description">Indlæser</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Prikmenu</string>
+    <string name="material_clock_toggle_content_description">Vælg AM eller PM</string>
+    <string name="material_hour_24h_suffix">%1$s timer</string>
+    <string name="material_hour_selection">Vælg time</string>
+    <string name="material_hour_suffix">klokken %1$s</string>
+    <string name="material_minute_selection">Vælg minutter</string>
+    <string name="material_minute_suffix">%1$s minutter</string>
+    <string name="material_slider_range_end">Slut på interval</string>
+    <string name="material_slider_range_start">Start på interval</string>
+    <string name="material_slider_value">Værdi</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Skift til urtilstand for at angive klokkeslæt.</string>
+    <string name="material_timepicker_hour">Time</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_pm">e.m.</string>
+    <string name="material_timepicker_select_time">Vælg tidspunkt</string>
+    <string name="material_timepicker_text_input_mode_description">Skift til teksttilstand for at angive klokkeslæt.</string>
+    <string name="mtrl_badge_numberless_content_description">Ny notifikation</string>
+    <string name="mtrl_checkbox_state_description_checked">Markeret</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Delvist markeret</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ikke markeret</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjern %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Flere end %1$d nye notifikationer</string>
+    <string name="mtrl_picker_a11y_next_month">Skift til næste måned</string>
+    <string name="mtrl_picker_a11y_prev_month">Skift til forrige måned</string>
+    <string name="mtrl_picker_announce_current_range_selection">Valg af startdato: %1$s – Valg af slutdato: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuelt valg: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ingen</string>
+    <string name="mtrl_picker_cancel">Annuller</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Vælg dato</string>
+    <string name="mtrl_picker_date_header_unselected">Valgt dato</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Slutdato %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ugyldigt format.</string>
+    <string name="mtrl_picker_invalid_format_example">Eksempel: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Brug: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ugyldigt interval.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Gå til indeværende år %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Gå til år %1$d</string>
+    <string name="mtrl_picker_out_of_range">Uden for interval: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendervisning</string>
+    <string name="mtrl_picker_pane_title_year_view">Årsvisning</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Startdato – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Slutdato</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Vælg interval</string>
+    <string name="mtrl_picker_range_header_unselected">Startdato – Slutdato</string>
+    <string name="mtrl_picker_save">Gem</string>
+    <string name="mtrl_picker_start_date_description">Startdato %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dato</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Slutdato</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Startdato</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">å</string>
+    <string name="mtrl_picker_today_description">I dag %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Skift til input-tilstand for kalender</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Skift til kalendervisning</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Skift til input-tilstand for tekst</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Skift til årsvisning</string>
+    <string name="mtrl_timepicker_cancel">Annuller</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Ikke angivet</string>
+    <string name="password_toggle_content_description">Vis adgangskode</string>
+    <string name="preference_copied">\"%1$s\" blev kopieret til udklipsholderen.</string>
+    <string name="search_menu_title">Søg</string>
+    <string name="searchview_clear_text_content_description">Ryd tekst</string>
+    <string name="searchview_navigation_content_description">Tilbage</string>
+    <string name="settingslib_dismiss_button_content_description">Luk</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">skjult</string>
+    <string name="settingslib_expressive_expanded_state_expanded">fuldt udvidet</string>
+    <string name="settingslib_expressive_text_collapse">Skjul</string>
+    <string name="settingslib_expressive_text_expand">Udvid</string>
+    <string name="settingslib_spinner_item_not_selected">ikke valgt</string>
+    <string name="settingslib_spinner_item_selected">valgt</string>
+    <string name="side_sheet_accessibility_pane_title">Felt i siden</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Skub fingeren for at vende tilbage til forrige skærm</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Her kan du finjustere panelets position, størrelse og opacitet. Du kan også flytte panelet direkte ved at trykke og holde på det.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfigurer Side sense-panel</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Vis menuer eller funktioner ved hjælp af Slide sense-panelet. Som standard kan du trykke to gange for at få vist menuen Side sense. Hvis du stryger opad, vises menuen Multivinduestilstand, og hvis du stryger nedad, vender du tilbage til den forrige skærm. 
+Hvis du trykker og holder ned på panelet og derefter trækker det, kan du flytte det op og ned eller til et andet sted på skærmen."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Få nem adgang til nyttige funktioner ved at udføre nedenstående bevægelser på Side sense-panelet på kanten af skærmen.
+- Dobbelttryk: Åbn Side sense-menuen
+- Glid op: Åbn menuen Multivindue
+- Glid ned: Forrige skærm (vend tilbage)
+
+Med Side sense-menuen kan du hurtigt åbne apps samt vise en anden app i et pop op-vindue over hovedskærmen.
+Du kan opdele skærmen og vise to apps på en gang med blot et eller to tryk fra menuen Multivindue."</string>
+    <string name="ss_sl_strings_guidance_txt">"Side sense-panelet på siden af skærmen gør det nemt at bruge din enhed med én hånd. Tap to gange for at vise anbefalede apps baseret på, hvordan du bruger din enhed.
+
+Skub fingeren på Side sense-panelet for at vende tilbage til forrige skærm."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Skjul panelet, og deaktiver Side sense for at forhindre uventede handlinger, mens du arbejder med berøringsskærmen</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Deaktiver Side sense midlertidigt</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Bevægelser]
+Du kan tildele handlinger til hver af de tre Side Sense-bevægelser (tap to gange, træk op og træk ned). Hvis du vil ændre dette, skal du gå til skærmen med indstillinger.
+
+[Multivindue]
+I denne nye menu kan du vælge to apps, der skal vises på den delte skærm. Du kan også tildele denne funktion til en Side Sense-bevægelse eller føje en genvej til den på startskærmen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Bevægelser]
+Du kan tildele handlinger til hver af de tre Side Sense-bevægelser (tap to gange, træk op og træk ned). Hvis du vil ændre dette, skal du gå til skærmen med indstillinger.
+
+[21:9 – multivindue]
+I denne nye menu kan du vælge to apps, der skal vises på den delte skærm. Du kan også tildele denne funktion til en Side Sense-bevægelse eller føje en genvej til den på startskærmen."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nye funktioner i Side Sense</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Tap her for at se flere detaljer</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Der er tilføjet nye funktioner</string>
+    <string name="ss_sl_strings_parameter_title_txt">Bevægelsesfølsomhed</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Længde</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Nulstil skydere</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Vis Side sense-panelet</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Høj</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Lav</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Gennemsigtighed</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Høj</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Lav</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Du kan også justere indikatoren for position for berøring ved at trykke og holde ned på indikatoren og derefter trække den op og ned, eller du kan flytte den til et andet sted på skærmen.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Placering</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Bredt</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Smal</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Bredde</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Prøv at tappe to gange på dette panel</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Du kan få vist to apps samtidig ved at opdele skærmen. Vælg de apps, du vil have vist i øverste og nederste halvdel af skærmen.
+Du kan åbne en menu til multivinduet ved hjælp af Side sense-panelet på siden af skærmen."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Du kan vise to apps samtidig ved at opdele skærmen. Vælg de apps, der skal vises i øverste og nederste halvdel af skærmen. 
+Træk fingrene opad på Side sense-panelet for at åbne menuen Multivinduestilstand."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Du kan nemt få adgang til nyttige funktioner ved at dobbelttrykke eller skubbe op/ned på Side sense-panelet på kanten af skærmen.
+
+Side sense-menuen, som åbner, når du dobbelttrykker på panelet, indeholder en liste over anbefalede appikoner, så du hurtigt kan åbne apps."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Tap to gange på Side sense-panelet på siden af skærmen for at vise anbefalede apps baseret på, hvordan du bruger din enhed.
+
+Skub fingeren på Side sense-panelet for at vende tilbage til forrige skærm."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Nederste del af multivinduet. Du kan nu vælge en app, der skal vises i nederste del af multivinduet.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Øverste del af multivinduet. Du kan nu vælge en app, der skal vises i øverste del af multivinduet.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktiv side</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Vælg app/genvej</string>
+    <string name="ss_strings_add_app_txt">Tilføj en app</string>
+    <string name="ss_strings_add_widget_txt">Tilføj en widget</string>
+    <string name="ss_strings_already_launched_toast">App allerede åben</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Ingen app/genvej er tildelt til denne gestus.
+
+Vælg en app/genvej, som denne gestus skal tildeles til, på næste skærm."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">App/genvej ikke tilgængelig</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Menu for Appstarter</string>
+    <string name="ss_strings_app_launcher_menu_txt">Menu for Appstarter</string>
+    <string name="ss_strings_app_launcher_txt">Appstarter</string>
+    <string name="ss_strings_app_name_txt">Side sense</string>
+    <string name="ss_strings_app_not_available_txt">Denne app er ikke tilgængelig</string>
+    <string name="ss_strings_assist_entry_txt">Tap her for at få mest muligt ud af din Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatisk</string>
+    <string name="ss_strings_back_operation_summary_txt">Skub fingeren langs sensoren på siden af skærmen for at vende tilbage til forrige rude</string>
+    <string name="ss_strings_back_operation_title_txt">Naviger tilbage</string>
+    <string name="ss_strings_button_activate_txt">Aktivér</string>
+    <string name="ss_strings_button_later_txt">Senere</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Side sense registrerer automatisk positioner, der berøres af en bruger</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Angiv en position, hvor Side sense fungerer, og hvordan berøring registreres</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurer position for berøring</string>
+    <string name="ss_strings_customization_settings_txt">Tilpasning af Side sense</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Roter automatisk</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Du kan hurtigt ændre eller kontrollere status for dine mest anvendte indstillinger fra Dashboard.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Ekstra dæmpet</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lommelygte</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobildata</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Screenshot</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Stryg hurtigt nedad på panelet: Gå tilbage</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Stryg hur. op på panel: Åbn menu for Appstarter</string>
+    <string name="ss_strings_dashboard_txt">Dashboard</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Vil du slå Side Sense fra?
+
+Du kan slå det til igen i indstillingerne senere."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Slå fra</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Side Sense har registreret flere tap to gange</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Brug Dashboard</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Når du ønsker hurtigt at slå netværket til eller fra, kan du hurtigt stryge Side sense-panelet indad mod skærmen for nem visning af Dashboard med én hånd.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Du kan ændre tildeling af bevægelsesfunktioner i indstillingerne.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Dashboard er tilgængelig</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Du kan ændre handlingen, der er tildelt hver enkelt gestus, i indstillingerne.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Få når som helst adgang til menuer og praktiske funktioner med en enkelt handling ved at udføre gestus (Stryg hurtigt indad mod skærmen/Stryg hurtigt opad/Stryg hurtigt nedad) på Side sense-panelet i kanten af skærmen.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Side sense-panel er tilgængeligt</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Side sense er ikke tilgængelig.
+Slå denne indstilling til for at bruge Side sense igen."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Du kan nu bruge Side sense</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Aktiver \"Side sense\" > \"Vis oven på andre apps\" på næste skærm for at bruge funktionen.</string>
+    <string name="ss_strings_do_not_show_again_txt">Vis ikke igen</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Tap to gange på menupanelet for at maksimere pop op-vinduet eller gendanne det til den oprindelige størrelse.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Selv når panelet er skjult, kan du vise menuen fra genveje, såsom Appstarter, på startskærmen.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Selv når panelet er skjult, kan du vise menuen fra genveje på startskærmen, såsom Vinduesstyring.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Brug Side sense-panel</string>
+    <string name="ss_strings_enabled_app_summary_txt">Du kan vælge, om Side sense-panelet skal vises eller skjules for hver app</string>
+    <string name="ss_strings_enabled_app_title_txt">Vælg apps, der bruger Side sense-panelet</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Luk pop op-vinduet, og prøv igen</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Position for berøring</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuelt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Intet valgt</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Start app/genvej</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Åbn menu for Appstarter</string>
+    <string name="ss_strings_gesture_category_general_txt">Generelt</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Andet</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Genvej</string>
+    <string name="ss_strings_gesture_dashboard_txt">Åbn Dashboard</string>
+    <string name="ss_strings_gesture_double_tap_txt">Tappe to gange</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Åbn Skift i multivindue</string>
+    <string name="ss_strings_gesture_flick_down_txt">Stryg hurtigt nedad</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Stryg hurtigt indad mod skærmen</string>
+    <string name="ss_strings_gesture_flick_up_txt">Stryg hurtigt opad</string>
+    <string name="ss_strings_gesture_home_txt">Gå til startskærmen</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Åbn senest brugte app</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Åbn menuen Multivindue</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Vend tilbage til forrige skærm</string>
+    <string name="ss_strings_gesture_none_txt">Gør ingenting</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Åbn meddelelsespanel</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktivér enhåndstilstand</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Åbn senest anvendte apps</string>
+    <string name="ss_strings_gesture_screenshot_txt">Tag skærmbillede</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Åbn Side sense-menu</string>
+    <string name="ss_strings_gesture_slide_down_txt">Træk ned</string>
+    <string name="ss_strings_gesture_slide_up_txt">Træk op</string>
+    <string name="ss_strings_gesture_summary_txt">Tilpas nyttige funktioner, der kan aktiveres med bevægelser. Du kan eksempelvis tage skærmbilleder eller åbne apps med en enkelt handling.</string>
+    <string name="ss_strings_gesture_title_txt">Tildeling af bevægelsesfunktioner</string>
+    <string name="ss_strings_guidance_desc1_txt">Få nem adgang til nyttige funktioner ved at udføre nedenstående gestus på Side sense-panelet på kanten af skærmen.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Stryg hurtigt indad mod skærmen: Åbn Dashboard</string>
+    <string name="ss_strings_guidance_desc3_txt">- Stryg hurtigt op: Åbn menu for Appstarter</string>
+    <string name="ss_strings_guidance_desc4_txt">- Stryg hurtigt ned: Forrige skærm (gå tilbage)</string>
+    <string name="ss_strings_guidance_desc5_txt">Du kan hurtigt ændre eller kontrollere status for dine mest anvendte indstillinger fra Dashboard.</string>
+    <string name="ss_strings_guidance_desc6_txt">Menuen for Appstarter giver dig mulighed for hurtigt at åbne apps og vise en anden app i et pop op-vindue over hovedskærmen. Du kan åbne menuen til Multivindue, der opdeler skærmen, og vise to apps på samme tid.</string>
+    <string name="ss_strings_guidance_desc_txt">Du kan starte apps, styre navigationslinjen med mere ved at udføre gestus på Side sense-panelet i kanten af skærmen.</string>
+    <string name="ss_strings_guidance_entry_txt">Tap her for at få mere at vide om Side sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensorer på siden af skærmen gør det nemt at bruge din enhed med én hånd. Som standard kan du tappe to gange for at få vist anbefalede apps baseret på, hvordan du bruger enheden, skubbe opad for at skifte til multivinduestilstand og skubbe nedad for at gå tilbage til forrige skærm.</string>
+    <string name="ss_strings_guidance_txt">"Sensoren på siden af enheden gør det nemt at bruge din enhed med én hånd. Tap to gange på sensoren for at vise anbefalede apps baseret på, hvordan du bruger din enhed.
+
+Skub fingeren op eller ned for at gå tilbage til forrige skærm."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Du kan til enhver tid se denne vejledning igen under Indstillinger > Betjening og visning > Betjeningsvejledning til multitasking</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Du kan til enhver tid se denne vejledning igen under Indstillinger > Udseende > Betjeningsvejledning til multitasking</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Se forklaringer af den delte skærm og funktionerne i Side sense</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Se forklaringer af den delte skærm, pop op-vinduet og funktionerne i Side sense</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Betjeningsvejledning til multitasking</string>
+    <string name="ss_strings_guide_top_title_txt">Vejledning til multitasking</string>
+    <string name="ss_strings_hpc_desc_txt">Du kan styre indstillingerne for dine høretelefoner direkte fra Dashboard</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Du kan styre indstillingerne for dine hovedtelefoner direkte fra Side sense-menuen</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Tilføj hovedtelefonkontroller</string>
+    <string name="ss_strings_hpc_notification_content_txt">Du kan styre indstillingerne for dine hovedtelefoner direkte fra Side sense-menuen</string>
+    <string name="ss_strings_hpc_notification_title_txt">Justér nemt indstillinger for hovedtelefoner</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Slå Side sense til på næste skærm</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">TILFØJ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Tilføj et kontrolpanel for hovedtelefoner her?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Det gør det muligt at betjene Side Sense på skærmen i visse situationer, f.eks. når enhedens kant er dækket af et etui</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Betjen på indvendig side af skærm</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Tap her for mere præcise appforudsigelser</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Giv adgang til placeringsdata for at opnå mere nøjagtige forudsigelser for, hvilke apps der skal vises i Side sense-menuen</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Opnå større nøjagtighed af forudsigelser</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Start fra beskeder</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktivér Side sense på låseskærm</string>
+    <string name="ss_strings_lockscreen_txt">Vis Side sense på låseskærm</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Langsom</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Meget langsom</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Standard</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Hurtig</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Vælg en hurtigere mulighed for at reducere den krævede tid for at trykke og holde, inden panelet eller det flydende ikon kan flyttes</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Skubbehastighed</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Hovedskærm og pop op-vinduer</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Egnet til hurtige, midlertidige handlinger.
+Du kan starte et maksimeret pop op-vindue fra en meddelelse, som f.eks. i tilfældet herunder:
+1. Mens du ser en browser på hovedskærmen, modtager du en e-mailmeddelelse.
+2. Du starter e-mailappen i et pop op-vindue.
+3. Du læser og besvarer e-mailen.
+4. Du lukker pop op-vinduet, og hovedskærmen vender tilbage til dens oprindelige størrelse.
+
+*I trin 1, hvis du bruger to apps i delt skærm såsom video og en browser, fastholdes statussen for de to apps, når du vender tilbage til hovedskærmen i trin 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimér</string>
+    <string name="ss_strings_menu_all_apps_txt">Alle apps</string>
+    <string name="ss_strings_menu_more_apps_txt">Flere apps</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Multivindue</string>
+    <string name="ss_strings_menu_not_available_txt">Side sense-menuen kan ikke bruges nu</string>
+    <string name="ss_strings_menu_notification_txt">Meddelelse</string>
+    <string name="ss_strings_menu_onehand_txt">Enhåndstilstand</string>
+    <string name="ss_strings_menu_screenshot_txt">Tag skærmbil.</string>
+    <string name="ss_strings_menu_settings_txt">Avanceret</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Tryk på knappen Minimér for at minimere pop op-vinduet. Vis pop op-vinduet igen ved at trykke på det på skærmen Nylige apps.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimér</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Træk i menupanelet for at flytte pop op-vinduet.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Flyt</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Tilføj et par</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Der er ikke valgt nogen apps</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Nederst</string>
+    <string name="ss_strings_multi_window_cancel_txt">Afslut multivindue</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Der vises tre par apps i menuen Multivinduestilstand. Du kan selv oprette disse par. Ud af disse tre anbefales de par, du ikke opretter, af multivinduet baseret på din brug.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Du kan oprette genveje til parring af apps, du bruger ofte. De vises i menuen Multivinduestilstand.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Indstillinger for par</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Det er en genvej til menuen Multivinduestilstand. Da denne menu er en af funktionerne i Side sense, skal Side sense aktiveres i indstillingerne for at bruge den.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Gå til Indstillinger</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">multivindue</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 – multivindue</string>
+    <string name="ss_strings_multi_window_done_txt">Gem</string>
+    <string name="ss_strings_multi_window_launcher_txt">Multivindue</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 – multivindue</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Skift</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Vælg app</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Du kan også indstille to af dine favoritapps som et par, så du kan åbne begge apps med et enkelt tryk</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menuen Multivinduestilstand</string>
+    <string name="ss_strings_multi_window_not_available_txt">Denne funktion kan ikke bruges, mens %s er i brug</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Vil du slette det eller de valgte par i menuen Multivinduestilstand?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Slet par</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Side sense-menu</string>
+    <string name="ss_strings_multi_window_summary1_txt">Du kan vise to apps samtidig ved at opdele skærmen. Vælg de apps, der skal vises i øverste og nederste halvdel af skærmen.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Du kan også skifte til menuen for Multivindue fra menuen for Appstarter.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Vælg en app, der skal vises i nederste vindue</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Vælg en app, der skal vises i øverste vindue</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Byt rundt på vinduer</string>
+    <string name="ss_strings_multi_window_swap_txt">Byt rundt på vinduer</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 – multivindue</string>
+    <string name="ss_strings_multi_window_top_app_txt">Øverst</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Vis betjen.vejled. til multitask.</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Du kan opdele skærmen for at vise og styre to apps samtidig.
+Du kan eksempelvis drage fordel af den høje skærm ved at se en vandret video i øverste del af skærmen, mens du bladrer en webside igennem i fuld størrelse i nederste del af skærmen.
+
+*Visse apps understøtter muligvis ikke delt skærm"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Flere oplysninger om delt skærm (multivindue)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Drag fordel af den høje skærm ved at vise to apps samtidig</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Delt skærm (multivindue)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Anbefalede apps vises på lignende måde som menuen for Appstarter, så du hurtigt kan starte to apps i delt skærm.
+Ved at trykke på feltet ud for menuen og derefter trykke på et appikon kan du angive, hvilke apps du vil vise øverst og nederst."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Anbefalede apps vises på lignende måde som Side sense-menuen, så du hurtigt kan starte to apps i delt skærm.
+Ved at trykke på feltet ud for menuen og derefter trykke på et appikon kan du angive, hvilke apps du vil vise øverst og nederst."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Flere oplysninger om Side sense og menuen Multivindue</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menuen Multivindue</string>
+    <string name="ss_strings_mute_dialog_title_txt">Deak. Side sense-panel</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Du kan vælge, om Side sense-panelet skal skjules i visse apps, for at gøre det lettere at fokusere på eller navigere i denne app.
+
+Du kan skjule Side sense, når du bruger en app, ved at slå denne apps kontakt fra på listen på næste skærm."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Du kan til enhver tid ændre disse indstillinger fra Indstillinger > System > Bevægelser > Side sense > Tilpasning af Side sense > Vælg apps, der bruger Side sense-panelet</string>
+    <string name="ss_strings_mute_title_txt">Deak. Side sense-lyd</string>
+    <string name="ss_strings_not_available_landscape_txt">Du bruger funktionen i Liggende tilstand ved først at starte den i Stående tilstand</string>
+    <string name="ss_strings_notification_content_txt">Tap her for at få mere at vide</string>
+    <string name="ss_strings_notification_entry_txt">Sådan bruger du Side sense</string>
+    <string name="ss_strings_notification_title_txt">Brug din enhed med én hånd</string>
+    <string name="ss_strings_onehand_not_available_txt">Enhåndstilstand er ikke tilgængelig nu</string>
+    <string name="ss_strings_onehand_off_toast_txt">Enhåndstilstand kan bruges ved at slå den til i Visning</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Standard</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Langsom</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Meget langsom</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Juster hastigheden for to tap</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Hastighed for to tap</string>
+    <string name="ss_strings_parameter_slide_default_txt">Standard</string>
+    <string name="ss_strings_parameter_slide_long_txt">Lang</string>
+    <string name="ss_strings_parameter_slide_short_txt">Kort</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Juster længden for skub op/ned-bevægelse</string>
+    <string name="ss_strings_parameter_slide_title_txt">Længden for skub</string>
+    <string name="ss_strings_parameter_summary_txt">Justér hastighed for bevægelsesinput og længde på skub</string>
+    <string name="ss_strings_parameter_title_txt">Følsomhed</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Appoplysninger</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Appen kræver følgende tilladelser for at udføre denne handling.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Gå til Oplysninger om appen > Tilladelser for at tildele tilladelser.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Kunne ikke fortsætte</string>
+    <string name="ss_strings_permission_rationale_location_txt">For at kontrollere Bluetooth-funktioner</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Denne skærm er ændret i Android 17. Du kan starte en app i et pop op-vindue fra skærmen Nylige apps.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Du kan vise og bruge andre apps i vinduer, der er overlejret over hovedskærmen.
+Ved at kombinere med delt skærm kan du vise flere apps på én gang.
+Pop op-vinduet kan startes maksimeret eller i en størrelse, der kan tilpasses.
+
+*Pop op-vinduet er muligvis ikke tilgængeligt med visse apps.
+*Pop op-vinduet er muligvis ikke tilgængeligt alt efter de betingelser, der er indstillet af apps på hovedskærmen."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Flere oplysninger om pop op-vinduer</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Du kan vise og bruge en anden app i et vindue, der er overlejret over hovedskærmen.</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Pop op-vindue</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ikke installeret)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Vil du slette den eller de valgte apps fra Side sense-menuen?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Slet app(s)</string>
+    <string name="ss_strings_remove_txt">Slet</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Vil du slette den eller de valgte widgets fra %s-menuen?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Slet widget(s)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Tilpas størrelsen på pop op-vinduet ved at trække i et af de fire hjørner.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Tilpas størrelse</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"De 8 mest populære apps/genveje, der er forudsagt baseret på din enhedsbrug, vises i menuen for Appstarter (hovedmenu og pop op).
+Hvis du vil vise dine foretrukne apps/genveje, kan du manuelt føje dem til listen herunder. Det maksimale antal elementer er 12, men der kan tilføjes flere elementer ved hjælp af funktionen Anbefalet."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"De 8 mest populære apps/genveje, der er forudsagt baseret på din enhedsbrug, vises i Side sense-menuen.
+Hvis du vil vise dine foretrukne apps/genveje, kan du manuelt føje dem til listen herunder. Det maks. antal elementer er 12, men der kan tilføjes flere elementer ved hjælp af funktionen Anbefalet."</string>
+    <string name="ss_strings_select_app_description_txt">Side sense-menuen viser automatisk 8 appforudsigelser baseret på, hvordan du bruger din enhed. Du kan også selv vælge apps. Hvis antallet af valgte apps er mindre end 8, foreslår Side sense resten.</string>
+    <string name="ss_strings_select_app_txt">Vælg apps, der skal vises</string>
+    <string name="ss_strings_select_widget_description_txt">Du kan tilføje, slette eller ændre rækkefølgen af widgets, der skal vises i Side sense-menuen.</string>
+    <string name="ss_strings_select_widget_txt">Vælg widgets</string>
+    <string name="ss_strings_settings_off_txt">Fra</string>
+    <string name="ss_strings_settings_on_txt">Til</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Vælg genveje, der skal vises i Side sense-menuen</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Anbefalet</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Det er en genvej til Side Sense-menuen. Side Sense skal aktiveres i indstillingerne, for at du kan bruge den.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Tilpas, hvilke apps der vises i hovedvinduet (fuldskærm)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Side sense-menu</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s kan ikke bruges sammen med multivinduet</string>
+    <string name="ss_strings_side_sense_not_available_txt">Denne funktion kan ikke bruges nu</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Tryk på feltet for at starte en valgt app</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Vælg en app, du vil starte, i et pop op-vindue</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Side Sense er slået fra</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Få adgang til menuer og funktioner ved at stryge hurtigt indad mod skærmen eller op eller ned på panelet på siden af skærmen.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Selv mens du bruger en app, kan du hurtigt og nemt udføre disse gestus med én hånd uden at skulle vende tilbage til startskærmen.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Du kan tilpasse den handling, der er tildelt hver enkelt gestus.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Få adgang til menuer og funktioner ved at stryge hurtigt indad mod skærmen eller hurtigt op eller ned på panelet på siden af skærmen</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Få adgang til menuer og funktioner ved at dobbelttrykke eller skubbe op eller ned på kanten af skærmen.
+Selv mens du bruger en app, kan du hurtigt og nemt udføre disse gestus med én hånd uden at skal vende tilbage til startskærmen.
+
+- Dobbelttryk: Åbn Side sense-menuen
+- Glid op: Åbn menuen Multivindue
+- Glid ned: Forrige skærm (vend tilbage)
+Du kan brugerdefinere den handling, der tildeles til hver gestus."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Få adgang til menuer og funktioner ved at dobbelttrykke eller glide op eller ned på panelet på siden af skærmen.
+Selv mens du bruger en app, kan du hurtigt og nemt udføre disse gestus med én hånd uden at skal vende tilbage til startskærmen.
+
+- Dobbelttryk: Åbn Side sense-menuen
+- Glid op: Åbn menuen Multivindue
+- Glid ned: Forrige skærm (vend tilbage)
+Du kan tilpasse den handling, der er tildelt hver enkelt gestus.
+
+*Skift panelets position ved at trykke og holde på det og derefter flytte det. Derudover, hvis du flytter panelet mod midten af skærmen, forvandles det til en ring, som kan anbringes hvor som helst. Du kan interagere med ringen ved hjælp af ovenstående gestus, som stadig udfører de samme handlinger, som du har tildelt dem."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Vis betjeningsvejledning til Side sense</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Flere oplysninger om Side sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Få adgang til menuer og funktioner ved at dobbelttrykke eller skubbe op eller ned på kanten af skærmen</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Få adgang til menuer og funktioner ved at dobbelttrykke eller glide op eller ned på panelet på siden af skærmen</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Anbefalede apps vises på basis af din brugshistorik, så du hurtigt kan starte en app. Du kan også vise meddelelser og åbne funktioner, som f.eks. Enhåndstilstand.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Anbefalede apps vises på basis af din brugshistorik, så du hurtigt kan starte en app.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Redigér indstillinger for Side sense</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Du kan til enhver tid få adgang til menuer og praktiske funktioner med en enkelt handling</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Tilpasning af menu</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Vinduesstyring (menuer)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menuindstillinger</string>
+    <string name="ss_strings_subheader_settings_txt">Indstillinger</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Indstillinger for Side sense-panel</string>
+    <string name="ss_strings_subheader_txt">Bevægelser</string>
+    <string name="ss_strings_toucharea_height_max_txt">Lang</string>
+    <string name="ss_strings_toucharea_height_min_txt">Kort</string>
+    <string name="ss_strings_toucharea_height_txt">Længde</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Nulstil skydere</string>
+    <string name="ss_strings_toucharea_summary_both_txt">på begge sider</string>
+    <string name="ss_strings_toucharea_summary_left_txt">på venstre side</string>
+    <string name="ss_strings_toucharea_summary_right_txt">på højre side</string>
+    <string name="ss_strings_toucharea_title_txt">Aktiveret side</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Høj</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Lav</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Juster gennemsigtigheden for en vejledning, der angiver positionen for berøring for Side sense</string>
+    <string name="ss_strings_toucharea_transparency_txt">Gennemsigtighed</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Høj</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Lav</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Placering</string>
+    <string name="ss_strings_transform_popup_title_txt">Pop op-vindue</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Tap to gange lidt langsommere</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Tap to gange lidt hurtigere</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Tap det samme sted to gange</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Prøv at tappe to gange</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"På næste side kan du øve dig i at tappe to gange.
+Du kan åbne Side sense-menuen fra en skærm ved at tappe to gange på kanten af skærmen. På denne måde kan du skifte apps uden at vende tilbage til startskærmen m.m."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Tappe to gange</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Afslut selvstudie</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Du kan også ændre hastigheden for tap to gange og længden for skub under indstillinger.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Du har fuldført alle lektioner</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Du kan øve dig i at bruge Side Sense ved at tappe to gange eller trække din finger langs venstre eller højre kant på skærmen.
+Bemærk! Det er et selvstudium, og Side Sense-menuen og andre funktioner aktiveres ikke."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Lad os prøve at bruge Side sense</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Afslut lektion</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Berør kanten af skærmen, ikke kanten af enheden.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Berør lidt tættere på kanten af enheden</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Du kan øve dig igen ved at lukke og derefter åbne denne skærm igen.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Fuldført!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Næste lektion</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Du kan se, hvor Side Sense har registreret din berøring.
+Brug kanten af skærmen."</string>
+    <string name="ss_strings_tutorial_next_txt">Næste</string>
+    <string name="ss_strings_tutorial_previous_txt">Forrige</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Øv dig i at tappe to gange i denne lektion</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Øv dig i at skubbe nedad i denne lektion</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Øv dig i at skubbe opad i denne lektion</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Prøv at skubbe ned</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Til sidst skal du prøve at skubbe nedad.
+Hvis du gør det, kan du nemt vende tilbage til forrige skærm ved hjælp af Side sense, også selvom du ikke kan nå knappen Tilbage med din finger."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Træk ned</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Skub din finger lidt længere</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Skub din finger lidt langsommere</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Prøv at skubbe op</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"På næste side kan du øve dig i at skubbe opad.
+Denne funktion viser menuen Multivinduestilstand, som kan åbnes fra en hvilken som helst skærm ved hjælp af Side sense."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Træk op</string>
+    <string name="ss_strings_tutorial_start_txt">PRØV SELVSTU. – SIDE SENSE</string>
+    <string name="ss_strings_tutorial_try_now_txt">Prøv det nu</string>
+    <string name="ss_strings_usage_guides_txt">Du kan kontrollere praktiske funktioner i Side sense, delt skærm og pop op-vindue.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Du kan starte en app i et pop op-vindue, hvis størrelse kan tilpasses, fra menuen for Appstarter.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Start fra menuen for Appstarter</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Du kan chatte med venner eller se sociale medier, mens du spiller, ved at starte et pop op-vindue fra menuen Spilforbedring. Funktioner, der er unikke for Spilforbedring, bliver tilgængelige.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Start fra Spilforbedring</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Du kan hurtigt starte to apps i delt skærm med blot to tryk i menuen for Multivindue, der vises, når du vælger fanen på menuen for Appstarter.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Du kan med blot to tryk i menuen Multivindue, der vises, når du skubber op på kanten af skærmen, hurtigt starte to apps i delt skærm.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Du kan med blot to tryk i menuen Multivindue, der vises, når du glider op på panelet for Side sense, hurtigt starte to apps i delt skærm.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivér Delt skærm fra menuen Multivindue</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Du kan intuitivt vælge apps til de øverste og nederste vinduer fra de anbefalede appkort. De viste apps anbefales på basis af din brugshistorik.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Tryk på ikonet for Skift i multivindue nederst på skærmen Nylige apps for at vise Skift i multivindue.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Du kan intuitivt vælge apps til de øverste og nederste vinduer fra de anbefalede appkort. De viste apps anbefales på basis af din brugshistorik.
+
+Brug følgende metoder til at vise Skift i multivindue:
+- Tryk på ikonet for Skift i multivindue nederst på skærmen Nylige apps
+- Tryk på ikonet for Skift i multivindue, der vises, når du har trykket på grænsen mellem øverste og nederste vinduer i delt skærm"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivér Delt skærm fra Skift i multivindue</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Du kan angive en app på skærmen Nylige apps, som du vil starte i et pop op-vindue, hvis størrelse kan tilpasses.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Start fra skærmen Nylige apps</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Du kan starte en app i et pop op-vindue, hvis størrelse kan tilpasses, fra Side sense-menuen.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Start fra Side sense-menuen</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Menuen for Appstarter, som åbner, når du stryger hurtigt op på Side sense-panelet i kanten af skærmen, indeholder en liste over anbefalede appikoner, så du hurtigt kan åbne apps.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Du kan også starte apps herfra, når du vil bruge dem i et pop op-vindue, der er overlejret i toppen af hovedskærmen.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Appstarter</string>
+    <string name="ss_strings_welcome_button_txt">Start</string>
+    <string name="ss_strings_welcome_intro_txt">Prøv hurtigt at stryge panelet indad mod skærmen</string>
+    <string name="ss_strings_welcome_introduction_txt">Prøv at tappe to gange på sensoren på siden af skærmen</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Du kan opdele skærmen og se to apps på én gang. Vælg de apps, der skal vises øverst og nederst.
+Du kan også åbne en menu til multivinduet ved hjælp af Side Sense på siden af skærmen."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Du kan opdele skærmen og se to apps på én gang. Vælg de apps, der skal vises øverst og nederst.
+Skub fingeren op til kanten af skærmen for at åbne menuen Multivinduestilstand."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Multivindue</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 – multivindue</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensorer på siden af skærmen gør det nemt at bruge din enhed med én hånd.
+Det kan du bruge på mange måder. Tap f.eks. to gange for at åbne Side sense-menuen, skub nedad for at gå tilbage til forrige skærm, eller skub opad for at se menuen for multivindue."</string>
+    <string name="ss_strings_welcome_summary_txt">"Tap to gange på sensoren på siden af skærmen for at vise anbefalede apps baseret på, hvordan du bruger din enhed.
+
+Skub fingeren op eller ned for at gå tilbage til forrige skærm."</string>
+    <string name="ss_strings_welcome_title_txt">Side sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">Vinduesstyring</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">FRA</string>
+    <string name="v7_preference_on">TIL</string>
+</resources>

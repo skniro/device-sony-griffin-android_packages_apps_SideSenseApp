@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">瀏覽主頁</string>
+    <string name="abc_action_bar_up_description">向上瀏覽</string>
+    <string name="abc_action_menu_overflow_description">更多選項</string>
+    <string name="abc_action_mode_done">完成</string>
+    <string name="abc_activity_chooser_view_see_all">查看全部</string>
+    <string name="abc_activitychooserview_choose_application">選擇應用程式</string>
+    <string name="abc_capital_off">關閉</string>
+    <string name="abc_capital_on">開啟</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">刪除</string>
+    <string name="abc_menu_enter_shortcut_label">Enter 鍵</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">空白鍵</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Menu +</string>
+    <string name="abc_search_hint">搜尋…</string>
+    <string name="abc_searchview_description_clear">清除查詢</string>
+    <string name="abc_searchview_description_query">搜尋查詢</string>
+    <string name="abc_searchview_description_search">搜尋</string>
+    <string name="abc_searchview_description_submit">提交查詢</string>
+    <string name="abc_searchview_description_voice">語音搜尋</string>
+    <string name="abc_shareactionprovider_share_with">分享對象</string>
+    <string name="abc_shareactionprovider_share_with_application">使用「%s」分享</string>
+    <string name="abc_toolbar_collapse_description">收合</string>
+    <string name="accessibility_work_profile_app_description">工作設定檔入面嘅「%s」</string>
+    <string name="bottomsheet_action_collapse">閂埋</string>
+    <string name="bottomsheet_action_collapse_description">閂埋頁底面板</string>
+    <string name="bottomsheet_action_expand">打開</string>
+    <string name="bottomsheet_action_expand_description">打開頁底面板</string>
+    <string name="bottomsheet_action_expand_halfway">展開一半</string>
+    <string name="bottomsheet_action_half_expand_description">將頁底面板打開一半</string>
+    <string name="bottomsheet_drag_handle_content_description">拖曳控點</string>
+    <string name="bottomsheet_state_collapsed">閂埋咗</string>
+    <string name="bottomsheet_state_expanded">打開咗</string>
+    <string name="bottomsheet_state_half_expanded">打開咗一半</string>
+    <string name="call_notification_answer_action">接聽</string>
+    <string name="call_notification_answer_video_action">視像</string>
+    <string name="call_notification_decline_action">拒接</string>
+    <string name="call_notification_hang_up_action">掛斷</string>
+    <string name="call_notification_incoming_text">來電</string>
+    <string name="call_notification_ongoing_text">通話中</string>
+    <string name="call_notification_screening_text">正在過濾來電</string>
+    <string name="character_counter_content_description">已輸入 %1$d 個字元 (共 %2$d 個)</string>
+    <string name="character_counter_overflowed_content_description">超出字元限制 %1$d 個字元 (上限 %2$d 個字元)</string>
+    <string name="clear_text_end_icon_content_description">清除文字</string>
+    <string name="copy">複製</string>
+    <string name="error_a11y_label">錯誤：冇效</string>
+    <string name="error_icon_content_description">錯誤</string>
+    <string name="expand_button_title">進階</string>
+    <string name="exposed_dropdown_menu_content_description">顯示下拉式選單</string>
+    <string name="icon_content_description">對話框圖示</string>
+    <string name="item_view_role_description">分頁</string>
+    <string name="m3_loading_indicator_content_description">正在載入</string>
+    <string name="m3_overflow_linear_layout_button_content_description">展開式選單</string>
+    <string name="material_clock_toggle_content_description">選擇上午或下午</string>
+    <string name="material_hour_24h_suffix">%1$s 個鐘</string>
+    <string name="material_hour_selection">選取時段</string>
+    <string name="material_hour_suffix">%1$s 點</string>
+    <string name="material_minute_selection">選取分鐘</string>
+    <string name="material_minute_suffix">%1$s 分</string>
+    <string name="material_slider_range_end">範圍結束</string>
+    <string name="material_slider_range_start">範圍開始</string>
+    <string name="material_slider_value">值</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">切換至時鐘模式即可輸入時間。</string>
+    <string name="material_timepicker_hour">小時</string>
+    <string name="material_timepicker_minute">分鐘</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">選取時間</string>
+    <string name="material_timepicker_text_input_mode_description">切換至文字輸入模式即可輸入時間。</string>
+    <string name="mtrl_badge_numberless_content_description">新通知</string>
+    <string name="mtrl_checkbox_state_description_checked">已勾選</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">已勾選部分</string>
+    <string name="mtrl_checkbox_state_description_unchecked">未勾選</string>
+    <string name="mtrl_chip_close_icon_content_description">移除「%1$s」</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">超過 %1$d 則新通知</string>
+    <string name="mtrl_picker_a11y_next_month">變更為下個月</string>
+    <string name="mtrl_picker_a11y_prev_month">變更為上個月</string>
+    <string name="mtrl_picker_announce_current_range_selection">開始日期選項：%1$s – 結束日期選項：%2$s</string>
+    <string name="mtrl_picker_announce_current_selection">目前選取：%1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">冇</string>
+    <string name="mtrl_picker_cancel">取消</string>
+    <string name="mtrl_picker_confirm">確定</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">請選擇日期</string>
+    <string name="mtrl_picker_date_header_unselected">所選日期</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">結束日期係 %1$s</string>
+    <string name="mtrl_picker_invalid_format">格式無效。</string>
+    <string name="mtrl_picker_invalid_format_example">例如：%1$s</string>
+    <string name="mtrl_picker_invalid_format_use">使用：%1$s</string>
+    <string name="mtrl_picker_invalid_range">範圍無效。</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">去今個年度 %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">瀏覽至 %1$d 年</string>
+    <string name="mtrl_picker_out_of_range">超出範圍：%1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">日曆檢視模式</string>
+    <string name="mtrl_picker_pane_title_year_view">按年檢視模式</string>
+    <string name="mtrl_picker_range_header_only_end_selected">開始日期 – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – 結束日期</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">請選擇範圍</string>
+    <string name="mtrl_picker_range_header_unselected">開始日期 – 結束日期</string>
+    <string name="mtrl_picker_save">儲存</string>
+    <string name="mtrl_picker_start_date_description">開始日期係 %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">日期</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">結束日期</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">開始日期</string>
+    <string name="mtrl_picker_text_input_day_abbr">日</string>
+    <string name="mtrl_picker_text_input_month_abbr">月</string>
+    <string name="mtrl_picker_text_input_year_abbr">年</string>
+    <string name="mtrl_picker_today_description">今日 %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">切換至日曆輸入模式</string>
+    <string name="mtrl_picker_toggle_to_day_selection">切換去日曆檢視模式</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">切換至文字輸入模式</string>
+    <string name="mtrl_picker_toggle_to_year_selection">切換去按年檢視模式</string>
+    <string name="mtrl_timepicker_cancel">取消</string>
+    <string name="mtrl_timepicker_confirm">確定</string>
+    <string name="not_set">未設定</string>
+    <string name="password_toggle_content_description">顯示密碼</string>
+    <string name="preference_copied">「%1$s」已複製到剪貼簿。</string>
+    <string name="search_menu_title">搜尋</string>
+    <string name="searchview_clear_text_content_description">清除文字</string>
+    <string name="searchview_navigation_content_description">返回</string>
+    <string name="settingslib_dismiss_button_content_description">關閉</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">已收合</string>
+    <string name="settingslib_expressive_expanded_state_expanded">已完全展開</string>
+    <string name="settingslib_expressive_text_collapse">收合</string>
+    <string name="settingslib_expressive_text_expand">展開</string>
+    <string name="settingslib_spinner_item_not_selected">冇揀到</string>
+    <string name="settingslib_spinner_item_selected">揀咗</string>
+    <string name="side_sheet_accessibility_pane_title">側邊工作表</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">滑動手指即可返回上一個畫面</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">您可以在此微調捲軸的位置、大小，以及不透明度。您也可以按住捲軸來直接移動它。</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">配置側面感應捲軸</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"使用側面感應捲軸查看目錄或功能。依預設，輕按兩下將顯示[側面感應]目錄，向上滑動會顯示[多視窗模式目錄]，而向下滑動會回到上一個畫面。
+長按捲軸將其拖曳，可以將其上下移動，或將其移至螢幕上所需的任何位置。"</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"透過在螢幕邊緣的[側面感應捲軸]上執行下列手勢來輕鬆存取實用功能。
+- 輕按兩下：開啟[側面感應目錄]
+- 向上滑動：開啟[多視窗模式目錄]
+- 向下滑動：上一個畫面 (返回)
+
+[側面感應目錄]讓您可以快速開啟應用程式，以及在主要畫面上的快顯視窗中顯示另一個應用程式。
+您只需從[多視窗模式目錄]輕按一次或兩次，就可以分割畫面並同時顯示兩個應用程式。"</string>
+    <string name="ss_sl_strings_guidance_txt">"螢幕側面感應捲軸讓您輕易單手使用裝置。快速輕按兩下即可顯示根據裝置用量預測的應用程式。
+
+以手指滑動側面感應捲軸，即可返回上一個畫面。"</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">隱藏捲軸並停用側面感應，以防止與觸控螢幕互動時的意外操作</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">暫時停用側面感應</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[手勢]
+您可以將動作指派給三個側面感應手勢的任何一個(輕按兩下，向上滑動，以及向下滑動)。若要更改，請進入設定畫面。
+
+[多視窗模式]
+此新功能表讓您選擇要顯示在分割畫面上的兩個應用程式。您可以將此功能指派給側面感應手勢，或在主屏幕新增捷徑。"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[手勢]
+您可以將動作指派給三個側面感應手勢的任何一個(輕按兩下，向上滑動，以及向下滑動)。若要更改，請進入設定畫面。
+
+[21:9多視窗模式]
+此新功能表讓您選擇要顯示在分割畫面上的兩個應用程式。您可以將此功能指派給側面感應手勢，或在主屏幕新增捷徑。"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">側面感應新功能</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">輕按此處查看詳細資料</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">增加新功能</string>
+    <string name="ss_sl_strings_parameter_title_txt">手勢敏感度</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">長</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">短</string>
+    <string name="ss_sl_strings_toucharea_height_txt">長度</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">重設滑桿</string>
+    <string name="ss_sl_strings_toucharea_title_txt">顯示[側面感應]捲軸</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">高</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">低</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">透明度</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">高</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">低</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">您也可以調校觸控位置輔助線，做法是長按輔助線將其上下拖曳，或將其移至螢幕上所需的任何位置。</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">位置</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">寬</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">窄</string>
+    <string name="ss_sl_strings_toucharea_width_txt">寬度</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">請輕按兩下此捲軸</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"您可以透過分割螢幕，同時顯示兩個應用程式。選擇您要分別顯示在螢幕上方及下方的應用程式。
+您可以使用螢幕側面的側面感應捲軸，開啟多視窗模式目錄。"</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"您亦可分割畫面，以同時顯示兩個應用程式。首先選擇要分別顯示在螢幕上方及下方的應用程式。
+然後以手指向上滑動[側面感應捲軸]，即可開啟[多視窗模式目錄]。"</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"您可以在螢幕邊緣的[側面感應捲軸]上輕按兩下或向上/下滑動來輕鬆存取實用功能。
+
+您輕按兩下捲軸後開啟的[側面感應目錄]包含建議應用程式圖示的清單，讓您可以快速開啟應用程式。"</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"快速輕按兩下螢幕側面感應捲軸，以顯示根據裝置用量預測的應用程式。
+
+以手指滑動側面感應捲軸，即可返回上一個畫面。"</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">多視窗的下半部。現在您可以選擇要在多視窗的下半部顯示的應用程式。</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">多視窗的上半部。現在您可以選擇要在多視窗的上半部顯示的應用程式。</string>
+    <string name="ss_strings_active_side_subheader_txt">啟用的側面</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">選擇應用程式/捷徑</string>
+    <string name="ss_strings_add_app_txt">新增應用程式</string>
+    <string name="ss_strings_add_widget_txt">新增外掛件</string>
+    <string name="ss_strings_already_launched_toast">應用程式已開啟</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"未為此手勢指派應用程式/捷徑。
+
+在下一個畫面上選擇一個應用程式/捷徑以指派給此手勢。"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">應用程式/捷徑不可用</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">應用程式啟動程式目錄</string>
+    <string name="ss_strings_app_launcher_menu_txt">應用程式啟動程式目錄</string>
+    <string name="ss_strings_app_launcher_txt">應用程式啟動程式</string>
+    <string name="ss_strings_app_name_txt">側面感應</string>
+    <string name="ss_strings_app_not_available_txt">此應用程式無法使用</string>
+    <string name="ss_strings_assist_entry_txt">輕按此處充分善用您的Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">自動</string>
+    <string name="ss_strings_back_operation_summary_txt">沿著螢幕側面的感應器滑動手指，即可返回上一面板</string>
+    <string name="ss_strings_back_operation_title_txt">返回</string>
+    <string name="ss_strings_button_activate_txt">啟用</string>
+    <string name="ss_strings_button_later_txt">稍後</string>
+    <string name="ss_strings_configure_toucharea_description_txt">[側面感應]會自動偵測用戶觸控的位置</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">設定[側面感應]的運作位置，以及如何偵測您的觸控</string>
+    <string name="ss_strings_configure_toucharea_title_txt">設定觸控位置</string>
+    <string name="ss_strings_customization_settings_txt">[側面感應]自訂</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">自動旋轉</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">藍牙</string>
+    <string name="ss_strings_dashboard_desc_txt">列表視圖讓您快速更改或檢查您最常用設定的狀態。</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">超暗</string>
+    <string name="ss_strings_dashboard_flashlight_txt">電筒</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">流動數據</string>
+    <string name="ss_strings_dashboard_screenshot_txt">螢幕截圖</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">在橫條上向下輕拂：返回</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">在橫條上向上輕拂：開啟[應用程式啟動程式目錄]</string>
+    <string name="ss_strings_dashboard_txt">列表視圖</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"您要關閉側面感應嗎？
+
+您稍後可以在設定中再次開啟。"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">關閉</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">側面感應偵測到重複輕按兩下</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">使用[列表視圖]</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">當您想快速開啟或關閉網絡時，您可以向螢幕內側輕拂[側面感應]捲軸，以便輕鬆用單手顯示[列表視圖]。</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">您可以從設定中更改手勢功能指派。</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">[列表視圖]可用</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">您可以從設定中更改將哪些動作指派給哪些手勢。</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">您可以透過在螢幕邊緣的側面感應捲軸上執行手勢 (向螢幕內側輕拂/向上輕拂/向下輕拂)，來隨時存取目錄和便利功能。</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">側面感應捲軸可用</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"側面感應現在不可用。
+請啟用此設定，以便再次使用側面感應。"</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">您現在可以使用側面感應</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">若要使用此功能，請在下一個畫面上啟用「側面感應」 > 「在其他應用程式上面顯示」。</string>
+    <string name="ss_strings_do_not_show_again_txt">不再顯示</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">輕按兩下兩次目錄列，即可將快顯視窗放到最大，或將它還原至原始大小。</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">就算當捲軸已隱藏，您也可以從主屏幕上的捷徑 (例如[應用程式啟動程式]) 顯示目錄。</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">就算當捲軸已隱藏，您也可以從主屏幕上的捷徑 (例如[視窗管理員]) 顯示目錄。</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">使用[側面感應捲軸]</string>
+    <string name="ss_strings_enabled_app_summary_txt">您可以為每個應用程式選擇是否要顯示或隱藏[側面感應捲軸]</string>
+    <string name="ss_strings_enabled_app_title_txt">選擇使用[側面感應捲軸]的應用程式</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">請關閉快顯視窗並再試一次</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">觸控位置</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">手動</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">未選擇任何項目</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">啟動應用程式/捷徑</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">開啟[應用程式啟動程式目錄]</string>
+    <string name="ss_strings_gesture_category_general_txt">通用</string>
+    <string name="ss_strings_gesture_category_menu_txt">目錄</string>
+    <string name="ss_strings_gesture_category_other_txt">其他</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">捷徑</string>
+    <string name="ss_strings_gesture_dashboard_txt">開啟列表視圖</string>
+    <string name="ss_strings_gesture_double_tap_txt">輕按兩下</string>
+    <string name="ss_strings_gesture_dualdrive_txt">開啟多視窗模式切換</string>
+    <string name="ss_strings_gesture_flick_down_txt">向下輕拂</string>
+    <string name="ss_strings_gesture_flick_inside_txt">向螢幕內側輕拂</string>
+    <string name="ss_strings_gesture_flick_up_txt">向上輕拂</string>
+    <string name="ss_strings_gesture_home_txt">進入主屏幕</string>
+    <string name="ss_strings_gesture_last_used_app_txt">開啟上次使用應用程式</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">開啟[多視窗模式]目錄</string>
+    <string name="ss_strings_gesture_navigate_back_txt">返回上一個畫面</string>
+    <string name="ss_strings_gesture_none_txt">什麼都不做</string>
+    <string name="ss_strings_gesture_notification_panel_txt">開啟通知面板</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">啟用單手模式</string>
+    <string name="ss_strings_gesture_recent_apps_txt">開啟最近使用應用程式</string>
+    <string name="ss_strings_gesture_screenshot_txt">拍攝屏幕截圖</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">開啟側面感應目錄</string>
+    <string name="ss_strings_gesture_slide_down_txt">向下滑動</string>
+    <string name="ss_strings_gesture_slide_up_txt">向上滑動</string>
+    <string name="ss_strings_gesture_summary_txt">自訂可使用手勢啟用的實用功能。例如，您只需執行一個動作就可拍攝屏幕截圖或開啟應用程式。</string>
+    <string name="ss_strings_gesture_title_txt">手勢功能指派</string>
+    <string name="ss_strings_guidance_desc1_txt">透過在螢幕邊緣的[側面感應捲軸]上執行下列手勢來輕鬆存取實用功能。</string>
+    <string name="ss_strings_guidance_desc2_txt">- 向螢幕內側輕拂：開啟列表視圖</string>
+    <string name="ss_strings_guidance_desc3_txt">- 向上輕拂：開啟[應用程式啟動程式目錄]</string>
+    <string name="ss_strings_guidance_desc4_txt">- 向下輕拂：上一個畫面 (返回)</string>
+    <string name="ss_strings_guidance_desc5_txt">您可以從列表視圖快速更改或檢查您最常用設定的狀態。</string>
+    <string name="ss_strings_guidance_desc6_txt">[應用程式啟動程式目錄]讓您可以快速開啟應用程式，以及在主要畫面上的快顯視窗中顯示另一個應用程式。您可以開啟[多視窗模式目錄]，它可以分割畫面並同時顯示兩個應用程式。</string>
+    <string name="ss_strings_guidance_desc_txt">您可以透過在螢幕邊緣的[側面感應捲軸]上執行手勢來啟動應用程式，控制導覽列等等。</string>
+    <string name="ss_strings_guidance_entry_txt">輕按這裡深入了解側面感應</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">側面感應器令您能更加容易單手使用裝置。依預設，輕按兩下會顯示根據您裝置使用情形，預測要開啟的應用程式，向上滑動會切換至[多視窗模式]，而向下滑動會回到上一個畫面。</string>
+    <string name="ss_strings_guidance_txt">"螢幕側面的感應器讓您輕易單手使用裝置。輕按兩下即可顯示根據裝置用量預測的應用程式。
+
+上下滑動您的手指以返回上一個畫面。"</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">您可隨時在[設定]>[操作和視圖]>[多任務處理]使用指南中再次查閱此指南</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">您可隨時在[設定] > [外觀] > [多任務處理使用指南]中再次查閱此指南</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">查閱分割畫面及側面感應功能的說明</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">查閱分割畫面、快顯視窗及側面感應功能的說明</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">[多任務處理]使用指南</string>
+    <string name="ss_strings_guide_top_title_txt">[多任務處理]指南</string>
+    <string name="ss_strings_hpc_desc_txt">您可以直接從列表視圖控制耳機設定</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">您可直接從[側面感應目錄]控制耳機設定</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">新增耳機控制</string>
+    <string name="ss_strings_hpc_notification_content_txt">您可直接從[側面感應目錄]控制耳機設定</string>
+    <string name="ss_strings_hpc_notification_title_txt">輕鬆調整您的耳機設定</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">在下一個畫面開啟[側面感應]</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">新增</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">要在此新增耳機控制板嗎？</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">當有裝置邊緣被外殼蓋住等狀況時，這會啟用螢幕的側面感應作業</string>
+    <string name="ss_strings_inside_toucharea_title_txt">在螢幕內緣上作業</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">輕按此處以改善應用程式的預測準確度</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">允許存取地點資料，以改善顯示於側面感應目錄上應用程式的預測準確度</string>
+    <string name="ss_strings_intelligence_engine_title_txt">改善預測準確度</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">從通知啟動</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">在上鎖屏幕啟用側面感應</string>
+    <string name="ss_strings_lockscreen_txt">在上鎖螢幕上顯示側面感應目錄</string>
+    <string name="ss_strings_longtouch_timer_long_txt">慢</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">非常慢</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">預設</string>
+    <string name="ss_strings_longtouch_timer_short_txt">快</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">選擇較快的選項，以減少可移動捲軸或浮動圖示前需要長按的時間</string>
+    <string name="ss_strings_longtouch_timer_title_txt">滑動速度</string>
+    <string name="ss_strings_main_and_popup_tab_txt">主螢幕與快顯視窗</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"適合處理快速而短暫的工作。
+您可從通知啟動放到最大的快顯視窗，例如以下情況：
+1. 在主要畫面中使用瀏覽器時，您收到電子郵件通知。
+2. 您在快顯視窗中啟動電子郵件應用程式。
+3. 您閱讀及回覆該封電子郵件。
+4. 您關閉快顯視窗，主要畫面回復至原本狀態。
+
+*在步驟1裡，若您正在分割畫面中使用兩個應用程式 (例如影片及瀏覽器)，那當您在步驟4裡返回主要畫面時，這兩個應用程式的狀態將會保留。"</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">放到最大</string>
+    <string name="ss_strings_menu_all_apps_txt">所有應用程式</string>
+    <string name="ss_strings_menu_more_apps_txt">更多應用程式</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">多視窗模式</string>
+    <string name="ss_strings_menu_not_available_txt">暫時無法使用側面感應</string>
+    <string name="ss_strings_menu_notification_txt">通知</string>
+    <string name="ss_strings_menu_onehand_txt">單手模式</string>
+    <string name="ss_strings_menu_screenshot_txt">拍攝屏幕截圖</string>
+    <string name="ss_strings_menu_settings_txt">進階</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">輕觸縮到最小按鈕即可將快顯視窗縮到最小。在[最近執行應用程式]畫面中輕按快顯視窗，即可再次顯示該快顯視窗。</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">縮到最小</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">拖曳目錄列即可移動快顯視窗。</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">移動</string>
+    <string name="ss_strings_multi_window_add_pair_txt">新增配對</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">未選擇應用程式</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">下方</string>
+    <string name="ss_strings_multi_window_cancel_txt">結束多視窗模式</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">[多視窗模式目錄]中將顯示三組應用程式配對。您可以自行建立配對。若配對少於三組，[多視窗模式目錄]會根據您的應用程式使用，建議您尚未建立的配對。</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">您可以建立常用應用程式配對的捷徑。捷徑將顯示於[多視窗模式目錄]中。</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">配對設定</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">這是多視窗模式目錄的捷徑。由於此目錄是側面感應的其中一個功能，您必須在設定中啟用側面感應功能才能使用。</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">進入設定</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">多視窗模式</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9多視窗模式</string>
+    <string name="ss_strings_multi_window_done_txt">儲存</string>
+    <string name="ss_strings_multi_window_launcher_txt">多視窗模式</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9多視窗模式</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">更改</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">選擇應用程式</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">您可以將您喜愛的兩個應用程式設為一對，讓您只需輕按一次就可開啟兩者</string>
+    <string name="ss_strings_multi_window_menu_title_txt">多視窗模式目錄</string>
+    <string name="ss_strings_multi_window_not_available_txt">使用%s時，無法使用此功能</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">要從[多視窗模式目錄]刪除選取的配對嗎？</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">刪除配對</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">側面感應目錄</string>
+    <string name="ss_strings_multi_window_summary1_txt">您亦可分割畫面，以同時顯示兩個應用程式。首先選擇要分別顯示在螢幕上方及下方的應用程式。</string>
+    <string name="ss_strings_multi_window_summary2_txt">您也可以從[應用程式啟動程式目錄]切換至[多視窗模式目錄]。</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">選擇要顯示在下方視窗的應用程式</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">選擇要顯示在上方視窗的應用程式</string>
+    <string name="ss_strings_multi_window_swap_land_txt">切換視窗</string>
+    <string name="ss_strings_multi_window_swap_txt">切換視窗</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9多視窗模式</string>
+    <string name="ss_strings_multi_window_top_app_txt">上方</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">檢視[多任務處理]使用指南</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"您可分割畫面以同時顯示及控制兩個應用程式。
+例如您可在螢幕頂部觀看橫向影片，同時在底部翻閱完整大小的網頁，活用長螢幕的優勢。
+
+*部分應用程式或不支援分割畫面"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">關於分割畫面 (多視窗模式) 的更多資訊</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">活用長螢幕的優勢，同時顯示兩個應用程式</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">分割畫面 (多視窗模式)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"推薦的應用程式以類似應用程式啟動程式目錄的方式顯示，讓您可在分割畫面中快速啟動兩個應用程式。
+輕按目錄旁邊的對話盒，然後輕按某個應用程式圖示，您就可指定要在頂部及底部顯示的應用程式。"</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"推薦的應用程式以類似側面感應目錄的方式顯示，讓您可在分割畫面中快速啟動兩個應用程式。
+輕按目錄旁邊的對話盒，然後輕按某個應用程式圖示，您就可指定要在頂部及底部顯示的應用程式。"</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">關於側面感應及多視窗模式目錄的更多資訊</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">多視窗模式目錄</string>
+    <string name="ss_strings_mute_dialog_title_txt">隱藏[側面感應捲軸]</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"您可選擇是否要在某些應用程式中隱藏[側面感應捲軸]，以便更輕鬆地專注於該應用程式或瀏覽它。
+
+若要在使用某個應用程式時隱藏[側面感應]，請在下一個畫面的清單中關閉該應用程式的切換。"</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">您可以隨時在[設定] > [系統] > [手勢] > [側面感應] > [側面感應]自訂 > [選擇使用[側面感應捲軸]的應用程式] 中更改這些設定</string>
+    <string name="ss_strings_mute_title_txt">隱藏[側面感應]</string>
+    <string name="ss_strings_not_available_landscape_txt">若要在橫向模式中使用此功能，請先在縱向模式中啟動它</string>
+    <string name="ss_strings_notification_content_txt">輕按此處以深入瞭解</string>
+    <string name="ss_strings_notification_entry_txt">如何使用側面感應</string>
+    <string name="ss_strings_notification_title_txt">單手使用您的裝置</string>
+    <string name="ss_strings_onehand_not_available_txt">目前無法使用單手模式</string>
+    <string name="ss_strings_onehand_off_toast_txt">單手模式可透過在[螢幕]中將其開啟而使用</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">預設</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">慢</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">非常慢</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">調校輕按兩下速度</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">雙按速度</string>
+    <string name="ss_strings_parameter_slide_default_txt">預設</string>
+    <string name="ss_strings_parameter_slide_long_txt">長</string>
+    <string name="ss_strings_parameter_slide_short_txt">短</string>
+    <string name="ss_strings_parameter_slide_summary_txt">調校向上/下滑動的長度</string>
+    <string name="ss_strings_parameter_slide_title_txt">滑動長度</string>
+    <string name="ss_strings_parameter_summary_txt">調校滑行輸入法速度和滑動長度</string>
+    <string name="ss_strings_parameter_title_txt">敏感度</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">應用程式資訊</string>
+    <string name="ss_strings_permission_dialog_message1_txt">應用程式需要下列權限以執行此動作。</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">若要賦予權限，請進入[應用程式資訊]>[權限設定]。</string>
+    <string name="ss_strings_permission_dialog_title_txt">無法繼續</string>
+    <string name="ss_strings_permission_rationale_location_txt">控制藍牙功能</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">此畫面在Android 17中已更改。您可從[最近執行應用程式]畫面在快顯視窗中啟動應用程式。</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"您可在覆蓋於主要畫面上方的視窗中顯示及使用其他應用程式。
+結合分割畫面，您可同時顯示多個應用程式。
+快顯視窗能以放到最大或可重設大小的樣式啟動。
+
+*快顯視窗在部分應用程式中或不可用。
+*視乎主要畫面上的應用程式所設定的條件，快顯視窗或不可用。"</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">關於快顯視窗的更多資訊</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">您可在覆蓋於主要畫面上方的視窗中顯示及使用另一個應用程式</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">快顯視窗</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (未安裝)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">是否從側面感應目錄刪除選擇的應用程式？</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">刪除應用程式</string>
+    <string name="ss_strings_remove_txt">刪除</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">是否從%s目錄刪除選擇的外掛件？</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">刪除外掛件</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">拖曳四個角落的其中一個角落，即可為快顯視窗重設大小。</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">重設大小</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"根據您的裝置用量預測的首8個應用程式/捷徑會顯示在應用程式啟動程式目錄 (主畫面與快顯) 中。
+若您希望顯示您的首選應用程式/捷徑，您可以將它們手動新增至以下清單。項目的最大數量為12，但您也可以使用[建議]功能新增更多項目。"</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"根據您的裝置用量預測的首8個應用程式/捷徑會顯示在側面感應目錄中。
+若您希望顯示您的首選應用程式/捷徑，您可以將它們手動新增至以下清單。項目的最大數量為12，但您也可以使用[建議]功能新增更多項目。"</string>
+    <string name="ss_strings_select_app_description_txt">側面感應目錄會根據裝置用量自動顯示8個應用程式預測。您也可以自行選擇要顯示的應用程式。如果您選擇的應用程式少於8個，側面感應將會建議其餘的應用程式。</string>
+    <string name="ss_strings_select_app_txt">選擇要顯示的應用程式</string>
+    <string name="ss_strings_select_widget_description_txt">您可以新增或刪除側面感應目錄中顯示的外掛件，亦可以更改外掛件的次序。</string>
+    <string name="ss_strings_select_widget_txt">選擇外掛件</string>
+    <string name="ss_strings_settings_off_txt">關閉</string>
+    <string name="ss_strings_settings_on_txt">開啟</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">選擇要顯示在側面感應目錄中的捷徑</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">建議</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">這是側面感應目錄的捷徑。設定中的[側面感應]必須啟用才能使用捷徑。</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">側面感應</string>
+    <string name="ss_strings_side_sense_menu_header_txt">側面感應</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">自訂要顯示哪些為主視窗 (全屏幕) 而設的應用程式</string>
+    <string name="ss_strings_side_sense_menu_title_txt">側面感應目錄</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s無法與[多視窗模式]搭配使用</string>
+    <string name="ss_strings_side_sense_not_available_txt">現在無法使用此功能</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">輕按對話盒以選擇要啟動的應用程式</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">選擇要在快顯視窗啟動的應用程式</string>
+    <string name="ss_strings_side_sense_turned_off_txt">已關閉側面感應</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">向螢幕內側輕拂，或在螢幕側面的捲軸上向上/下輕拂，就可以存取目錄及功能。</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">就算您正在使用某個應用程式，您也可快速而輕鬆地用單手做出這些手勢，無需返回主屏幕。</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">您可以自訂指派給每個手勢的動作。</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">向螢幕內側輕拂，或在螢幕側面的捲軸上向上/下輕拂，就可以存取目錄及功能</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"在螢幕邊緣輕按兩下或向上/下滑動，就可存取目錄及功能。
+就算您正在使用某個應用程式，您也可快速而輕鬆地用單手做出這些手勢，無需返回主屏幕。
+
+- 輕按兩下：開啟側面感應目錄
+- 向上滑動：開啟多視窗模式目錄
+- 向下滑動：上一個畫面 (返回)
+您可以自訂指派給每個手勢的動作。"</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"在螢幕側面的捲軸上輕按兩下或向上/下滑動，就可存取目錄及功能。
+就算您正在使用某個應用程式，您也可快速而輕鬆地用單手做出這些手勢，無需返回主屏幕。
+
+- 輕按兩下：開啟側面感應目錄
+- 向上滑動：開啟多視窗模式目錄
+- 向下滑動：上一個畫面 (返回)
+您可自訂指派給每個手勢的動作。
+
+*按住並移動捲軸，就可更改捲軸的位置。此外，若您將捲軸移近畫面中央，捲軸就會變成圓形，您可隨意將它放到任何位置。您可使用上面的手勢與圓形互動，這些手勢仍然可以進行您已為其指派的同樣動作。"</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">查閱[側面感應]使用指南</string>
+    <string name="ss_strings_sidesense_guide_link_txt">關於側面感應的更多資訊</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">在螢幕邊緣輕按兩下或向上/下滑動，就可存取目錄及功能</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">在螢幕側面的捲軸上輕按兩下或向上/下滑動，就可存取目錄及功能</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">推薦的應用程式根據您的用量記錄而顯示，讓您可快速啟動應用程式。您也可以顯示通知以及開啟功能 (例如單手模式)。</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">推薦的應用程式根據您的用量記錄而顯示，讓您可快速啟動應用程式。</string>
+    <string name="ss_strings_sidesense_settings_link_txt">更改側面感應設定</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">您只需執行一個動作就可隨時存取目錄和便捷的功能</string>
+    <string name="ss_strings_subheader_custom_menus_txt">目錄自訂</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">視窗管理員 (目錄)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">目錄設定</string>
+    <string name="ss_strings_subheader_settings_txt">設定</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">[側面感應捲軸]設定</string>
+    <string name="ss_strings_subheader_txt">手勢</string>
+    <string name="ss_strings_toucharea_height_max_txt">長</string>
+    <string name="ss_strings_toucharea_height_min_txt">短</string>
+    <string name="ss_strings_toucharea_height_txt">長度</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">重設滑桿</string>
+    <string name="ss_strings_toucharea_summary_both_txt">於兩側使用</string>
+    <string name="ss_strings_toucharea_summary_left_txt">於左側使用</string>
+    <string name="ss_strings_toucharea_summary_right_txt">於右側使用</string>
+    <string name="ss_strings_toucharea_title_txt">啟用側面</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">高</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">低</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">調校表示[側面感應]觸控位置的快顯功能表透明度</string>
+    <string name="ss_strings_toucharea_transparency_txt">透明度</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">高</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">低</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">位置</string>
+    <string name="ss_strings_transform_popup_title_txt">快顯視窗</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">請以較慢的速度輕按兩下</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">請以較快的速度輕按兩下</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">在同一位置輕按兩次</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">請嘗試輕按兩下</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"在下一頁，您可以練習輕按兩下。
+在任何螢幕邊緣輕按兩下，即可開啟側面感應，讓您無須返回主屏幕便能夠切換應用程式等。"</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">輕按兩下</string>
+    <string name="ss_strings_tutorial_finish_button_txt">結束教學</string>
+    <string name="ss_strings_tutorial_finish_text_txt">您也可以在設定中更改輕按兩下的速度與滑動長度。</string>
+    <string name="ss_strings_tutorial_finish_title_txt">您已完成所有練習</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"您可以透過輕按兩下或沿著螢幕左側或右側滑動手指，來練習使用「側面感應」。
+注意：這是教學，而「側面感應」目錄和其他功能將不會啟動。"</string>
+    <string name="ss_strings_tutorial_learn_title_txt">立即嘗試使用側面感應</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">結束練習</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">請碰觸螢幕邊緣，而非裝置邊緣。</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">請碰觸較接近裝置邊緣的位置</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">若要再練習一次，請關閉螢幕並重新開啟。</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">成功！</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">下一堂課</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"您將看到「側面感應」偵測到您所碰觸的位置。
+使用螢幕邊緣。"</string>
+    <string name="ss_strings_tutorial_next_txt">下一頁</string>
+    <string name="ss_strings_tutorial_previous_txt">上一步</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">請在此練習中練習輕按兩下</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">請在此練習中練習向下滑動</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">請在此練習中練習向上滑動</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">請嘗試向下滑動</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"最後，嘗試向下滑動。
+這麼做可讓您使用側面感應輕鬆地返回上個畫面，甚至在您的手指無法接觸到返回按鈕時也可以。"</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">向下滑動</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">請以較大幅度滑動手指</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">請以放慢手指滑動的速度</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">請嘗試向上滑動</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"在下一頁，您可以練習向上滑動。
+此功能會顯示[多視窗模式]目錄，您可以在任何螢幕上使用[側面感應]開啟此目錄。"</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">向上滑動</string>
+    <string name="ss_strings_tutorial_start_txt">嘗試側面感應教學</string>
+    <string name="ss_strings_tutorial_try_now_txt">立即試按</string>
+    <string name="ss_strings_usage_guides_txt">您可以查看[側面感應]、分割畫面和快顯視窗的各項便利功能。</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">您可從應用程式啟動程式目錄以可重設大小的快顯視窗啟動應用程式。</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">從[應用程式啟動程式目錄]啟動</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">您可從遊戲增強器目錄啟動快顯視窗，以在玩遊戲時與朋友聊天或查看社交媒體內容。您將可用遊戲增強器的獨有功能。</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">從遊戲增強器啟動</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">當您在應用程式啟動程式目錄上選擇欄目時，多視窗模式目錄就會顯示，讓您只需輕按兩下，就可在分割畫面中快速啟動兩個應用程式。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">當您在螢幕邊緣向上滑動，多視窗模式目錄就會顯示，讓您只需輕按兩下，就可在分割畫面中快速啟動兩個應用程式。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">當您向上滑動側面感應捲軸，多視窗模式目錄就會顯示，讓您只需輕按兩下，就可在分割畫面中快速啟動兩個應用程式。</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">從多視窗模式目錄啟動分割畫面</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">您可輕易地從推薦的應用程式卡片為頂部及底部視窗選擇應用程式。顯示的應用程式根據您的用量記錄而為您推薦。</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">輕按位於[最近執行應用程式]畫面底部的[多視窗模式切換]圖示來顯示多視窗模式切換。</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"您可輕易地從推薦的應用程式卡片為頂部及底部視窗選擇應用程式。顯示的應用程式根據您的用量記錄而為您推薦。
+
+您可使用以下方法顯示[多視窗模式切換]：
+- 輕按位於[最近執行應用程式]畫面底部的[多視窗模式切換]圖示
+- 輕按位於分割畫面頂部及底部視窗之間的邊界，然後輕按顯示的[多視窗模式切換]圖示"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">從[多視窗模式切換]啟動分割畫面</string>
+    <string name="ss_strings_via_recents_guide_description_txt">您可在[最近執行應用程式]畫面指定要在可重設大小的快顯視窗啟動的應用程式。</string>
+    <string name="ss_strings_via_recents_guide_title_txt">從[最近執行應用程式]畫面啟動</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">您可從側面感應目錄以可重設大小的快顯視窗啟動應用程式。</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">從側面感應目錄啟動</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">您向上輕拂螢幕邊緣的[側面感應]捲軸後開啟的[應用程式啟動程式目錄]包含建議應用程式圖示的清單，讓您可以快速開啟應用程式。</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">當您想要在覆蓋於主要畫面上方的快顯視窗中使用應用程式時，您也可以從此處啟動它們。</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">應用程式啟動程式</string>
+    <string name="ss_strings_welcome_button_txt">開始</string>
+    <string name="ss_strings_welcome_intro_txt">請嘗試朝著螢幕方向向內輕拂捲軸</string>
+    <string name="ss_strings_welcome_introduction_txt">請輕按兩下螢幕側面的感應器</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"您可以分割螢幕，以同時檢視兩個應用程式。請選擇應用程式以在上方和下方顯示。
+您也可以使用螢幕邊緣的[側面感應]開啟[多視窗模式]的目錄。"</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"您可以分割螢幕並同時檢視兩個應用程式。請選擇要在上方與下方顯示的應用程式。
+將手指滑動到螢幕邊緣可開啟多視窗模式目錄。"</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">多視窗模式</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9多視窗模式</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"側面感應器令您能更加容易單手使用裝置。
+有許多操作方式，例如輕按兩下可以查看[側面感應]目錄、向下滑動回到上一個畫面，或向上滑動查看[多視窗模式]目錄。"</string>
+    <string name="ss_strings_welcome_summary_txt">"輕按兩下螢幕側面的感應器，以顯示根據裝置用量預測的應用程式。
+
+上下滑動您的手指以返回上一個畫面。"</string>
+    <string name="ss_strings_welcome_title_txt">側面感應</string>
+    <string name="ss_strings_window_manager_launcher_txt">視窗管理員</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s、%2$s</string>
+    <string name="v7_preference_off">關閉</string>
+    <string name="v7_preference_on">開啟</string>
+</resources>

@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Siirry etusivulle</string>
+    <string name="abc_action_bar_up_description">Siirry ylös</string>
+    <string name="abc_action_menu_overflow_description">Lisäasetukset</string>
+    <string name="abc_action_mode_done">Valmis</string>
+    <string name="abc_activity_chooser_view_see_all">Näytä kaikki</string>
+    <string name="abc_activitychooserview_choose_application">Valitse sovellus</string>
+    <string name="abc_capital_off">POIS PÄÄLTÄ</string>
+    <string name="abc_capital_on">PÄÄLLÄ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Vaihto+</string>
+    <string name="abc_menu_space_shortcut_label">välilyönti</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Valikko+</string>
+    <string name="abc_search_hint">Haku…</string>
+    <string name="abc_searchview_description_clear">Tyhjennä kysely</string>
+    <string name="abc_searchview_description_query">Hakukysely</string>
+    <string name="abc_searchview_description_search">Haku</string>
+    <string name="abc_searchview_description_submit">Lähetä kysely</string>
+    <string name="abc_searchview_description_voice">Puhehaku</string>
+    <string name="abc_shareactionprovider_share_with">Jaa…</string>
+    <string name="abc_shareactionprovider_share_with_application">Jaa: %s</string>
+    <string name="abc_toolbar_collapse_description">Tiivistä</string>
+    <string name="accessibility_work_profile_app_description">%s (työ)</string>
+    <string name="bottomsheet_action_collapse">Tiivistä</string>
+    <string name="bottomsheet_action_collapse_description">Tiivistä alapaneeli</string>
+    <string name="bottomsheet_action_expand">Laajenna</string>
+    <string name="bottomsheet_action_expand_description">Laajenna alapaneeli</string>
+    <string name="bottomsheet_action_expand_halfway">Laajenna puoliväliin</string>
+    <string name="bottomsheet_action_half_expand_description">Laajenna alapaneeli puoliksi</string>
+    <string name="bottomsheet_drag_handle_content_description">Vetokahva</string>
+    <string name="bottomsheet_state_collapsed">Tiivistetty</string>
+    <string name="bottomsheet_state_expanded">Laajennettu</string>
+    <string name="bottomsheet_state_half_expanded">Puoliksi laajennettu</string>
+    <string name="call_notification_answer_action">Vastaa</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Hylkää</string>
+    <string name="call_notification_hang_up_action">Lopeta puhelu</string>
+    <string name="call_notification_incoming_text">Saapuva puhelu</string>
+    <string name="call_notification_ongoing_text">Käynnissä oleva puhelu</string>
+    <string name="call_notification_screening_text">Seulotaan saapuvaa puhelua</string>
+    <string name="character_counter_content_description">%1$d/%2$d merkkiä kirjoitettu</string>
+    <string name="character_counter_overflowed_content_description">Merkkiraja ylitetty: %1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Tyhjennä teksti</string>
+    <string name="copy">Kopioi</string>
+    <string name="error_a11y_label">Virhe: ei kelpaa</string>
+    <string name="error_icon_content_description">Virhe</string>
+    <string name="expand_button_title">Lisäasetukset</string>
+    <string name="exposed_dropdown_menu_content_description">Näytä avattava valikko</string>
+    <string name="icon_content_description">Valintaikkunan kuvake</string>
+    <string name="item_view_role_description">Välilehti</string>
+    <string name="m3_loading_indicator_content_description">Ladataan</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Ylivuotovalikko</string>
+    <string name="material_clock_toggle_content_description">Valitse AP tai IP</string>
+    <string name="material_hour_24h_suffix">%1$s tuntia</string>
+    <string name="material_hour_selection">Valitse tunti</string>
+    <string name="material_hour_suffix">klo %1$s</string>
+    <string name="material_minute_selection">Valitse minuutit</string>
+    <string name="material_minute_suffix">%1$s minuuttia</string>
+    <string name="material_slider_range_end">Alueen loppu</string>
+    <string name="material_slider_range_start">Alueen alku</string>
+    <string name="material_slider_value">Arvo</string>
+    <string name="material_timepicker_am">ap</string>
+    <string name="material_timepicker_clock_mode_description">Vaihda ajan syöttämiseen kellotilassa.</string>
+    <string name="material_timepicker_hour">Tunnit</string>
+    <string name="material_timepicker_minute">Minuutti</string>
+    <string name="material_timepicker_pm">ip</string>
+    <string name="material_timepicker_select_time">Valitse aika</string>
+    <string name="material_timepicker_text_input_mode_description">Vaihda ajan syöttämiseen tekstitilassa.</string>
+    <string name="mtrl_badge_numberless_content_description">Uusi ilmoitus</string>
+    <string name="mtrl_checkbox_state_description_checked">Valittu</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Osittain valittu</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ei valittu</string>
+    <string name="mtrl_chip_close_icon_content_description">Poista %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Yli %1$d uutta ilmoitusta</string>
+    <string name="mtrl_picker_a11y_next_month">Vaihda seuraavaan kuukauteen</string>
+    <string name="mtrl_picker_a11y_prev_month">Vaihda edelliseen kuukauteen</string>
+    <string name="mtrl_picker_announce_current_range_selection">Alkamispäivän valinta: %1$s – päättymispäivän valinta: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Nykyinen valinta: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">–</string>
+    <string name="mtrl_picker_cancel">Peru</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Valitse päivämäärä</string>
+    <string name="mtrl_picker_date_header_unselected">Valittu päivämäärä</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Päättyy %1$s</string>
+    <string name="mtrl_picker_invalid_format">Virheellinen muoto</string>
+    <string name="mtrl_picker_invalid_format_example">Esimerkki: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Käytä muotoa %1$s</string>
+    <string name="mtrl_picker_invalid_range">Virheellinen alue</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Siirry kuluvaan vuoteen: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Siirry vuoteen %1$d</string>
+    <string name="mtrl_picker_out_of_range">Aikavälin ulkop.: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalenterinäkymä</string>
+    <string name="mtrl_picker_pane_title_year_view">Vuosinäkymä</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Alkamispäivä – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – päättymispäivä</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Valitse jakso</string>
+    <string name="mtrl_picker_range_header_unselected">Alkamispäivä – päättymispäivä</string>
+    <string name="mtrl_picker_save">Tallenna</string>
+    <string name="mtrl_picker_start_date_description">Alkaa %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Päivämäärä</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Päättymispäivä</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Alkamispäivä</string>
+    <string name="mtrl_picker_text_input_day_abbr">p</string>
+    <string name="mtrl_picker_text_input_month_abbr">k</string>
+    <string name="mtrl_picker_text_input_year_abbr">v</string>
+    <string name="mtrl_picker_today_description">Tänään: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Vaihda syöttötavaksi kalenteri</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Vaihda kalenterinäkymään</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Valitse syöttötavaksi teksti</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Vaihda vuosinäkymään</string>
+    <string name="mtrl_timepicker_cancel">Peru</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Ei asetettu</string>
+    <string name="password_toggle_content_description">Näytä salasana</string>
+    <string name="preference_copied">%1$s kopioitiin leikepöydälle.</string>
+    <string name="search_menu_title">Haku</string>
+    <string name="searchview_clear_text_content_description">Tyhjennä teksti</string>
+    <string name="searchview_navigation_content_description">Takaisin</string>
+    <string name="settingslib_dismiss_button_content_description">Ohita</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">tiivistetty</string>
+    <string name="settingslib_expressive_expanded_state_expanded">täysin laajennettu</string>
+    <string name="settingslib_expressive_text_collapse">Tiivistä</string>
+    <string name="settingslib_expressive_text_expand">Laajenna</string>
+    <string name="settingslib_spinner_item_not_selected">ei valittu</string>
+    <string name="settingslib_spinner_item_selected">valittu</string>
+    <string name="side_sheet_accessibility_pane_title">Sivupalkki</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">"Voit palata edelliseen näyttöön liu'uttamalla sormeasi"</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Tässä voit hienosäätää palkin sijaintia, kokoa ja läpinäkyvyyttä. Voit myös liikuttaa palkkia painamalla sitä pitkään.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Määritä Sivutunnistus-palkki</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Käytä valikoita tai toimintoja sivutunnistuspalkin kautta. Oletusarvoisesti kaksoisnapautus näyttää sivutunnistusvalikon, liu’uttaminen ylös näyttää moni-ikkunaisen valikon ja liu’uttaminen alas palauttaa sinut edelliseen näyttöön. 
+Voit napauttaa palkkia pitkään ja vetää sitä ylös- tai alaspäin tai siirtää sen haluamaasi kohtaan näytöllä."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Voit käyttää hyödyllisiä toimintoja helposti seuraavilla näytön reunassa olevassa Sivutunnistuspalkissa tehtävillä eleillä.
+– Kaksoisnapautus: avaa Sivutunnistusvalikon
+– Liu’uta ylöspäin: avaa Moni-ikkunatilan valikon
+– Liu’uta alaspäin: edellinen näyttö (palaa takaisin)
+
+Sivutunnistusvalikon avulla voit avata sovelluksia nopeasti ja näyttää toisen sovelluksen päänäytön päällä olevassa ponnahdusikkunassa.
+Voit jakaa näytön ja näyttää samanaikaisesti kaksi sovellusta vain yhdellä tai kahdella Moni-ikkunatilan valikon napautuksella."</string>
+    <string name="ss_sl_strings_guidance_txt">"Näytön sivussa olevan Sivutunnistus-palkin avulla voit käyttää laitettasi helposti yhdellä kädellä. Kaksoisnapauttamalla sitä näet laitteesi käytön perusteella ennustetut sovellukset.
+
+Voit palata edelliseen näyttöön liu'uttamalla sormeasi Sivutunnistus-palkilla."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Piilota palkki ja poista Sivutunnistus käytöstä. Näin vältät odottamattomat toiminnot käyttäessäsi kosketusnäyttöä.</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Poista käytöstä väliaikaisesti</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Eleet]
+Voit määrittää toimintoja mille tahansa kolmesta sivutunnistuseleestä (kaksoisnapautus sekä ylös- ja alaspäin liu'utus). Jos haluat muokata näitä, siirry asetuksiin.
+
+[Moni-ikkunatila]
+Tässä uudessa valikossa voit valita kaksi sovellusta, jotka näytetään jaetussa näytössä. Voit määrittää tämän toiminnon sivutunnistuseleelle tai lisätä sen pikakomennon aloitusnäyttöön."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Eleet]
+Voit määrittää toimintoja mille tahansa kolmesta sivutunnistuseleestä (kaksoisnapautus sekä ylös- ja alaspäin liu'utus). Jos haluat muokata näitä, siirry asetuksiin.
+
+[21:9-moni-ikkunatila]
+Tässä uudessa valikossa voit valita kaksi sovellusta, jotka näytetään jaetussa näytössä. Voit määrittää tämän toiminnon sivutunnistuseleelle tai lisätä sen pikakomennon aloitusnäyttöön."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Uusia sivutunnistustoimintoja</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Näet lisätiedot napauttamalla tätä</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Uusia toimintoja lisätty</string>
+    <string name="ss_sl_strings_parameter_title_txt">Eleherkkyys</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Pitkä</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Lyhyt</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Pituus</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Nollaa liukusäätimet</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Näytä Sivutunnistus-palkki</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Suuri</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Pieni</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Läpinäkyvyys</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Suuri</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Pieni</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Voit säätää kosketuskohtaohjainta napauttamalla sitä pitkään ja vetämällä sitä sitten ylös- tai alaspäin tai siirtämällä sen haluamaasi kohtaan näytöllä.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Sijainti</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Laaja</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Kapea</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Leveys</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Kokeile kaksoisnapauttaa tätä palkkia</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Voit näyttää kaksi sovellusta kerralla jakamalla näytön. Valitse sovellukset, jotka haluat näyttää näytön ylä- ja alaosassa.
+Voit avata valikon moni-ikkunatilassa näytön reunan Sivutunnistus-palkin avulla."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Voit näyttää kaksi sovellusta samanaikaisesti jakamalla näytön. Valitse sovellukset, jotka haluat näyttää näytön ylä- ja alaosassa. 
+Avaa moni-ikkunainen valikko liu'uttamalla sormeasi ylöspäin Sivutunnistus-palkilla."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Voit käyttää hyödyllisiä toimintoja helposti kaksoisnapauttamalla näytön reunalla olevaa Sivutunnistuspalkkia tai liu’uttamalla sitä ylös/alas.
+
+Sivutunnistusvalikossa, joka avautuu palkin kaksoisnapautuksella, on luettelo suositeltujen sovellusten kuvakkeista sovellusten nopeaa avausta varten."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Näet käytön perusteella ennustetut sovellukset kaksoisnapauttamalla Sivutunnistus-palkkia näytön sivussa.
+
+Voit palata edelliseen näyttöön liu'uttamalla sormeasi Sivutunnistus-palkilla."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Tämä on moni-ikkunatilan alaosa. Nyt voit valita moni-ikkunatilan alaosassa näytettävän sovelluksen.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Tämä on moni-ikkunatilan yläosa. Nyt voit valita moni-ikkunatilan yläosassa näytettävän sovelluksen.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktivoi sivu</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Valitse sovellus/pikakomento</string>
+    <string name="ss_strings_add_app_txt">Lisää sovellus</string>
+    <string name="ss_strings_add_widget_txt">Lisää lisäohjelma</string>
+    <string name="ss_strings_already_launched_toast">Sovellus on jo auki</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Tälle eleelle ei ole määritetty sovellusta/pikatoimintoa.
+
+Valitse seuraavassa näytössä tälle eleelle määritettävä sovellus/pikatoiminto."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Sovellus/pikakomento ei ole käytettävissä</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Sovellusten käynnistysaluevalikko</string>
+    <string name="ss_strings_app_launcher_menu_txt">Sovellusten käynnistysaluevalikko</string>
+    <string name="ss_strings_app_launcher_txt">Sovellusten käynn.alue</string>
+    <string name="ss_strings_app_name_txt">Sivutunnistus</string>
+    <string name="ss_strings_app_not_available_txt">Tämä sovellus ei ole käytettävissä</string>
+    <string name="ss_strings_assist_entry_txt">Tehosta Xperia-käyttöä napauttamalla tätä</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automaattinen</string>
+    <string name="ss_strings_back_operation_summary_txt">"Palaa edelliseen ruutuun liu'uttamalla sormeasi tunnistimella näytön sivussa"</string>
+    <string name="ss_strings_back_operation_title_txt">Siirry takaisin</string>
+    <string name="ss_strings_button_activate_txt">Ota käyttöön</string>
+    <string name="ss_strings_button_later_txt">Myöhemmin</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Sivutunnistus tunnistaa automaattisesti käyttäjän koskemat kohdat.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Määritä kohta, jossa Sivutunnistus-toiminto toimii, ja kosketuksen tunnistus</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Määritä kosketuskohta</string>
+    <string name="ss_strings_customization_settings_txt">Sivutunnistuksen mukauttaminen</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Automaattinen kääntö</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Koontinäytön kautta voit nopeasti muuttaa tai tarkistaa eniten käyttämiäsi asetuksia.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Erittäin himmeä</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Taskulamppu</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobiilidata</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Kuvakaappaus</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Sipaise palkissa alaspäin: palaa</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Sipaise ylöspäin: avaa Sov. käyn.aluevalikko</string>
+    <string name="ss_strings_dashboard_txt">Koontinäyttö</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Haluatko poistaa sivutunnistuksen käytöstä?
+
+Voit ottaa sen uudelleen käyttöön asetuksissa myöhemmin."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Poista käytöstä</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sivutunnistus tunnisti toistuvia kaksoisnapautuksia</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Käytä koontinäyttöä</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Kun haluat kytkeä verkon nopeasti päälle tai pois päältä, voit sipaista Sivutunnistuspalkkia sisäänpäin näyttöä kohti saadaksesi koontinäytön helposti esille yhdellä kädellä.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Voit muuttaa eletoimintojen määrityksiä asetuksista.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Koontinäyttö on käytettävissä</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Voit muokata eleisiin määritettyjä toimintoja asetuksista.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Pääset valikoihin ja käteviin toimintoihin milloin tahansa yhdellä toiminnolla käyttämällä eleitä (sipaise keskelle/ylöspäin/alaspäin) näytön reunassa olevassa Sivutunnistuspalkissa.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Sivutunnistuspalkki käytettävissä</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sivutunnistus ei ole tällä hetkellä käytettävissä.
+Ota tämä asetus käyttöön käyttääksesi taas Sivutunnistusta."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Voit nyt käyttää Sivutunnistusta</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Käytä toimintoa ottamalla käyttöön ”Sivutunnistus” > ”Näkyminen muiden päällä” seuraavassa näytössä.</string>
+    <string name="ss_strings_do_not_show_again_txt">Älä näytä uudelleen</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Suurenna ponnahdusikkuna tai palauta se alkuperäiseen kokoonsa kaksoisnapauttamalla valikkopalkkia.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Voit näyttää valikon aloitusnäytön pikakomennoilla, kuten Sovellusten käynnistysalueelta, vaikka palkki olisi piilotettu.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Voit näyttää valikon aloitusnäytön pikakomennoilla, kuten Ikkunanhallinnasta, vaikka palkki olisi piilotettu.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Käytä Sivutunnistuspalkkia</string>
+    <string name="ss_strings_enabled_app_summary_txt">Voit valita sovelluskohtaisesti, näytetäänkö vai piilotetaanko Sivutunnistuspalkki</string>
+    <string name="ss_strings_enabled_app_title_txt">Valitse Sivutunnistuspalkin sovellukset</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Sulje ponnahdusikkuna ja yritä uudelleen</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Kosketuskohta</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manuaalinen</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Mitään ei ole valittu</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Käynnistä sovellus/pikakomento</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Avaa Sovellusten käynnistysaluevalikko</string>
+    <string name="ss_strings_gesture_category_general_txt">Yleiset</string>
+    <string name="ss_strings_gesture_category_menu_txt">Valikko</string>
+    <string name="ss_strings_gesture_category_other_txt">Muu</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Pikakomento</string>
+    <string name="ss_strings_gesture_dashboard_txt">Avaa koontinäyttö</string>
+    <string name="ss_strings_gesture_double_tap_txt">Kaksoisnapauttaa</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Avaa moni-ikkunatilan kytkin</string>
+    <string name="ss_strings_gesture_flick_down_txt">Sipaise alaspäin</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Sipaise keskelle</string>
+    <string name="ss_strings_gesture_flick_up_txt">Sipaise ylöspäin</string>
+    <string name="ss_strings_gesture_home_txt">Siirry aloitusnäyttöön</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Avaa viimeksi käytetty sovellus</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Avaa moni-ikkunavalikko</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Palaa edelliseen näyttöön</string>
+    <string name="ss_strings_gesture_none_txt">Älä tee mitään</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Avaa ilmoituspaneeli</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Ota yhden käden tila käyttöön</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Avaa viimeksi käytetyt sovellukset</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ota kuvakaappaus</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Avaa Sivutunnistus-valikko</string>
+    <string name="ss_strings_gesture_slide_down_txt">"Liu'uta alas"</string>
+    <string name="ss_strings_gesture_slide_up_txt">"Liu'uta ylös"</string>
+    <string name="ss_strings_gesture_summary_txt">Mukauta hyödyllisiä eleillä aktivoitavia toimintoja. Ota esimerkiksi kuvakaappauksia tai avaa sovelluksia yhdellä eleellä.</string>
+    <string name="ss_strings_gesture_title_txt">Eletoimintojen määritys</string>
+    <string name="ss_strings_guidance_desc1_txt">Voit käyttää hyödyllisiä toimintoja helposti seuraavilla näytön reunassa olevassa Sivutunnistuspalkissa tehtävillä eleillä.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Sipaise keskelle: avaa Koontinäyttö</string>
+    <string name="ss_strings_guidance_desc3_txt">- Sipaise ylöspäin: avaa Sovellusten käynnistysaluevalikko</string>
+    <string name="ss_strings_guidance_desc4_txt">- Sipaise alaspäin: edellinen näyttö (palaa takaisin)</string>
+    <string name="ss_strings_guidance_desc5_txt">Koontinäytön kautta voit nopeasti muuttaa tai tarkistaa eniten käyttämiesi asetusten tilan.</string>
+    <string name="ss_strings_guidance_desc6_txt">Sovellusten käynnistysaluevalikon avulla voit avata sovelluksia nopeasti ja näyttää toisen sovelluksen päänäytön päällä olevassa ponnahdusikkunassa. Voit avata Moni-ikkunatilan valikon, joka jakaa näytön ja näyttää samanaikaisesti kaksi sovellusta.</string>
+    <string name="ss_strings_guidance_desc_txt">Voit käynnistää sovelluksia, ohjata siirtymispalkkia ja tehdä muuta eleillä näytön reunassa Sivutunnistuspalkilla.</string>
+    <string name="ss_strings_guidance_entry_txt">Saat sivutunnistuksesta napauttamalla tätä</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">"Näytön reunan tunnistimien avulla voit käyttää laitetta helposti yhdellä kädellä. Oletusarvoisesti kaksoisnapautus näyttää laitteen käyttösi perusteella ennustettuja sovelluksia, liu'uttaminen alas siirtää sinut moni-ikkunatilaan ja liu'uttaminen alas palauttaa sinut edelliseen näyttöön."</string>
+    <string name="ss_strings_guidance_txt">"Näytön sivuilla olevien tunnistimien avulla voit käyttää laitettasi helposti yhdellä kädellä. Näet laitteesi käytön perusteella ennustetut sovellukset kaksoisnapauttamalla tunnistinta näytön sivulla.
+
+Voit palata edelliseen näyttöön liu'uttamalla sormeasi ylös- tai alaspäin."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Voit avata tämän oppaan myöhemmin uudelleen kohdasta Asetukset > Käyttö ja näkymä > Monisuorittamisen käyttöoppaat</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Voit avata tämän oppaan myöhemmin uudelleen kohdasta Asetukset > Ulkoasu > Monisuorittamisen käyttöoppaat</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Katso jaettu näyttö- ja Sivutunnistus-toimintojen selitykset</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Katso jaettu näyttö-, ponnahdusikkuna- ja Sivutunnistus-toimintojen selitykset</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Monisuorittamisen käyttöoppaat</string>
+    <string name="ss_strings_guide_top_title_txt">Monisuorittamisoppaat</string>
+    <string name="ss_strings_hpc_desc_txt">Voit hallita kuulokeasetuksia suoraan Koontinäytöstä</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Voit hallita kuulokeasetuksia suoraan sivutunnistusvalikosta</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Lisää kuulokkeiden ohjaimet</string>
+    <string name="ss_strings_hpc_notification_content_txt">Voit hallita kuulokeasetuksia suoraan sivutunnistusvalikosta</string>
+    <string name="ss_strings_hpc_notification_title_txt">Säädä kuulokeasetuksia helposti</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Ota sivutunnistus käyttöön seuraavassa näytössä</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">LISÄÄ</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Lisätäänkö kuulokkeiden ohjauspaneeli tähän?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Tämä mahdollistaa sivutunnistuksen käytön näytöllä silloin, kun kotelo peittää näytön reunan.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Käytä näytön sisäreunassa</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Paranna tarkkuutta napauttamalla tätä</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Salli sijaintitietojen käyttö Sivutunnistus-valikossa näytettävien ennustettujen sovellusten ennustustarkkuuden parantamiseksi</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Paranna ennustetarkkuutta</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Käynnistä ilmoituksista</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Ota sivutunnistus käyttöön lukitusnäytössä</string>
+    <string name="ss_strings_lockscreen_txt">Näytä Sivutunnistus-valikko lukitusnäytössä</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Hidas</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Erittäin hidas</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Oletus</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Nopea</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Valitse nopeampi vaihtoehto vähentääksesi kosketusaikaa, jonka jälkeen palkkia tai irrallista kuvaketta voi liikuttaa</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Liu’utusnopeus</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Pää- ja ponnahdusikkuna</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Sopii nopeisiin, väliaikaisiin toimiin.
+Voit käynnistää täysikokoisen ponnahdusikkunan ilmoituksesta seuraavan esimerkin mukaisesti:
+1. Saat sähköposti-ilmoituksen käyttäessäsi selainta päänäytössä.
+2. Käynnistät sähköpostisovelluksen ponnahdusikkunassa.
+3. Luet sähköpostin ja vastaat siihen.
+4. Suljet ponnahdusikkunan, jolloin päänäyttö palautuu edelliseen tilaan.
+
+*Jos käytät vaiheessa 1 kahta sovellusta jaetussa näytössä, kuten videota ja selainta, sovellusten tila palautetaan, kun palaat päänäyttöön vaiheessa 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Suurenna</string>
+    <string name="ss_strings_menu_all_apps_txt">Kaikki sovellukset</string>
+    <string name="ss_strings_menu_more_apps_txt">Lisää sovelluksia</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Moni-ikkunatila</string>
+    <string name="ss_strings_menu_not_available_txt">Sivutunnistusvalikko ei ole käytettävissä juuri nyt</string>
+    <string name="ss_strings_menu_notification_txt">Ilmoitus</string>
+    <string name="ss_strings_menu_onehand_txt">Yhden käden tila</string>
+    <string name="ss_strings_menu_screenshot_txt">Kuvakaappaus</string>
+    <string name="ss_strings_menu_settings_txt">Lisäasetukset</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Pienennä ponnahdusikkuna napauttamalla pienennyspainiketta. Näytä ponnahdusikkuna uudelleen napauttamalla sitä Viimeisimmät sovellukset -näytössä.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Pienennä</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Siirrä ponnahdusikkunaa vetämällä valikkopainiketta.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Siirrä</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Lisää sovelluspari</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Ei valittua sovellusta</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Alempi</string>
+    <string name="ss_strings_multi_window_cancel_txt">Sulje moni-ikkuna</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Moni-ikkunaisessa valikossa näytetään kolme sovellusparia. Voit luoda nämä parit itse. Jos et luo kolmea paria itse, sinulle näytetään kuitenkin kolme sovellusparia. Parit, joita et luo itse, ovat suosituksia moni-ikkunakäyttöön sovelluskäyttösi perusteella.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Voit luoda pikakomentoja sovelluspareille, joita käytät usein. Ne näytetään moni-ikkunaisessa valikossa.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Pariasetukset</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Tämä on moni-ikkunaisen valikon pikakomento. Koska tämä valikko on yksi sivutunnistustoiminnoista, sivutunnistuksen täytyy olla käytössä asetuksissa, jos haluat käyttää tätä valikkoa.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Siirry asetuksiin</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Moni-ikkunatila</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 – moni-ikkunatila</string>
+    <string name="ss_strings_multi_window_done_txt">Tallenna</string>
+    <string name="ss_strings_multi_window_launcher_txt">Moni-ikkunatila</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9-moni-ikkunatila</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Muuta</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Valitse sovellus</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Voit määrittää kaksi suosikkisovellustasi pariksi, jolloin ne molemmat avautuvat yhdellä napautuksella</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Moni-ikkunainen valikko</string>
+    <string name="ss_strings_multi_window_not_available_txt">Tätä toimintoa ei voi käyttää, kun %s on käytössä</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Poistetaanko valitut sovellusparit moni-ikkunaisesta valikosta?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Poista sovelluspari</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Sivutunnistus-valikko</string>
+    <string name="ss_strings_multi_window_summary1_txt">Voit näyttää kaksi sovellusta samanaikaisesti jakamalla näytön. Valitse sovellukset, jotka haluat näyttää näytön ylä- ja alaosassa.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Voit myös vaihtaa Moni-ikkunatilan valikkoon Sovellusten käynnistysaluevalikosta.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Valitse alaikkunassa näytettävä sovellus</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Valitse yläikkunassa näytettävä sovellus</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Vaihda ikkunoita</string>
+    <string name="ss_strings_multi_window_swap_txt">Vaihda ikkunoita</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9-moni-ikkunatila</string>
+    <string name="ss_strings_multi_window_top_app_txt">Ylempi</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Näytä Monisuorittamisen käyttöoppaat</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Voit jakaa näytön kahden sovelluksen samanaikaista näyttämistä ja hallitsemista varten.
+Voit hyödyntää pitkän näytön esimerkiksi katselemalla vaakasuuntaista videota yläosassa ja selailemalla samalla täysikokoista verkkosivua alaosassa.
+
+*Kaikki sovellukset eivät välttämättä tue jaettua näyttöä"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Lisätietoa jaetusta näytöstä (Moni-ikkunatila)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Hyödynnä pitkä näyttö avaamalla siihen kaksi sovellusta samaan aikaan</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Jaettu näyttö (Moni-ikkunatila)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Suositeltavat sovellukset näytetään Sovellusten käynnistysaluevalikon kaltaisesti, jotta voit käynnistää nopeasti kaksi sovellusta jaetussa näytössä.
+Voit valita ylä- ja alaosassa näytettävät sovellukset napauttamalla valikon vieressä olevaa ruutua ja sitten sovelluskuvaketta."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Suositeltavat sovellukset näytetään Sivutunnistusvalikon kaltaisesti, jotta voit käynnistää nopeasti kaksi sovellusta jaetussa näytössä.
+Voit valita ylä- ja alaosassa näytettävät sovellukset napauttamalla valikon vieressä olevaa ruutua ja sitten sovelluskuvaketta."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Lisätietoa Sivutunnistuksesta ja Moni-ikkunatilan valikosta</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Moni-ikkunatilan valikko</string>
+    <string name="ss_strings_mute_dialog_title_txt">Mykistä Sivutunnistuspalkki</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Voit valita, piilotetaanko Sivutunnistuspalkki tietyissä sovelluksissa, jotta sovellukseen keskittyminen tai navigointi olisi helpompaa.
+
+Jos haluat piilottaa Sivutunnistuksen sovellusta käytettäessä, kytke kyseisen sovelluksen kytkin pois päältä seuraavan näytön luettelossa."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Voit muuttaa näitä asetuksia koska tahansa kohdassa Asetukset > Järjestelmä > Eleet >Sivutunnistus > Sivutunnistuksen mukauttaminen > Valitse Sivutunnistuspalkin sovellukset</string>
+    <string name="ss_strings_mute_title_txt">Mykistä Sivutunn.</string>
+    <string name="ss_strings_not_available_landscape_txt">Jos haluat käyttää toimintoa vaakatilassa, käynnistä se ensin pystytilassa</string>
+    <string name="ss_strings_notification_content_txt">Saat lisätietoja napauttamalla tätä</string>
+    <string name="ss_strings_notification_entry_txt">Sivutunnistuksen käyttöohjeet</string>
+    <string name="ss_strings_notification_title_txt">Käytä laitetta yhdellä kädellä</string>
+    <string name="ss_strings_onehand_not_available_txt">Yhden käden tila ei ole käytettävissä juuri nyt</string>
+    <string name="ss_strings_onehand_off_toast_txt">Yhden käden tilaa voidaan käyttää, kun se otetaan käyttöön Näyttö-valikossa</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Oletus</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Hidas</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Erittäin hidas</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Muokkaa kaksoisnapautusnopeutta</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Kaksoisnapautuksen nopeus</string>
+    <string name="ss_strings_parameter_slide_default_txt">Oletus</string>
+    <string name="ss_strings_parameter_slide_long_txt">Pitkä</string>
+    <string name="ss_strings_parameter_slide_short_txt">Lyhyt</string>
+    <string name="ss_strings_parameter_slide_summary_txt">"Säädä ylös- tai alaspäin liu'utuksen pituutta"</string>
+    <string name="ss_strings_parameter_slide_title_txt">"Liu'utuksen pituus"</string>
+    <string name="ss_strings_parameter_summary_txt">Muokkaa elesyötön nopeutta ja liu’utuksen pituutta</string>
+    <string name="ss_strings_parameter_title_txt">Herkkyys</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Sovelluksen tiedot</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Sovellus edellyttää seuraavia oikeuksia toiminnon suorittamiseksi.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Jos haluat myöntää oikeudet, valitse Sovelluksen tiedot > Käyttöoikeudet.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Jatkaminen ei onnistu</string>
+    <string name="ss_strings_permission_rationale_location_txt">Bluetooth-toimintojen hallinta</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Tämä näyttö on muuttunut Android 17:ssa. Voit käynnistää Viimeisimmät sovellukset -näytössä olevan sovelluksen käynnistymään ponnahdusikkunasta.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Voit näyttää muita sovelluksia ja käyttää niitä päänäytön päällä näkyvässä ikkunassa.
+Yhdistämällä jaettuun näyttöön voit näyttää useita sovelluksia samanaikaisesti.
+Ponnahdusikkuna voidaan käynnistää joko täysikokoisena tai säädettävänä.
+
+*Kaikki sovellukset eivät välttämättä tue ponnahdusikkunaa.
+*Ponnahdusikkuna ei ole välttämättä käytettävissä päänäytön sovellusten asettamista ehdoista johtuen."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Lisätietoa ponnahdusikkunoista</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Voit näyttää toisen sovelluksen ja käyttää sitä päänäytön päällä näkyvässä ikkunassa</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Ponnahdusikkuna</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ei asennettu)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Poistetaanko valitut sovellukset Sivutunnistus-valikosta?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Poista sovelluksia</string>
+    <string name="ss_strings_remove_txt">Poista</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Poistetaanko valitut lisäohjelmat %s-valikosta?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Poista lisäohjelmat</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Muuta ponnahdusikkunan kokoa vetämällä yhtä neljästä kulmasta.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Muuta kokoa</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Laitteesi käytön perusteella 8 suosituinta sovellusta/pikakomentoa näytetään Sovellusten käynnistysalueella (pää- ja ponnahdusikkuna).
+Jos haluat näyttää tietyt sovellukset/pikakomennot, voit lisätä ne alla olevaan luetteloon manuaalisesti. Kohteiden enimmäismäärä on 12, mutta useampia kohteita voidaan lisätä Suositukset-toiminnolla."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Laitteesi käytön perusteella 8 suosituinta sovellusta/pikakomentoa näytetään Sivutunnistus-valikossa.
+Jos haluat näyttää tietyt sovellukset/pikakomennot, voit lisätä ne alla olevaan luetteloon manuaalisesti. Kohteiden enimmäismäärä on 12, mutta useampia kohteita voidaan lisätä Suositukset-toiminnolla."</string>
+    <string name="ss_strings_select_app_description_txt">Sivutunnistus-valikossa näytetään automaattisesti kahdeksan ennustettua sovellusta laitteesi käytön perusteella. Voit myös valita haluamasi sovellukset. Jos valitset alle kahdeksan sovellusta, Sivutunnistus ehdottaa loput.</string>
+    <string name="ss_strings_select_app_txt">Valitse näytettävät sovellukset</string>
+    <string name="ss_strings_select_widget_description_txt">Voit lisätä ja poistaa Sivutunnistus-valikossa näytettäviä lisäohjelmia. Voit myös muokata niiden järjestystä.</string>
+    <string name="ss_strings_select_widget_txt">Valitse lisäohjelmat</string>
+    <string name="ss_strings_settings_off_txt">Ei käytössä</string>
+    <string name="ss_strings_settings_on_txt">Käytössä</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Valitse Sivutunnistus-valikossa näytettävät pikakomennot</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Suositukset</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Tämä on Sivutunnistus-valikon pikakomento. Jos haluat käyttää sivutunnistusta, sen täytyy olla käytössä asetuksissa.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sivutunnistus</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sivutunnistus</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Mukauta, mitkä sovellukset näytetään pääikkunaa (koko näyttö) varten</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Sivutunnistus-valikko</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s: käyttö ei onnistu moni-ikkunatilassa</string>
+    <string name="ss_strings_side_sense_not_available_txt">Tätä toimintoa ei voi käyttää nyt</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Valitse sovellus napauttamalla ruutua</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Avaa ponnahdusikkunan sovellus</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sivutunnistus on poistettu käytöstä</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Käytä valikkoja ja toimintoja sipaisemalla keskelle tai ylös- tai alaspäin näytön sivussa olevassa palkissa.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Voit käyttää näitä eleitä yhdellä kädellä nopeasti ja helposti jopa sovellusta käyttäessäsi ilman, että sinun on palattava aloitusnäyttöön.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Voit muokata kunkin eleen määritettyä toimintoa.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Käytä valikkoja ja toimintoja sipaisemalla keskelle tai ylös- tai alaspäin näytön sivussa olevassa palkissa</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Käytä valikkoja ja toimintoja kaksoisnapauttamalla tai liu’uttamalla ylös tai alas näytön reunassa.
+Voit käyttää näitä eleitä yhdellä kädellä nopeasti ja helposti jopa sovellusta käyttäessäsi ilman, että sinun on palattava aloitusnäyttöön.
+
+– Kaksoisnapautus: avaa Sivutunnistus-valikon
+– Liu’uta ylöspäin: avaa Moni-ikkunatilan valikon
+– Liu’uta alaspäin: edellinen näyttö (palaa takaisin)
+Voit mukauttaa kullekin eleelle määritetyn toiminnon."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Käytä valikkoja ja toimintoja kaksoisnapauttamalla näytön sivussa olevaa palkkia tai liu’uttamalla sitä ylös tai alas.
+Voit käyttää näitä eleitä yhdellä kädellä nopeasti ja helposti jopa sovellusta käyttäessäsi ilman, että sinun on palattava aloitusnäyttöön.
+
+– Kaksoisnapautus: avaa Sivutunnistus-valikon
+– Liu’uta ylöspäin: avaa Moni-ikkunatilan valikon
+– Liu’uta alaspäin: edellinen näyttö (palaa takaisin)
+Voit muokata kunkin eleen määritettyä toimintoa.
+
+*Vaihda palkin sijaintia pitämällä sitä painettuna ja siirtämällä sitä. Jos sen sijaan siirrät palkkia kohti näytön keskiosaa, se muuttuu ympyräksi, jonka voi sijoittaa mihin kohtaan vain. Voit käyttää ympyrää edellä kuvatuilla eleillä, joissa on edelleen niihin määrittämäsi toiminnot."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Katso Sivutunnistuksen käyttöopas</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Lisätietoa Sivutunnistuksesta</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Käytä valikkoja ja toimintoja kaksoisnapauttamalla tai liu’uttamalla ylös tai alas näytön reunassa</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Käytä valikkoja ja toimintoja kaksoisnapauttamalla näytön sivussa olevaa palkkia tai liu’uttamalla sitä ylös tai alas</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Suositellut sovellukset näytetään käyttöhistoriasi perusteella, jotta voit käynnistää sovelluksen nopeasti. Voit myös näyttää ilmoituksia ja avata yhden käden tilan kaltaisia ominaisuuksia.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Suositellut sovellukset näytetään käyttöhistoriasi perusteella, jotta voit käynnistää sovelluksen nopeasti.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Muuta Sivutunnistus-asetuksia</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Voit käyttää valikkoja ja käteviä toimintoja milloin tahansa yhdellä toiminnolla</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Valikon mukauttaminen</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Ikkunanhallinta (valikot)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Valikkoasetukset</string>
+    <string name="ss_strings_subheader_settings_txt">Asetukset</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Sivutunnistuspalkin asetukset</string>
+    <string name="ss_strings_subheader_txt">Eleet</string>
+    <string name="ss_strings_toucharea_height_max_txt">Pitkä</string>
+    <string name="ss_strings_toucharea_height_min_txt">Lyhyt</string>
+    <string name="ss_strings_toucharea_height_txt">Pituus</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Nollaa liukusäätimet</string>
+    <string name="ss_strings_toucharea_summary_both_txt">molemmilla sivuilla</string>
+    <string name="ss_strings_toucharea_summary_left_txt">vasemmalla sivulla</string>
+    <string name="ss_strings_toucharea_summary_right_txt">oikealla sivulla</string>
+    <string name="ss_strings_toucharea_title_txt">Käytössä oleva puoli</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Suuri</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Pieni</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Säädä sivutunnistuksen kosketuskohtaa ilmaisevan merkinnän läpinäkyvyyttä</string>
+    <string name="ss_strings_toucharea_transparency_txt">Läpinäkyvyys</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Suuri</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Pieni</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Sijainti</string>
+    <string name="ss_strings_transform_popup_title_txt">Ponnahdusikkuna</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Napauta kahdesti hieman hitaammin</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Napauta kahdesti hieman nopeammin</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Napauta samaa kohtaa kahdesti</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Kokeile napauttaa kahdesti</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Harjoittele kaksoisnapauttamista.
+Avaa sivutunnistusvalikko kaksoisnapauttamalla näytön reunaa: näin voit vaihtaa sovellusta palaamatta aloitusnäyttöön ja käyttää monia muitakin toimintoja."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Kaksoisnapauttaa</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Lopeta ohjeet</string>
+    <string name="ss_strings_tutorial_finish_text_txt">"Asetuksissa voit muokata myös kaksoisnapautuksen nopeutta ja liu'utuksen pituutta."</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Olet suorittanut kaikki oppitunnit</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Voit harjoitella sivutunnistuksen käyttöä kaksoisnapauttamalla tai liu'uttamalla sormeasi näytön oikeassa tai vasemmassa reunassa.
+Huomautus: tämä opetusohjelma ei aktivoi Sivutunnistus-valikkoa tai muita toimintoja."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Kokeillaan sivutunnistuksen käyttöä</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Lopeta oppitunti</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Kosketa näytön reunaa, ei laitteen reunaa.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Kosketa hieman lähempänä laitteen reunaa</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Jos haluat harjoitella uudelleen, avaa tämä näyttö uudelleen.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Onnistui!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Seuraava oppitunti</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Näet, missä sivutunnistus tunnisti kosketuksesi.
+Käytä näytön reunaa."</string>
+    <string name="ss_strings_tutorial_next_txt">Seuraava</string>
+    <string name="ss_strings_tutorial_previous_txt">Edellinen</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Harjoittele kaksoisnapautusta tällä oppitunnilla</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">"Harjoittele liu'uttamista alaspäin tällä oppitunnilla"</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">"Harjoittele liu'uttamista ylöspäin tällä oppitunnilla"</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">"Kokeile liu'uttaa alas"</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Kokeile vielä liu'uttamista alaspäin.
+Tällä tavalla voit palata helposti edelliseen näyttöön sivutunnistuksen avulla silloinkin, kun sormesi ei yllä paluupainikkeeseen."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">"Liu'uta alas"</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">"Liu'uta sormeasi hieman pidemmälle"</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">"Liu'uta sormeasi hieman hitaammin"</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">"Kokeile liu'uttaa ylös"</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Seuraavalla sivulla voit harjoitella liu'uttamista ylöspäin.
+Tämä toiminto näyttää moni-ikkunaisen valikon, jonka voit avata mistä tahansa näytöstä sivutunnistuksen avulla."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">"Liu'uta ylös"</string>
+    <string name="ss_strings_tutorial_start_txt">KOKEILE SIVUTUNNISTUSTA</string>
+    <string name="ss_strings_tutorial_try_now_txt">Kokeile nyt</string>
+    <string name="ss_strings_usage_guides_txt">Voit katsoa Sivutunnistuksen kätevät toiminnot, jaettu näyttö ja ponnahdusikkuna.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Voit käynnistää sovelluksen säädettävässä ponnahdusikkunassa Sovellusten käynnistysaluevalikosta.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Käynnistys Sovellusten käynnistysaluevalikosta</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Voit keskustella kavereiden kanssa tai tarkistaa sosiaalisen median pelaamisen aikana käynnistämällä ponnahdusikkunan Pelioptimointi-valikosta. Vain Pelioptimoinnin tukemia toimintoja on käytettävissä.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Käynnistä Pelioptimoinnista</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Sovellusten käynnistysaluevalikon välilehdestä avattavan Moni-ikkunatilan valikosta voit käynnistää kaksi sovellusta jaetussa näytössä vain kahdella napautuksella.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Näytön reunasta ylöspäin liu’uttamalla avattavasta Moni-ikkunatilan valikosta voit käynnistää kaksi sovellusta jaetussa näytössä vain kahdella napautuksella.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Sivutunnistuspalkista ylöspäin liu’uttamalla avattavasta Moni-ikkunatilan valikosta voit käynnistää kaksi sovellusta jaetussa näytössä vain kahdella napautuksella.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivoi jaettu näyttö Moni-ikkunatilan valikosta</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Voit valita ylä- ja alaikkunoihin sovelluksia kätevästi suositelluista sovelluskorteista. Sovelluksia suositellaan käyttöhistoriasi perusteella.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Napauta Viimeisimmät sovellukset -näytön alareunassa olevaa Moni-ikkunatilan kytkin -kuvaketta näyttääksesi Moni-ikkunatilan kytkimen.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Voit valita ylä- ja alaikkunoihin sovelluksia kätevästi suositelluista sovelluskorteista. Sovelluksia suositellaan käyttöhistoriasi perusteella.
+
+Näytä Moni-ikkunatilan kytkin seuraavilla menetelmillä:
+– Napauta Viimeisimmät sovellukset -näytön alareunassa olevaa Moni-ikkunatilan kytkin -kuvaketta
+– Napauta Moni-ikkunatilan kytkin -kuvaketta, joka tulee näkyviin, kun napautat ylä- ja alaikkunan välistä rajaa jaetun näytön tilassa"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivoi jaettu näyttö Moni-ikkunatilan kytkimestä</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Voit määrittää Viimeisimmät sovellukset -näytössä olevan sovelluksen käynnistymään säädettävässä ponnahdusikkunassa.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Käynnistä Viimeisimmät sovellukset -näytöstä</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Voit käynnistää sovelluksen säädettävässä ponnahdusikkunassa suoraan Sivutunnistusvalikosta.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Käynnistä Sivutunnistusvalikosta</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Sovellusten käynnistysaluevalikossa, joka avautuu, kun näytön sivussa olevaa Sivutunnistuspalkkia sipaistaan ylöspäin, on luettelo suositeltujen sovellusten kuvakkeista sovellusten nopeaa avausta varten.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Voit myös käynnistää sovelluksia sen kautta, kun haluat käyttää niitä päänäytön päällä näkyvässä ponnahdusikkunassa.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Sovellusten käynnistysalue</string>
+    <string name="ss_strings_welcome_button_txt">Käynnistä</string>
+    <string name="ss_strings_welcome_intro_txt">Kokeile sipaista palkkia näytön keskiosaa kohti</string>
+    <string name="ss_strings_welcome_introduction_txt">Kokeile kaksoisnapauttaa tunnistinta näytön sivussa</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Voit jakaa näytön ja tarkastella kahta sovellusta samanaikaisesti. Valitse ylä- ja alaosassa näytettävä sovellus.
+Voit myös avata moni-ikkunatilan valikon näytön reunan Sivutunnistus-toiminnolla."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Voit jakaa näytön ja tarkastella kahta sovellusta samanaikaisesti. Valitse ylä- ja alaosassa näytettävä sovellus.
+Avaa moni-ikkunainen valikko liu'uttamalla sormeasi ylöspäin näytön reunassa."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Moni-ikkunatila</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9-moni-ikkunatila</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Näytön reunan tunnistimien avulla voit käyttää laitetta helposti yhdellä kädellä.
+Voit avata Sivutunnistus-valikon kaksoisnapauttamalla, palata edelliseen liu'uttamalla alas ja avata moni-ikkunavalikon liu'uttamalla ylös."</string>
+    <string name="ss_strings_welcome_summary_txt">"Näet käytön perusteella ennustetut sovellukset kaksoisnapauttamalla tunnistinta näytön sivulla.
+
+Voit palata edelliseen näyttöön liu'uttamalla sormeasi ylös- tai alaspäin."</string>
+    <string name="ss_strings_welcome_title_txt">Sivutunnistus</string>
+    <string name="ss_strings_window_manager_launcher_txt">Ikkunanhallinta</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">POIS KÄYTÖSTÄ</string>
+    <string name="v7_preference_on">KÄYTÖSSÄ</string>
+</resources>

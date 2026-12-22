@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Liigu avalehele</string>
+    <string name="abc_action_bar_up_description">Liigu üles</string>
+    <string name="abc_action_menu_overflow_description">Rohkem valikuid</string>
+    <string name="abc_action_mode_done">Valmis</string>
+    <string name="abc_activity_chooser_view_see_all">Kuva kõik</string>
+    <string name="abc_activitychooserview_choose_application">Valige rakendus</string>
+    <string name="abc_capital_off">VÄLJAS</string>
+    <string name="abc_capital_on">SEES</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">kustuta</string>
+    <string name="abc_menu_enter_shortcut_label">sisestusklahv</string>
+    <string name="abc_menu_function_shortcut_label">Funktsiooniklahv +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Tõstuklahv +</string>
+    <string name="abc_menu_space_shortcut_label">tühik</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Menüü +</string>
+    <string name="abc_search_hint">Otsige …</string>
+    <string name="abc_searchview_description_clear">Päringu tühistamine</string>
+    <string name="abc_searchview_description_query">Otsingupäring</string>
+    <string name="abc_searchview_description_search">Otsing</string>
+    <string name="abc_searchview_description_submit">Päringu esitamine</string>
+    <string name="abc_searchview_description_voice">Häälotsing</string>
+    <string name="abc_shareactionprovider_share_with">Jaga:</string>
+    <string name="abc_shareactionprovider_share_with_application">Jagamine rakendusega %s</string>
+    <string name="abc_toolbar_collapse_description">Ahendamine</string>
+    <string name="accessibility_work_profile_app_description">Töö: %s</string>
+    <string name="bottomsheet_action_collapse">Ahenda</string>
+    <string name="bottomsheet_action_collapse_description">Alumise lehe ahendamine</string>
+    <string name="bottomsheet_action_expand">Laienda</string>
+    <string name="bottomsheet_action_expand_description">Alumise lehe laiendamine</string>
+    <string name="bottomsheet_action_expand_halfway">Laiendamine poolenisti</string>
+    <string name="bottomsheet_action_half_expand_description">Alumise lehe pooles ulatuses laiendamine</string>
+    <string name="bottomsheet_drag_handle_content_description">Lohistamispide</string>
+    <string name="bottomsheet_state_collapsed">Ahendatud</string>
+    <string name="bottomsheet_state_expanded">Laiendatud</string>
+    <string name="bottomsheet_state_half_expanded">Pooles ulatuses laiendatud</string>
+    <string name="call_notification_answer_action">Vasta</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Keeldu</string>
+    <string name="call_notification_hang_up_action">Lõpeta kõne</string>
+    <string name="call_notification_incoming_text">Sissetulev kõne</string>
+    <string name="call_notification_ongoing_text">Käimasolev kõne</string>
+    <string name="call_notification_screening_text">Sissetuleva kõne filtreerimine</string>
+    <string name="character_counter_content_description">Sisestatud tähemärgid: %1$d/%2$d</string>
+    <string name="character_counter_overflowed_content_description">Tähemärgipiirang on ületatud: %1$d/%2$d</string>
+    <string name="clear_text_end_icon_content_description">Kustuta tekst</string>
+    <string name="copy">Kopeerimine</string>
+    <string name="error_a11y_label">Viga: sobimatu</string>
+    <string name="error_icon_content_description">Viga</string>
+    <string name="expand_button_title">Täpsemad</string>
+    <string name="exposed_dropdown_menu_content_description">Kuva rippmenüü</string>
+    <string name="icon_content_description">Dialoogi ikoon</string>
+    <string name="item_view_role_description">Vaheleht</string>
+    <string name="m3_loading_indicator_content_description">Laadimine</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Ületäitemenüü</string>
+    <string name="material_clock_toggle_content_description">Valige AM või PM</string>
+    <string name="material_hour_24h_suffix">%1$s tundi</string>
+    <string name="material_hour_selection">Valige tund</string>
+    <string name="material_hour_suffix">Kell %1$s</string>
+    <string name="material_minute_selection">Minutite valimine</string>
+    <string name="material_minute_suffix">%1$s minutit</string>
+    <string name="material_slider_range_end">Vahemiku lõpp</string>
+    <string name="material_slider_range_start">Vahemiku algus</string>
+    <string name="material_slider_value">Väärtus</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Aktiveerige kellaaja sisestamiseks kellarežiim.</string>
+    <string name="material_timepicker_hour">Tunnid</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Aja valimine</string>
+    <string name="material_timepicker_text_input_mode_description">Aktiveerige kellaaja sisestamiseks tekstisisestusrežiim.</string>
+    <string name="mtrl_badge_numberless_content_description">Uus märguanne</string>
+    <string name="mtrl_checkbox_state_description_checked">Märgitud</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Osaliselt märgitud</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Märkimata</string>
+    <string name="mtrl_chip_close_icon_content_description">Üksuse %1$s eemaldamine</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Rohkem kui %1$d uut märguannet</string>
+    <string name="mtrl_picker_a11y_next_month">Vaheta järgmisele kuule</string>
+    <string name="mtrl_picker_a11y_prev_month">Vaheta eelmisele kuule</string>
+    <string name="mtrl_picker_announce_current_range_selection">Alguskuupäeva valik: %1$s. Lõppkuupäeva valik: %2$s.</string>
+    <string name="mtrl_picker_announce_current_selection">Praegune valik: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">puudub</string>
+    <string name="mtrl_picker_cancel">Tühista</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Valige kuupäev</string>
+    <string name="mtrl_picker_date_header_unselected">Valitud kuupäev</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Lõppkuupäev: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Sobimatu vorming.</string>
+    <string name="mtrl_picker_invalid_format_example">Näide: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Kasutage: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Sobimatu vahemik.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigeerige praegusele aastale %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Mine aastasse %1$d</string>
+    <string name="mtrl_picker_out_of_range">Vahemikust väljas: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendrivaade</string>
+    <string name="mtrl_picker_pane_title_year_view">Aastavaade</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Alguskuupäev – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – lõppkuupäev</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Valige vahemik</string>
+    <string name="mtrl_picker_range_header_unselected">Alguskuupäev – lõppkuupäev</string>
+    <string name="mtrl_picker_save">Salvesta</string>
+    <string name="mtrl_picker_start_date_description">Alguskuupäev: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Kuupäev</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Lõppkuupäev</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Alguskuupäev</string>
+    <string name="mtrl_picker_text_input_day_abbr">p</string>
+    <string name="mtrl_picker_text_input_month_abbr">k</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">Täna %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Lülitu kalendrisisestusrežiimile</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Lülitumine kalendrivaatele</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Lülitu tekstisisestusrežiimile</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Lülitumine aasta valimise vaatele</string>
+    <string name="mtrl_timepicker_cancel">Tühista</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Määramata</string>
+    <string name="password_toggle_content_description">Parooli kuvamine</string>
+    <string name="preference_copied">„%1$s” on lõikelauale kopeeritud.</string>
+    <string name="search_menu_title">Otsing</string>
+    <string name="searchview_clear_text_content_description">Teksti kustutamine</string>
+    <string name="searchview_navigation_content_description">Tagasi</string>
+    <string name="settingslib_dismiss_button_content_description">Loobumine</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">ahendatud</string>
+    <string name="settingslib_expressive_expanded_state_expanded">täielikult laiendatud</string>
+    <string name="settingslib_expressive_text_collapse">Ahenda</string>
+    <string name="settingslib_expressive_text_expand">Laienda</string>
+    <string name="settingslib_spinner_item_not_selected">pole valitud</string>
+    <string name="settingslib_spinner_item_selected">valitud</string>
+    <string name="side_sheet_accessibility_pane_title">Külgmine leht</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Eelmisele ekraanile naasmiseks libistage oma sõrme</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Siin saate peenhäälestada riba asukohta, suurust ja läbipaistmatust. Saate liigutada riba ka otse, vajutades ja hoides seda all.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konf. Külgsensori riba</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Menüüsid või funktsioone saate vaadata külgsensori riba abil. Vaikimisi kuvatakse topeltklõpsamisel külgsensori menüü, üles libistades kuvatakse Mitme akna menüü ja allapoole libistades naasete eelmisele ekraanile. 
+Riba puudutamisel ja hoidmisel ning seejärel lohistamisel saate seda liigutada ekraanil üles ja alla või soovitud kohta."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Lihtne juurdepääs kasulikele funktsioonidele, tehes ekraani servas Külgsensori ribal allolevaid žeste.
+- Topeltpuudutus: avab Külgsensori menüü
+- Üles libistamine: avab Mitme akna menüü
+- Alla libistamine: eelmine ekraan (tagasi)
+
+Külgsensori menüü võimaldab teil kiiresti avada rakendusi ja kuvada põhiekraani kohal hüpikaknas mõnda muud rakendust.
+Saate jagada ekraani ja kuvada Mitme akna menüüs korraga kahte rakendust vaid ühe või kahe puudutusega."</string>
+    <string name="ss_sl_strings_guidance_txt">"Ekraani küljel asuv Külgsensori riba muudab selle ühe käega kasutamise lihtsaks. Topeltkoputage, et näha soovitud rakendusi teie seadme kasutamise kohaselt.
+
+Eelmisele ekraanile naasmiseks libistage sõrme Külgsensori ribal."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Peitke riba ja keelake külgsensor, et vältida puuteekraani kasutamise ajal ootamatut kasutamist</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Keelake külgsensor ajutiselt</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Liigutused]
+Saate määrata toimingu igale kolmest külgsensori liigutusest (topeltpuudutus, ülespoole libistamine ja allapoole libistamine). Selle muutmiseks avage seadete ekraan.
+
+[Mitu akent]
+See uus menüü lubab valida kaks rakendust kuvamiseks jagatud ekraanil. Saate selle funktsioni määrata küljeanduri liigutusele või lisada otsetee avakuvale."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Liigutused]
+Saate määrata kolmele külgsensori liigutusele (topeltkoputus, üles libistamine ja alla libistamine) toiminguid määrata. Muutmiseks avake seadete kuva.
+
+[21:9 mitu akent]
+Uus menüü võimaldab valida kaks rakendust, mida soovite kuvada jagatud ekraanil. Funktsiooni saab määrata mõnele külgsensori liigutusele või lisada selle otsetee avakuvale."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Külgsensori uued funktsioonid</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Üksikasjade vaatamiseks koputage siin</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Lisatud on uusi funktsioone</string>
+    <string name="ss_sl_strings_parameter_title_txt">Liigutuste tundlikkus</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Pikk</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Lühike</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Pikkus</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Lähtesta liugurid</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Näita Külgsensori riba</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Kõrge</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Madal</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Läbipaistvus</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Kõrge</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Madal</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Saate reguleerida ka puuteasendi juhikut, kui puudutate seda pikalt ja seejärel lohistate seda üles ja alla või liigutades seda ekraanil soovitud viisil.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Asukoht</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Lai</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Kitsas</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Laius</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Proovige teha ribal topeltkoputus</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Saate ekraani jagada ja kuvada kaks rakendust korraga. Valige rakendused, mis kuvatakse ekraani ülaosas ja allosas.
+Mitme akna režiimi menüü avamiseks saate kasutada ekraani küljel olevat Külgsensori riba."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Saate vaadata kahte rakendust ekraani poolitamise teel. Valige, mis rakendusi tahate näha poolitatud ekraani üla- ja alaosas. 
+Mitme akna menüü avamiseks libistage sõrmega üles mööda Külgsensori riba."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Kasulikele funktsioonidele pääsete hõlpsasti juurde, kui topeltpuudutate või libistate ekraani servas asuvat Külgsensori riba üles/alla.
+
+Riba topeltpuudutamisel avanev Külgsensori menüü sisaldab soovitatud rakenduste ikoonide loendit, et saaksite rakendusi kiiresti avada."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Soovitud rakenduste nägemiseks teie seadme kasutamise kohaselt topeltkoputage Külgsensori riba.
+
+Eelmisele ekraanile naasmiseks libistage sõrmega Külgsensori ribal."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Mitme akna režiimi alumine osa. Nüüd saate valida rakenduse, mis kuvatakse mitme akna režiimi alumises osas.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Mitme akna režiimi ülemine osa. Nüüd saate valida rakenduse, mis kuvatakse mitme akna režiimi ülemises osas.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktiivne külg</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Valige rakendus / otsevalik</string>
+    <string name="ss_strings_add_app_txt">Lisa rakendus</string>
+    <string name="ss_strings_add_widget_txt">Lisa vidin</string>
+    <string name="ss_strings_already_launched_toast">Rakendus on juba avatud</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Sellele žestile pole rakendust / otsevalikut määratud.
+
+Valige järgmisel ekraanil sellele žestile määratav rakendus / otsevalik."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Rakendus / otsevalik pole kasutatav</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Rakenduste käivitamismenüü</string>
+    <string name="ss_strings_app_launcher_menu_txt">Rakenduste käivitamismenüü</string>
+    <string name="ss_strings_app_launcher_txt">Rakenduste käivitaja</string>
+    <string name="ss_strings_app_name_txt">Külgsensor</string>
+    <string name="ss_strings_app_not_available_txt">Rakendus pole saadaval</string>
+    <string name="ss_strings_assist_entry_txt">Koputage, et võtta oma Xperiast viimast</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automaatne</string>
+    <string name="ss_strings_back_operation_summary_txt">Eelmisele paanile naasmiseks libistage sõrme mööda ekraani küljel olevat sensorit</string>
+    <string name="ss_strings_back_operation_title_txt">Tagasi navigeerimine</string>
+    <string name="ss_strings_button_activate_txt">Luba</string>
+    <string name="ss_strings_button_later_txt">Hiljem</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Külgsensor tuvastab automaatselt kasutaja puudutatavad asendid</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Määrake asend, millega külgsensor toimib ja teie puudet saab tuvastada</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Puuteasendi konfigureerimine</string>
+    <string name="ss_strings_customization_settings_txt">Külgsensori optimeerimine</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Autom. pööramine</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Juhtpaneel võimaldab kiiresti muuta või hallata enimkasutatud seadistuste olekut.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Eriti tume</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Taskulamp</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobiilandmeside</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Ekraanipilt</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Ribal alla libistamine: eelmine ekraan (tagasi)</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Ribal üles libistamine: Rakenduste käivitaja menüü</string>
+    <string name="ss_strings_dashboard_txt">Juhtpaneel</string>
+    <string name="ss_strings_dashboard_wifi_txt">WiFi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Kas soovite Side sense'i välja lülitada?
+
+Hiljem saate selle seadete jaotises igal ajal uuesti sisse lülitada."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Lülita välja</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Side sense tuvastas korduva topeltpuudutamise</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Kasuta juhtpaneeli</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Kui soovite võrgu kiiresti sisse või välja lülitada, võite nipsata külgsensori riba sissepoole ekraani suunas, et kuvada juhtpaneel hõlpsalt ühe käega.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Saate seadetes muuta liigutusfunktsioonide ülesandeid.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Juhtpaneel on saadaval</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Seadetes saate kohandada igale liigutusele määratud toimingut.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Menüüdele ja mugavatele funktsioonidele pääsete juurde igal ajal ühe toiminguga, tehes ekraani servas asuval külgsensori ribal liigutusi (libistades sisse, ekraani suunas / libistades üles / libistades alla).</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Külgtuvastusriba on saadaval</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Külgsensor pole hetkel saadaval.
+Lülitage see seade sisse, et kasutada külgsensorit uuesti."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Nüüd saate külgsensorit kasutada</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Selle funktsiooni kasutamiseks lubage järgmisel ekraanil \"Külgsensor\" > \"Kuva teiste rakenduste kohal\".</string>
+    <string name="ss_strings_do_not_show_again_txt">Ära enam kuva</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Topeltpuudutage menüüriba hüpikakna maksimeerimiseks või algse suuruse taastamiseks.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Isegi kui riba on peidetud, saate menüüd avakuval otseteede (nt Rakenduste käivitaja) kaudu kuvada.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Isegi kui riba on peidetud, saate menüüd avakuval otseteede (nt Windowsi haldur) kaudu kuvada.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Kasuta Külgsensori riba</string>
+    <string name="ss_strings_enabled_app_summary_txt">Saate iga rakenduse puhul valida, kas Külgsensori riba kuvada või peita</string>
+    <string name="ss_strings_enabled_app_title_txt">Külgsensori riba rakenduste valimine</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Sulgege hüpikaken ja proovige uuesti</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Puuteasend</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Käsitsi</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Midagi pole valitud</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Käivita rakendus / otsevalik</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Rakenduste käivitamismenüü avamine</string>
+    <string name="ss_strings_gesture_category_general_txt">Üldine</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menüü</string>
+    <string name="ss_strings_gesture_category_other_txt">Muu</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Otsetee</string>
+    <string name="ss_strings_gesture_dashboard_txt">Juhtpaneeli avamine</string>
+    <string name="ss_strings_gesture_double_tap_txt">Topeltkoputama</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Ava Mitme akna lüliti</string>
+    <string name="ss_strings_gesture_flick_down_txt">Alla libistamine</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Sisse, ekraani suunas libistamine</string>
+    <string name="ss_strings_gesture_flick_up_txt">Üles libistamine</string>
+    <string name="ss_strings_gesture_home_txt">Mine avakuvale</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Ava viimati kasutatud rakendus</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Ava mitme akna menüü</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Naase eelmisele ekraanile</string>
+    <string name="ss_strings_gesture_none_txt">Ära tee midagi</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Ava teavituspaan</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Luba ühe käe režiim</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Ava hiljuti kasutatud rakendused</string>
+    <string name="ss_strings_gesture_screenshot_txt">Jäädvusta ekraanipilt</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Ava külgsensori menüü</string>
+    <string name="ss_strings_gesture_slide_down_txt">Libistage alla</string>
+    <string name="ss_strings_gesture_slide_up_txt">Libistage üles</string>
+    <string name="ss_strings_gesture_summary_txt">Kohandage kasulikke funktsioone, mida saaks liigutustega aktiveerida. Näiteks saate ühe toiminguga teha ekraanipilte või avada rakendusi.</string>
+    <string name="ss_strings_gesture_title_txt">Liigutusfunktsioonide ülesanded</string>
+    <string name="ss_strings_guidance_desc1_txt">Lihtne juurdepääs kasulikele funktsioonidele, ekraani servas Külgsensori ribal allolevaid žeste tehes.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Sissepoole, ekraani suunas libistamine: avaneb juhtpaneel</string>
+    <string name="ss_strings_guidance_desc3_txt">- Üles libistamine: avaneb Rakenduste käivitaja menüü</string>
+    <string name="ss_strings_guidance_desc4_txt">- Alla libistamine: eelmine ekraan (tagasi)</string>
+    <string name="ss_strings_guidance_desc5_txt">Juhtpaneelil saate kiiresti muuta või kontrollida oma enimkasutatud seadete olekut.</string>
+    <string name="ss_strings_guidance_desc6_txt">Rakenduste käivitaja menüü võimaldab teil kiiresti avada rakendusi ja kuvada põhiekraani kohal hüpikaknas mõnda muud rakendust. Saate avada Mitme akna menüü, mis jagab ekraani ja kuvab korraga kahte rakendust.</string>
+    <string name="ss_strings_guidance_desc_txt">Saate käivitada rakendusi, juhtida navigatsiooniriba ja teha muud, kui teete liigutusi ekraani servas asuval külgsensori ribal.</string>
+    <string name="ss_strings_guidance_entry_txt">Koput. siin külgsensori lisateabe saamiseks</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Seadme küljel asuvad sensorid muudavad seadme ühe käega kasutamise lihtsaks. Vaikimisi topeltkoputamine kuvab teie seadme kasutamise põhjal prognoositud rakendused, näpuga üles libistamine lülitab mitme aknaga režiimi ja näpuga alla libistamine naaseb eelmisele ekraanile.</string>
+    <string name="ss_strings_guidance_txt">"Ekraani küljel asuv sensor muudab teie seadme ühe käega kasutamise lihtsaks. Topeltkoputage, et näha soovitud rakendusi vastavalt teie seadme kasutamisele.
+
+Eelmisele ekraanile naasmiseks libistage sõrmega üles või alla."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Saate seda juhendit igal ajal uuesti vaadata menüüst Seaded > Tegevus ja vaade > Mitmiktegevuse kasutusjuhendid</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Saate seda juhendit igal ajal uuesti vaadata menüüst Seaded > Välimus > Mitme ülesandega korraga tegelemise kasutusjuhendid</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Vaadake jagatud ekraani ja külgsensori funktsioonide selgitusi</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Vaadake jagatud ekraani, hüpikakna ja külgsensori funktsioonide selgitusi</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Mitmiktegevuse kasutusjuhendid</string>
+    <string name="ss_strings_guide_top_title_txt">Mitmiktegevuse juhendid</string>
+    <string name="ss_strings_hpc_desc_txt">Peakomplekti seadeid saate muuta otse juhtpaneelilt</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Peakomplekti seadeid saate muuta otse Külgsensori menüüst</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Lisa peakomplekti juhtnupud</string>
+    <string name="ss_strings_hpc_notification_content_txt">Peakomplekti seadeid saate muuta otse Külgsensori menüüst</string>
+    <string name="ss_strings_hpc_notification_title_txt">Peakomplekti seadeid saate lihtsalt muuta</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Lülitage järgmisel ekraanil Külgsensor sisse</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">LISA</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Kas lisada siia peakomplekti juhtpaneel?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">See lubab ekraanil külgsensori kasutamise olukorras, kus näiteks seadme serva katab ümbris</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Valik Kasuta ekraani siseservas</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Koputage rakenduse ennust.-täpsuse täiust.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Lubage juurdepääs asukohaandmetele, et täiustada külgsensori menüüs kuvatavate rakenduste ennustamistäpsust</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Täiusta ennustamistäpsust</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Teavitustest käivitamine</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Külgsensori lubamine lukustuskuval</string>
+    <string name="ss_strings_lockscreen_txt">Kuva lukustuskuval külgsensori menüü</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Aeglane</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Väga aeglane</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Vaikimisi</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Kiire</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Valige riba või hõljuva ikooni liigutamiseks vajaliku aja lühendamiseks kiirem valik</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Libistamise kiirus</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Peamine ja hüpikaken</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Sobib kiireteks ja ajutisteks toiminguteks.
+Maksimeeritud hüpikakna saate käivitada sõnumist, näiteks allpool toodud juhul:
+1. Põhiekraanil brauserit vaadates saate meilisõnumi.
+2. Käivitate aknas e-posti rakenduse.
+3. Loete e-kirja läbi ja vastate sellele.
+4. Sulgete hüpikakna ja põhiekraan taastatakse algsesse olekusse.
+
+* Kui kasutate 1. etapis kahte rakendust jagatud ekraanil, näiteks videot ja brauserit, säilitatakse nende kahe rakenduse olek, kui naasete 4. etapil põhiekraanile."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimeerimine</string>
+    <string name="ss_strings_menu_all_apps_txt">Kõik rakendused</string>
+    <string name="ss_strings_menu_more_apps_txt">Veel rakendusi</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Mitu akent</string>
+    <string name="ss_strings_menu_not_available_txt">Külgsensori menüüd ei saa hetkel kasutada</string>
+    <string name="ss_strings_menu_notification_txt">Teadaanne</string>
+    <string name="ss_strings_menu_onehand_txt">Ühe käe režiim</string>
+    <string name="ss_strings_menu_screenshot_txt">Jäädvusta ekraanipilt</string>
+    <string name="ss_strings_menu_settings_txt">Täpsemad</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Hüpikakna minimeerimiseks puudutage minimeerimisnuppu. Kuvage hüpikaken uuesti, puudutades seda hiljutiste rakenduste ekraanil.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimeerimine</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Hüpikakna liigutamiseks lohistage menüüriba.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Teisalda</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Lisa paar</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Valitud pole ühtegi rakendust</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Alumine</string>
+    <string name="ss_strings_multi_window_cancel_txt">Välju mitm. akn.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Mitme akna menüüs näidatakse kolme rakenduse paari. Saate need ise luua. Mitme akna režiim soovitab sidumisi, mis põhinevad rakenduste kasutusel.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Kahe sageli kasutatava rakenduse jaoks võite luua otsetee. Neid näidatakse mitme akna menüüs.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Kaks seadet</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">See on mitme akna menüü otsetee. Kuna see menüü on üks Külgsensori funktsioonidest, peab Külgsensor selle kasutamiseks olema seadetes lubatud.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Vali Seaded</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Mitu akent</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 mitme akna režiim</string>
+    <string name="ss_strings_multi_window_done_txt">Salvesta</string>
+    <string name="ss_strings_multi_window_launcher_txt">Mitu akent</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 mitu akent</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Muuda</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Valige rakendus</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Saate määrata paarina kaks oma lemmikrakendust, et teil oleks võimalik mõlemaid ühe puudutusega avada</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Mitme akna menüü</string>
+    <string name="ss_strings_multi_window_not_available_txt">Seda funktsiooni ei saa kasutada, kui %s töötab</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Kas kustutada valitud paar(id) mitme akna menüüst?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Kustutage paar(id)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Külgsensori menüü</string>
+    <string name="ss_strings_multi_window_summary1_txt">Saate vaadata kahte rakendust ekraani poolitamise teel. Valige, mis rakendusi tahate näha poolitatud ekraani üla- ja alaosas.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Samuti saate lülituda Rakenduste käivitaja menüüst Mitme akna menüüle.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Valige alumises aknas näidatav rakendus</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Valige ülemises aknas näidatav rakendus</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Vaheta aknad</string>
+    <string name="ss_strings_multi_window_swap_txt">Vaheta aknad</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 mitu akent</string>
+    <string name="ss_strings_multi_window_top_app_txt">Ülemine</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Kuva mitmiktegevuse kasutusjuhendid</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Saate ekraani jagada, et kuvada ja juhtida samaaegselt 2 rakendust.
+Näiteks saate kasutada kõrget ekraani, kui vaatate ekraani ülaservas horisontaalset videot ja sirvite alaosas asuvat täissuuruses veebilehte.
+
+* Mõni rakendus ei pruugi jagatud ekraani toetada"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Lisateave jagatud ekraani (mitme akna) kohta</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Kasutage pikka ekraani, et kuvada samaaegselt kahte rakendust</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Jagatud ekraan (mitu akent)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Soovitatud rakendused kuvatakse sarnaselt Rakenduste käivitaja menüüga, et saaksite 2 rakendust jagatud ekraanil kiiresti käivitada.
+Puudutades menüü kõrval olevat kasti ja seejärel rakenduse ikooni, saate määrata, milliseid rakendusi soovite kuvada üleval ja all."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Soovitatud rakendused kuvatakse sarnaselt Külgsensori menüüga, et saaksite 2 rakendust jagatud ekraanil kiiresti käivitada.
+Puudutades menüü kõrval olevat kasti ja seejärel rakenduse ikooni, saate määrata, milliseid rakendusi soovite kuvada üleval ja all."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Lisateave Külgsensori ja Mitme akna menüü kohta</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Mitme akna menüü</string>
+    <string name="ss_strings_mute_dialog_title_txt">Külgsensori riba vaigistamine</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Saate valida, kas peita külgsensori riba teatud rakendustes, et hõlbustada rakendusele keskendumist või selles navigeerimist.
+
+Rakenduse kasutamisel külgsensori peitmiseks lülitage selle rakenduse lüliti järgmisel ekraanil olevas loendis välja."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Saate neid seadeid igal ajal muuta jaotises Seaded > Süsteem > Liigutused > Külgsensor > Külgsensori optimeerimine > Külgsensori riba rakenduste valimine</string>
+    <string name="ss_strings_mute_title_txt">Külgsensori vaigistam</string>
+    <string name="ss_strings_not_available_landscape_txt">Funktsiooni kasutamiseks horisontaalselt käivitage see esmalt portreerežiimis</string>
+    <string name="ss_strings_notification_content_txt">Lisateabe saamiseks koputage siin</string>
+    <string name="ss_strings_notification_entry_txt">Kuidas kasutada külgsensorit</string>
+    <string name="ss_strings_notification_title_txt">Kasutage seadet ühe käega</string>
+    <string name="ss_strings_onehand_not_available_txt">Ühekäerežiim pole praegu saadaval</string>
+    <string name="ss_strings_onehand_off_toast_txt">Ühekäerežiimi saab kasutada, lülitades selle sisse jaotises Ekraan</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Vaikimisi</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Aeglane</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Väga aeglane</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Kohandage topeltpuudutuse kiirust</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Topeltpuudutuse kiirus</string>
+    <string name="ss_strings_parameter_slide_default_txt">Vaikimisi</string>
+    <string name="ss_strings_parameter_slide_long_txt">Pikk</string>
+    <string name="ss_strings_parameter_slide_short_txt">Lühike</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Kohandage üles/alla libistamise liigutuse pikkust</string>
+    <string name="ss_strings_parameter_slide_title_txt">Libistuspikkus</string>
+    <string name="ss_strings_parameter_summary_txt">Libistusliigutusega sisestuse kiiruse ja libistuspikkuse reguleerimine</string>
+    <string name="ss_strings_parameter_title_txt">Tundlikkus</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Rakenduse teave</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Rakendus vajab toimingu sooritamiseks järgmisi lubasid.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Lubade andmiseks valige Rakenduse teave > Load.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Ei saanud jätkata</string>
+    <string name="ss_strings_permission_rationale_location_txt">Bluetoothi funktsioonide juhtimiseks</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">See kuva on operatsioonisüsteemis Android 17 muutunud. Rakenduse saate käivitada hüpikaknas hiljutiste rakenduste kuvalt.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Teisi rakendusi saate kuvada ja kasutada põhiekraani peal asuvastes akendes.
+Jagatud ekraaniga kombineerides saate korraga kuvada mitut rakendust.
+Hüpikakna saab käivitada kas maksimeerituna või muudetava suurusega.
+
+*Mõne rakenduse puhul ei pruugi hüpikaken saadaval olla.
+*Sõltuvalt rakenduste põhiekraanil seatud tingimustest ei pruugi hüpikaken saadaval olla."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Lisateave hüpikakende kohta</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Teist rakendust saate kuvada ja kasutada põhiekraani peal asuvas aknas</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Hüpikaken</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (pole installitud)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Kas soovite valitud rakenduse(d) külgsensori menüüst kustutada?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Kustuta rakendus(ed)</string>
+    <string name="ss_strings_remove_txt">Kustuta</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Kas soovite valitud vidina(d) rakenduse %s menüüst kustutada?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Kustuta vidin(ad)</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Muutke hüpikakna suurust, lohistades ühte neljast nurgast.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Vähenda</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"Seadme kasutuse põhjal prognoositud 8 populaarseimat rakendust/otseteed kuvatakse Rakenduste käivitaja menüüs (peamine ja hüpik).
+Kui soovite kuvada oma eelistatud rakendusi/otseteid, saate need käsitsi allolevasse loendisse lisada. Maksimaalne arv on 12, kuid funktsiooni Soovitatav abil saab lisada rohkem üksusi."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Teie seadme kasutamise põhjal prognoositud 8 parimat rakendust / otsevalikut kuvatakse Külgsensori menüüs.
+Kui soovite näidata eelistatud rakendusi / otsevalikuid, saate need allolevasse loendisse käsitsi lisada. Maksimaalne kirjete arv on 12, kuid funktsiooni Soovitatud abil saab lisada rohkem kirjeid."</string>
+    <string name="ss_strings_select_app_description_txt">Külgsensori menüüs kuvatakse teie seadme kasutuse põhjal automaatselt kaheksa rakendust. Samuti saate sinna rakendusi oma äranägemise järgi valida. Kui valitud rakendusi on vähem kui kaheksa, soovitab külgsensor ülejäänud.</string>
+    <string name="ss_strings_select_app_txt">Kuvatavate rakenduste valimine</string>
+    <string name="ss_strings_select_widget_description_txt">Saate lisada, kustutada või muuta vidinate järjekorda, mida soovite külgsensori menüüs kuvada.</string>
+    <string name="ss_strings_select_widget_txt">Vali vidinad</string>
+    <string name="ss_strings_settings_off_txt">Väljas</string>
+    <string name="ss_strings_settings_on_txt">Sees</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Valige Külgsensori menüüs kuvatavad otseteed</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Soovitatud</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">See on külgsensori menüü otsetee. Külgsensori kasutamiseks peab see olem seadetes luabtud.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Külgsensor</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Külgsensor</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Peaakna (täisekraanikuva) jaoks kuvatavatavate rakenduste kohandamine</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Külgsensori menüü</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Rakendust %s ei saa mitme aknaga kasutada</string>
+    <string name="ss_strings_side_sense_not_available_txt">Seda funktsiooni ei saa praegu kasutada</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Käivitatava rakenduse valimiseks puuduta kasti</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Valige hüpikaknas käivitamiseks rakendus</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Side sense on välja lülitatud</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Menüüdele ja funktsioonidele juurdepääsemiseks libistage ekraanil sissepoole või siis ekraani küljel asuval ribal üles või alla.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Isegi rakenduse kasutamise ajal saate neid žeste ühe käega kiiresti ja hõlpsalt teha, ilma et peaksite avakuvale naasma.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Saate kohandada igale liigutusele määratud toimingut.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Menüüdele ja funktsioonidele juurdepääsemiseks libistage ekraanil sissepoole või siis ekraani küljel asuval ribal üles või alla</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Menüüdele ja funktsioonidele juurdepääsemiseks topeltpuudutage või libistage ekraani serva üles või alla.
+Isegi rakenduse kasutamise ajal saate neid žeste ühe käega kiiresti ja hõlpsalt teha, ilma et peaksite avakuvale naasma.
+
+- Topeltpuudutus: avab Külgsensori menüü
+- Üles libistamine: avab Mitme akna menüü
+- Alla libistamine: eelmine ekraan (tagasi)
+Saate kohandada igale liigutusele määratud toimingut."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Menüüdele ja funktsioonidele pääsete juurde, topeltpuudutades või libistades ekraani küljel asuval ribal üles või alla.
+Isegi rakenduse kasutamise ajal saate neid žeste ühe käega kiiresti ja hõlpsalt teha, ilma et peaksite avakuvale naasma.
+
+- Topeltpuudutus: avab Külgsensori menüü
+- Üles libistamine: avab Mitme akna menüü
+- Alla libistamine: eelmine ekraan (tagasi) 
+Saate kohandada igale žestile määratud toimingut.
+
+* Muutke riba asukohta, vajutades ja hoides ning seda seejärel nihutades. Kui liigutate riba ekraani keskosa suunas, muutub see ringiks, mille saab paigutada kuhu iganes soovite. Ringiga saate suhelda ülaltoodud žestide abil, millel on endiselt samad toimingud, mille olete neile määranud."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Vaadake Külgsensori kasutusjuhendit</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Lisateave Külgsensori kohta</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Menüüdele ja funktsioonidele juurdepääsemiseks topeltpuudutage või libistage ekraani serva üles või alla</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Menüüdele ja funktsioonidele pääsete juurde, topeltpuudutades või libistades ekraani küljel asuval ribal üles või alla</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Soovitatud rakendused kuvatakse teie kasutusajaloo põhjal, et saaksite rakenduse kiiresti käivitada. Samuti saate kuvada teateid ja avada selliseid funktsioone nagu Ühekäerežiim.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Soovitatud rakendused kuvatakse teie kasutusajaloo põhjal, et saaksite rakenduse kiiresti käivitada.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Külgsensori seadete muutmine</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Menüüde ja mugavate funktsioonide juurdepääs igal ajal ühe toiminguga</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Menüü kohandamine</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Windowsi haldur (menüüd)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Menüü seade</string>
+    <string name="ss_strings_subheader_settings_txt">Seaded</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Külgsensori riba seaded</string>
+    <string name="ss_strings_subheader_txt">Liigutused</string>
+    <string name="ss_strings_toucharea_height_max_txt">Pikk</string>
+    <string name="ss_strings_toucharea_height_min_txt">Lühike</string>
+    <string name="ss_strings_toucharea_height_txt">Pikkus</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Lähtesta liugurid</string>
+    <string name="ss_strings_toucharea_summary_both_txt">mõlemal küljel</string>
+    <string name="ss_strings_toucharea_summary_left_txt">vasakul küljel</string>
+    <string name="ss_strings_toucharea_summary_right_txt">paremal küljel</string>
+    <string name="ss_strings_toucharea_title_txt">Lubatud pool</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Kõrge</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Madal</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Reguleerige külgsensori puuteasendit näitava juhiku läbipaistvust</string>
+    <string name="ss_strings_toucharea_transparency_txt">Läbipaistvus</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Kõrge</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Madal</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Asukoht</string>
+    <string name="ss_strings_transform_popup_title_txt">Hüpikaken</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Topeltkoputage veidi aeglasemalt</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Topeltkoputage veidi kiiremini</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Koputage samal kohal kaks korda</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Proovige topeltkoputada</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Järgmisel lehel saate topeltkoputust harjutada.
+Küljeanduri menüü saate avada mis tahes kuvalt, kui topeltkoputate ekraani serva, sedasi saate rakenduste vahel liikuda ilma avakuvale naasmata ja muid tegevusi teha."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Topeltkoputama</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Õpikust väljumine</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Topeltkoputuse kiirust ja libistuspikkust saate muuta seadetes.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Olete kõik õppetunnid läbinud</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Külgsensori järeleproovimiseks topeltkoputage ekraani vasakut või paremat serva või libistage sedamööda oma sõrme.
+Märkus: see on õpetus ning külgsensori menüüd ja teisi funktsioone ei aktiveerita."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Proovige külgsensori kasutamist</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Õppetunni lõpp</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Puudutage ekraani serva, mitte seadme serva.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Puudutage veidi lähemal seadme servale</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Uuesti proovimiseks sulgege see kuva ja avage siis uuesti.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Õnnestus!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Järgmine õppetükk</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Teile näidatakse kohta, kus külgsensor teie puute tuvastas.
+Kasutage ekraani serva."</string>
+    <string name="ss_strings_tutorial_next_txt">Edasi</string>
+    <string name="ss_strings_tutorial_previous_txt">Tagasi</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Harjutage selles õppetunnis topeltkoputamist</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Harjutage selles õppetunnis allapoole libistamist</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Harjutage selles õppetunnis ülespoole libistamist</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Proovige alla libistada</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Viimaks proovige allapoole libistamist.
+Sedasi saate küljeanduri abil hõlpsalt eelmisele kuvale naasta, isegi kui teie sõrm ei ulatu tagasi minemise nupuni."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Libistage alla</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Libistage sõrme veidi kaugemale</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Libistage sõrme veidi aeglasemalt</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Proovige üles libistada</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Ülespoole libistamist saate harjutada järgmisel lehel.
+See funktsioon kuvab mitme akna menüü, mida saab küljeanduri abil mis tahes kuval avada."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Libistage üles</string>
+    <string name="ss_strings_tutorial_start_txt">AVA KÜLJEANDURI ÕPIK</string>
+    <string name="ss_strings_tutorial_try_now_txt">Proovige nüüd</string>
+    <string name="ss_strings_usage_guides_txt">Saate vaadata külgsensori, jagatud ekraani ja hüpikakna mugavaid funktsioone.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Rakenduste käivitaja menüüst saate käivitada rakenduse muudetava suurisega hüpikaknas.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Rakenduste käivitamismenüüst käivitamine</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Saate mängides sõpradega vestelda või sotsiaalmeediat vaadata, käivitades hüpikakna menüüst Mängu täiustaja Saadaval on funktsioonid, mis on unikaalsed ainult Mängu täiustajale</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Käivitamine Mängu täiustaja kaudu</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Näidatud Mitme akna menüüs, kui teete valiku Rakenduste käivitaja menüüs, saate topeltpuudutades kiiresti käivitada 2 rakendust jagatud ekraanil.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Näidatud Mitme akna menüüs, kui libistate ekraani serva üles, saate topeltpuudutades kiiresti käivitada 2 rakendust jagatud ekraanil.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Näidatud Mitme akna menüüs, kui libistate Külgsensori ribal üles, saate topeltpuudutades kiiresti käivitada 2 rakendust jagatud ekraanil.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Jagatud ekraani aktiveerimine Mitme akna menüüst</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Soovitatud rakenduse kaartidest saate intuitiivselt valida rakendused ülemise ja alumise akna jaoks. Kuvatud rakendusi soovitatakse teie kasutusajaloo põhjal.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Mitme akna lüliti kuvamiseks puudutage Hiljutiste rakenduste kuva allosas Mitme akna lüliti ikooni.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Soovitatud rakenduse kaartidest saate intuitiivselt valida rakendused ülemise ja alumise akna jaoks. Kuvatud rakendusi soovitatakse teie kasutusajaloo põhjal.
+
+Mitme akna lüliti saate kuvada järgnevalt:
+- puudutage Hiljutiste rakenduste kuva allosas Mitme akna lüliti ikooni
+- puudutage Mitme akna lüliti ikooni, mis ilmub pärast jagatud ekraanil ülemise ja alumise akna vahelise piiri puudutamist"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Jagatud ekraani aktiveerimine Mitme akna lülitist</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Rakenduse saate määrata ka ekraanil Hiljutised rakendused, et käivitada muudetava suurusega hüpikaken.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Käivitamine ekraanilt Hiljutised rakendused</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Külgsensori menüüst saate käivitada rakenduse muudetava suurisega hüpikaknas.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Käivitamine Külgsensori menüüst</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Rakenduste käivitaja menüü, mis avaneb, kui libistate ekraani servas asuval külgsensori ribal üles, sisaldab soovitatud rakenduste ikoonide loendit, et saaksite rakendusi kiiresti avada.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Samuti saate siit käivitada rakendusi, kui soovite neid kasutada põhiekraani ülaosas asuvas hüpikaknas.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Rakenduste käivitaja</string>
+    <string name="ss_strings_welcome_button_txt">Käivita</string>
+    <string name="ss_strings_welcome_intro_txt">Libistage riba sissepoole, ekraani suunas</string>
+    <string name="ss_strings_welcome_introduction_txt">Proovige topeltkoputada ekraani küljel olevat sensorit</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Saate ekraani jagada ja vaadata korraga kahte rakendust. Valige rakendus, mis kuvatakse üleval ja all.
+Saate mitme akna menüü avamiseks kasutada ka ekraani servas olevat külgsensorit."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Saate ekraani jagada ja vaadata korraga kahte rakendust. Valige rakendused, mida kuvatakse üleval ja all.
+Libistage mitme akna menüü avamiseks sõrmega mööda ekraani serva ülespoole."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Mitu akent</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 mitu akent</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Andurid ekraani küljel teevad seadme ühe käega kasutamise lihtsaks.
+See töötab mitmel viisil, nt külgsensori menüü vaatamiseks topeltkoputage, eelmisele ekraanile naasmiseks libistage sõrmega alla või mitme akna menüü kuvaks libistage sõrmega üles."</string>
+    <string name="ss_strings_welcome_summary_txt">"Soovitatud rakenduste nägemiseks vastavalt teie seadme kasutamisele topeltkoputage küljel olevat sensorit.
+
+Eelmisele ekraanile naasmiseks libistage sõrmega üles või alla."</string>
+    <string name="ss_strings_welcome_title_txt">Külgsensor</string>
+    <string name="ss_strings_window_manager_launcher_txt">Windowsi haldur</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">VÄLJAS</string>
+    <string name="v7_preference_on">SEES</string>
+</resources>

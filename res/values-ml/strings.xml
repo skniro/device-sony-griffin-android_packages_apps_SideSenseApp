@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">ഹോമിലേക്ക് പോവുക</string>
+    <string name="abc_action_bar_up_description">മുകളിലേക്ക് പോവുക</string>
+    <string name="abc_action_menu_overflow_description">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="abc_action_mode_done">പൂർത്തിയായി</string>
+    <string name="abc_activity_chooser_view_see_all">എല്ലാം കാണുക</string>
+    <string name="abc_activitychooserview_choose_application">ആപ്പ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="abc_capital_off">ഓഫ്</string>
+    <string name="abc_capital_on">ഓൺ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">ഇല്ലാതാക്കുക</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">ഫംഗ്ഷന്‍+</string>
+    <string name="abc_menu_meta_shortcut_label">മെറ്റ+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">സ്‌പെയ്‌സ്</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">മെനു+</string>
+    <string name="abc_search_hint">തിരയുക…</string>
+    <string name="abc_searchview_description_clear">ചോദ്യം മായ്‌ക്കുക</string>
+    <string name="abc_searchview_description_query">ചോദ്യം തിരയുക</string>
+    <string name="abc_searchview_description_search">തിരയുക</string>
+    <string name="abc_searchview_description_submit">ചോദ്യം സമർപ്പിക്കുക</string>
+    <string name="abc_searchview_description_voice">സംസാരത്തിലൂടെ തിരയുക</string>
+    <string name="abc_shareactionprovider_share_with">ഇനിപ്പറയുന്നതുമായി പങ്കിടുക</string>
+    <string name="abc_shareactionprovider_share_with_application">%s എന്നതുമായി പങ്കിടുക</string>
+    <string name="abc_toolbar_collapse_description">ചുരുക്കുക</string>
+    <string name="accessibility_work_profile_app_description">ഔദ്യോഗിക %s</string>
+    <string name="bottomsheet_action_collapse">ചുരുക്കുക</string>
+    <string name="bottomsheet_action_collapse_description">ബോട്ടം ഷീറ്റ് ചുരുക്കുക</string>
+    <string name="bottomsheet_action_expand">വികസിപ്പിക്കുക</string>
+    <string name="bottomsheet_action_expand_description">ബോട്ടം ഷീറ്റ് വികസിപ്പിക്കുക</string>
+    <string name="bottomsheet_action_expand_halfway">മുഴുവനായി വികസിപ്പിക്കുക</string>
+    <string name="bottomsheet_action_half_expand_description">ബോട്ടം ഷീറ്റ് പകുതി വികസിപ്പിക്കുക</string>
+    <string name="bottomsheet_drag_handle_content_description">വലിച്ചിടുന്നതിനുള്ള ഹാൻഡിൽ</string>
+    <string name="bottomsheet_state_collapsed">ചുരുക്കി</string>
+    <string name="bottomsheet_state_expanded">വികസിപ്പിച്ചു</string>
+    <string name="bottomsheet_state_half_expanded">പകുതി വികസിപ്പിക്കുക</string>
+    <string name="call_notification_answer_action">മറുപടി നൽകുക</string>
+    <string name="call_notification_answer_video_action">വീഡിയോ</string>
+    <string name="call_notification_decline_action">നിരസിക്കുക</string>
+    <string name="call_notification_hang_up_action">കോൾ നിർത്തുക</string>
+    <string name="call_notification_incoming_text">ഇൻകമിംഗ് കോൾ</string>
+    <string name="call_notification_ongoing_text">സജീവമായ കോൾ</string>
+    <string name="call_notification_screening_text">ഇൻകമിംഗ് കോൾ സ്‌ക്രീൻ ചെയ്യുന്നു</string>
+    <string name="character_counter_content_description">%2$d-ൽ %1$d പ്രതീകങ്ങൾ നൽകി</string>
+    <string name="character_counter_overflowed_content_description">അക്ഷര പരിധി, %2$d-ൽ %1$d കവിഞ്ഞു</string>
+    <string name="clear_text_end_icon_content_description">ടെക്‌സ്‌റ്റ് മായ്‌ക്കുക</string>
+    <string name="copy">പകർത്തുക</string>
+    <string name="error_a11y_label">പിശക്: അസാധുവാണ്</string>
+    <string name="error_icon_content_description">പിശക്</string>
+    <string name="expand_button_title">വിപുലമായത്</string>
+    <string name="exposed_dropdown_menu_content_description">ഡ്രോപ്പ്‌ ഡൗൺ മെനു കാണിക്കുക</string>
+    <string name="icon_content_description">ഡയലോഗ് ഐക്കൺ</string>
+    <string name="item_view_role_description">ടാബ്</string>
+    <string name="m3_loading_indicator_content_description">ലോഡ് ചെയ്യുന്നു</string>
+    <string name="m3_overflow_linear_layout_button_content_description">ഓവർഫ്ലോ മെനു</string>
+    <string name="material_clock_toggle_content_description">AM അല്ലെങ്കിൽ PM തിരഞ്ഞെടുക്കുക</string>
+    <string name="material_hour_24h_suffix">%1$s മണി</string>
+    <string name="material_hour_selection">മണിക്കൂർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="material_hour_suffix">%1$s മണി</string>
+    <string name="material_minute_selection">മിനിറ്റ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="material_minute_suffix">%1$s മിനിറ്റ്</string>
+    <string name="material_slider_range_end">ശ്രേണിയുടെ അവസാനം</string>
+    <string name="material_slider_range_start">ശ്രേണിയുടെ ആരംഭം</string>
+    <string name="material_slider_value">മൂല്യം</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">‌സമയം നൽകുന്നതിന് ക്ലോക്ക് മോഡിലേക്ക് ‌മാറുക.</string>
+    <string name="material_timepicker_hour">മണിക്കൂര്‍</string>
+    <string name="material_timepicker_minute">മിനിറ്റ്</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">സമയം തിരഞ്ഞെടുക്കുക</string>
+    <string name="material_timepicker_text_input_mode_description">സമയം നൽകുന്നതിന് ടെക്സ്റ്റ് ഇൻപുട്ട് ‌മോ‌ഡിലേക്ക് ‌മാറുക.</string>
+    <string name="mtrl_badge_numberless_content_description">പുതിയ അറിയിപ്പ്</string>
+    <string name="mtrl_checkbox_state_description_checked">ചെക്ക് മാർക്കിട്ടു</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">ഭാഗികമായി ചെക്ക് മാർക്കിട്ടു</string>
+    <string name="mtrl_checkbox_state_description_unchecked">ചെക്ക് മാർക്കിട്ടിട്ടില്ല</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s നീക്കം ചെയ്യുക</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d-ലധികം പുതിയ അറിയിപ്പുകൾ</string>
+    <string name="mtrl_picker_a11y_next_month">അടുത്ത മാസത്തിലേക്ക് മാറ്റുക</string>
+    <string name="mtrl_picker_a11y_prev_month">മുമ്പത്തെ മാസത്തിലേക്ക് മാറ്റുക</string>
+    <string name="mtrl_picker_announce_current_range_selection">തിരഞ്ഞെടുത്ത ആരംഭിക്കുന്ന തീയതി: %1$s – തിരഞ്ഞെടുത്ത അവസാനിക്കുന്ന തീയതി: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">നിലവിൽ തിരഞ്ഞെടുത്തത്: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ഒന്നുമില്ല</string>
+    <string name="mtrl_picker_cancel">റദ്ദാക്കുക</string>
+    <string name="mtrl_picker_confirm">ശരി</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">തീയതി തിരഞ്ഞെടുക്കുക</string>
+    <string name="mtrl_picker_date_header_unselected">തിരഞ്ഞെടുത്ത തീയതി</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">അവസാനിക്കുന്ന തീയതി: %1$s</string>
+    <string name="mtrl_picker_invalid_format">അസാധുവായ ഫോർമാറ്റ്.</string>
+    <string name="mtrl_picker_invalid_format_example">ഉദാഹരണം: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$s ഉപയോഗിക്കുക</string>
+    <string name="mtrl_picker_invalid_range">അസാധുവായ ശ്രേണി.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">നിലവിലെ വർഷം %1$d-ലേക്ക് മാറ്റുക</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d വർഷത്തിലേക്ക് നാവിഗേറ്റ് ചെയ്യുക</string>
+    <string name="mtrl_picker_out_of_range">ശ്രേണിക്ക് പുറത്താണ്: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">കലണ്ടർ കാഴ്‌ച</string>
+    <string name="mtrl_picker_pane_title_year_view">വർഷ കാഴ്‌ച</string>
+    <string name="mtrl_picker_range_header_only_end_selected">ആരംഭിക്കുന്ന തീയതി – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – അവസാനിക്കുന്ന തീയതി</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">ശ്രേണി തിരഞ്ഞെടുക്കുക</string>
+    <string name="mtrl_picker_range_header_unselected">ആരംഭിക്കുന്ന തീയതി – അവസാനിക്കുന്ന തീയതി</string>
+    <string name="mtrl_picker_save">സംരക്ഷിക്കുക</string>
+    <string name="mtrl_picker_start_date_description">ആരംഭിക്കുന്ന തീയതി: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">തീയതി</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">അവസാനിക്കുന്ന തീയതി</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">ആരംഭിക്കുന്ന തീയതി</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">ഇന്ന് %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">കലണ്ടർ ഇൻപുട്ട് മോഡിലേക്ക് മാറുക</string>
+    <string name="mtrl_picker_toggle_to_day_selection">കലണ്ടർ കാഴ്‌ചയിലേക്ക് മാറുക</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">ടെക്‌സ്‌റ്റ് ഇൻപുട്ട് മോഡിലേക്ക് മാറുക</string>
+    <string name="mtrl_picker_toggle_to_year_selection">വർഷ കാഴ്‌ചയിലേക്ക് മാറുക</string>
+    <string name="mtrl_timepicker_cancel">റദ്ദാക്കുക</string>
+    <string name="mtrl_timepicker_confirm">ശരി</string>
+    <string name="not_set">സജ്ജീകരിച്ചിട്ടില്ല</string>
+    <string name="password_toggle_content_description">പാസ്‌വേഡ് കാണിക്കുക</string>
+    <string name="preference_copied">\"%1$s\" ക്ലിപ്‌ബോർഡിലേക്ക് പകർത്തി.</string>
+    <string name="search_menu_title">തിരയുക</string>
+    <string name="searchview_clear_text_content_description">ടെക്‌സ്‌റ്റ് മായ്‌ക്കുക</string>
+    <string name="searchview_navigation_content_description">മടങ്ങുക</string>
+    <string name="settingslib_dismiss_button_content_description">ഡിസ്‌മിസ് ചെയ്യുക</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">ചുരുക്കി</string>
+    <string name="settingslib_expressive_expanded_state_expanded">പൂർണ്ണമായും വികസിപ്പിച്ചു</string>
+    <string name="settingslib_expressive_text_collapse">ചുരുക്കുക</string>
+    <string name="settingslib_expressive_text_expand">വികസിപ്പിക്കുക</string>
+    <string name="settingslib_spinner_item_not_selected">തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="settingslib_spinner_item_selected">തിരഞ്ഞെടുത്തു</string>
+    <string name="side_sheet_accessibility_pane_title">സൈഡ് ഷീറ്റ്</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">മുൻ സ്‌ക്രീനിലേക്ക് മടങ്ങാൻ നിങ്ങളുടെ വിരൽ സ്ലൈഡുചെയ്യുക</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">ബാറിന്റെ പൊസിഷനും വലുപ്പവും അതാര്യതയും ഇവിടെ സൂക്ഷ്‌മമായി സജ്ജീകരിക്കാം. ബാർ അമർത്തിപ്പിടിച്ചുകൊണ്ട് അത് നേരിട്ട് നീക്കാവുന്നതുമാണ്.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">സൈ. സെ. ബാർ കോ. ചെ.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"സൈഡ് സെൻസ് ബാർ ഉപയോഗിച്ച് മെനുകളോ പ്രവർത്തനങ്ങളോ കാണുക. ഡിഫോൾട്ടായി, രണ്ടുതവണ തട്ടുന്നത് സൈഡ് സെൻസ് മെനുവിനെ ദൃശ്യമാക്കും, മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുന്നത് മൾട്ടി-വിൻഡോ മെനുവിനെ ദൃശ്യമാക്കും, താഴേക്ക് സ്ലൈഡ് ചെയ്യുന്നത് മുൻ സ്‌ക്രീനിലേക്ക് തിരികെ കൊണ്ടുപോകും. 
+ബാർ തൊട്ടുപിടിച്ച് അത് ഡ്രാഗ് ചെയ്യുന്നതിലൂടെ, അത് മുകളിലേക്കും താഴേക്കുമോ സ്‌ക്രീനിൽ നിങ്ങൾക്ക് ഇഷ്‌ടമുള്ള എവിടേക്കെങ്കിലുമോ നീക്കാൻ കഴിയുന്നതാണ്."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"സ്‌ക്രീനിന് അരികിലുള്ള സൈഡ് സെൻസ് ബാറിന് ചുവടെ ഗെസ്‌ചറുകൾ നിർവഹിച്ചുകൊണ്ട്, ഉപയോഗപ്രദമായ പ്രവർത്തനങ്ങൾ എളുപ്പത്തിൽ ആക്‌സസ് ചെയ്യുക.
+- രണ്ടുതവണ തട്ടൽ: സൈഡ് സെൻസ് മെനു തുറക്കുക
+- മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യൽ: മൾട്ടി-വിൻഡോ മെനു തുറക്കുക
+- താഴേക്ക് സ്ലൈഡ് ചെയ്യൽ: മുമ്പത്തെ സ്‌ക്രീൻ (മടങ്ങിപ്പോകുക)
+
+ആപ്പുകൾ ദ്രുതഗതിയിൽ തുറക്കാനും, അതോടൊപ്പം പ്രധാന സ്‌ക്രീനിന് മുകളിലെ ഒരു പോപ്പ്-അപ്പ് വിൻഡോയിൽ മറ്റൊരു ആപ്പ് പ്രദർശിപ്പിക്കാനും സൈഡ് സെൻസ് മെനു നിങ്ങളെ അനുവദിക്കുന്നു.
+മൾട്ടി-വിൻഡോ മെനുവിൽ നിന്ന് ഒന്നോ രണ്ടോ ടാപ് ചെയ്യലുകൾ കൊണ്ടുമാത്രം നിങ്ങൾക്ക് സ്‌ക്രീൻ വിഭജിക്കാനും രണ്ട് ആപ്പുകൾ ഒരുമിച്ച് പ്രദർശിപ്പിക്കാനും കഴിയും."</string>
+    <string name="ss_sl_strings_guidance_txt">"സ്‌ക്രീനിന് ഒരു വശത്തുള്ള സൈഡ് സെൻസ് ബാർ ഒരു കൈയ്യിൽ ഉപകരണം ഉപയോഗിക്കുന്നത് എളുപ്പമാക്കുന്നു. നിങ്ങളുടെ ഉപകരണ ഉപയോഗം അടിസ്ഥാനമാക്കി പ്രവചിത ആപ്പുകൾ കാണിക്കാൻ രണ്ടുതവണ തട്ടുക.
+
+മുൻ സ്‌ക്രീനിലേക്ക് മടങ്ങാൻ സൈഡ് സെൻസ് ബാറിൽ നിങ്ങളുടെ വിരൽ സ്ലൈഡുചെയ്യുക."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">ടച്ച് സ്‌ക്രീനുമായി ഇടപഴകുമ്പോൾ അപ്രതീക്ഷിത പ്രവർത്തനങ്ങൾ ഉണ്ടാകുന്നത് തടയാൻ ബാർ മറച്ച് സൈഡ് സെൻസ് പ്രവർത്തനരഹിതമാക്കുക</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">സൈഡ് സെൻ. താൽ. പ്രവ. രഹി.</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[ഗെസ്‌ചറുകൾ]
+നിങ്ങൾക്ക് മൂന്ന് സൈഡ് സെൻസ് ഗെസ്‌ചറുകളിൽ ഏതിലും പ്രവർത്തനങ്ങൾ നിയുക്തമാക്കാവുന്നതാണ് (രണ്ടുതവണ തട്ടൽ, മുകളിലേക്ക് സ്ലൈഡുചെയ്യൽ, താഴേക്ക് സ്ലൈഡുചെയ്യൽ). ഇത് മാറ്റാൻ ക്രമീകരണ സ്‌ക്രീനിലേക്ക് പോകുക.
+
+[മൾട്ടി-വിൻഡോ]
+നിങ്ങൾക്ക് സ്പ്ലിറ്റ് സ്‌ക്രീനിൽ പ്രദർശിപ്പിക്കേണ്ട രണ്ട് ആപ്പുകൾ തിരഞ്ഞെടുക്കാൻ ഈ പുതിയ മെനു അനുവദിക്കുന്നു. നിങ്ങൾക്ക് ഒരു സൈഡ് സെൻസ് ഗെസ്‌ചറിൽ ഈ സവിശേഷത നിയുക്തമാക്കാനോ ഹോം സ്‌ക്രീനിൽ ഇതിലേക്കുള്ള ഒരു കുറുക്കുവഴി ചേർക്കാനോ കഴിയും."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[ഗെസ്‌ചറുകൾ]
+നിങ്ങൾക്ക് മൂന്ന് സൈഡ് സെൻസ് ഗെസ്‌ചറുകൾ (രണ്ടുതവണ തട്ടൽ, മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യൽ, താഴേക്ക് സ്ലൈഡ് ചെയ്യൽ) ഏതിലും പ്രവർത്തനങ്ങൾ നിയുക്തമാക്കാനാകും. ഇത് മാറ്റാൻ, ക്രമീകരണ സ്‌ക്രീനിലേക്ക് പോകുക.
+
+[21:9 മൾട്ടി-വിൻഡോ]
+സ്‌പ്ലിറ്റ് സ്‌ക്രീനിൽ പ്രദർശിപ്പിക്കേണ്ട രണ്ട് ആപ്പുകൾ തിരഞ്ഞെടുക്കാൻ ഈ പുതിയ മെനു നിങ്ങളെ അനുവദിക്കുന്നു. നിങ്ങൾക്ക് ഒരു സൈഡ് സെൻസ് ഗെസ്‌ചറിൽ ഈ സവിശേഷത നിയുക്തമാക്കാനോ ഹോം സ്‌ക്രീനിൽ ഇതിലേക്ക് ഒരു കുറുക്കുവഴി ചേർക്കാനോ കഴിയും."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">സൈഡ് സെൻസ് പുതിയ സവിശേഷതകൾ</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">വിശദാംശ. കാണാൻ ഇവിടെ ടാപ് ചെ.</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">പുതിയ സവിശേഷതകൾ ചേർത്തു</string>
+    <string name="ss_sl_strings_parameter_title_txt">ഗെസ്‌ചർ സംവേദനക്ഷമത</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">ദീർഘം</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">ഹ്രസ്വം</string>
+    <string name="ss_sl_strings_toucharea_height_txt">നീളം</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">സ്ലൈഡറുകൾ പുനഃക്രമീക.</string>
+    <string name="ss_sl_strings_toucharea_title_txt">സൈഡ് സെൻസ് ബാർ കാണിക്കുക</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">ഉയർന്നത്</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">കുറഞ്ഞത്</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">സുതാര്യത</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">ഉയർന്നത്</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">കുറഞ്ഞത്</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">നിങ്ങൾക്ക് സ്‌പർശ പൊസിഷൻ ഗൈഡ് തൊട്ടു പിടിച്ച് അത് മുകളിലേക്കും താഴേക്കും ഡ്രാഗ് ചെയ്യുന്നതിലൂടെയോ സ്‌ക്രീനിൽ നിങ്ങൾക്ക് ഇഷ്‌ടമുള്ള എവിടേക്കെങ്കിലും നീക്കിയോ അത് ക്രമീകരിക്കാവുന്നതാണ്.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">പൊസിഷൻ</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">വൈഡ്</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">ചുരുക്കുക</string>
+    <string name="ss_sl_strings_toucharea_width_txt">വീതി</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">ഈ ബാർ രണ്ടുതവണ തട്ടുന്നത് പരീക്ഷിക്കൂ</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"സ്‌ക്രീൻ വിഭജി., ഒരേസമയം രണ്ട് ആപ്പു. പ്രദർശിപ്പിക്കാം. സ്‌ക്രീ. മുകളി. താഴെയും പകുതികളിൽ പ്രദർ. ആപ്പു. തിരഞ്ഞെ.
+സ്‌ക്രീ. വശ. സൈഡ് സെൻസ് ബാർ ഉപ., മൾട്ടി-വിൻഡോയ്‌ക്കുള്ള ഒരു മെനു തുറക്കാം."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"സ്‌ക്രീൻ വിഭജി. ഒരേസമയം രണ്ട് ആപ്പുകൾ പ്രദർശിപ്പിക്കാം. സ്‌ക്രീനിന് മുകളിലെയും താഴത്തെയും പകുതികളിൽ പ്രദർശിപ്പി. ആപ്പു. തിരഞ്ഞെ.
+മൾട്ടി-വിൻ. മെനു തുറ. സൈഡ് സെൻസ് ബാറി. വിരൽ സ്ലൈഡു."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"സ്‌ക്രീനിന്റെ അരികിലുള്ള സൈഡ് സെൻസ് ബാറിൽ രണ്ടുതവണ ടാപ് ചെയ്‌തോ മുകളിലേക്ക്/താഴേക്ക് സ്ലൈഡ് ചെയ്‌തോ ഉപയോഗപ്രദമായ പ്രവർത്തനങ്ങൾ എളുപ്പത്തിൽ ആക്‌സസ് ചെയ്യാം.
+
+ബാർ രണ്ടുതവണ തട്ടുമ്പോൾ തുറക്കുന്ന സൈഡ് സെൻസ് മെനുവിൽ, ശുപാർശ ചെയ്യുന്ന ആപ്പ് ഐക്കണുകളുടെ ഒരു ലിസ്റ്റ് അടങ്ങുന്നതിനാൽ നിങ്ങൾക്ക് ആപ്പുകൾ ദ്രുതഗതിയിൽ തുറക്കാനാകും."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"ഉപകരണ ഉപയോഗം അടിസ്ഥാ. പ്രവചിത ആപ്പുകൾ കാണി. സ്‌ക്രീനിന്റെ വശത്തുള്ള സൈഡ് സെൻസ് ബാർ രണ്ടുത. തട്ടുക.
+
+മുൻ സ്‌ക്രീനിലേക്ക് മട. സൈഡ് സെ. ബാറിൽ വിരൽ സ്ലൈഡുചെ."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">മൾട്ടി-വിൻഡോയുടെ കീഴ്ഭാഗം. ഇപ്പോൾ മമൾട്ടി-വിൻഡോയുടെ കീഴ്ഭാഗത്ത് പ്രദർശിപ്പിക്കുന്ന തരത്തിൽ നിങ്ങൾക്കൊരു ആപ്പ് തിരഞ്ഞെടുക്കാവുന്നതാണ്.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">മൾട്ടി-വിൻഡോയുടെ മുകൾ ഭാഗം. ഇപ്പോൾ മൾട്ടി-വിൻഡോയുടെ മുകൾ ഭാഗത്ത് പ്രദർശിപ്പിക്കുന്ന തരത്തിൽ നിങ്ങൾക്കൊരു ആപ്പ് തിരഞ്ഞെടുക്കാവുന്നതാണ്.</string>
+    <string name="ss_strings_active_side_subheader_txt">സജീവമാക്കിയ വശം</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">ആപ്പ്/കുറുക്കുവഴി തിര.</string>
+    <string name="ss_strings_add_app_txt">ഒരു ആപ്പ് ചേർക്കുക</string>
+    <string name="ss_strings_add_widget_txt">ഒരു വിഡ്‌ജറ്റ് ചേർക്കുക</string>
+    <string name="ss_strings_already_launched_toast">ആപ്പ് ഇതിനകം തുറന്നിട്ടുണ്ട്</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"ഈ ഗെസ്‌ചറിൽ ആപ്പ്/കുറുക്കുവഴി ഒന്നും നിയുക്തമാക്കിയിട്ടില്ല.
+
+ഈ ഗെസ്‌ചറിലേക്ക് നിയുക്തമാക്കേണ്ട ഒരു ആപ്പ്/കുറുക്കുവഴി അടുത്ത സ്‌ക്രീനിൽ തിരഞ്ഞെടുക്കുക."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">ആപ്പ്/കുറുക്കുവഴി ലഭ്യമല്ല</string>
+    <string name="ss_strings_app_name_txt">സൈഡ് സെൻസ്</string>
+    <string name="ss_strings_app_not_available_txt">ഈ ആപ്പ് ലഭ്യമല്ല</string>
+    <string name="ss_strings_assist_entry_txt">Xperia പരമാവധി പ്ര. ഇവി. ടാപ് ചെ.</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">സ്വയമേവ</string>
+    <string name="ss_strings_back_operation_summary_txt">മുൻ പാളിയിലേക്ക് മടങ്ങാൻ സ്‌ക്രീനിന്റെ വശത്തുള്ള സെൻസറിൽ നിങ്ങളുടെ വിരൽ സ്ലൈഡുചെയ്യുക</string>
+    <string name="ss_strings_back_operation_title_txt">തിരികെ പോകുക</string>
+    <string name="ss_strings_button_activate_txt">പ്ര.സജ്ജമാ.</string>
+    <string name="ss_strings_configure_toucharea_description_txt">ഉപയോക്താവ് ടച്ചുചെയ്യുന്ന സ്ഥാനങ്ങൾ സൈഡ് സെൻസ് സ്വയമേവ കണ്ടെത്തുന്നു</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">സൈഡ് സെൻസ് പ്രവർത്തിക്കുന്ന ഒരു പൊസിഷനും നിങ്ങളുടെ ടച്ച് കണ്ടെത്തപ്പെടുന്ന വിധവും ക്രമീകരിക്കൂ</string>
+    <string name="ss_strings_configure_toucharea_title_txt">ടച്ച് പൊസിഷൻ കോൺ. ചെയ്യൂ</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"സൈഡ് സെൻസ് ഓഫാക്കണോ?
+
+പിന്നീട് ഇത് ക്രമീകരണത്തിൽ ഓണാക്കാം."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">ഓഫാക്കുക</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">സൈഡ് സെ. ആവർത്തി. രണ്ടുത. തട്ടൽ കണ്ടെ.</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"സൈഡ് സെൻസ് നിലവിൽ ലഭ്യമല്ല.
+സൈഡ് സെൻസ് വീണ്ടും ഉപയോഗിക്കാൻ ഈ ക്രമീകരണം പ്രവർത്തനസജ്ജമാക്കുക."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">ഇപ്പോൾ നിങ്ങൾക്ക് സൈഡ് സെൻസ് ഉപയോഗിക്കാനാകും</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">ഈ പ്രവർത്തനം ഉപയോഗിക്കാൻ, അടുത്ത സ്ക്രീനിൽ \"സൈഡ് സെൻസ്\" > \"മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ കാണിക്കൂ\" എന്നത് പ്രവർത്തനസജ്ജമാക്കുക.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">ബാർ മറച്ചിരുന്നാലും, ഹോം സ്‌ക്രീനിലെ വിൻഡോ മാനേജർ പോലുള്ള കുറുക്കുവഴികളിൽ നിന്ന് മെനു പ്രദർശിപ്പിക്കാം.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">സൈഡ് സെൻസ് ബാർ ഉപ.</string>
+    <string name="ss_strings_enabled_app_summary_txt">ഓരോ ആപ്പിനായും സൈഡ് സെൻസ് ബാർ കാണിക്കണോ അതോ മറയ്‌ക്കണോ എന്ന് നിങ്ങൾക്ക് തീരുമാനിക്കാം</string>
+    <string name="ss_strings_enabled_app_title_txt">സൈഡ് സെൻ. ബാർ ഉപ. ആപ്പു. തിര.</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">പോപ്പ്-അപ്പ് വിൻഡോ അടച്ച് വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">ടച്ച് സ്ഥാനം</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">നേരിട്ട്</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">തിരഞ്ഞെടുത്തില്ല</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">ആപ്പ്/കുറുക്കുവഴി സമാരംഭിക്കുക</string>
+    <string name="ss_strings_gesture_category_general_txt">പൊതുവായത്</string>
+    <string name="ss_strings_gesture_category_menu_txt">മെനു</string>
+    <string name="ss_strings_gesture_category_other_txt">മറ്റുള്ളവ</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">കുറുക്കുവഴി</string>
+    <string name="ss_strings_gesture_double_tap_txt">രണ്ടുതവണ തട്ടുക</string>
+    <string name="ss_strings_gesture_dualdrive_txt">മൾട്ടി-വിൻഡോ സ്വിച്ച് തുറക്കുക</string>
+    <string name="ss_strings_gesture_home_txt">ഹോം സ്‌ക്രീനിലേക്ക് പോകൂ</string>
+    <string name="ss_strings_gesture_last_used_app_txt">അവസാനം ഉപയോഗിച്ച ആപ്പ് തുറക്കുക</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">മൾട്ടി-വിൻഡോ മെനു തുറക്കുക</string>
+    <string name="ss_strings_gesture_navigate_back_txt">മുൻ സ്‌ക്രീനിലേക്ക് മടങ്ങുക</string>
+    <string name="ss_strings_gesture_none_txt">ഒന്നും ചെയ്യരുത്</string>
+    <string name="ss_strings_gesture_notification_panel_txt">അറിയിപ്പ് പാനൽ തുറക്കുക</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">ഒരുകൈ കൊണ്ട് ഉപയോ. മോഡ് പ്രവ. സജ്ജമാ.</string>
+    <string name="ss_strings_gesture_recent_apps_txt">ഈയിടെ ഉപയോഗിച്ച ആപ്പുകൾ തുറക്കുക</string>
+    <string name="ss_strings_gesture_screenshot_txt">സ്‌ക്രീൻഷോട്ട് എടുക്കുക</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">സൈഡ് സെൻസ് മെനു തുറക്കുക</string>
+    <string name="ss_strings_gesture_slide_down_txt">താഴേക്ക് സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_gesture_slide_up_txt">മുകളിലേക്ക് സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_gesture_summary_txt">ഗെസ്‌ചറുകൾ ഉപയോഗിച്ച് സജീവമാക്കാനാകുന്ന ഉപയോഗപ്രദമായ പ്രവർത്തനങ്ങൾ ഇഷ്‌ടാനുസൃതമാക്കുക. ഉദാഹരണത്തിന്, ഒരൊറ്റ പ്രവർത്തനത്തിൽ സ്‌ക്രീൻഷോട്ടുകൾ എടുക്കാനോ ആപ്പുകൾ തുറക്കാനോ കഴിയുന്നു.</string>
+    <string name="ss_strings_gesture_title_txt">ഗെസ്‌ചർ പ്രവർത്തനം നിയ.</string>
+    <string name="ss_strings_guidance_entry_txt">സൈഡ് സെ. സംബ. കൂടു. ഇവി. ടാപ് ചെ.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">സ്‌ക്രീനിന് വശത്തുള്ള സെൻസറുകൾ നിങ്ങളുടെ ഉപകരണം ഒരുകൈ കൊണ്ട് ഉപയോഗിക്കുന്നത് എളുപ്പമാക്കുന്നു. ഡിഫോൾട്ടായി, രണ്ടുതവണ തട്ടുന്നത്, മൾട്ടി-വിൻഡോ മോഡിലേക്ക് മാറാൻ മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുന്നതും മുൻ സ്‌ക്രീനിലേക്ക് മടങ്ങാൻ താഴേക്ക് സ്ലൈഡ് ചെയ്യുന്നതും പോലുള്ള, നിങ്ങളുടെ ഉപകരണ ഉപയോഗം അടിസ്ഥാനമാക്കിയുള്ള പ്രവചിത ആപ്പുകൾ കാണിക്കുന്നു.</string>
+    <string name="ss_strings_guidance_txt">"സ്‌ക്രീനിന് വശത്തുള്ള സെൻസറുകൾ നിങ്ങളുടെ ഉപകരണം ഒരു കയ്യിൽ ഉപയോഗിക്കുന്നത് എളുപ്പമാക്കുന്നു. ഉപകരണ ഉപയോഗം അടിസ്ഥാനമാക്കി പ്രവചിത ആപ്പുകൾ കാണിക്കാൻ രണ്ടുതവണ തട്ടുക.
+
+മുമ്പത്തെ സ്‌ക്രീനിലേക്ക് മടങ്ങാൻ നിങ്ങളുടെ വിരൽ മുകളിലേക്കോ താഴേക്കോ സ്ലൈഡുചെയ്യുക."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">ക്രമീകരണം > പ്രവർത്തനവും കാഴ്ചയും > മൾട്ടിടാസ്‌കിംഗ് ഉപയോ. ഗൈഡു. എന്നതിൽ നിന്ന് ഏതുസമയത്തും ഈ ഗൈഡ് വീണ്ടും സന്ദർശിക്കാവുന്നതാണ്</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">ക്രമീകരണം > രൂപഭാവം > മൾട്ടിടാസ്‌കിംഗ് ഉപയോഗ ഗൈഡുകൾ എന്നതിൽ നിന്ന് ഏതുസമയത്തും ഈ ഗൈഡ് വീണ്ടും സന്ദർശിക്കാവുന്നതാണ്</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">സ്‌ക്രീൻ വിഭജിക്കുക, സൈഡ് സെൻസ് എന്നീ പ്രവർത്തനങ്ങളുടെ വിശദീകരണങ്ങൾ കാണുക</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">സ്‌ക്രീൻ വിഭജിക്കുക, പോപ്പ്-അപ്പ് വിൻഡോ, സൈഡ് സെൻസ് എന്നീ പ്രവർത്തനങ്ങളുടെ വിശദീകരണങ്ങൾ കാണുക</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">മൾട്ടിടാസ്‌കിംഗ് ഉപയോ. ഗൈഡു.</string>
+    <string name="ss_strings_guide_top_title_txt">മൾട്ടിടാസ്‌കിംഗ് ഗൈഡു.</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">നിങ്ങൾക്ക് സൈഡ് സെൻസ് മെനുവിൽ നിന്ന് നേരിട്ട് ഹെഡ്‌ഫോൺ ക്രമീകരണം നിയന്ത്രിക്കാം</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">ഹെഡ്‌ഫോൺ കൺ. ചേ.</string>
+    <string name="ss_strings_hpc_notification_content_txt">നിങ്ങൾക്ക് സൈഡ് സെൻസ് മെനുവിൽ നിന്ന് നേരിട്ട് ഹെഡ്‌ഫോൺ ക്രമീകരണം നിയന്ത്രിക്കാം</string>
+    <string name="ss_strings_hpc_notification_title_txt">ഹെഡ്‌ഫോൺ ക്രമീ. എളുപ്പ. ക്രമ.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">അടുത്ത സ്ക്രീനിൽ സൈഡ് സെൻസ് ഓണാക്കുക</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">ചേർക്കുക</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">ഇവിടെ ഒരു ഹെഡ്‌ഫോൺ കൺട്രോൾ പാനൽ ചേർക്കണോ?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">ഉപകരണത്തിന്റെ അരിക് ഒരു കേസ് ഉപയോഗിച്ച് മൂടിയിരിക്കുന്നതുപോലുള്ള സാഹചര്യങ്ങളിൽ, ഇത് സ്‌ക്രീനിൽ സൈഡ് സെൻസ് പ്രവർത്തനം പ്രാപ്‌തമാക്കുന്നു</string>
+    <string name="ss_strings_inside_toucharea_title_txt">സ്ക്രീനിനകത്തെ അരി. പ്രവ.</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">ആപ്പ് പ്രവ. കൃത്യത മെച്ച. ഇവി. ടാപ് ചെ.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">സൈഡ് സെൻസ് മെനുവിൽ പ്രദർശിപ്പിച്ചിരിക്കുന്ന ആപ്പുകളുടെ പ്രവചന കൃത്യത മെച്ചപ്പെടുത്താൻ സ്ഥാന ഡാറ്റയിലേക്ക് ആക്‌സസ് അനുവദിക്കുക</string>
+    <string name="ss_strings_intelligence_engine_title_txt">പ്രവചന കൃത്യത മെച്ചപ്പെടുത്തുക</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">ലോക്ക് സ്‌ക്രീനിൽ സൈഡ് സെൻസ് പ്രവ. സജ്ജമാക്കൂ</string>
+    <string name="ss_strings_lockscreen_txt">ലോക്ക് സ്‌ക്രീനിൽ സൈഡ് സെൻസ് മെനു പ്രദർശി.</string>
+    <string name="ss_strings_longtouch_timer_long_txt">പതുക്കെ</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">വളരെ പതുക്കെ</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">ഡിഫോൾട്ട്</string>
+    <string name="ss_strings_longtouch_timer_short_txt">വേഗമുള്ളത്</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">ബാറോ ഫ്ലോട്ടിംഗ് ഐക്കണോ നീക്കുന്നതിന് മുമ്പ് തൊട്ടു പിടിക്കാൻ ആവശ്യമായ സമയം കുറയ്‌ക്കാൻ ഒരു വേഗമേറിയ ഐച്ഛികം തിരഞ്ഞെടുക്കുക</string>
+    <string name="ss_strings_longtouch_timer_title_txt">സ്ലൈഡ് വേഗത</string>
+    <string name="ss_strings_main_and_popup_tab_txt">പ്രധാന സ്‌ക്രീനും പോപ്പ്-അപ്പും</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"വേഗത്തിലുള്ളതും താൽക്കാലികവുമായ പ്രവർത്തനങ്ങൾക്ക് അനുയോജ്യമായത്.
+നിങ്ങൾക്ക് താഴെപ്പറയുന്നത് പോലുള്ള സാഹചര്യങ്ങളിൽ, ഒരു അറിയിപ്പിൽ നിന്ന് വലുതാക്കിയ പോപ്പ്-അപ്പ് വിൻഡോ സമാരംഭിക്കാവുന്നതാണ്:
+1. പ്രധാന സ്‌ക്രീനിൽ ഒരു ബ്രൗസർ കാണുന്നതിനിടെ, നിങ്ങൾക്ക് ഒരു ഇമെയിൽ അറിയിപ്പ് ലഭിക്കുമ്പോൾ.
+2. നിങ്ങൾ ഒരു പോപ്പ്-അപ്പ് വിൻഡോയിൽ ഇമെയിൽ ആപ്പ് സമാരംഭിക്കുമ്പോൾ.
+3. നിങ്ങൾ ഇമെയിൽ വായിച്ച് മറുപടി നൽകുമ്പോൾ.
+4. നിങ്ങൾ പോപ്പ്-അപ്പ് വിൻഡോ അടയ്‌ക്കുകയും പ്രധാന സ്‌ക്രീൻ അതിന്റെ യഥാർത്ഥ അവസ്ഥയിലേക്ക് മടങ്ങുകയും ചെയ്യുമ്പോൾ.
+
+*ഘട്ടം 1-ൽ, വീഡിയോയും ഒരു ബ്രൗസറും പോലുള്ള രണ്ട് ആപ്പുകൾ 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിൽ ഉപയോഗിക്കുകയാണെങ്കിൽ, ഘട്ടം 4-ൽ നിങ്ങൾ പ്രധാന സ്‌ക്രീനിലേക്ക് മടങ്ങുമ്പോൾ രണ്ട് ആപ്പുകളുടെയും അവസ്ഥ നിലനിർത്തപ്പെടും."</string>
+    <string name="ss_strings_menu_all_apps_txt">എല്ലാ ആപ്പുകളും</string>
+    <string name="ss_strings_menu_more_apps_txt">കൂടുതൽ ആപ്പുകൾ</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_menu_not_available_txt">സൈഡ് സെൻസ് മെനു ഇപ്പോൾ ഉപയോഗിക്കാനാകില്ല</string>
+    <string name="ss_strings_menu_notification_txt">അറിയിപ്പ്</string>
+    <string name="ss_strings_menu_onehand_txt">ഒരുകൈ മോഡ്</string>
+    <string name="ss_strings_menu_screenshot_txt">സ്‌ക്രീൻ. എ.</string>
+    <string name="ss_strings_menu_settings_txt">വിപുലമായത്</string>
+    <string name="ss_strings_multi_window_add_pair_txt">ഒരു ജോടി ചേർക്കുക</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">ആപ്പ് ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">താഴെ</string>
+    <string name="ss_strings_multi_window_cancel_txt">മ.-വി. നി. പുറ. കട.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">മൾട്ടി-വിൻഡോ മെനുവിൽ മൂന്ന് ജോടി ആപ്പുകൾ പ്രദർശിപ്പിക്കും. നിങ്ങൾക്ക് സ്വയം ഈ ജോടികൾ സൃഷ്‌ടിക്കാവുന്നതാണ്. ഈ മൂന്നെണ്ണത്തിൽ നിങ്ങൾ സൃഷ്‌ടിക്കാത്ത ജോടികളുണ്ടെങ്കിൽ, നിങ്ങളുടെ ആപ്പ് ഉപയോഗം അടിസ്ഥാനമാക്കി മൾട്ടി-വിൻഡോ അവ ശുപാർശചെയ്യും.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">നിങ്ങൾക്ക് പതിവായി ഉപയോഗിക്കുന്ന ആപ്പ് ജോടികളിലേക്കുള്ള കുറുക്കുവഴികൾ സൃഷ്‌ടിക്കാവുന്നതാണ്. അവ മൾട്ടി-വിൻഡോ മെനുവിൽ പ്രദർശിപ്പിക്കും.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">ജോടിയാക്കൽ ക്രമീകരണം</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">മൾട്ടി-വിൻഡോ മെനുവിലേക്കുള്ള ഒരു കുറുക്കുവഴിയാണിത്. ഈ മെനു സൈഡ് സെൻസ് പ്രവർത്തനങ്ങളിലൊന്നായതിനാൽ, സൈഡ് സെൻസ് ഉപയോഗിക്കുന്നതിന് അത് ക്രമീകരണത്തിൽ പ്രവർത്തനസജ്ജമാക്കേണ്ടതുണ്ട്.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">ക്രമീകര. പോകൂ</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_multi_window_done_txt">സേവ് ചെയ്യുക</string>
+    <string name="ss_strings_multi_window_launcher_txt">മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">മാറ്റുക</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">ആപ്പ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">നിങ്ങളുടെ പ്രിയപ്പെട്ട രണ്ട് ആപ്പുകൾ ഒരു ജോടിയായി സജ്ജീകരിക്കുന്നതിലൂടെ, ഒരൊറ്റ ടാപ് ചെയ്യലിൽ അവ രണ്ടും തുറക്കാനാകും</string>
+    <string name="ss_strings_multi_window_menu_title_txt">മൾട്ടി-വിൻഡോ മെനു</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s ഉപയോഗത്തിലുള്ളപ്പോൾ, ഈ പ്രവർത്തനം ഉപയോഗിക്കാനാകില്ല</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">മൾട്ടി-വിൻഡോ മെനുവിൽ നിന്നും തിരഞ്ഞെടുത്ത ജോടി(കൾ) ഇല്ലാതാക്കണോ?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">ജോടി(കൾ) ഇല്ലാതാക്കുക</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">സൈഡ് സെൻ. മെ.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">താഴത്തെ വിൻഡോ. കാണി. ആപ്പ് തിര.</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">മുകളിലെ വിൻഡോ. കാണി. ആപ്പ് തിര.</string>
+    <string name="ss_strings_multi_window_swap_land_txt">വിൻഡോ. സ്വാപ്പു.</string>
+    <string name="ss_strings_multi_window_swap_txt">വിൻഡോ. സ്വാപ്പു.</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_multi_window_top_app_txt">മുകളിൽ</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"നിങ്ങൾക്ക് രണ്ട് ആപ്പുകൾ ഒരേസമയം പ്രദർശിപ്പിക്കാനും നിയന്ത്രിക്കാനുമായി സ്‌ക്രീൻ വിഭജിക്കാവുന്നതാണ്.
+ഉദാഹരണത്തിന്, സ്‌ക്രീനിന് മുകളിലെ ഭാഗത്ത് ഒരു തിരശ്ചീന വീഡിയോ കാണുന്ന സമയത്ത്, താഴെ ഭാഗത്ത് ഒരു പൂർണ്ണ വലുപ്പമുള്ള വെബ് പേജിലൂടെ സ്‌ക്രോൾ ചെയ്യുന്നതിലൂടെ നിങ്ങൾക്ക് നീളമേറിയ സ്‌ക്രീൻ പ്രയോജനപ്പെടുത്താവുന്നതാണ്.
+
+*ചില ആപ്പുകൾ 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിനെ പിന്തുണയ്‌ക്കുന്നില്ല"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">"'സ്‌ക്രീൻ വിഭജിക്കുക' സംബന്ധിച്ച് കൂടുതൽ (മൾട്ടി-വിൻഡോ)"</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">ഒരേസമയം രണ്ട് ആപ്പുകൾ പ്രദർശിപ്പിക്കുന്നതിലൂടെ നീളമേറിയ സ്‌ക്രീൻ പ്രയോജനപ്പെടുത്തുക</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">സ്‌ക്രീൻ വിഭ. (മൾട്ടി-വിൻഡോ)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"നിങ്ങൾക്ക് 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിൽ രണ്ട് ആപ്പുകൾ ദ്രുതഗതിയിൽ സമാരംഭിക്കുന്നതിനായി, സൈഡ് സെൻസ് മെനുവിന് സമാനമായി ശുപാർശിത ആപ്പുകൾ കാണിച്ചിരിക്കുന്നു.
+മെനുവിന് സമീപമുള്ള ബോക്‌സ് ടാപ് ചെയ്‌ത് ഒരു ആപ്പ് ചിഹ്നം ടാപ് ചെയ്യുന്നതിലൂടെ, നിങ്ങൾക്ക് മുകളിലും താഴെയും പ്രദർശിപ്പിക്കേണ്ട ആപ്പുകൾ വ്യക്തമാക്കാൻ കഴിയും."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">സൈഡ് സെൻസ്, മൾട്ടി-വിൻഡോ മെനു സംബന്ധിച്ച് കൂടുതൽ</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">മൾട്ടി-വിൻഡോ മെനു</string>
+    <string name="ss_strings_mute_dialog_title_txt">സൈ. സെ. ബാർ നിശ.</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"ആപ്പിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കാനോ അത് എളുപ്പത്തിൽ നാവിഗേറ്റ് ചെയ്യാനോ ആയി നിശ്ചിത ആപ്പുകളിൽ സൈഡ് സെൻസ് ബാർ മറയ്‌ക്കണമോയെന്ന് നിങ്ങൾക്ക് തീരുമാനിക്കാം.
+
+ഒരു ആപ്പ് ഉപയോഗിക്കുമ്പോൾ സൈഡ് സെൻസ് മറയ്‌ക്കുന്നതിന്, അടുത്ത സ്‌ക്രീനിലെ ലിസ്റ്റിൽ നിന്ന് ആ ആപ്പിന്റെ സ്വിച്ച് ഓഫാക്കുക."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">"നിങ്ങൾക്ക് ക്രമീകരണം > ഡിസ്‌പ്ലേ > സൈഡ് സെൻസ് > സൈഡ് സെൻസ് ബാർ ഉപയോഗിക്കുന്ന ആപ്പുകൾ തിരഞ്ഞെടുക്കുക' എന്നതിൽ നിന്ന് ഏതുസമയത്തും ഈ ക്രമീകരണം മാറ്റാം"</string>
+    <string name="ss_strings_mute_title_txt">സൈ. സെ. നിശ.</string>
+    <string name="ss_strings_not_available_landscape_txt">ലാൻഡ്‌സ്‌കേപ്പ് മോഡിൽ ഈ പ്രവ. ഉപ., ആദ്യം പോർ. മോഡിൽ സമാ.</string>
+    <string name="ss_strings_notification_content_txt">കൂടുതലറിയാൻ ഇവിടെ ടാപ് ചെയ്യൂ</string>
+    <string name="ss_strings_notification_entry_txt">സൈഡ് സെൻസ് എങ്ങനെ ഉപ.</string>
+    <string name="ss_strings_notification_title_txt">ഒരു കൈയ്യാൽ ഉപകരണം ഉപ.</string>
+    <string name="ss_strings_onehand_not_available_txt">ഒരുകൈ മോഡ് ഇപ്പോൾ ലഭ്യമല്ല</string>
+    <string name="ss_strings_onehand_off_toast_txt">"ഡിസ്‌പ്ലേയിൽ 'ഒരുകൈ മോഡ്' ഓൺ ചെയ്യുന്നതിലൂടെ അത് ഉപയോഗിക്കാവുന്നതാണ്"</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">ഡിഫോൾട്ട്</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">പതുക്കെ</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">വളരെ പതുക്കെ</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">രണ്ടുതവണ തട്ടൽ വേഗത ക്രമീകരിക്കൂ</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">രണ്ടുതവണ തട്ടൽ വേഗത</string>
+    <string name="ss_strings_parameter_slide_default_txt">ഡിഫോൾട്ട്</string>
+    <string name="ss_strings_parameter_slide_long_txt">ദീർഘം</string>
+    <string name="ss_strings_parameter_slide_short_txt">ഹ്രസ്വം</string>
+    <string name="ss_strings_parameter_slide_summary_txt">ഗെസ്‌ചർ മുകളിലേക്ക്/താഴേക്ക് സ്ലൈഡുചെയ്യുന്ന ദൈർഘ്യം ക്രമീകരിക്കുക</string>
+    <string name="ss_strings_parameter_slide_title_txt">സ്ലൈഡ് ദൈർഘ്യം</string>
+    <string name="ss_strings_parameter_summary_txt">ഗെസ്ചർ ഇൻപുട്ട് വേഗതയും സ്ലൈഡ് ദൈർഘ്യവും ക്രമീകരിക്കൂ</string>
+    <string name="ss_strings_parameter_title_txt">സംവേദനക്ഷമത</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">പോപ്പ്-അപ്പ് വിൻഡോകൾ സംബന്ധിച്ച് കൂടുതൽ</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">പ്രധാന സ്‌ക്രീനിന് മുകളിൽ കിടക്കുന്ന ഒരു വിൻഡോയിൽ മറ്റൊരു ആപ്പ് പ്രദർശിപ്പിക്കാനും ഉപയോഗിക്കാനും കഴിയും.</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">പോപ്പ്-അപ്പ് വിൻഡോ</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ഇൻസ്റ്റാൾ ചെയ്‌തിട്ടില്ല)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">സൈഡ് സെൻസ് മെനുവിൽ നിന്ന് തിരഞ്ഞെടുത്ത ആപ്പ് (ആപ്പുകൾ) ഇല്ലാതാക്കണോ?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">ആപ്പ് (ആപ്പുകൾ) ഇല്ലാതാക്കുക</string>
+    <string name="ss_strings_remove_txt">ഇല്ലാതാക്കുക</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">%s മെനുവിൽ നിന്നും തിരഞ്ഞെടുത്ത വിഡ്‌ജറ്റ് (വിഡ്ജറ്റുകൾ) ഇല്ലാതാക്കണോ?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">വിഡ്‌ജറ്റ് (വിഡ്‌ജറ്റുകൾ) ഇല്ലാതാക്കുക</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"നിങ്ങളുടെ ഉപകരണ ഉപയോഗം അടിസ്ഥാനമാക്കി പ്രവചിക്കപ്പെടുന്ന മുൻനിര 8 ആപ്പുകൾ/കുറുക്കുവഴികൾ സൈഡ് സെൻസ് മെനുവിൽ കാണിക്കുന്നു.
+നിങ്ങൾ താൽപ്പര്യപ്പെടുന്ന ആപ്പുകൾ/കുറുക്കുവഴികൾ കാണിക്കണമെന്നുണ്ടെങ്കിൽ, ചുവടെയുള്ള ലിസ്റ്റിലേക്ക് അവ നേരിട്ട് ചേർക്കാം. പരമാവധി ഇനങ്ങളുടെ എണ്ണം 12 ആണെങ്കിലും 'ശുപാർശചെയ്യുന്നവ' പ്രവർത്തനം ഉപയോഗിച്ച് കൂടുതൽ ഇനങ്ങൾ ചേർക്കാൻ കഴിഞ്ഞേക്കാം."</string>
+    <string name="ss_strings_select_app_description_txt">സൈഡ് സെൻസ് മെനു നിങ്ങളുടെ ഉപകരണ ഉപയോഗം അടിസ്ഥാനമാക്കി സ്വയമേവ 8 ആപ്പ് പ്രവചനങ്ങൾ പ്രദർശിപ്പിക്കുന്നു. നിങ്ങളുടെ താൽപ്പര്യപ്രകാരമുള്ള ആപ്പുകളും തിരഞ്ഞെടുക്കാവുന്നതാണ്. തിരഞ്ഞെടുത്ത ആപ്പുകളുടെ എണ്ണം 8-ൽ താഴെയാണെങ്കിൽ, ബാക്കിയുള്ളവ ആപ്പ് നിർദ്ദേശിക്കുന്നതാണ്.</string>
+    <string name="ss_strings_select_app_txt">പ്രദർശിപ്പിക്കേണ്ട ആപ്പുകൾ തിര.</string>
+    <string name="ss_strings_select_widget_description_txt">സൈഡ് സെൻസ് മെനുവിൽ കാണിക്കേണ്ട എല്ലാ വിഡ്‌ജറ്റുകളും ചേർക്കാനും ഇല്ലാതാക്കാനും അവയുടെ ക്രമം മാറ്റാനും കഴിയുന്നതാണ്.</string>
+    <string name="ss_strings_select_widget_txt">വിഡ്‌ജറ്റുകൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="ss_strings_settings_off_txt">ഓഫ്</string>
+    <string name="ss_strings_settings_on_txt">ഓൺ</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">സൈഡ് സെൻസ് മെനുവിൽ കാണിക്കേണ്ട കുറുക്കുവഴികൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">ശുപാർശചെയ്യുന്നവ</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">സൈഡ് സെൻസ് മെനുവിലേക്കുള്ള ഒരു കുറുക്കുവഴിയാണിത്. സൈഡ് സെൻസ് ഉപയോഗിക്കാൻ അത് ക്രമീകരണത്തിൽ പ്രാപ്‌തമാക്കിയിരിക്കണം.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">സൈഡ് സെൻസ്</string>
+    <string name="ss_strings_side_sense_menu_header_txt">സൈഡ് സെൻസ്</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">പ്രധാന വിൻഡോയ്‌ക്കായി (ഫുൾസ്ക്രീൻ) കാണിക്കേണ്ട ആപ്പുകൾ ഇഷ്‌ടാനുസൃതമാക്കുക</string>
+    <string name="ss_strings_side_sense_menu_title_txt">സൈഡ് സെൻസ് മെനു</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s മൾട്ടി-വിൻഡോയിൽ ഉപയോഗിക്കാനാകില്ല</string>
+    <string name="ss_strings_side_sense_not_available_txt">ഈ സവിശേഷത ഇപ്പോൾ ഉപയോഗിക്കാനാകില്ല</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">സമാരംഭി. ആപ്പ് തിര. ബോക്‌സ് ടാപ് ചെ.</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">ഒരു പോ.-അപ്പ് വിൻ. സമാ. ആപ്പ് തിര.</string>
+    <string name="ss_strings_side_sense_turned_off_txt">സൈഡ് സെൻസ് ഓഫ് ചെയ്‌തിരിക്കുന്നു</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"സ്‌ക്രീനിന്റെ അരികിൽ രണ്ടുതവണ ടാപ് ചെയ്‌തോ മുകളിലേക്കും താഴേക്കും സ്ലൈഡ് ചെയ്‌തുകൊണ്ടോ മെനുകളും പ്രവർത്തനങ്ങളും ആക്‌സസ് ചെയ്യുക.
+ഒരു ആപ്പ് ഉപയോഗിക്കുമ്പോൾ പോലും, ഹോം സ്‌ക്രീനിലേക്ക് മടങ്ങിപ്പോകാതെ ഒരു കൈ ഉപയോഗിച്ചുള്ള ഈ ജെസ്‌ചറുകൾ വേഗത്തിലും എളുപ്പത്തിലും നിർവ്വഹിക്കാനാകും.
+
+- രണ്ടുതവണ തട്ടൽ: സൈഡ് സെൻസ് മെനു തുറക്കുക
+- മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യൽ: മൾട്ടി-വിൻഡോ മെനു തുറക്കുക
+- താഴേക്ക് സ്ലൈഡ് ചെയ്യൽ: മുമ്പത്തെ സ്‌ക്രീൻ (മടങ്ങിപ്പോകുക)
+ഓരോ ജെസ്‌ചറിനും നിയുക്തമാക്കിയിരിക്കുന്ന പ്രവർത്തനം ഇഷ്‌ടാനുസൃതമാക്കാം."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"സ്‌ക്രീനിന്റെ വശത്തുള്ള ബാർ രണ്ടുതവണ ടാപ് ചെയ്‌തോ മുകളിലേക്കും താഴേക്കും സ്ലൈഡ് ചെയ്‌തുകൊണ്ടോ മെനുകളും പ്രവർത്തനങ്ങളും ആക്‌സസ് ചെയ്യുക.
+ഒരു ആപ്പ് ഉപയോഗിക്കുമ്പോൾ പോലും, ഹോം സ്‌ക്രീനിലേക്ക് മടങ്ങിപ്പോകാതെ ഒരു കൈ ഉപയോഗിച്ചുള്ള ഈ ജെസ്‌ചറുകൾ വേഗത്തിലും എളുപ്പത്തിലും നിർവ്വഹിക്കാനാകും.
+
+- രണ്ടുതവണ തട്ടൽ: സൈഡ് സെൻസ് മെനു തുറക്കുക
+- മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യൽ: മൾട്ടി-വിൻഡോ മെനു തുറക്കുക
+- താഴേക്ക് സ്ലൈഡ് ചെയ്യൽ: മുമ്പത്തെ സ്‌ക്രീൻ (മടങ്ങിപ്പോകുക)
+ഓരോ ജെസ്‌ചറിലും നിശ്ചയിച്ചിട്ടുള്ള പ്രവർത്തനം ഇഷ്‌ടാനുസൃതമാക്കാനാകും.
+
+*ബാർ അമർത്തിപ്പിടിച്ച ശേഷം നീക്കുന്നതിലൂടെ അതിന്റെ പൊസിഷന്‍ മാറ്റുക. ഇതുകൂടാതെ, നിങ്ങൾ സ്‌ക്രീൻ മധ്യത്തിലേക്ക് ബാർ നീക്കുകയാണെങ്കിൽ, നിങ്ങൾ ഇഷ്‌ടമുള്ളയിടത്ത് സ്ഥാപിക്കുന്ന ഒരു വൃത്തമായി അത് മാറുന്നതാണ്. മുകളിലെ ജെസ്ചറുകൾ ഉപയോഗിച്ച് നിങ്ങൾക്ക് വൃത്തവുമായി സംവദിക്കാനാകും, നിങ്ങൾ അവയിൽ നിശ്ചയിച്ചിരിക്കുന്ന അതേ പ്രവർത്തനങ്ങൾ തുടർന്നും അവയ്‌ക്കുണ്ടായിരിക്കും."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">സൈഡ് സെ. ഉപ. ഗൈഡ് കാണുക</string>
+    <string name="ss_strings_sidesense_guide_link_txt">സൈഡ് സെൻസ് സംബന്ധിച്ച് കൂടുതൽ വിവരം</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">സ്‌ക്രീനിന്റെ അരികിൽ രണ്ടുതവണ ടാപ് ചെയ്‌തോ മുകളിലേക്കും താഴേക്കും സ്ലൈഡ് ചെയ്‌തുകൊണ്ടോ മെനുകളും പ്രവർത്തനങ്ങളും ആക്‌സസ് ചെയ്യുക</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">സ്‌ക്രീനിന്റെ വശത്തുള്ള ബാർ രണ്ടുതവണ ടാപ് ചെയ്‌തോ മുകളിലേക്കും താഴേക്കും സ്ലൈഡ് ചെയ്‌തുകൊണ്ടോ മെനുകളും പ്രവർത്തനങ്ങളും ആക്‌സസ് ചെയ്യുക</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">"നിങ്ങൾ ഒരു ആപ്പ് ദ്രുതഗതിയിൽ സമാരംഭിക്കുന്നതിനായി, നിങ്ങളുടെ ഉപയോഗ ചരിത്രം അടിസ്ഥാനമാക്കി ശുപാർശിത ആപ്പുകൾ കാണിച്ചിരിക്കുന്നു. നിങ്ങൾക്ക് അറിയിപ്പുകൾ പ്രദർശിപ്പിക്കാനും 'ഒരുകൈ മോഡ്' പോലുള്ള സവിശേഷതകൾ തുറക്കാനും കഴിയും."</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"നിങ്ങൾ ഒരു ആപ്പ് ദ്രുതഗതിയിൽ സമാരംഭിക്കുന്നതിനായി, നിങ്ങളുടെ ഉപയോഗ ചരിത്രം അടിസ്ഥാനമാക്കി ശുപാർശിത ആപ്പുകൾ കാണിച്ചിരിക്കുന്നു.
+ഫുൾസ്‌ക്രീൻ ആപ്പുകൾ സമാരംഭിക്കുന്നതിന് പുറമേ, മറ്റൊരു ആപ്പിന് മുകളിൽ കിടക്കുന്ന ഒരു ചെറിയ പോപ്പ്-അപ്പ് വിൻഡോയിൽ മറ്റൊരു ആപ്പ് സമാരംഭിക്കാനും കഴിയും."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">സൈഡ് സെൻസ് ക്രമീകരണം മാറ്റുക</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">ഒരൊറ്റ നടപടിയിലൂടെ ഏത് സമയത്തും നിങ്ങൾക്ക് മെനുകളും സൗകര്യപ്രദമായ പ്രവര്‍ത്തനങ്ങളും ആക്സസ് ചെയ്യാൻ കഴിയും</string>
+    <string name="ss_strings_subheader_custom_menus_txt">മെനു ഇഷ്‌ടാനുസൃതമാക്കൽ</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">വിൻഡോ മാനേജർ (മെനുകൾ)</string>
+    <string name="ss_strings_subheader_txt">ഗെസ്‌ചറുകൾ</string>
+    <string name="ss_strings_toucharea_height_max_txt">ദീർഘം</string>
+    <string name="ss_strings_toucharea_height_min_txt">ഹ്രസ്വം</string>
+    <string name="ss_strings_toucharea_height_txt">നീളം</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">സ്ലൈഡറുകൾ പുനഃക്രമീക.</string>
+    <string name="ss_strings_toucharea_summary_both_txt">ഇരുവശത്തും</string>
+    <string name="ss_strings_toucharea_summary_left_txt">ഇടതുവശത്ത്</string>
+    <string name="ss_strings_toucharea_summary_right_txt">വലതുവശത്ത്</string>
+    <string name="ss_strings_toucharea_title_txt">പ്രവർത്തനസജ്ജമാക്കിയ വശം</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">ഉയർന്നത്</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">കുറഞ്ഞത്</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">സൈഡ് സെൻസ് ടച്ച് സ്ഥാനത്തെ സൂചിപ്പിക്കുന്ന ഒരു ഗൈഡിന്റെ സുതാര്യത ക്രമീകരിക്കുക</string>
+    <string name="ss_strings_toucharea_transparency_txt">സുതാര്യത</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">ഉയർന്നത്</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">കുറഞ്ഞത്</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">പൊസിഷൻ</string>
+    <string name="ss_strings_transform_popup_title_txt">പോപ്പ്-അപ്പ് വി.</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">അൽപ്പം വേഗത കുറച്ച് രണ്ടുതവണ തട്ടുക</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">അൽപ്പം വേഗത കൂട്ടി രണ്ടുതവണ തട്ടുക</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">ഒരേയിടത്തിൽ രണ്ടുതവണ ടാപ് ചെയ്യുക</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">രണ്ടുതവണ തട്ടുന്നത് പരീക്ഷിക്കൂ</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"അടുത്ത പേജിൽ രണ്ടുതവണ തട്ടുന്നത് പരിശീലിക്കാം.
+സ്‌ക്രീനിന് അരുകിൽ രണ്ടുതവണ തട്ടി ഏത് സ്‌ക്രീനിൽ നിന്നും സൈഡ് സെൻസ് മെനു തുറക്കാം, ഇത് ഹോം സ്‌ക്രീനിലേ. മറ്റും മടങ്ങാതെ ആപ്പു. മാറാൻ അനുവദി."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">രണ്ടുതവണ തട്ടുക</string>
+    <string name="ss_strings_tutorial_finish_button_txt">ട്യൂട്ടോറിയലിൽ നിന്ന് പുറത്തുകട.</string>
+    <string name="ss_strings_tutorial_finish_text_txt">ക്രമീകരണത്തിൽ രണ്ടുതവണ തട്ടൽ വേഗതയും സ്ലൈഡുചെയ്യൽ നീളവും മാറ്റാനാകും.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">എല്ലാ പാഠഭാഗങ്ങളും പൂർത്തിയാക്കി</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"രണ്ടു. തട്ടുന്നതിലൂ. സ്‌ക്രീനി. ഇടത് അല്ലെങ്കിൽ വലത് അരികി. വിരൽ സ്ലൈഡ് ചെയ്യുന്നതിലൂ. നിങ്ങൾക്ക് സൈഡ് സെൻസ് ഉപയോ. പരിശീലി.
+ശ്രദ്ധിക്കൂ: ഇതൊരു ട്യൂട്ടോ. ആയതി. സൈഡ് സെൻ. മെനു. മറ്റ് സവിശ. സജീവ."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">സൈഡ് സെൻസ് ഉപയോഗം പരീക്ഷിക്കാം</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">പാഠം അവസാനി.</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">സ്‌ക്രീനിന്റെ അരിക് സ്‌പർശിക്കൂ, ഉപകരണത്തിന്റെ അരിക് അല്ല.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">ഉപകരണത്തിന്റെ അരുകിനോട് കുറച്ചുകൂടി അടുത്ത് സ്‌പർശിക്കുക</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">വീണ്ടും പരിശീലിക്കാൻ, ഈ സ്‌ക്രീൻ അടച്ച് വീണ്ടും തുറക്കുക.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">വിജയകരം!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">അടുത്ത പാഠം</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"സൈഡ് സെൻസ് നിങ്ങളുടെ സ്‌പർശം കണ്ടെത്തുന്നയിടം നിങ്ങൾ കാണും.
+സ്‌ക്രീൻ അരിക് ഉപയോഗിക്കുക."</string>
+    <string name="ss_strings_tutorial_next_txt">അടുത്തത്</string>
+    <string name="ss_strings_tutorial_previous_txt">മുമ്പുള്ള</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">ഈ പാഠത്തിൽ രണ്ടുതവണ തട്ടുന്നത് പരിശീലിക്കൂ</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">ഈ പാഠത്തിൽ താഴേക്ക് സ്ലൈഡ് ചെയ്യുന്നത് പരിശീലിക്കൂ</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">ഈ പാഠത്തിൽ മുകളിലേക്ക് സ്ലൈഡുചെ. പരിശീലിക്കൂ</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">താഴേക്ക് സ്ലൈഡുചെ. പരീക്ഷിക്കൂ</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"അവസാനമായി, താഴേക്ക് സ്ലൈഡുചെയ്യുന്നത് പരീക്ഷിക്കൂ.
+അങ്ങനെ ചെയ്യുന്നതിലൂടെ, വിരൽ 'മടങ്ങുക' ബട്ടണിൽ എത്തുന്നില്ലെങ്കിൽ പോലും സൈഡ് സെൻസ് ഉപയോഗിച്ച് എളുപ്പത്തിൽ മുൻ സ്‌ക്രീനി. മടങ്ങാം."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">താഴേക്ക് സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">വിരൽ കുറച്ചുകൂടി നീളത്തിൽ സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">വിരൽ അൽപ്പം വേഗത കുറച്ച് സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">മുകളിലേക്ക് സ്ലൈഡുചെ. പരീക്ഷിക്കൂ</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"അടുത്ത പേജിൽ നിങ്ങൾക്ക് മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുന്നത് പരിശീലിക്കാം. 
+ഈ പ്രവർത്തനം മൾട്ടി-വിൻഡോ മെനു പ്രദർശിപ്പിക്കുന്നു, സൈഡ് സെൻസ് ഉപയോഗിച്ച് ഏത് സ്‌ക്രീനിൽ നിന്നും ഇത് തുറക്കാം."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">മുകളിലേക്ക് സ്ലൈഡുചെയ്യൂ</string>
+    <string name="ss_strings_tutorial_start_txt">സൈഡ് സെൻ. ട്യൂ. പരീ.</string>
+    <string name="ss_strings_tutorial_try_now_txt">ഇപ്പോൾ പരീക്ഷിക്കൂ</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">ഗെയിം എൻഹാൻസർ മെനുവിൽ നിന്ന് ഒരു പോപ്പ്-അപ്പ് വിൻഡോ സമാരംഭിക്കുന്നതിലൂടെ, ഗെയിം കളിക്കുമ്പോൾ തന്നെ നിങ്ങൾക്ക് സുഹൃത്തുക്കളുമായി ചാറ്റ് ചെയ്യാനോ സോഷ്യൽ മീഡിയ പരിശോധിക്കാനോ കഴിയുന്നതാണ്. ഗെയിം എൻഹാൻസറിന് മാത്രമായുള്ള സവിശേഷതകൾ ലഭ്യമാകും.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">ഗെയിം എൻഹാൻസറിൽ നിന്ന് സമാരംഭിക്കുക</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">"സ്‌ക്രീനിന് അരികിൽ മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുമ്പോൾ ദൃശ്യമാകുന്ന മൾട്ടി-വിൻഡോ മെനുവിൽ, രണ്ട് തവണ ടാപ് ചെയ്‌തുകൊണ്ട് മാത്രം 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിൽ രണ്ട് ആപ്പുകൾ ദ്രുതഗതിയിൽ സമാരംഭിക്കാൻ കഴിയും."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">"സൈഡ് സെൻസ് ബാറിൽ മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുമ്പോൾ ദൃശ്യമാകുന്ന മൾട്ടി-വിൻഡോ മെനുവിൽ, രണ്ട് തവണ ടാപ് ചെയ്‌തുകൊണ്ട് മാത്രം 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിൽ രണ്ട് ആപ്പുകൾ ദ്രുതഗതിയിൽ സമാരംഭിക്കാൻ കഴിയും."</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">"മൾട്ടി-വിൻഡോ മെനുവിൽ നിന്ന് 'സ്‌ക്രീൻ വിഭജിക്കുക' സജീവമാക്കുക"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"ശുപാർശിത ആപ്പ് കാർഡുകളിൽ നിന്ന് മുകളിലെയും താഴെയും വിൻഡോകൾക്കായി നിങ്ങൾക്ക് സഹജാവബോധത്തോടെ ആപ്പുകൾ തിരഞ്ഞെടുക്കാനാകും. ഈ ആപ്പുകൾ നിങ്ങളുടെ ഉപയോഗ ചരിത്രം അടിസ്ഥാനമാക്കി ശുപാർശചെയ്യുന്നവയാണ്.
+
+മൾട്ടി-വിൻഡോ സ്വിച്ച് പ്രദർശിപ്പിക്കാൻ ഇനിപ്പറയുന്ന രീതികൾ ഉപയോഗിക്കുക:
+- 'സമീപകാലത്ത് ഉപയോഗിച്ച ആപ്പുകൾ' സ്‌ക്രീനിന് ചുവടെയുള്ള മൾട്ടി-വിൻഡോ സ്വിച്ച് ചിഹ്നം ടാപ് ചെയ്യുക
+- 'സ്‌ക്രീൻ വിഭജിക്കുക' എന്നതിൽ മുകളിലെയും താഴെയും വിൻഡോകൾക്കിടയിലുള്ള ബോർഡറിൽ ടാപ് ചെയ്‌താൽ ദൃശ്യമാകുന്ന മൾട്ടി-വിൻഡോ സ്വിച്ച് ചിഹ്നം ടാപ് ചെയ്യുക"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">"മൾട്ടി-വിൻഡോ സ്വിച്ചിൽ നിന്ന് 'സ്‌ക്രീൻ വിഭജിക്കുക' സജീവമാക്കുക"</string>
+    <string name="ss_strings_via_recents_guide_description_txt">"വലുപ്പം മാറ്റാവുന്ന ഒരു പോപ്പ്-അപ്പ് വിൻഡോയിൽ സമാരംഭിക്കേണ്ട ഒരു ആപ്പ് നിങ്ങൾക്ക് 'സമീപകാലത്ത് ഉപയോഗിച്ച ആപ്പുകൾ' സ്‌ക്രീനിൽ വ്യക്തമാക്കാവുന്നതാണ്."</string>
+    <string name="ss_strings_via_recents_guide_title_txt">"'സമീപകാലത്ത് ഉപയോഗിച്ച ആപ്പുകൾ' സ്‌ക്രീനിൽ നിന്ന് സമാരംഭിക്കുക"</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">നിങ്ങൾക്ക് സൈഡ് സെൻസ് മെനുവിൽ നിന്ന് വലുപ്പം മാറ്റാവുന്ന ഒരു പോപ്പ്-അപ്പ് വിൻഡോയിൽ ഒരു ആപ്പ് സമാരംഭിക്കാവുന്നതാണ്.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">സൈഡ് സെൻസ് മെനുവിൽ നിന്ന് സമാരംഭിക്കുക</string>
+    <string name="ss_strings_welcome_button_txt">ആരംഭിക്കുക</string>
+    <string name="ss_strings_welcome_introduction_txt">സ്‌ക്രീനിന്റെ വശത്ത് സെൻസർ രണ്ടുത. തട്ടുന്നത് പരീക്ഷിക്കൂ</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"ഒരുമിച്ച് രണ്ട് ആപ്പുകൾ കാണാൻ സ്‌ക്രീൻ വിഭജിക്കാവുന്നതാണ്. മുകളിലും താഴെയും പ്രദർശിപ്പി. ആപ്പ് തിര.
+സ്‌ക്രീനിന് അരികിലുള്ള സൈഡ് സെൻസ് ഉപയോഗിച്ചും മൾട്ടി-വിൻഡോയ്‌ക്കുള്ള മെനു തുറക്കാം."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"നിങ്ങൾക്ക് സ്‌ക്രീൻ വിഭജിച്ച് രണ്ട് ആപ്പുകൾ ഒരുമിച്ച് കാണാനാകും. മുകളിലും താഴെയും ദൃശ്യമാ. ആപ്പുകൾ തിരഞ്ഞെടുക്കുക.
+മൾട്ടി-വിൻഡോ മെനു തുറക്കാൻ സ്‌ക്രീനിന് അരുകിൽ വിരൽ മുകളിലേക്ക് സ്ലൈഡ് ചെയ്യുക."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 മൾട്ടി-വിൻഡോ</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"സ്‌ക്രീനിന് വശ. സെൻസ. ഉപക. ഒരുകൈ കൊണ്ട് ഉപയോ. എളുപ്പ.
+സൈ. സെ. മെനു കാ. രണ്ടു. തട്ടു. മുൻ സ്‌ക്രീ. മട. താഴേ. സ്ലൈ. ചെ. മൾ.-വിൻ. മെനു കാ. മുക. സ്ലൈ. ചെ. പോലു. ധാരാ. രീതി. ഇത് പ്രവ."</string>
+    <string name="ss_strings_welcome_summary_txt">"ഉപക. ഉപയോഗം അടിസ്ഥാ. പ്രവചി. ആപ്പു. കാണി. സ്‌ക്രീനിന്റെ വശത്തുള്ള സെൻസർ രണ്ടുത. തട്ടുക.
+
+മുമ്പത്തെ സ്‌ക്രീ. മട. വിരൽ മുകളി. താഴേക്കോ സ്ലൈ."</string>
+    <string name="ss_strings_welcome_title_txt">സൈഡ് സെൻസ്</string>
+    <string name="ss_strings_window_manager_launcher_txt">വിൻഡോ മാനേജർ</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ഓഫാണ്</string>
+    <string name="v7_preference_on">ഓൺ</string>
+</resources>

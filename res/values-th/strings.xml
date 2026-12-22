@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">นำทางไปหน้าแรก</string>
+    <string name="abc_action_bar_up_description">กลับ</string>
+    <string name="abc_action_menu_overflow_description">ตัวเลือกอื่น</string>
+    <string name="abc_action_mode_done">เสร็จ</string>
+    <string name="abc_activity_chooser_view_see_all">ดูทั้งหมด</string>
+    <string name="abc_activitychooserview_choose_application">เลือกแอป</string>
+    <string name="abc_capital_off">ปิด</string>
+    <string name="abc_capital_on">เปิด</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">ลบ</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">เมนู+</string>
+    <string name="abc_search_hint">ค้นหา…</string>
+    <string name="abc_searchview_description_clear">ล้างคำค้นหา</string>
+    <string name="abc_searchview_description_query">คำค้นหา</string>
+    <string name="abc_searchview_description_search">ค้นหา</string>
+    <string name="abc_searchview_description_submit">ส่งคำค้นหา</string>
+    <string name="abc_searchview_description_voice">ค้นหาด้วยเสียง</string>
+    <string name="abc_shareactionprovider_share_with">แชร์กับ</string>
+    <string name="abc_shareactionprovider_share_with_application">แชร์ทาง %s</string>
+    <string name="abc_toolbar_collapse_description">ยุบ</string>
+    <string name="accessibility_work_profile_app_description">%s ในโปรไฟล์งาน</string>
+    <string name="bottomsheet_action_collapse">ยุบ</string>
+    <string name="bottomsheet_action_collapse_description">ยุบ Bottom Sheet</string>
+    <string name="bottomsheet_action_expand">ขยาย</string>
+    <string name="bottomsheet_action_expand_description">ขยาย Bottom Sheet</string>
+    <string name="bottomsheet_action_expand_halfway">ขยายรายการครึ่งหนึ่ง</string>
+    <string name="bottomsheet_action_half_expand_description">ขยาย Bottom Sheet ครึ่งหนึ่ง</string>
+    <string name="bottomsheet_drag_handle_content_description">แฮนเดิลการลาก</string>
+    <string name="bottomsheet_state_collapsed">ยุบแล้ว</string>
+    <string name="bottomsheet_state_expanded">ขยายแล้ว</string>
+    <string name="bottomsheet_state_half_expanded">ขยายครึ่งหนึ่งแล้ว</string>
+    <string name="call_notification_answer_action">รับสาย</string>
+    <string name="call_notification_answer_video_action">วิดีโอ</string>
+    <string name="call_notification_decline_action">ปฏิเสธ</string>
+    <string name="call_notification_hang_up_action">วางสาย</string>
+    <string name="call_notification_incoming_text">สายเรียกเข้า</string>
+    <string name="call_notification_ongoing_text">สายที่สนทนาอยู่</string>
+    <string name="call_notification_screening_text">กำลังสกรีนสายเรียกเข้า</string>
+    <string name="character_counter_content_description">ป้อนอักขระแล้ว %1$d จาก %2$d ตัว</string>
+    <string name="character_counter_overflowed_content_description">เกินจำนวนอักขระสูงสุด %1$d จาก %2$d</string>
+    <string name="clear_text_end_icon_content_description">ล้างข้อความ</string>
+    <string name="copy">คัดลอก</string>
+    <string name="error_a11y_label">ข้อผิดพลาด: ไม่ถูกต้อง</string>
+    <string name="error_icon_content_description">ข้อผิดพลาด</string>
+    <string name="expand_button_title">ขั้นสูง</string>
+    <string name="exposed_dropdown_menu_content_description">แสดงเมนูแบบเลื่อนลง</string>
+    <string name="icon_content_description">ไอคอนกล่องโต้ตอบ</string>
+    <string name="item_view_role_description">แท็บ</string>
+    <string name="m3_loading_indicator_content_description">กำลังโหลด</string>
+    <string name="m3_overflow_linear_layout_button_content_description">เมนูรายการเพิ่มเติม</string>
+    <string name="material_clock_toggle_content_description">เลือก AM หรือ PM</string>
+    <string name="material_hour_24h_suffix">%1$s ชั่วโมง</string>
+    <string name="material_hour_selection">เลือกชั่วโมง</string>
+    <string name="material_hour_suffix">%1$s นาฬิกา</string>
+    <string name="material_minute_selection">เลือกนาที</string>
+    <string name="material_minute_suffix">%1$s นาที</string>
+    <string name="material_slider_range_end">จุดสิ้นสุดของช่วง</string>
+    <string name="material_slider_range_start">จุดเริ่มต้นของช่วง</string>
+    <string name="material_slider_value">ค่า</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">สลับไปโหมดนาฬิกาเพื่อป้อนเวลา</string>
+    <string name="material_timepicker_hour">ชั่วโมง</string>
+    <string name="material_timepicker_minute">นาที</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">เลือกเวลา</string>
+    <string name="material_timepicker_text_input_mode_description">สลับไปโหมดป้อนข้อความเพื่อป้อนเวลา</string>
+    <string name="mtrl_badge_numberless_content_description">การแจ้งเตือนใหม่</string>
+    <string name="mtrl_checkbox_state_description_checked">เลือกไว้</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">เลือกบางส่วน</string>
+    <string name="mtrl_checkbox_state_description_unchecked">ไม่ได้เลือก</string>
+    <string name="mtrl_chip_close_icon_content_description">นำ %1$s ออก</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">การแจ้งเตือนใหม่มากกว่า %1$d รายการ</string>
+    <string name="mtrl_picker_a11y_next_month">เปลี่ยนไปที่เดือนถัดไป</string>
+    <string name="mtrl_picker_a11y_prev_month">เปลี่ยนไปที่เดือนก่อนหน้า</string>
+    <string name="mtrl_picker_announce_current_range_selection">การเลือกวันที่เริ่มต้น: %1$s – การเลือกวันที่สิ้นสุด: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">การเลือกในปัจจุบัน: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ไม่มี</string>
+    <string name="mtrl_picker_cancel">ยกเลิก</string>
+    <string name="mtrl_picker_confirm">ตกลง</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">เลือกวันที่</string>
+    <string name="mtrl_picker_date_header_unselected">วันที่ที่เลือก</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">วันที่สิ้นสุด %1$s</string>
+    <string name="mtrl_picker_invalid_format">รูปแบบไม่ถูกต้อง</string>
+    <string name="mtrl_picker_invalid_format_example">ตัวอย่าง: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">ใช้: %1$s</string>
+    <string name="mtrl_picker_invalid_range">ช่วงไม่ถูกต้อง</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">ไปยังปีปัจจุบัน %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">ไปที่ปี %1$d</string>
+    <string name="mtrl_picker_out_of_range">วันที่ไม่อยู่ในช่วงที่อนุญาต: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">มุมมองปฏิทิน</string>
+    <string name="mtrl_picker_pane_title_year_view">มุมมองปี</string>
+    <string name="mtrl_picker_range_header_only_end_selected">วันที่เริ่มต้น – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">เลือกช่วง</string>
+    <string name="mtrl_picker_range_header_unselected">วันที่เริ่มต้น – วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_save">บันทึก</string>
+    <string name="mtrl_picker_start_date_description">วันที่เริ่มต้น %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">วันที่</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">วันที่เริ่มต้น</string>
+    <string name="mtrl_picker_text_input_day_abbr">ว</string>
+    <string name="mtrl_picker_text_input_month_abbr">ด</string>
+    <string name="mtrl_picker_text_input_year_abbr">ป</string>
+    <string name="mtrl_picker_today_description">วันนี้ %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">สลับไปใช้โหมดป้อนข้อมูลปฏิทิน</string>
+    <string name="mtrl_picker_toggle_to_day_selection">เปลี่ยนเป็นมุมมองปฏิทิน</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">สลับไปใช้โหมดป้อนข้อมูลข้อความ</string>
+    <string name="mtrl_picker_toggle_to_year_selection">เปลี่ยนเป็นมุมมองปี</string>
+    <string name="mtrl_timepicker_cancel">ยกเลิก</string>
+    <string name="mtrl_timepicker_confirm">ตกลง</string>
+    <string name="not_set">ไม่ได้ตั้งค่า</string>
+    <string name="password_toggle_content_description">แสดงรหัสผ่าน</string>
+    <string name="preference_copied">คัดลอก \"%1$s\" ไปยังคลิปบอร์ดแล้ว</string>
+    <string name="search_menu_title">ค้นหา</string>
+    <string name="searchview_clear_text_content_description">ล้างข้อความ</string>
+    <string name="searchview_navigation_content_description">กลับ</string>
+    <string name="settingslib_dismiss_button_content_description">ปิด</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">ยุบแล้ว</string>
+    <string name="settingslib_expressive_expanded_state_expanded">ขยายเต็มที่แล้ว</string>
+    <string name="settingslib_expressive_text_collapse">ยุบ</string>
+    <string name="settingslib_expressive_text_expand">ขยาย</string>
+    <string name="settingslib_spinner_item_not_selected">ไม่ได้เลือกไว้</string>
+    <string name="settingslib_spinner_item_selected">เลือกแล้ว</string>
+    <string name="side_sheet_accessibility_pane_title">ชีตด้านข้าง</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">เลื่อนนิ้วเพื่อกลับไปยังหน้าจอก่อนหน้า</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">ที่นี่ คุณสามารถปรับแต่งตำแหน่ง ขนาด และความทึบของแถบได้อย่างละเอียด และคุณยังสามารถย้ายแถบได้โดยตรงด้วยการกดค้างไว้</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">กำหนดค่าแถบ Side sense</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"ดูเมนูหรือฟังก์ชันโดยใช้แถบ Side sense ตามค่าเริ่มต้น การแตะสองครั้งจะแสดงเมนู Side sense การปัดขึ้นจะแสดงเมนูหลายหน้าต่าง การปัดลงทำให้กลับไปหน้าจอก่อนหน้า 
+การสัมผัสและกดแถบค้างไว้แล้วลากแถบ เป็นการเลื่อนขึ้นและลง หรือไปที่ใดบนหน้าจอก็ได้ตามต้องการ"</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"เข้าถึงฟังก์ชันที่มีประโยชน์อย่างง่ายดายด้วยการใช้ท่าทางด้านล่างบนแถบ Side sense ที่ขอบของหน้าจอ
+- แตะสองครั้ง: เปิดเมนู Side sense
+- เลื่อนขึ้น: เปิดเมนูหน้าต่างหลายชั้น
+- เลื่อนลง: หน้าจอก่อนหน้า (ย้อนกลับ)
+
+เมนู Side sense ช่วยให้คุณเปิดแอปได้อย่างรวดเร็ว รวมทั้งแสดงแอปอื่นในหน้าต่างป็อปอัพเหนือหน้าจอหลัก
+คุณสามารถแบ่งหน้าจอและแสดงสองแอปพร้อมกันได้ด้วยการแตะเพียงครั้งเดียวหรือสองครั้งจากเมนูหน้าต่างหลายชั้น"</string>
+    <string name="ss_sl_strings_guidance_txt">"แถบ Side sense ด้านข้างหน้าจอให้คุณใช้งานหน้าจอได้ง่ายด้วยมือเดียว แตะสองครั้งเพื่อแสดงแอปที่คาดการณ์ตามการใช้งานอุปกรณ์.
+
+เลื่อนนิ้วบนแถบ Side sense เพื่อกลับไปยังหน้าจอก่อนหน้า"</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">ซ่อนแถบและปิดใช้งาน Side sense เพื่อป้องกันการทำงานโดยไม่คาดคิดขณะใช้หน้าจอสัมผัส</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">ปิดใช้งาน Side sense ชั่วคราว</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[ท่าทาง]
+คุณสามารถกำหนดการดำเนินการให้ท่าทาง Side sense ท่าใดก็ได้จากสามท่า (แตะสองครั้ง เลื่อนขึ้น เลื่อนลง ) ให้ไปที่หน้าจอการตั้งค่าเพื่อเปลี่ยน
+
+[หน้าต่างหลายชั้น]
+เมนูใหม่นี้ช่วยให้คุณสามารถเลือกแสดงแอปสองแอปโดยแยกหน้าจอกันได้ และสามารถกำหนดคุณสมบัตินี้ให้ท่าทาง Side sense หรือเพิ่มปุ่มลัดบนหน้าจอหลักได้เช่นกัน"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[ท่าทาง]
+คุณสามารถกำหนดการดำเนินการให้ท่าทาง Side sense ท่าใดก็ได้จากสามท่า (แตะสองครั้ง เลื่อนขึ้น เลื่อนลง ) ให้ไปที่หน้าจอการตั้งค่าเพื่อเปลี่ยน
+
+[หน้าต่างหลายชั้นแบบ 21:9]
+เมนูใหม่นี้ช่วยให้คุณสามารถเลือกแสดงแอปสองแอปโดยแยกหน้าจอกันได้ และสามารถกำหนดคุณสมบัตินี้ให้ท่าทาง Side sense หรือเพิ่มปุ่มลัดบนหน้าจอหลักได้เช่นกัน"</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">คุณสมบัติใหม่ใน Side sense</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">แตะที่นี่เพื่อดูรายละเอียด</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">เพิ่มคุณสมบัติใหม่แล้ว</string>
+    <string name="ss_sl_strings_parameter_title_txt">ความไวของท่าทาง</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">ยาว</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">สั้น</string>
+    <string name="ss_sl_strings_toucharea_height_txt">ความยาว</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">รีเซ็ตตัวเลื่อน</string>
+    <string name="ss_sl_strings_toucharea_title_txt">แสดงแถบ Side sense</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">สูง</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">ต่ำ</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">ความโปร่งแสง</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">สูง</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">ต่ำ</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">คุณยังปรับตัวนำตำแหน่งที่สัมผัสได้โดยแตะค้างไว้ แล้วลากขึ้นหรือลง หรือย้ายไปที่ใดบนหน้าจอก็ได้ตามต้องการ</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">ตำแหน่ง</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">กว้าง</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">แคบ</string>
+    <string name="ss_sl_strings_toucharea_width_txt">ความกว้าง</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">ลองแตะแถบนี้สองครั้ง</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"แสดงแอปสองแอปได้ในคราวเดียวโดยการแบ่งหน้าจอ เลือกแอปที่อยากให้แสดงที่ครึ่งบนและล่างของหน้าจอ
+เปิดเมนูสำหรับหน้าต่างหลายชั้นได้ด้วยแถบ Side sense ด้านข้างหน้าจอ"</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"คุณสามารถแสดงแอปพร้อมกันได้ 2 แอปด้วยการแบ่งหน้าจอ เลือกแอปที่ต้องการแสดงในหน้าจอด้านบนและหน้าจอด้านล่าง 
+ใช้นิ้วเลื่อนแถบ Side sense ขึ้นเพื่อเปิดเมนูหลายหน้าต่าง"</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"คุณสามารถเข้าถึงฟังก์ชันที่มีประโยชน์ได้อย่างง่ายดายโดยแตะสองครั้งหรือเลื่อนขึ้น/ลงบนแถบ Side sense ที่ขอบของหน้าจอ
+
+เมนู Side Sense ซึ่งจะเปิดขึ้นเมื่อคุณแตะสองครั้งที่แถบนั้นจะมีรายการไอคอนแอปที่แนะนำ เพื่อให้คุณสามารถเปิดแอปได้อย่างรวดเร็ว"</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"แตะแถบ Side sense ด้านข้างหน้าจอสองครั้งเพื่อแสดงแอปที่คาดการณ์ตามการใช้งานอุปกรณ์
+
+เลื่อนนิ้วบนแถบ Side sense เพื่อกลับไปยังหน้าจอก่อนหน้า"</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">หน้าต่างหลายชั้นส่วนล่าง ตอนนี้คุณสามารถเลือกแอปที่จะแสดงตรงส่วนล่างของหน้าต่างหลายชั้นได้</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">หน้าต่างหลายชั้นส่วนบน ตอนนี้คุณสามารถเลือกแอปที่จะแสดงตรงส่วนบนของหน้าต่างหลายชั้นได้</string>
+    <string name="ss_strings_active_side_subheader_txt">ฝั่งที่เปิดใช้</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">เลือกแอป/ปุ่มลัด</string>
+    <string name="ss_strings_add_app_txt">เพิ่มแอป</string>
+    <string name="ss_strings_add_widget_txt">เพิ่มวิดเจ็ต</string>
+    <string name="ss_strings_already_launched_toast">แอปเปิดอยู่แล้ว</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"ไม่ได้กำหนดแอป/ปุ่มลัดให้ท่าทางนี้
+
+เลือกแอป/ทางลัดเพื่อกำหนดให้ท่าทางนี้ในหน้าจอถัดไป"</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">แอป/ปุ่มลัดไม่พร้อมใช้งาน</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">เมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_app_launcher_menu_txt">เมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_app_launcher_txt">ตัวเปิดใช้แอป</string>
+    <string name="ss_strings_app_name_txt">Side sense</string>
+    <string name="ss_strings_app_not_available_txt">ใช้งานแอปนี้ไม่ได้</string>
+    <string name="ss_strings_assist_entry_txt">แตะที่นี่เพื่อใช้ Xperia อย่างมีประสิทธิภาพสูงสุด</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">อัตโนมัติ</string>
+    <string name="ss_strings_back_operation_summary_txt">ปัดนิ้วไปตามเซ็นเซอร์ด้านข้างหน้าจอเพื่อกลับไปบานหน้าต่างก่อนหน้า</string>
+    <string name="ss_strings_back_operation_title_txt">ย้อนกลับ</string>
+    <string name="ss_strings_button_activate_txt">เปิดใช้</string>
+    <string name="ss_strings_button_later_txt">ภายหลัง</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Side sense ตรวจจับตำแหน่งที่ผู้ใช้สัมผัสโดยอัตโนมัติ</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">ตั้งค่าตำแหน่งที่ Side sense ทำงานและวิธีที่ระบบจะตรวจจับการสัมผัส</string>
+    <string name="ss_strings_configure_toucharea_title_txt">กำหนดค่าตำแหน่งที่สัมผัส</string>
+    <string name="ss_strings_customization_settings_txt">การปรับแต่ง Side sense</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">หมุนอัตโนมัติ</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">บลูทูธ</string>
+    <string name="ss_strings_dashboard_desc_txt">แผงหน้าปัดช่วยให้คุณเปลี่ยนแปลงหรือตรวจสอบสถานะของการตั้งค่าที่ใช้บ่อยที่สุดได้อย่างรวดเร็ว</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">หรี่แสงเพิ่มเติม</string>
+    <string name="ss_strings_dashboard_flashlight_txt">ไฟฉาย</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">ข้อมูลอุปกรณ์เคลื่อนที่</string>
+    <string name="ss_strings_dashboard_screenshot_txt">ภาพหน้าจอ</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">ปัดลงบนแถบ: ย้อนกลับ</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">ปัดขึ้นบนแถบ: เปิดเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_dashboard_txt">แผงหน้าปัด</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"ต้องการปิด Side sense หรือไม่
+
+คุณสามารถเปิดได้อีกในภายหลังที่การตั้งค่า"</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">ปิด</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Side sense ตรวจพบการแตะสองครั้งซ้ำๆ</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">ใช้แผงหน้าปัด</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">เมื่อคุณต้องการเปิดหรือปิดเครือข่ายอย่างรวดเร็ว คุณสามารถปัดแถบ Side sense เข้าหาหน้าจอเพื่อแสดงแผงหน้าปัดได้ง่ายๆ ด้วยมือเดียว</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">คุณสามารถเปลี่ยนการกำหนดฟังก์ชันของท่าทางได้จากการตั้งค่า</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">แผงหน้าปัดพร้อมใช้งาน</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">คุณสามารถเปลี่ยนการดำเนินการที่กำหนดให้แต่ละท่าทางได้จากการตั้งค่า</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">คุณสามารถเข้าสู่เมนูและฟังก์ชันที่สะดวกต่างๆ ได้ตลอดเวลาด้วยการทำท่าทางเดียว (ปัดเข้าหาหน้าจอ/ปัดขึ้น/ปัดลง) บนแถบ Side sense ที่ขอบของหน้าจอ</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">แถบ Side sense พร้อมใช้งาน</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Side sense ไม่มีให้ใช้ในขณะนี้
+เปิดใช้การตั้งค่านี้เพื่อใช้ Side sense อีกครั้ง"</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">ขณะนี้คุณสามารถใช้ Side sense ได้แล้ว</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">หากต้องการใช้ฟังก์ชันนี้ ให้เปิดใช้ \"Side sense\" > \"แสดงทับแอปอื่นๆ\" บนหน้าจอถัดไป</string>
+    <string name="ss_strings_do_not_show_again_txt">ไม่ต้องแสดงอีก</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">แตะสองครั้งที่แถบเมนูเพื่อเพิ่มขนาดหน้าต่างป็อปอัพเป็นขนาดใหญ่สุดหรือคืนค่าเป็นขนาดเดิม</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">แม้ว่าแถบจะซ่อนอยู่ คุณก็ยังสามารถแสดงเมนูจากปุ่มลัด เช่น ตัวเปิดใช้แอปบนหน้าจอหลักได้</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">แม้ว่าแถบจะซ่อนอยู่ คุณก็ยังสามารถแสดงเมนูจากปุ่มลัด เช่น ตัวจัดการหน้าต่างบนหน้าจอหลักได้</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">ใช้แถบ Side sense</string>
+    <string name="ss_strings_enabled_app_summary_txt">คุณสามารถเลือกได้ว่าจะแสดงหรือซ่อนแถบ Side sense สำหรับแต่ละแอป</string>
+    <string name="ss_strings_enabled_app_title_txt">เลือกแอปที่ใช้แถบ Side sense</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">ปิดหน้าต่างป็อปอัพและลองใหม่</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">ตำแหน่งที่สัมผัส</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">ด้วยตัวเอง</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">ไม่ได้เลือกสิ่งใด</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">เปิดแอป/ปุ่มลัด</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">เปิดเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_gesture_category_general_txt">ทั่วไป</string>
+    <string name="ss_strings_gesture_category_menu_txt">เมนู</string>
+    <string name="ss_strings_gesture_category_other_txt">อื่นๆ</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">ปุ่มลัด</string>
+    <string name="ss_strings_gesture_dashboard_txt">เปิดแผงหน้าปัด</string>
+    <string name="ss_strings_gesture_double_tap_txt">แตะสองครั้ง</string>
+    <string name="ss_strings_gesture_dualdrive_txt">เปิดการสลับหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_gesture_flick_down_txt">ปัดลง</string>
+    <string name="ss_strings_gesture_flick_inside_txt">ปัดเข้าหาหน้าจอ</string>
+    <string name="ss_strings_gesture_flick_up_txt">ปัดขึ้น</string>
+    <string name="ss_strings_gesture_home_txt">ไปที่หน้าจอหลัก</string>
+    <string name="ss_strings_gesture_last_used_app_txt">เปิดแอปที่ใช้ไปล่าสุด</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">เปิดเมนูหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_gesture_navigate_back_txt">กลับไปที่หน้าจอก่อนหน้า</string>
+    <string name="ss_strings_gesture_none_txt">ไม่ทำอะไร</string>
+    <string name="ss_strings_gesture_notification_panel_txt">เปิดแผงการแจ้ง</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">เปิดใช้โหมดใช้มือเดียว</string>
+    <string name="ss_strings_gesture_recent_apps_txt">เปิดแอปที่เพิ่งใช้</string>
+    <string name="ss_strings_gesture_screenshot_txt">ถ่ายภาพหน้าจอ</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">เปิดเมนู Side sense</string>
+    <string name="ss_strings_gesture_slide_down_txt">เลื่อนลง</string>
+    <string name="ss_strings_gesture_slide_up_txt">เลื่อนขึ้น</string>
+    <string name="ss_strings_gesture_summary_txt">ปรับแต่งฟังก์ชันที่เป็นประโยชน์ที่สามารถเปิดใช้งานด้วยท่าทาง ตัวอย่างเช่น คุณสามารถจับภาพหน้าจอหรือเปิดแอปได้ด้วยการดำเนินการเพียงครั้งเดียว</string>
+    <string name="ss_strings_gesture_title_txt">การกำหนดฟังก์ชันของท่าทาง</string>
+    <string name="ss_strings_guidance_desc1_txt">เข้าถึงฟังก์ชันที่มีประโยชน์อย่างง่ายดายด้วยการใช้ท่าทางด้านล่างบนแถบ Side sense ที่ขอบของหน้าจอ</string>
+    <string name="ss_strings_guidance_desc2_txt">- ปัดเข้าหาหน้าจอ: เปิดแผงหน้าปัด</string>
+    <string name="ss_strings_guidance_desc3_txt">- ปัดขึ้น: เปิดเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_guidance_desc4_txt">- ปัดลง: หน้าจอก่อนหน้า (ย้อนกลับ)</string>
+    <string name="ss_strings_guidance_desc5_txt">คุณสามารถเปลี่ยนแปลงหรือตรวจสอบสถานะของการตั้งค่าที่ใช้บ่อยที่สุดได้อย่างรวดเร็วจากแผงหน้าปัด</string>
+    <string name="ss_strings_guidance_desc6_txt">เมนูตัวเปิดใช้แอปช่วยให้คุณเปิดแอปได้อย่างรวดเร็ว รวมทั้งแสดงแอปอื่นในหน้าต่างป็อปอัพเหนือหน้าจอหลัก คุณสามารถเปิดเมนูหน้าต่างหลายชั้นที่แบ่งหน้าจอและแสดงสองแอปพร้อมกันได้</string>
+    <string name="ss_strings_guidance_desc_txt">คุณสามารถเปิดแอป ควบคุมแถบนำทาง และอื่นๆ ด้วยการทำท่าทางบน แถบ Side sense ที่ขอบของหน้าจอ</string>
+    <string name="ss_strings_guidance_entry_txt">แตะที่นี่เพื่อเรียนรู้เพิ่มเติมเกี่ยวกับ Side sense</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">เซ็นเซอร์ที่ด้านข้างของหน้าจอทำให้การใช้อุปกรณ์มือเดียวง่ายขึ้น การแตะ 2 ครั้งแสดงแอปตามการคาดคะเนที่ขึ้นอยู่กับการใช้อุปกรณ์ การปัดขึ้นเปลี่ยนเป็นโหมดหลายหน้าต่าง และการปัดลงทำให้กลับไปหน้าจอก่อนหน้าตามค่าเริ่มต้น</string>
+    <string name="ss_strings_guidance_txt">"เซ็นเซอร์ด้านข้างหน้าจอให้คุณใช้อุปกรณ์ได้ง่ายด้วยมือเดียว แตะสองครั้งเพื่อแสดงแอปที่คาดการณ์ตามการใช้งานอุปกรณ์
+
+เลื่อนนิ้วขึ้นหรือลงเพื่อกลับไปยังหน้าจอก่อนหน้า"</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">คุณสามารถกลับมาดูคำแนะนำนี้ได้ตลอดเวลาใน การตั้งค่า > การดำเนินการและมุมมอง > คำแนะนำการใช้งานมัลติทาสต์กิ้ง</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">คุณสามารถกลับมาดูคำแนะนำนี้เมื่อใดก็ได้ที่ การตั้งค่า > รูปลักษณ์ > คำแนะนำการใช้งานมัลติทาสต์กิ้ง</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">ดูคำอธิบายของฟังก์ชันแยกหน้าจอ และ Side sense</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">ดูคำอธิบายของฟังก์ชันแยกหน้าจอ หน้าต่างป็อบอัพ และ Side sense</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">คำแนะนำการใช้งานมัลติทาสต์กิ้ง</string>
+    <string name="ss_strings_guide_top_title_txt">คำแนะนำมัลติทาสต์กิ้ง</string>
+    <string name="ss_strings_hpc_desc_txt">คุณสามารถควบคุมการตั้งค่าหูฟังได้โดยตรงจากแผงหน้าปัด</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">คุณสามารถควบคุมการตั้งค่าหูฟังได้โดยตรงจากเมนู Side sense</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">เพิ่มการควบคุมหูฟัง</string>
+    <string name="ss_strings_hpc_notification_content_txt">คุณสามารถควบคุมการตั้งค่าหูฟังได้โดยตรงจากเมนู Side sense</string>
+    <string name="ss_strings_hpc_notification_title_txt">ปรับการตั้งค่าหูฟังได้ง่ายๆ</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">เปิด Side sense บนหน้าจอถัดไป</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">เพิ่ม</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">เพิ่มแผงควบคุมหูฟังที่นี่หรือไม่</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">ทำให้ควบคุม Side sense บนหน้าจอได้ในสถานการณ์อย่างเช่น เมื่อขอบของอุปกรณ์ถูกเคสปิดทับไว้</string>
+    <string name="ss_strings_inside_toucharea_title_txt">ควบคุมได้ที่ขอบด้านในของหน้าจอ</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">แตะที่นี่เพื่อปรับปรุงความถูกต้องการคาดการณ์แอป</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">อนุญาตให้เข้าถึงข้อมูลตำแหน่งที่ตั้งเพื่อปรับปรุงความถูกต้องการคาดการณ์ของแอปที่แสดงในเมนู Side sense</string>
+    <string name="ss_strings_intelligence_engine_title_txt">ปรับปรุงความถูกต้องการคาดการณ์</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">เปิดใช้จากการแจ้ง</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">เปิดใช้ Side sense บนหน้าจอขณะล็อก</string>
+    <string name="ss_strings_lockscreen_txt">แสดงเมนู Side sense บนหน้าจอขณะล็อก</string>
+    <string name="ss_strings_longtouch_timer_long_txt">ช้า</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">ช้ามาก</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">ค่าเริ่มต้น</string>
+    <string name="ss_strings_longtouch_timer_short_txt">รวดเร็ว</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">เลือกตัวเลือกที่เร็วขึ้นเพื่อลดเวลาที่ต้องใช้ในการแตะค้างไว้ก่อนที่จะสามารถย้ายแถบหรือไอคอนลอยได้</string>
+    <string name="ss_strings_longtouch_timer_title_txt">ความเร็วของการเลื่อน</string>
+    <string name="ss_strings_main_and_popup_tab_txt">หลักและป็อปอัพ</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"เหมาะสำหรับการดำเนินการที่รวดเร็วและชั่วคราว
+คุณสามารถเปิดหน้าต่างป็อปอัพขนาดใหญ่สุดได้จากการแจ้งเตือน เช่นในกรณีด้านล่าง:
+1. ขณะดูเบราว์เซอร์ในหน้าจอหลัก คุณจะได้รับอีเมลแจ้งเตือน
+2. คุณเปิดแอปอีเมลในหน้าต่างป็อปอัพ
+3. คุณอ่านและตอบกลับอีเมล
+4. คุณปิดหน้าต่างป็อปอัพและหน้าจอหลักกลับสู่สถานะเดิม
+
+*ในขั้นตอนที่ 1 หากใช้สองแอปในการแยกหน้าจอ เช่น วิดีโอและเบราว์เซอร์ สถานะของแอปทั้งสองจะถูกรักษาไว้เมื่อคุณกลับไปที่หน้าจอหลักในขั้นตอนที่ 4"</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">ขนาดใหญ่สุด</string>
+    <string name="ss_strings_menu_all_apps_txt">แอปทั้งหมด</string>
+    <string name="ss_strings_menu_more_apps_txt">แอปเพิ่มเติม</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">หน้าต่างหลายชั้น</string>
+    <string name="ss_strings_menu_not_available_txt">ใช้งานเมนู Side sense ในขณะนี้ไม่ได้</string>
+    <string name="ss_strings_menu_notification_txt">การแจ้ง</string>
+    <string name="ss_strings_menu_onehand_txt">โหมดใช้มือเดียว</string>
+    <string name="ss_strings_menu_screenshot_txt">ถ่ายภาพหน้าจอ</string>
+    <string name="ss_strings_menu_settings_txt">ขั้นสูง</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">แตะปุ่มย่อเล็กสุดเพื่อย่อหน้าต่างป็อปอัพให้เล็กสุด แสดงหน้าต่างป็อปอัพอีกครั้งโดยแตะที่หน้าต่างในหน้าจอแอปที่ใช้ล่าสุด</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">ย่อเล็กสุด</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">ลากแถบเมนูเพื่อย้ายหน้าต่างป็อปอัพ</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">ย้าย</string>
+    <string name="ss_strings_multi_window_add_pair_txt">เพิ่มแอป</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">ไม่มีแอปที่เลือก</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">ครึ่งล่าง</string>
+    <string name="ss_strings_multi_window_cancel_txt">ออกจากหลายหน้าต่าง</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">คู่แอป 3 คู่จะแสดงในเมนูหน้าต่างหลายชั้น คุณสามารถสร้างคู่แอปได้ด้วยตนเอง โดยหน้าต่างหลายชั้นจะแนะนำคู่แอปที่ยังไม่ได้สร้างขึ้นนอกเหนือจากแอปทั้งสามคู่ดังกล่าวตามการใช้งานแอปของคุณ</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">คุณสามารถสร้างปุ่มลัดของแอปที่ใช้งานประจำ 2 แอปได้ โดยแอปจะแสดงในเมนูหลายหน้าต่าง</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">การตั้งค่าการแสดงพร้อมกัน 2 แอป</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">นี่คือปุ่มลัดไปยังเมนูหน้าต่างหลายชั้น เนื่องจากเมนูนี้เป็นฟังก์ชั่นหนึ่งของ Side sense คุณจึงต้องเปิดใช้งาน Side sense ในการตั้งค่าหากต้องการใช้</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">ไปที่ การตั้งค่า</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">หน้าต่างหลายชั้น</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">หน้าต่างหลายชั้น 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">บันทึก</string>
+    <string name="ss_strings_multi_window_launcher_txt">หน้าต่างหลายชั้น</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">หน้าต่างหลายชั้นแบบ 21:9</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">เปลี่ยน</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">เลือกแอป</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">คุณสามารถตั้งค่าสองแอปโปรดของคุณเป็นคู่ เพื่อให้คุณสามารถเปิดทั้งสองแอปได้ด้วยการแตะเพียงครั้งเดียว</string>
+    <string name="ss_strings_multi_window_menu_title_txt">เมนูหลายหน้าต่าง</string>
+    <string name="ss_strings_multi_window_not_available_txt">ใช้ฟังก์ชันนี้ขณะใช้ %s ไม่ได้</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">ต้องการลบที่เลือกจากเมนูหลายหน้าต่างใช่หรือไม่</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">ลบที่เลือก</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">เมนู Side sense</string>
+    <string name="ss_strings_multi_window_summary1_txt">คุณสามารถแสดงแอปพร้อมกันได้ 2 แอปด้วยการแบ่งหน้าจอ เลือกแอปที่ต้องการแสดงในหน้าจอด้านบนและหน้าจอด้านล่าง</string>
+    <string name="ss_strings_multi_window_summary2_txt">คุณสามารถสลับเป็นเมนูหน้าต่างหลายชั้นได้จากเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">เลือกแอปเพื่อแสดงในหน้าต่างด้านล่าง</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">เลือกแอปเพื่อแสดงในหน้าต่างด้านบน</string>
+    <string name="ss_strings_multi_window_swap_land_txt">สลับหน้าต่าง</string>
+    <string name="ss_strings_multi_window_swap_txt">สลับหน้าต่าง</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">หน้าต่างหลายชั้นแบบ 21:9</string>
+    <string name="ss_strings_multi_window_top_app_txt">ครึ่งบน</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">ดูคำแนะนำการใช้งานมัลติทาสต์กิ้ง</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"คุณสามารถแยกหน้าจอเพื่อแสดงผลและควบคุมสองแอปพร้อมๆ กัน
+ตัวอย่างเช่น คุณสามารถใช้ประโยชน์จากหน้าจอสูงด้วยการดูวิดีโอแนวนอนที่ด้านบนของหน้าจอ ขณะที่เลื่อนดูเว็บเพจเต็มขนาดที่ด้านล่าง
+
+*บางแอปอาจไม่รองรับการแยกหน้าจอ"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">เพิ่มเติมเกี่ยวกับแยกหน้าจอ (หน้าต่างหลายชั้น)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">ใช้ประโยชน์จากหน้าจอสูงด้วยการแสดงผลสองแอปพร้อมกัน</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">แยกหน้าจอ (หน้าต่างหลายชั้น)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"แอปที่แนะนำจะแสดงคล้ายๆ กับเมนูตัวเปิดใช้แอป คุณจึงสามารถเปิดสองแอปได้อย่างรวดเร็วในการแยกหน้าจอ
+คุณสามารถระบุแอปที่คุณต้องการแสดงผลที่ด้านบนและด้านล่างของหน้าจอได้ด้วยการแตะกล่องที่อยู่ถัดจากเมนู จากนั้นแตะไอคอนแอป"</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"แอปที่แนะนำจะแสดงคล้ายๆ กับเมนู Side sense คุณจึงสามารถเปิดสองแอปได้อย่างรวดเร็วในการแยกหน้าจอ
+คุณสามารถระบุแอปที่คุณต้องการแสดงผลที่ด้านบนและด้านล่างของหน้าจอได้ด้วยการแตะกล่องที่อยู่ถัดจากเมนู จากนั้นแตะไอคอนแอป"</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">เพิ่มเติมเกี่ยวกับ Side sense และเมนูหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">เมนูหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_mute_dialog_title_txt">ปิดเสียงแถบ Side sense</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"คุณสามารถเลือกว่าจะซ่อนแถบ Side sense ในบางแอปหรือไม่เพื่อให้การจดจ่อหรือการนำทางไปที่แอปนั้นง่ายขึ้น
+
+หากต้องการซ่อน Side sense เมื่อใช้แอป ให้ปิดสวิตช์ของแอปนั้นจากรายการบนหน้าจอถัดไป"</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">คุณสามารถเปลี่ยนการตั้งค่านี้ได้ตลอดเวลาจาก การตั้งค่า > ระบบ > ท่าทางสัมผัส > Side sense > การปรับแต่ง Side sense > เลือกแอปที่ใช้แถบ Side sense</string>
+    <string name="ss_strings_mute_title_txt">ปิดเสียง Side sense</string>
+    <string name="ss_strings_not_available_landscape_txt">หากต้องการใช้ฟังก์ชันนี้ในโหมดแนวนอน ให้เปิดโหมดแนวตั้งก่อน</string>
+    <string name="ss_strings_notification_content_txt">แตะที่นี่เพื่อเรียนรู้เพิ่มเติม</string>
+    <string name="ss_strings_notification_entry_txt">วิธีใช้ Side sense</string>
+    <string name="ss_strings_notification_title_txt">ใช้อุปกรณ์ด้วยมือเดียว</string>
+    <string name="ss_strings_onehand_not_available_txt">โหมดมือเดียวไม่พร้อมใช้งานในขณะนี้</string>
+    <string name="ss_strings_onehand_off_toast_txt">สามารถใช้โหมดใช้มือเดียวด้วยการเปิดในการแสดงผล</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">ค่าเริ่มต้น</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">ช้า</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">ช้ามาก</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">ปรับความเร็วในการแตะ 2 ครั้ง</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">ความเร็วในการแตะสองครั้ง</string>
+    <string name="ss_strings_parameter_slide_default_txt">ค่าเริ่มต้น</string>
+    <string name="ss_strings_parameter_slide_long_txt">ยาว</string>
+    <string name="ss_strings_parameter_slide_short_txt">สั้น</string>
+    <string name="ss_strings_parameter_slide_summary_txt">ปรับความยาวของท่าเลื่อนขึ้น/ลง</string>
+    <string name="ss_strings_parameter_slide_title_txt">ความยาวของการเลื่อน</string>
+    <string name="ss_strings_parameter_summary_txt">ปรับความเร็วในการป้อนข้อความแบบลากสัมผัสและความยาวของการเลื่อน</string>
+    <string name="ss_strings_parameter_title_txt">ความไวต่อสัมผัส</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">ข้อมูลแอปพลิเคฃัน</string>
+    <string name="ss_strings_permission_dialog_message1_txt">แอปต้องได้รับการอนุญาตต่อไปนี้เพื่อดำเนินการนี้</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">ให้อนุญาตโดยไปที่ ข้อมูลแอปพลิเคชัน > การอนุญาต</string>
+    <string name="ss_strings_permission_dialog_title_txt">ทำต่อไม่ได้</string>
+    <string name="ss_strings_permission_rationale_location_txt">เพื่อควบคุมฟังก์ชันการทำงานของ Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">หน้าจอนี้มีการเปลี่ยนแปลงใน Android 17 คุณสามารถเปิดแอปในหน้าต่างป็อปอัพจากหน้าจอแอปที่ใช้ล่าสุด</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"คุณสามารถแสดงผลและใช้แอปอื่นๆ ในหน้าต่างที่ซ้อนทับบนหน้าจอหลัก
+เมื่อรวมกับการแยกหน้าจอ คุณจะสามารถแสดงผลหลายแอปพร้อมกันได้
+หน้าต่างป็อปอัพสามารถเปิดด้วยขนาดใหญ่สุดหรือปรับขนาดได้
+
+*หน้าต่างป็อปอัพอาจใช้งานไม่ได้กับบางแอป
+*หน้าต่างป็อปอัพอาจใช้งานไม่ได้ขึ้นอยู่กับเงื่อนไขที่ตั้งไว้โดยแอปบนหน้าจอหลัก"</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">เพิ่มเติมเกี่ยวกับหน้าต่างป็อบอัพ</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">คุณสามารถแสดงผลและใช้อีกแอปในหน้าต่างที่ซ้อนทับบนหน้าจอหลัก</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">หน้าต่างป็อปอัพ</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ไม่ได้ติดตั้ง)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">ลบแอปที่เลือกจากเมนู Side sense หรือไม่</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">ลบแอป</string>
+    <string name="ss_strings_remove_txt">ลบ</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">ลบวิดเจ็ตที่เลือกจากเมนู %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">ลบวิดเจ็ต</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">ปรับขนาดหน้าต่างป็อปอัพโดยลากหนึ่งมุมจากทั้งสี่มุม</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">ปรับขนาด</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"แอป/ปุ่มลัด 8 รายการสูงสุดที่คาดการณ์ตามการใช้งานอุปกรณ์ของคุณแสดงในเมนูตัวเปิดใช้แอป (หลักและป็อปอัพ)
+หากคุณต้องการแสดงแอป/ปุ่มลัดที่คุณต้องการ คุณสามารถเพิ่มไปยังรายการด้านล่างด้วยตนเอง จำนวนรายการสูงสุดคือ 12 แต่สามารถเพิ่มรายการได้มากขึ้นโดยใช้ฟังก์ชัน แนะนำ"</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"แอป/ปุ่มลัด 8 รายการสูงสุดที่คาดการณ์ตามการใช้งานอุปกรณ์ของคุณแสดงในเมนู Side sense
+หากคุณต้องการแสดงแอป/ปุ่มลัดที่คุณต้องการ คุณสามารถเพิ่มไปยังรายการด้านล่างด้วยตนเอง จำนวนรายการสูงสุดคือ 12 แต่สามารถเพิ่มรายการได้มากขึ้นโดยใช้ฟังก์ชัน แนะนำ"</string>
+    <string name="ss_strings_select_app_description_txt">เมนู Side sense แสดงการคาดการณ์ 8 แอปตามการใช้งานอุปกรณ์โดยอัตโนมัติ คุณยังสามารถเลือกแอปที่ต้องการได้ หากจำนวนแอปที่เลือกน้อยกว่า 8 แอป Side sense จะแนะนำแอปที่เหลือ</string>
+    <string name="ss_strings_select_app_txt">เลือกแอปที่จะแสดง</string>
+    <string name="ss_strings_select_widget_description_txt">คุณสามารถเพิ่ม ลบ หรือเปลี่ยนแปลงลำดับวิดเจ็ตทั้งหมดที่ต้องการให้แสดงในเมนู Side sense ได้</string>
+    <string name="ss_strings_select_widget_txt">เลือกวิดเจ็ต</string>
+    <string name="ss_strings_settings_off_txt">ปิด</string>
+    <string name="ss_strings_settings_on_txt">เปิด</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">เลือกปุ่มลัดเพื่อแสดงในเมนู Side sense</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">แนะนำ</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">นี่คือปุ่มลัดไปยังเมนู Side sense คุณจึงต้องเปิดใช้งาน Side sense ในการตั้งค่าหากต้องการใช้</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Side sense</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">ปรับแต่งแอปสำหรับหน้าต่างหลัก (เต็มหน้าจอ) ที่จะแสดง</string>
+    <string name="ss_strings_side_sense_menu_title_txt">เมนู Side sense</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">ใช้ %s กับหลายหน้าจอไม่ได้</string>
+    <string name="ss_strings_side_sense_not_available_txt">ตอนนี้ใช้คุณลักษณะนี้ไม่ได้</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">แตะที่กล่องเพื่อเลือกแอปที่จะเปิด</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">เลือกแอปเพื่อเปิดในหน้าต่างป็อปอัพ</string>
+    <string name="ss_strings_side_sense_turned_off_txt">ปิด Side sense แล้ว</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการปัดเข้าหาหน้าจอหรือปัดขึ้นหรือลงบนแถบที่ด้านข้างของหน้าจอ</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">แม้ในขณะใช้แอป คุณก็สามารถทำท่าทางเหล่านี้ได้อย่างรวดเร็วและง่ายดายด้วยมือเดียว โดยไม่จำเป็นต้องกลับสู่หน้าจอหลัก</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">คุณสามารถปรับแต่งการดำเนินการที่กำหนดให้แต่ละท่าทางได้</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการปัดเข้าหาหน้าจอหรือปัดขึ้นหรือลงบนแถบที่ด้านข้างของหน้าจอ</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการแตะสองครั้งหรือเลื่อนขึ้นหรือลงบนขอบของหน้าจอ
+แม้ในขณะใช้แอป คุณก็สามารถทำท่าทางเหล่านี้ได้อย่างรวดเร็วและง่ายดายด้วยมือเดียว โดยไม่จำเป็นต้องกลับสู่หน้าจอหลัก
+
+- แตะสองครั้ง: เปิดเมนู Side sense
+- เลื่อนขึ้น: เปิดเมนูหน้าต่างหลายชั้น
+- เลื่อนลง: หน้าจอก่อนหน้า (ย้อนกลับ)
+คุณสามารถปรับแต่งการดำเนินการที่กำหนดให้แต่ละท่าทางได้"</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการแตะสองครั้งหรือเลื่อนขึ้นหรือลงบนแถบที่ด้านข้างของหน้าจอ
+แม้ในขณะใช้แอป คุณก็สามารถทำท่าทางเหล่านี้ได้อย่างรวดเร็วและง่ายดายด้วยมือเดียว โดยไม่จำเป็นต้องกลับสู่หน้าจอหลัก
+
+- แตะสองครั้ง: เปิดเมนู Side sense
+- เลื่อนขึ้น: เปิดเมนูหน้าต่างหลายชั้น
+- เลื่อนลง: หน้าจอก่อนหน้า (ย้อนกลับ)
+คุณสามารถปรับแต่งการทำงานที่กำหนดให้กับแต่ละท่าทางได้
+
+*เปลี่ยนตำแหน่งของแถบด้วยการกดค้างไว้แล้วย้าย นอกจากนั้น หากคุณย้ายแถบไปที่กลางหน้าจอ แถบจะเปลี่ยนเป็นวงกลมซึ่งสามารถวางที่ตำแหน่งใดก็ได้ที่ต้องการ คุณสามารถโต้ตอบกับวงกลมด้วยการใช้ท่าทางข้างต้น ซึ่งจะยังมีการทำงานเดียวกับที่คุณได้กำหนดไว้"</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">ดูคำแนะนำการใช้งาน Side sense</string>
+    <string name="ss_strings_sidesense_guide_link_txt">ข้อมูลเพิ่มเติมเกี่ยวกับ Side sense</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการแตะสองครั้งหรือเลื่อนขึ้นหรือลงบนขอบของหน้าจอ</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">เข้าสู่เมนูและฟังก์ชันต่างๆ ด้วยการแตะสองครั้งหรือเลื่อนขึ้นหรือลงบนแถบที่ด้านข้างของหน้าจอ</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">แอปแนะนำที่แสดงอ้างอิงจากประวัติการใช้งาน คุณจึงสามารถเปิดแอปได้อย่างรวดเร็ว คุณยังสามารถแสดงการแจ้งและเปิดคุณสมบัติต่างๆ เช่น โหมดใช้มือเดียว</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">แอปแนะนำที่แสดงอ้างอิงจากประวัติการใช้งาน คุณจึงสามารถเปิดแอปได้อย่างรวดเร็ว</string>
+    <string name="ss_strings_sidesense_settings_link_txt">เปลี่ยนการตั้งค่า Side sense</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">คุณสามารถเข้าไปยังเมนูและฟังก์ชันที่สะดวกด้วยการดำเนินการเพียงครั้งเดียวได้ทุกเวลา</string>
+    <string name="ss_strings_subheader_custom_menus_txt">การปรับแต่งเมนู</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">ตัวจัดการหน้าต่าง (เมนู)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">การตั้งค่าเมนู</string>
+    <string name="ss_strings_subheader_settings_txt">การตั้งค่า</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">การตั้งค่าแถบ Side sense</string>
+    <string name="ss_strings_subheader_txt">ท่าทาง</string>
+    <string name="ss_strings_toucharea_height_max_txt">ยาว</string>
+    <string name="ss_strings_toucharea_height_min_txt">สั้น</string>
+    <string name="ss_strings_toucharea_height_txt">ความยาว</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">รีเซ็ตตัวเลื่อน</string>
+    <string name="ss_strings_toucharea_summary_both_txt">ทั้งสองด้าน</string>
+    <string name="ss_strings_toucharea_summary_left_txt">ทางด้านซ้าย</string>
+    <string name="ss_strings_toucharea_summary_right_txt">ทางด้านขวา</string>
+    <string name="ss_strings_toucharea_title_txt">ด้านที่เปิดใช้</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">สูง</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">ต่ำ</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">ปรับความโปร่งใสของคำแนะนำที่บ่งชี้ตำแหน่งที่สัมผัสของ Side sense</string>
+    <string name="ss_strings_toucharea_transparency_txt">ความโปร่งแสง</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">สูง</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">ต่ำ</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">ตำแหน่ง</string>
+    <string name="ss_strings_transform_popup_title_txt">หน้าต่างป็อปอัพ</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">แตะสองครั้งให้ช้าลง</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">แตะสองครั้งให้เร็วขึ้น</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">แตะที่เดิมสองครั้ง</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">ลองแตะสองครั้ง</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"คุณสามารถทดลองแตะสองครั้งได้ในหน้าถัดไป
+คุณสามารถเปิดเมนู Side sense จากหน้าจอใดๆ ก็ได้โดยแตะสองครั้งที่ขอบหน้าจอ ซึ่งทำให้คุณสามารถสลับแอปโดยไม่ต้องกลับไปยังหน้าจอหลักและอื่นๆ ได้"</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">แตะสองครั้ง</string>
+    <string name="ss_strings_tutorial_finish_button_txt">ออกจากบทช่วยสอน</string>
+    <string name="ss_strings_tutorial_finish_text_txt">คุณสามารถเปลี่ยนความเร็วการแตะสองครั้งและความยาวในการปัดได้ในการตั้งค่า.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">คุณเรียนรู้บทเรียนครบแล้ว</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"คุณสามารถทดลองใช้ Side sense โดยแตะสองครั้งหรือเลื่อนนิ้วไปตามขอบหน้าจอทางซ้ายหรือขวา
+หมายเหตุ: นี่เป็นบทช่วยสอน เมนู Side sense และคุณสมบัติอื่นๆ จึงจะไม่ทำงาน"</string>
+    <string name="ss_strings_tutorial_learn_title_txt">ลองใช้ Side sense</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">สิ้นสุดบทเรียน</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">สัมผัสที่ขอบหน้าจอ ไม่ใช่ขอบอุปกรณ์</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">สัมผัสใกล้กับขอบอุปกรณ์มากขึ้นเล็กน้อย</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">ปิดและเปิดหน้าจอนี้เพื่อฝึกอีกครั้ง</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">สำเร็จ!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">บทเรียนต่อไป</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"คุณจะเห็นว่า Side sense จับสัมผัสของคุณได้ที่ใดบ้าง
+โปรดใช้ขอบหน้าจอ"</string>
+    <string name="ss_strings_tutorial_next_txt">ถัดไป</string>
+    <string name="ss_strings_tutorial_previous_txt">ก่อนหน้า</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">ฝึกการแตะสองครั้งในบทเรียนนี้</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">ฝึกการเลื่อนลงในบทเรียนนี้</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">ฝึกการเลื่อนขึ้นในบทเรียนนี้</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">ลองเลื่อนลง</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"ท้ายสุด ให้ลองปัดลง
+เมื่อทำแล้ว คุณสามารถกลับไปยังหน้าจอก่อนหน้าได้อย่างง่ายดายโดยใช้ Side sense แม้ว่านิ้วของคุณจะแตะไม่ถึงปุ่มย้อนกลับก็ตาม."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">เลื่อนลง</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">เลื่อนให้ยาวขึ้น</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">เลื่อนให้ช้าลง</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">ลองเลื่อนขึ้น</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"คุณสามารถทดลองปัดขึ้นได้ในหน้าถัดไป
+ฟังก์ชั่นนี้จะแสดงเมนูหลายหน้าต่าง ซึ่งสามารถเปิดจากหน้าจอใดก็ได้โดยใช้ Side sense."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">เลื่อนขึ้น</string>
+    <string name="ss_strings_tutorial_start_txt">โปรดดูบทช่วยสอน Side sense</string>
+    <string name="ss_strings_tutorial_try_now_txt">ลองเลย</string>
+    <string name="ss_strings_usage_guides_txt">คุณสามารถตรวจสอบคุณสมบัติต่างๆ ที่สะดวกของ Side sense แยกหน้าจอ และหน้าต่างป็อปอัพ</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">คุณสามารถเปิดแอปในหน้าต่างป็อปอัพที่ปรับขนาดได้จากเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">เปิดจากเมนูตัวเปิดใช้แอป</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">คุณสามารถแชทกับเพื่อนๆ หรือตรวจสอบสื่อสังคมขณะอยู่ในเกมด้วยการเปิดหน้าต่างป็อปอัพจากเมนูเกมเอนแฮนเซอร์ คุณสมบัติที่มีเฉพาะในเกมเอนแฮนเซอร์จะสามารถใช้ได้</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">เปิดจากเกมเอนแฮนเซอร์</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">ในเมนูหน้าต่างหลายชั้นที่แสดงขึ้นเมื่อคุณเลือกแท็บบนเมนูตัวเปิดใช้แอป คุณสามารถเปิดสองแอปด้วยการแยกหน้าจอได้อย่างรวดเร็วด้วยการแตะเพียงสองครั้ง</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">ในเมนูหน้าต่างหลายชั้นที่แสดงขึ้นเมื่อคุณเลื่อนขึ้นบนขอบของหน้าจอ คุณสามารถเปิดสองแอปด้วยการแยกหน้าจอได้อย่างรวดเร็วด้วยการแตะเพียงสองครั้ง</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">ในเมนูหน้าต่างหลายชั้นที่แสดงขึ้นเมื่อคุณเลื่อนขึ้นบนแถบ Side sense คุณสามารถเปิดสองแอปด้วยการแยกหน้าจอได้อย่างรวดเร็วด้วยการแตะเพียงสองครั้ง</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">เปิดใช้งานการแยกหน้าจอจากเมนูหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">คุณสามารถเลือกแอปสำหรับหน้าต่างด้านบนและด้านล่างได้ง่ายๆ จากการ์ดแอปที่แนะนำ แอปแนะนำที่แสดงขึ้นอ้างอิงจากประวัติการใช้งานของคุณ</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">แตะไอคอนการสลับหน้าต่างหลายชั้นที่ด้านล่างหน้าจอแอปที่ใช้ล่าสุดเพื่อแสดงการสลับหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"คุณสามารถเลือกแอปสำหรับหน้าต่างด้านบนและด้านล่างได้ง่ายๆ จากการ์ดแอปที่แนะนำ แอปแนะนำที่แสดงขึ้นอ้างอิงจากประวัติการใช้งานของคุณ
+
+ใช้วิธีการดังต่อไปนี้เพื่อแสดงผลการสลับหน้าต่างหลายชั้น:
+- แตะไอคอนการสลับหน้าต่างหลายชั้นที่ด้านล่างหน้าจอแอปที่ใช้ล่าสุด
+- แตะที่ไอคอนการสลับหน้าต่างหลายชั้นที่ปรากฏขึ้นหลังจากแตะขอบระหว่างหน้าต่างบนและล่างในการแยกหน้าจอ"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">เปิดใช้งานแยกหน้าจอจากการสลับหน้าต่างหลายชั้น</string>
+    <string name="ss_strings_via_recents_guide_description_txt">คุณสามารถระบุแอปบนหน้าจอแอปที่ใช้ล่าสุดเพื่อเปิดในหน้าต่างป็อปอัพที่ปรับขนาดได้</string>
+    <string name="ss_strings_via_recents_guide_title_txt">เปิดจากหน้าจอแอปที่ใช้ล่าสุด</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">คุณสามารถเปิดแอปในหน้าต่างป็อปอัพที่ปรับขนาดได้จากเมนู Side sense</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">เปิดจากเมนู Side sense</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">เมนูตัวเปิดใช้ตัวเปิดใช้แอป ซึ่งจะเปิดขึ้นเมื่อคุณปัดขึ้นบนแถบ Side sense ที่ขอบของหน้าจอ จะมีรายการไอคอนแอปที่แนะนำ เพื่อให้คุณสามารถเปิดแอปได้อย่างรวดเร็ว</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">คุณสามารถเปิดแอปได้จากที่นี่เมื่อต้องการใช้แอปในหน้าต่างป็อปอัพที่ซ้อนทับบนหน้าจอหลัก</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">ตัวเปิดใช้แอป</string>
+    <string name="ss_strings_welcome_button_txt">เริ่ม</string>
+    <string name="ss_strings_welcome_intro_txt">ลองปัดแถบเข้าหาหน้าจอ</string>
+    <string name="ss_strings_welcome_introduction_txt">ลองแตะเซ็นเซอร์ด้านข้างหน้าจอสองครั้ง</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"คุณสามารถแบ่งหน้าจอและดูได้สองแอปพร้อมกัน โปรดเลือกแอปที่ต้องการแสดงที่ด้านบนและด้านล่าง
+คุณสามารถเปิดเมนูสำหรับหน้าต่างหลายชั้นได้โดยใช้ Side sense ที่ขอบหน้าจอ"</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"คุณสามารถแบ่งหน้าจอและดูได้สองแอปพร้อมกัน โปรดเลือกแอปที่ต้องการแสดงที่ด้านบนและด้านล่าง
+ปัดนิ้วขึ้นไปยังขอบของหน้าจอเพื่อเปิดเมนูหลายหน้าต่าง."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">หน้าต่างหลายชั้น</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">หน้าต่างหลายชั้นแบบ 21:9</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"เซ็นเซอร์ที่ด้านข้างของหน้าจอทำให้้การใช้อุปกรณ์มือเดียวง่ายขึ้น
+ซึ่งสามารถดำเนินการได้หลายวิธี เช่น แตะ 2 ครั้งเพื่อดูเมนู Side sense เลื่อนลงเพื่อกลับไปหน้าจอก่อนหน้า หรือปัดขึ้นเพื่อดูเมนูหลายหน้าต่าง"</string>
+    <string name="ss_strings_welcome_summary_txt">"แตะเซ็นเซอร์ด้านข้างหน้าจอสองครั้งเพื่อแสดงแอปที่คาดการณ์ตามการใช้งานอุปกรณ์
+
+เลื่อนนิ้วขึ้นหรือลงเพื่อกลับไปยังหน้าจอก่อนหน้า"</string>
+    <string name="ss_strings_welcome_title_txt">Side sense</string>
+    <string name="ss_strings_window_manager_launcher_txt">ตัวจัดการหน้าต่าง</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s %2$s</string>
+    <string name="v7_preference_off">ปิด</string>
+    <string name="v7_preference_on">เปิด</string>
+</resources>

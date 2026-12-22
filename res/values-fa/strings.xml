@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">پیمایش به صفحه اصلی</string>
+    <string name="abc_action_bar_up_description">رفتن به بالا</string>
+    <string name="abc_action_menu_overflow_description">گزینه‌های بیشتر</string>
+    <string name="abc_action_mode_done">تمام</string>
+    <string name="abc_activity_chooser_view_see_all">دیدن همه</string>
+    <string name="abc_activitychooserview_choose_application">انتخاب برنامه</string>
+    <string name="abc_capital_off">خاموش</string>
+    <string name="abc_capital_on">روشن</string>
+    <string name="abc_menu_alt_shortcut_label">‎Alt+‎</string>
+    <string name="abc_menu_ctrl_shortcut_label">‎Ctrl+‎</string>
+    <string name="abc_menu_delete_shortcut_label">حذف</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">‎Function+‎</string>
+    <string name="abc_menu_meta_shortcut_label">‎Meta+‎</string>
+    <string name="abc_menu_shift_shortcut_label">‎Shift+‎</string>
+    <string name="abc_menu_space_shortcut_label">فاصله</string>
+    <string name="abc_menu_sym_shortcut_label">‎Sym+‎</string>
+    <string name="abc_prepend_shortcut_label">منو+</string>
+    <string name="abc_search_hint">جستجو…‏</string>
+    <string name="abc_searchview_description_clear">پاک کردن پُرسمان</string>
+    <string name="abc_searchview_description_query">درخواست جستجو</string>
+    <string name="abc_searchview_description_search">جستجو</string>
+    <string name="abc_searchview_description_submit">ارسال پُرسمان</string>
+    <string name="abc_searchview_description_voice">جستجوی گفتاری</string>
+    <string name="abc_shareactionprovider_share_with">هم‌رسانی با</string>
+    <string name="abc_shareactionprovider_share_with_application">هم‌رسانی با %s</string>
+    <string name="abc_toolbar_collapse_description">کوچک کردن</string>
+    <string name="accessibility_work_profile_app_description">%s کاری</string>
+    <string name="bottomsheet_action_collapse">جمع کردن</string>
+    <string name="bottomsheet_action_collapse_description">جمع کردن برگ زیرین</string>
+    <string name="bottomsheet_action_expand">ازهم باز کردن</string>
+    <string name="bottomsheet_action_expand_description">ازهم باز کردن برگ زیرین</string>
+    <string name="bottomsheet_action_expand_halfway">گسترده کردن تا نیمه</string>
+    <string name="bottomsheet_action_half_expand_description">نیمه باز کردن برگ زیرین</string>
+    <string name="bottomsheet_drag_handle_content_description">دستگیره کشاندن</string>
+    <string name="bottomsheet_state_collapsed">جمع شد</string>
+    <string name="bottomsheet_state_expanded">ازهم باز شد</string>
+    <string name="bottomsheet_state_half_expanded">تا نیمه باز شد</string>
+    <string name="call_notification_answer_action">جواب</string>
+    <string name="call_notification_answer_video_action">ویدیو</string>
+    <string name="call_notification_decline_action">رد کردن</string>
+    <string name="call_notification_hang_up_action">قطع تماس</string>
+    <string name="call_notification_incoming_text">تماس ورودی</string>
+    <string name="call_notification_ongoing_text">تماس درحال انجام</string>
+    <string name="call_notification_screening_text">درحال غربال کردن تماس ورودی</string>
+    <string name="character_counter_content_description">نویسه‌های واردشده %1$d از %2$d</string>
+    <string name="character_counter_overflowed_content_description">محدودیت نویسه از حد مجاز %1$d از %2$d بیشتر شده است</string>
+    <string name="clear_text_end_icon_content_description">پاک کردن نوشتار</string>
+    <string name="copy">کپی</string>
+    <string name="error_a11y_label">خطا: نامعتبر</string>
+    <string name="error_icon_content_description">خطا</string>
+    <string name="expand_button_title">پیشرفته</string>
+    <string name="exposed_dropdown_menu_content_description">نمایش منوی کرکره‌ای</string>
+    <string name="icon_content_description">نماد کادر گفتگو</string>
+    <string name="item_view_role_description">برگه</string>
+    <string name="m3_loading_indicator_content_description">درحال بار کردن</string>
+    <string name="m3_overflow_linear_layout_button_content_description">منو سرریز</string>
+    <string name="material_clock_toggle_content_description">انتخاب .ق.ظ. یا ب.ظ.</string>
+    <string name="material_hour_24h_suffix">%1$s ساعت</string>
+    <string name="material_hour_selection">انتخاب ساعت</string>
+    <string name="material_hour_suffix">ساعت %1$s</string>
+    <string name="material_minute_selection">انتخاب دقیقه</string>
+    <string name="material_minute_suffix">%1$s دقیقه</string>
+    <string name="material_slider_range_end">پایان محدوده</string>
+    <string name="material_slider_range_start">شروع محدوده</string>
+    <string name="material_slider_value">مقدار</string>
+    <string name="material_timepicker_am">ق.ظ</string>
+    <string name="material_timepicker_clock_mode_description">برای وارد کردن زمان، به حالت ساعت تغییر وضعیت دهید.</string>
+    <string name="material_timepicker_hour">ساعت</string>
+    <string name="material_timepicker_minute">دقیقه</string>
+    <string name="material_timepicker_pm">ب.ظ</string>
+    <string name="material_timepicker_select_time">انتخاب زمان</string>
+    <string name="material_timepicker_text_input_mode_description">برای وارد کردن زمان، به حالت ورودی نوشتاری تعویض کنید.</string>
+    <string name="mtrl_badge_numberless_content_description">اعلان جدید</string>
+    <string name="mtrl_checkbox_state_description_checked">دارای علامت</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">ناقص علامت زده‌شده</string>
+    <string name="mtrl_checkbox_state_description_unchecked">بدون علامت</string>
+    <string name="mtrl_chip_close_icon_content_description">برداشتن %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">بیش از %1$d اعلان جدید</string>
+    <string name="mtrl_picker_a11y_next_month">تغییر به ماه بعدی</string>
+    <string name="mtrl_picker_a11y_prev_month">تغییر به ماه قبلی</string>
+    <string name="mtrl_picker_announce_current_range_selection">تاریخ شروع انتخاب‌شده: %1$s – تاریخ پایان انتخاب‌شده: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">انتخاب کنونی: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">خالی</string>
+    <string name="mtrl_picker_cancel">لغو</string>
+    <string name="mtrl_picker_confirm">تأیید</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">انتخاب تاریخ</string>
+    <string name="mtrl_picker_date_header_unselected">تاریخ انتخابی</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">تاریخ پایان: %1$s</string>
+    <string name="mtrl_picker_invalid_format">قالب نامعتبر است.</string>
+    <string name="mtrl_picker_invalid_format_example">مثال: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">قالب: %1$s</string>
+    <string name="mtrl_picker_invalid_range">محدوده نامعتبر است.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">پیمایش به سال فعلی %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">رفتن به سال %1$d</string>
+    <string name="mtrl_picker_out_of_range">خارج از محدوده: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">نمای تقویم</string>
+    <string name="mtrl_picker_pane_title_year_view">نمای سالانه</string>
+    <string name="mtrl_picker_range_header_only_end_selected">تاریخ شروع – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – تاریخ پایان</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">انتخاب محدوده</string>
+    <string name="mtrl_picker_range_header_unselected">تاریخ شروع – تاریخ پایان</string>
+    <string name="mtrl_picker_save">ذخیره</string>
+    <string name="mtrl_picker_start_date_description">تاریخ شروع: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">تاریخ</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">تاریخ پایان</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">تاریخ شروع</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">امروز %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">تعویض به حالت ورودی تقویم</string>
+    <string name="mtrl_picker_toggle_to_day_selection">تغییر به نمای «تقویم»</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">رفتن به حالت ورودی نوشتاری</string>
+    <string name="mtrl_picker_toggle_to_year_selection">تغییر به نمای سال</string>
+    <string name="mtrl_timepicker_cancel">لغو</string>
+    <string name="mtrl_timepicker_confirm">تأیید</string>
+    <string name="not_set">تنظیم نشده</string>
+    <string name="password_toggle_content_description">نمایش گذرواژه</string>
+    <string name="preference_copied">«%1$s» در بریده‌دان کپی شد.</string>
+    <string name="search_menu_title">جستجو</string>
+    <string name="searchview_clear_text_content_description">پاک کردن نوشتار</string>
+    <string name="searchview_navigation_content_description">برگشتن</string>
+    <string name="settingslib_dismiss_button_content_description">بستن</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">جمع شد</string>
+    <string name="settingslib_expressive_expanded_state_expanded">کاملاً ازهم بازشده</string>
+    <string name="settingslib_expressive_text_collapse">جمع کردن</string>
+    <string name="settingslib_expressive_text_expand">ازهم بازکردن</string>
+    <string name="settingslib_spinner_item_not_selected">انتخاب‌نشده</string>
+    <string name="settingslib_spinner_item_selected">انتخاب‌شده</string>
+    <string name="side_sheet_accessibility_pane_title">برگ کناری</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">برای بازگشت به صفحه‌ قبلی، انگشت خود را روی صفحه بکشید</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">در اینجا می‌توانید موقعیت، اندازه و شفافیت نوار را تنظیم کنید. همچنین می‌توانید نوار را مستقیماً با فشار دادن و نگه داشتن آن جابه‌جا کنید.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">پیکربندی نوار حسگر جانبی</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"با استفاده از نوار حسگر جانبی منوها و عملکردها را مشاهده کنید. به‌طور پیش‌فرض، دوبار ضربه زدن باعث نمایش نوار حسگرجانبی می‌شود، کشیدن انگشت به سمت بالا باعث نمایش منوی چندپنجره و کشیدن انگشت به سمت پایین باعث بازگشت به صفحه قبلی می‌شود. 
+با لمس ونگه داشتن نوار، و سپس کشیدن آن، می‌توانید آن را به بالا و پایین و یا مکان دلخواه خود بر روی صفحه منتقل کنید."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"با انجام حرکات زیر در «نوار حسگر جانبی» که در کناره صفحه‌نمایش واقع شده است، به‌راحتی به عملکردهای مفید دسترسی پیدا کنید.
+‏- دو بار ضربه زدن: باز کردن «منوی حسگر جانبی»
+‏- کشیدن انگشت به سمت بالا: باز کردن «منوی چندپنجره»
+‏- کشیدن انگشت به سمت پایین: صفحه قبلی (بازگشت)
+
+‏«منوی حسگر جانبی» به شما امکان می‌دهد برنامه‌ها را به‌سرعت باز کنید و همچنین برنامه دیگری را در یک پنجره بازشو روی صفحه اصلی نمایش دهید.
+از منوی «چندپنجره» فقط با یک یا دو ضربه می‌توانید صفحه‌نمایش را تقسیم کنید و دو برنامه را به‌صورت همزمان نمایش دهید."</string>
+    <string name="ss_sl_strings_guidance_txt">"نوار حسگر جانبی موجود در کنار صفحه‌نمایش به شما امکان می‌دهد به‌راحتی با یک دست با دستگاهتان کار کنید. دو بار ضربه بزنید تا برنامه‌های پیش‌بینی‌شده براساس نحوه استفاده‌ شما از دستگاه نشان داده شوند.
+
+برای بازگشت به صفحه قبلی، انگشت خود را روی نوار حسگر جانبی بکشید."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">برای جلوگیری از انجام عملیات غیر منتظره در هنگام تعامل با صفحه لمسی، نوار را پنهان و حسگر جانبی را غیر فعال کنید</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">غیرفعال کردن حسگر جانبی به‌طور موقت</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[حرکت‌ها]
+می‌توانید به هر یک از سه حرکت «حسگر جانبی» (دو بار ضربه زدن، کشیدن به بالا و کشیدن به پایین) اقداماتی را اختصاص دهید. برای تغییر آنها، به صفحه تنظیمات بروید.
+
+[چند پنجره]
+این منوی جدید به شما امکان می‌دهد دو برنامه را برای نمایش در صفحه تقسیم‌شده انتخاب کنید. می‌توانید این قابلیت را به یکی از حرکت‌های «حسگر جانبی» اختصاص دهید، یا در صفحه اصلی میانبری را برای آن اضافه کنید."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[حرکت‌ها]
+شما می‌توانید به هر یک از سه فرمان «حسگر جانبی» (دو ضربه، کشیدن به بالا و کشیدن به پایین) اقداماتی را اختصاص دهید. برای تغییر این حرکت‌ها، به صفحه تنظیمات بروید.
+
+[21:9 چند پنجره]
+این منوی جدید به شما امکان می‌دهد که دو برنامه را برای نمایش در صفحه تقسیم انتخاب کنید. شما می‌توانید این ویژگی را به یکی از حرکت‌های «حسگر جانبی» اختصاص دهید، یا میانبری را برای آن در صفحه اصلی اضافه کنید."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">ویژگی‌های جدید حسگر جانبی</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">برای مشاهده جزئیات، اینجا ضربه بزنید</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">ویژگی‌های جدید اضافه شد</string>
+    <string name="ss_sl_strings_parameter_title_txt">حساسیت فرمان‌های حرکتی</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">بلند</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">کوتاه</string>
+    <string name="ss_sl_strings_toucharea_height_txt">طول</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">بازنشانی نوار لغزنده</string>
+    <string name="ss_sl_strings_toucharea_title_txt">نمایش نوار حسگر جانبی</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">بالا</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">پایین</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">شفافیت</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">بالا</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">پایین</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">همچنین، می‌توانید راهنمای محل لمس را با لمس کردن و نگه داشتن آن تنظیم کنید، سپس آن را به سمت بالا و پایین بکشید، یا آن را به مکان موردنظر خود بر روی صفحه نمایش منتقل کنید.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">موقعیت</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">عریض</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">باریک</string>
+    <string name="ss_sl_strings_toucharea_width_txt">عرض</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">روی این نوار دوبار سریع ضربه بزنید</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"می‌توانید دو برنامه را با تقسیم صفحه‌نمایش به‌طور هم‌زمان نمایش دهید. برنامه‌هایی را که می‌خواهید در نیمه بالا و پایین صفحه‌نمایش نشان داده شوند، انتخاب کنید.
+با استفاده از نوار حسگر جانبی در کنار صفحه‌نمایش می‌توانید منویی را برای گزینه «چندپنجره» باز کنید."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"می‌توانید با استفاده از تقسیم صفحه، دو برنامه را به‌صورت هم‌زمان نمایش دهید. برنامه‌هایی را که می‌خواهید در نیمه بالایی و پایینی صفحه نمایش داده شوند، انتخاب کنید.
+انگشت خود را بالای نوار حسگر جانبی بکشید تا منو «چندپنجره» باز شود."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"با دو بار ضربه زدن یا کشیدن انگشت به سمت بالا/پایین روی «نوار حسگر جانبی» که در کناره صفحه واقع شده است، می‌توانید به‌راحتی به عملکردهای مفید دسترسی پیدا کنید.
+
+‏«منوی حسگر جانبی» که با دوبار ضربه زدن روی نوار باز می‌شود، حاوی لیستی از نمادهای برنامه‌های توصیه‌شده است تا بتوانید به‌سرعت برنامه‌ها را باز کنید."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"روی نوار حسگر جانبی در کنار صفحه‌نمایش دو بار ضربه بزنید تا برنامه‌های پیش‌بینی‌شده براساس نحوه استفاده‌ شما از دستگاه نشان داده شوند.
+
+برای بازگشت به صفحه قبلی، انگشت خود را روی نوار حسگر جانبی بکشید."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">قسمت پایینی «چندپنجره». اکنون می‌توانید برنامه‌ای را انتخاب کنید تا در قسمت پایینی «چندپنجره» نمایش داده شود.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">قسمت بالایی «چندپنجره». اکنون می‌توانید برنامه‌ای را انتخاب کنید تا در قسمت بالایی «چندپنجره» نمایش داده شود.</string>
+    <string name="ss_strings_active_side_subheader_txt">طرف فعال</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">انتخاب برنامه/میانبر</string>
+    <string name="ss_strings_add_app_txt">افزودن برنامه</string>
+    <string name="ss_strings_add_widget_txt">افزودن ویجت</string>
+    <string name="ss_strings_already_launched_toast">برنامه قبلاً باز شده است</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"هیچ برنامه/میانبری به این فرمان حرکتی اختصاص داده نشده است.
+
+در صفحه بعدی، برنامه/میانبری را برای اختصاص دادن به این فرمان حرکتی انتخاب کنید."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">برنامه/میانبر در دسترس نیست</string>
+    <string name="ss_strings_app_name_txt">حسگر جانبی</string>
+    <string name="ss_strings_app_not_available_txt">این برنامه موجود نیست</string>
+    <string name="ss_strings_assist_entry_txt">برای استفاده از قابلیت‌های Xperia ضربه بزنید</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">خودکار</string>
+    <string name="ss_strings_back_operation_summary_txt">برای بازگشت به پنجره قبلی، انگشتتان را در امتداد حسگر موجود در کنار صفحه‌نمایش بکشید</string>
+    <string name="ss_strings_back_operation_title_txt">پیمایش به عقب</string>
+    <string name="ss_strings_button_activate_txt">فعال کردن</string>
+    <string name="ss_strings_configure_toucharea_description_txt">حسگر جانبی به‎طور خودکار محل‌هایی را که توسط کاربر لمس می‌شود تشخیص می‌دهد</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">محلی را تنظیم کنید که در آن حسگر جانبی فعال شود و نحوه لمس شما مشخص شود</string>
+    <string name="ss_strings_configure_toucharea_title_txt">محل لمس را پیکربندی کنید</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"آیا می‌خواهید حسگر جانبی را خاموش کنید؟
+
+می‌توانید بعداً از بخش تنظیمات آن را مجدداً روشن کنید."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">خاموش کردن</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">حسگر جانبی دوبار ضربه زدن مکرر را تشخیص داده است</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"‏«حسگر جانبی» در حال حاضر غیرقابل دسترس است.
+برای استفاده مجدد از «حسگر جانبی»، این تنظیم را فعال کنید."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">اکنون می‌توانید از «حسگر جانبی» استفاده کنید</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">برای استفاده از این عملکرد، «حسگر جانبی» > «نمایش روی سایر برنامه‌ها» را در صفحه بعدی فعال کنید.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">حتی زمانی که نوار مخفی است، می‌توانید منو را از میانبرهایی مانند «مدیر پنجره» در صفحه اصلی نمایش دهید.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">استفاده از «نوار حسگر جانبی»</string>
+    <string name="ss_strings_enabled_app_summary_txt">می‌توانید برای هر برنامه انتخاب کنید که نوار حسگر جانبی نمایش داده شود یا پنهان شود</string>
+    <string name="ss_strings_enabled_app_title_txt">برنامه‌هایی که از نوار حسگر جانبی استفاده می‌کنند</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">پنجره بازشو را ببندید و دوباره امتحان کنید</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">محل لمس</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">دستی</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">موردی انتخاب نشده است</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">راه‌اندازی برنامه/میانبر</string>
+    <string name="ss_strings_gesture_category_general_txt">کلی</string>
+    <string name="ss_strings_gesture_category_menu_txt">منو</string>
+    <string name="ss_strings_gesture_category_other_txt">سایر موارد</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">میانبر</string>
+    <string name="ss_strings_gesture_double_tap_txt">دوبار ضربه زدن</string>
+    <string name="ss_strings_gesture_dualdrive_txt">باز کردن تغییر وضعیت چندپنجره‌ای</string>
+    <string name="ss_strings_gesture_home_txt">به صفحه اصلی بروید</string>
+    <string name="ss_strings_gesture_last_used_app_txt">آخرین برنامه استفاده‌شده را باز کنید</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">منوی چند پنجره را باز کنید</string>
+    <string name="ss_strings_gesture_navigate_back_txt">به صفحه‌نمایش قبلی بازگردید</string>
+    <string name="ss_strings_gesture_none_txt">هیچ کاری انجام ندهید</string>
+    <string name="ss_strings_gesture_notification_panel_txt">پنجره اعلان را باز کنید</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">حالت کار با یک‌دست را فعال کنید</string>
+    <string name="ss_strings_gesture_recent_apps_txt">برنامه‌هایی را که اخیراً استفاده شده‌اند باز کنید</string>
+    <string name="ss_strings_gesture_screenshot_txt">گرفتن عکس صفحه‌نمایش</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">منوی حسگر جانبی را باز کنید</string>
+    <string name="ss_strings_gesture_slide_down_txt">کشیدن انگشت به سمت پایین</string>
+    <string name="ss_strings_gesture_slide_up_txt">کشیدن انگشت به سمت بالا</string>
+    <string name="ss_strings_gesture_summary_txt">عملکردهای مفیدی را که می‌توان توسط فرمان‌های حرکتی فعال کرد، سفارشی کنید. به‌عنوان مثال، می‌توانید با یک حرکت، عکس صفحه بگیرید یا برنامه‌ها را باز کنید.</string>
+    <string name="ss_strings_gesture_title_txt">تخصیص عملکرد فرمان‌های حرکتی</string>
+    <string name="ss_strings_guidance_entry_txt">جهت اطلاع از حسگر جانبی، روی اینجا ضربه بزنید</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">حسگرهای موجود در کنار صفحه‌نمایش، استفاده از دستگاه را با یک دست آسان‌تر می‌کند. به‌طور پیش‌فرض، دو بار ضربه زدن باعث نمایش برنامه‌های پیش‌بینی‌شده بر مبنای استفاده از دستگاهتان می‌شود، کشیدن انگشت به سمت بالا باعث تغییر به حالت چند پنجره و کشیدن انگشت به سمت پایین باعث بازگشت به صفحه قبلی می‌شود.</string>
+    <string name="ss_strings_guidance_txt">"با حسگر موجود در کنار صفحه‌نمایش به‌راحتی با یک دست از دستگاهتان استفاده کنید. برای نمایش برنامه‌های پیش‌بینی‌شده بر اساس نحوه استفاده‌تان از دستگاه، دوبار ضربه بزنید.
+
+برای بازگشت به صفحه قبلی، انگشتتان را به بالا یا پایین بکشید."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">هر وقت که بخواهید می‌توانید این راهنما را از «تنظیمات > عملیات و مشاهده > راهنمای استفاده چندوظیفه‌ای» مرور کنید.</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">هر وقت که بخواهید می‌توانید این راهنما را از «تنظیمات > ظاهر > راهنمای استفاده چندوظیفه‌ای» مرور کنید.</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">توضیحات مربوط به عملکردهای تقسیم صفحه‌نمایش، و حسگر جانبی را ببینید</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">توضیحات مربوط به عملکردهای تقسیم صفحه‌نمایش، پنجره بازشو و حسگر جانبی را ببینید</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">راهنمای استفاده چندوظیفه‌ای</string>
+    <string name="ss_strings_guide_top_title_txt">راهنماهای چندوظیفه‌ای</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">می‌توانید تنظیمات هدفون را مستقیماً از منوی «حسگر جانبی» کنترل کنید</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">افزودن کنترل‌های هدفون</string>
+    <string name="ss_strings_hpc_notification_content_txt">می‌توانید تنظیمات هدفون را مستقیماً از منوی «حسگر جانبی» کنترل کنید</string>
+    <string name="ss_strings_hpc_notification_title_txt">به راحتی تنظیمات هدفون خود را انجام دهید</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">در صفحه بعدی «حسگر جانبی» را روشن کنید</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">افزودن</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">یک صفحه كنترل هدفون به اینجا اضافه شود؟</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">این گزینه این امکان را فراهم می‌کند که در موقعیت‌هایی که مثلاً لبه دستگاه با قاب پوشانده شده است، «حسگر جانبی» روی صفحه‌نمایش کار کند.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">کار کردن در لبه داخلی صفحه‌نمایش</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">برای بهبود دقت پیش‌بینی برنامه‌‌ها روی اینجا ضربه بزنید</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">برای بهبود دقت پیش‌بینی برنامه‌های نمایش‌داده‌شده در منوی حسگر جانبی، دسترسی به داده‌های مکان‌یابی را مجاز کنید</string>
+    <string name="ss_strings_intelligence_engine_title_txt">بهبود دقت پیش‌بینی</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">فعال‌سازی حسگر جانبی روی صفحه قفل</string>
+    <string name="ss_strings_lockscreen_txt">نمایش منوی حسگر جانبی روی صفحه قفل</string>
+    <string name="ss_strings_longtouch_timer_long_txt">کند</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">خیلی کند</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">پیش‌فرض</string>
+    <string name="ss_strings_longtouch_timer_short_txt">سریع</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">قبل از اینکه بتوانید نوار یا نماد شناور را حرکت دهید، گزینه سریع‌تری را برای کاهش زمان لمس کردن و نگه داشتن انتخاب کنید</string>
+    <string name="ss_strings_longtouch_timer_title_txt">سرعت لغزش</string>
+    <string name="ss_strings_main_and_popup_tab_txt">اصلی و پیام بازشو</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"مناسب برای عملیات سریع و موقت.
+شما می‌توانید پنجره بازشو را در اندازه حداکثر آن، همانند مورد زیر از طریق یک اعلان راه‌اندازی کنید:
+۱. هنگامی که در حال مشاهده یک مرورگر در صفحه اصلی هستید، یک اعلان ایمیل دریافت می‌کنید.
+۲. برنامه ایمیل را در یک پنجره بازشو راه‌اندازی می‌کنید.
+۳. ایمیل را می‌خوانید و به آن پاسخ می‌دهید.
+۴. پنجره بازشو را می‌بندید و صفحه اصلی به حالت اولیه آن بازمی‌گردد.
+
+‏* در مرحله ۱، اگر در حال استفاده از دو برنامه مانند ویدیو و مرورگر در صفحه نمایش تقسیم‌شده باشید، هنگام بازگشت به صفحه اصلی در مرحله ۴، وضعیت این دو برنامه حفظ می‌شود."</string>
+    <string name="ss_strings_menu_all_apps_txt">همه برنامه‌ها</string>
+    <string name="ss_strings_menu_more_apps_txt">برنامه‌های بیشتر</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">چندپنجره</string>
+    <string name="ss_strings_menu_not_available_txt">منوی حسگر جانبی هم‌اکنون قابل استفاده نیست</string>
+    <string name="ss_strings_menu_notification_txt">اعلان</string>
+    <string name="ss_strings_menu_onehand_txt">حالت یک دست</string>
+    <string name="ss_strings_menu_screenshot_txt">گرفتن عکس صفحه</string>
+    <string name="ss_strings_menu_settings_txt">پیشرفته</string>
+    <string name="ss_strings_multi_window_add_pair_txt">جفتی را اضافه کنید</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">هیچ برنامه‌ای انتخاب نشده است</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">پایینی</string>
+    <string name="ss_strings_multi_window_cancel_txt">خروج از چند پنجره</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">سه جفت از برنامه‌ها در منوی «چندپنجره» نمایش داده می‌شود. می‌توانید این جفت‌ها را خودتان ایجاد کنید. غیر از این سه جفت، جفت‌هایی را که ایجاد نمی‌کنید توسط «چندپنجره» و بر اساس استفاده شما از برنامه‌ پیشنهاد می‌شود.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">می‌توانید میانبرهایی را برای دو برنامه که مکرراً از آنها استفاده می‌کنید، ایجاد نمایید. آنها در منوی «چندپنجره» نمایش داده می‌شوند.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">تنظیمات دوتایی</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">این مورد، نوعی میانبر برای «منوی چندپنجره» است. از آن‌جایی‌که این منو یکی از عملکردهای «حسگر جانبی» است، برای استفاده از آن، حسگر جانبی باید در تنظیمات فعال باشد.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">رفتن به تنظیمات</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">چندپنجره</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">چندپنجره 21:9</string>
+    <string name="ss_strings_multi_window_done_txt">ذخیره کردن</string>
+    <string name="ss_strings_multi_window_launcher_txt">چندپنجره</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 چندپنجره</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">تغییر</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">انتخاب برنامه</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">می‌توانید دو برنامه دلخواه خود را به صورت یک جفت تنظیم کنید تا بتوانید هر دوی آنها را با یک ضربه باز کنید</string>
+    <string name="ss_strings_multi_window_menu_title_txt">منوی چندپنجره</string>
+    <string name="ss_strings_multi_window_not_available_txt">هنگام استفاده از %s، به‌کارگیری این عملکرد ممکن نیست</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">می‌خواهید جفت(های) انتخاب‌شده را از منوی چندپنجره حذف کنید؟</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">جفت‌(ها) را حذف کنید</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">منوی حسگر جانبی</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">برنامه‌ای را برای نمایش در پنجره پایین‌تر انتخاب کنید</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">برنامه‌ای را برای نمایش در پنجره بالاتر انتخاب کنید</string>
+    <string name="ss_strings_multi_window_swap_land_txt">عوض کردن پنجره‌ها</string>
+    <string name="ss_strings_multi_window_swap_txt">عوض کردن پنجره‌ها</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 چند پنجره</string>
+    <string name="ss_strings_multi_window_top_app_txt">بالایی</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"برای نمایش و کنترل همزمان دو برنامه می‌توانید صفحه را تقسیم کنید.
+به عنوان مثال، می‌توانید همزمان با تماشای فیلم در نمای افقی در قسمت بالای صفحه نمایش، به مرور یک صفحه وب در اندازه کامل آن در قسمت پایین صفحه بپردازید و به این ترتیب از صفحه نمایش بلند سود ببرید.
+
+‏* برخی از برنامه‌ها ممکن است از تقسیم صفحه‌نمایش پشتیبانی نکنند"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">اطلاعات بیشتر درباره تقسیم صفحه‌نمایش (چندپنجره)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">با نمایش همزمان دو برنامه از مزایای صفحه نمایش بلند بهره‌مند شوید</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">تقسیم صفحه‌نمایش (چندپنجره)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"برنامه‌های پیشنهادی به همان صورت منوی «حسگر جانبی» نشان داده می‌شوند ، بنابراین می‌توانید به سرعت دو برنامه را با تقسیم صفحه‌نمایش راه‌اندازی کنید.
+با ضربه زدن روی کادر کنار منو و سپس ضربه زدن روی نماد برنامه، می‌توانید برنامه‌هایی را که می‌خواهید در بالا و پایین نمایش داده شوند مشخص کنید."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">اطلاعات بیشتر درباره «حسگر جانبی» و منوی «چندپنجره»</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">منوی چندپنجره</string>
+    <string name="ss_strings_mute_dialog_title_txt">بی‌صدا کردن «نوار حسگر جانبی»</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"می‌توانید تعیین کنید که نوار حسگر جانبی در برخی برنامه‌ها پنهان شود تا تمرکز روی آن برنامه یا پیمایش آن آسان‌تر صورت گیرد.
+
+برای پنهان کردن حسگر جانبی هنگام استفاده از یک برنامه، سوئیچ آن برنامه را از لیست موجود در صفحه بعدی خاموش کنید."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">هروقت که بخواهید می‌توانید این تنظیمات را در «تنظیمات > نمایشگر > حسگر جانبی > برنامه‌هایی که از حسگر جانبی استفاده می‌کنند»، تغییر دهید</string>
+    <string name="ss_strings_mute_title_txt">بی‌صدا کردن حسگر جانبی</string>
+    <string name="ss_strings_not_available_landscape_txt">برای استفاده از این عملکرد در «حالت افقی»، ابتدا آن را در «حالت عمودی» اجرا کنید</string>
+    <string name="ss_strings_notification_content_txt">برای اطلاعات بیشتر روی اینجا ضربه بزنید</string>
+    <string name="ss_strings_notification_entry_txt">نحوه کار با حسگر جانبی</string>
+    <string name="ss_strings_notification_title_txt">استفاده از دستگاه با یک دست</string>
+    <string name="ss_strings_onehand_not_available_txt">درحال حاضر حالت تک‌دستی در دسترس نیست</string>
+    <string name="ss_strings_onehand_off_toast_txt">‏«حالت تک‌دستی» را می‌توان با روشن کردن آن در «صفحه‌نمایش» استفاده کرد</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">پیش‌فرض</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">کند</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">خیلی کند</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">سرعت را برای دوبار ضربه تنظیم کنید</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">سرعت دو ضربه سریع</string>
+    <string name="ss_strings_parameter_slide_default_txt">پیش‌فرض</string>
+    <string name="ss_strings_parameter_slide_long_txt">بلند</string>
+    <string name="ss_strings_parameter_slide_short_txt">کوتاه</string>
+    <string name="ss_strings_parameter_slide_summary_txt">طول کشیدن حرکت بالا/پایین را تنظیم کنید</string>
+    <string name="ss_strings_parameter_slide_title_txt">طول کشیدن</string>
+    <string name="ss_strings_parameter_summary_txt">تنظیم سرعت تایپ پیوسته و مدت لغزاندن</string>
+    <string name="ss_strings_parameter_title_txt">حساسیت</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">اطلاعات بیشتر درباره پنجره‌های بازشو</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">می‌توانید در پنجره‌ای که بر روی صفحه اصلی نمایش داده می‌شود، برنامه دیگری را نمایش دهید و از آن استفاده کنید</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">پنجره بازشو</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">‏au PAY (نصب نشده است)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">برنامه(های) انتخابی از منوی حسگر جانبی حذف شوند؟</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">حذف برنامه(ها)</string>
+    <string name="ss_strings_remove_txt">حذف</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">ویجت(های) انتخابی از منوی %s حذف شود؟</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">حذف ویجت(ها)</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"۸ برنامه/میانبر برتر پیش‌بینی‌شده بر اساس استفاده شما از دستگاه در «منوی حسگر جانبی» نمایش داده می‌شوند.
+اگر می‌خواهید برنامه‌ها/میانبرهای دلخواهتان نمایش داده شود، می‌توانید به‌صورت دستی آنها را به لیست زیر اضافه کنید. حداکثر ۱۲ مورد را می‌توان اضافه کرد، اما ممکن است با استفاده از عملکرد «توصیه‌شده» موارد بیشتری اضافه شود."</string>
+    <string name="ss_strings_select_app_description_txt">منوی حسگر جانبی به‌طور خودکار پیش‌بینی‌های ۸ برنامه را مطابق نحوه استفاده از دستگاه نشان می‌دهد. می‌توانید برنامه‌های دلخواه خود را نیز انتخاب کنید. اگر تعداد برنامه‌های منتخب کمتر از ۸ مورد باشد، حسگر جانبی بقیه را پیشنهاد می‌دهد.</string>
+    <string name="ss_strings_select_app_txt">انتخاب برنامه‌ها برای نمایش</string>
+    <string name="ss_strings_select_widget_description_txt">می‌توانید ترتیب ویجت‌های موردنظرتان را برای نمایش در منوی حسگر جانبی اضافه یا حذف کنید یا آن را تغییر دهید.</string>
+    <string name="ss_strings_select_widget_txt">انتخاب ویجت</string>
+    <string name="ss_strings_settings_off_txt">خاموش</string>
+    <string name="ss_strings_settings_on_txt">روشن</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">میانبرهایی را که می‌خواهید در «منوی حسگر جانبی» نمایش داده شوند انتخاب کنید</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">توصیه‌شده</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">این میانبری برای «منو حسگر جانبی» است. برای استفاده از آن، باید «حسگر جانبی» در تنظیمات فعال شده باشد.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">حسگر جانبی</string>
+    <string name="ss_strings_side_sense_menu_header_txt">حسگر جانبی</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">سفارشی کنید که کدام برنامه‌ها در پنجره اصلی (تمام صفحه) نشان داده شود</string>
+    <string name="ss_strings_side_sense_menu_title_txt">منوی حسگر جانبی</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s را نمی‌توان با چند پنجره استفاده کرد</string>
+    <string name="ss_strings_side_sense_not_available_txt">در حال حاضر استفاده از این قابلیت امکانپذیر نیست</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">با ضربه زدن روی کادر، برنامه‌ای را برای بازشدن انتخاب کنید</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">برنامه‌ای را برای نمایش در پنجره بازشو انتخاب کنید</string>
+    <string name="ss_strings_side_sense_turned_off_txt">حسگر جانبی خاموش شده است</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"با دو بار ضربه زدن یا کشیدن به بالا یا پایین روی لبه صفحه نمایش، به منوها و عملکردها دسترسی پیدا کنید.
+حتی در حین استفاده از برنامه، می‌توانید به‌راحتی و بدون نیاز به بازگشت به صفحه اصلی، این حرکات را با استفاده از یک دست انجام دهید.
+
+- دو بار ضربه زدن: باز کردن منوی «حسگر جانبی»
+- کشیدن انگشت به سمت بالا: باز کردن منوی «چندپنجره»
+- کشیدن انگشت به سمت پایین: ورود به صفحۀ قبلی (بازگشت به عقب)
+عملکرد اختصاص داده‌شده به هر فرمان حرکتی را می‌توانید سفارشی‌سازی کنید."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"با دو بار ضربه زدن یا کشیدن انگشت به سمت بالا یا پایین روی نوار کنار صفحه نمایش، به منوها و عملکردها دسترسی پیدا کنید.
+حتی در حین استفاده از برنامه، می‌توانید به‌راحتی و بدون نیاز به بازگشت به صفحه اصلی، این حرکات را با استفاده از یک دست انجام دهید.
+
+‏- دو بار ضربه زدن: باز کردن منوی «حسگر جانبی»
+‏- کشیدن انگشت به سمت بالا: باز کردن منوی «چندپنجره»
+‏- کشیدن انگشت به سمت پایین: ورود به صفحۀ قبلی (بازگشت به عقب)
+می‌توانید به هر حرکت، عملکردی را اختصاص دهید.
+
+‏* با فشار دادن و نگه داشتن و سپس حرکت دادن آن، موقعیت نوار را تغییر دهید. به‌علاوه، اگر نوار را به سمت وسط صفحه حرکت دهید، به یک دایره تبدیل می‌شود که می‌توانید آن را در هر کجا که دوست دارید قرار دهید. با کمک فرمان‌های حرکتی فوق که همچنان همان عملکردهایی را انجام خواهد داد که به آنها اختصاص داده اید، می‌توانید از دایره استفاده کنید."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">مشاهده راهنمای استفاده از حسگر جانبی</string>
+    <string name="ss_strings_sidesense_guide_link_txt">اطلاعات بیشتر درباره «حسگر جانبی»</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">با دو بار ضربه زدن یا کشیدن به بالا یا پایین روی لبه صفحه نمایش، به منوها و عملکردها دسترسی پیدا کنید</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">با دو بار ضربه زدن یا کشیدن به بالا یا پایین روی نوار کنار صفحه، به منوها و عملکردها دسترسی پیدا کنید</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">برنامه‌های پیشنهادشده براساس سابقه استفاده شما نشان داده می‌شوند، به این ترتیب می‌توانید به سرعت یک برنامه را راه‌اندازی کنید. همچنین می‌توانید اعلان‌ها را نمایش دهید و ویژگی‌هایی مانند «در حالت تک‌دستی» را باز کنید.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"برنامه‌های پیشنهادشده براساس سابقه استفاده شما نشان داده می‌شوند، به این ترتیب می‌توانید به سرعت یک برنامه را راه‌اندازی کنید.
+علاوه بر راه‌اندازی برنامه‌ها به‌صورت تمام صفحه، می‌توانید یک برنامه جداگانه را نیز در پنجره بازشوی کوچک‌تری که روی یک برنامه دیگر افتاده است، راه‌اندازی کنید."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">تنظیمات حسگر جانبی را تغییر دهید</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">هر وقت که بخواهید می‌توانید با یک اقدام به منوها و عملکردهای راحت دسترسی داشته باشید</string>
+    <string name="ss_strings_subheader_custom_menus_txt">سفارشی‌سازی منو</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">مدیر پنجره (منوها)</string>
+    <string name="ss_strings_subheader_txt">فرمان‌های حرکتی</string>
+    <string name="ss_strings_toucharea_height_max_txt">بلند</string>
+    <string name="ss_strings_toucharea_height_min_txt">کوتاه</string>
+    <string name="ss_strings_toucharea_height_txt">طول</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">بازنشانی نوار لغزنده</string>
+    <string name="ss_strings_toucharea_summary_both_txt">در هردو سمت</string>
+    <string name="ss_strings_toucharea_summary_left_txt">در سمت چپ</string>
+    <string name="ss_strings_toucharea_summary_right_txt">در سمت راست</string>
+    <string name="ss_strings_toucharea_title_txt">سمت فعال</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">بالا</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">پایین</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">وضوح دستورالعملی را که محل لمس حسگر جانبی را نشان می‌دهد تنظیم کنید</string>
+    <string name="ss_strings_toucharea_transparency_txt">شفافیت</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">بالا</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">پایین</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">موقعیت</string>
+    <string name="ss_strings_transform_popup_title_txt">پنجره بازشو</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">کمی آهسته‌تر دو بار ضربه بزنید</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">کمی سریع‌تر دوبار ضربه بزنید</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">دو بار روی مکان مشابه ضربه بزنید</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">دو بار ضربه زدن را امتحان کنید</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"در صفحه بعدی می‌توانید دوبار ضربه زدن را تمرین کنید.
+در هر صفحه، با دوبار ضربه زدن روی لبه صفحه نمایش می‌توانید منوی حسگر جانبی را باز کنید که به شما اجازه می‌دهد بدون بازگشت به صفحه اصلی، بین برنامه‌ها جابه‌جا شوید و کارهایی از این دست انجام دهید."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">دوبار ضربه زدن</string>
+    <string name="ss_strings_tutorial_finish_button_txt">خروج از خودآموز</string>
+    <string name="ss_strings_tutorial_finish_text_txt">همچنین، می‌توانید سرعت دوبار ضربه زدن و مدت کشیدن انگشت را در تنظیمات تغییر دهید.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">شما آموزش‌های خود را کامل کرده‌اید</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"با دوبار ضربه زدن روی صفحه‌نمایش یا کشیدن انگشتتان در امتداد لبه سمت چپ یا راست صفحه‌نمایش، می‌توانید استفاده از «حسگر جانبی» را تمرین کنید.
+توجه: این مطلب فقط برای آموزش است و منوی «حسگر جانبی» و سایر قابلیت‌ها فعال نمی‌شود."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">بیایید استفاده از «حسگر جانبی» را امتحان کنیم</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">پایان درس</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">لبه صفحه نمایش را لمس کنید، نه لبه دستگاه را.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">کمی نزدیکتر به لبه دستگاه لمس کنید</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">برای تمرین دوباره، این صفحه نمایش را ببندید و دوباره باز کنید.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">موفقیت‌آمیز بود!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">درس بعدی</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"می‌توانید ببینید که حسگر جانبی در چه جایی لمس شما را تشخیص داده است.
+از لبه صفحه‌نمایش استفاده کنید."</string>
+    <string name="ss_strings_tutorial_next_txt">بعدی</string>
+    <string name="ss_strings_tutorial_previous_txt">قبلی</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">در این درس، دوبار ضربه زدن را تمرین کنید</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">در این درس، کشیدن انگشت به‌سمت پایین را تمرین کنید</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">در این درس، کشیدن انگشت به‌سمت بالا را تمرین کنید</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">کشیدن انگشت به سمت پایین را امتحان کنید</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"در نهایت، کشیدن انگشت به سمت پایین را امتحان کنید.
+با انجام این کار، حتی وقتی که انگشت شما به دکمه بازگشت نمی‌رسد، می‌توانید به‌راحتی با استفاده از حسگر جانبی به صفحه‌نمایش قبلی برگردید."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">کشیدن انگشت به سمت پایین</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">انگشتتان را به فاصله کمی بیشتر بکشید</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">انگشتتان را کمی آهسته‌تر بکشید</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">کشیدن انگشت به سمت بالا را امتحان کنید</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"در صفحه بعدی می‌توانید کشیدن انگشت به سمت بالا را تمرین کنید.
+این عملکرد، منوی چندپنجره را نمایش می‌دهد که با استفاده از حسگر جانبی می‌توان از هر صفحه‌ای آن را باز کرد."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">کشیدن انگشت به سمت بالا</string>
+    <string name="ss_strings_tutorial_start_txt">خودآموز حسگر جانبی را امتحان کنید</string>
+    <string name="ss_strings_tutorial_try_now_txt">اکنون امتحان کنید</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">با راه‌اندازی یک پنجره بازشو از منوی «بهینه‌ساز بازی» می‌توانید با دوستان خود گپ بزنید یا در حین انجام بازی به گشت و گذار در رسانه‌های اجتماعی بپردازید. ویژگی‌های منحصربه‌فرد بهینه‌ساز بازی» در دسترس خواهند بود.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">راه‌اندازی از طریق «بهینه‌ساز بازی»</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">در منوی چند پنجره‌ای که هنگام کشیدن انگشت روی لبه صفحه نمایش به سمت بالا نمایش داده می‌شود، می‌توانید با دو بار ضربه زدن سریع دو برنامه را در تقسیم صفحه‌نمایش اجرا کنید.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">در منوی چند پنجره‌ای که هنگام کشیدن انگشت روی نوار «حسگر جانبی» به سمت بالا نمایش داده می‌شود، می‌توانید با دو بار ضربه زدن سریع دو برنامه را در صفحه تقسیم‌شده اجرا کنید.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">فعال کردن تقسیم صفحه‌نمایش از منوی چندپنجره</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"می‌توانید از طریق برگه‌های برنامه پیشنهادی، برنامه‌ها را برای پنجره‌های بالا و پایین انتخاب کنید. برنامه‌های نمایش داده‌شده براساس سابقه استفاده شما توصیه می‌شوند.
+
+برای نمایش «تغییر وضعیت چندپنجره‌ای» از روش‌های زیر استفاده کنید:
+‏- روی نماد «تغییر وضعیت چندپنجره‌ای» در قسمت پایین صفحه برنامه‌های اخیر ضربه بزنید
+‏- روی نماد «تغییر وضعیت چندپنجره‌ای» که بعد از ضربه زدن روی مرز بین پنجره‌های بالا و پایین در صفحه تقسیم‌شده ظاهر می‌شود ضربه بزنید"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">فعال کردن «تقسیم صفحه‌نمایش» از طریق «تغییر وضعیت چندپنجره‌ای»</string>
+    <string name="ss_strings_via_recents_guide_description_txt">می‌توانید برنامه‌ای را در صفحه برنامه‌های اخیر مشخص کنید تا در یک پنجره بازشوی با اندازه قابل تغییر راه‌اندازی شود.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">راه‌اندازی از طریق صفحه برنامه‌های اخیر</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">می‌توانید از منوی «حسگر جانبی»، برنامه‌ای را در یک پنجره بازشوی با اندازه قابل تغییر راه اندازی کنید.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">راه‌اندازی از منوی «حسگر جانبی»</string>
+    <string name="ss_strings_welcome_button_txt">شروع</string>
+    <string name="ss_strings_welcome_introduction_txt">روی حسگر موجود در کنار صفحه‌نمایش دو بار سریع ضربه بزنید</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"می‌توانید صفحه را تقسیم کنید و دو برنامه را با هم مشاهده کنید. برنامه‌ای را که در بالا و پایین نمایش داده می‌شود، انتخاب کنید.
+همچنین، می‌توانید با استفاده از حسگر جانبی لبه صفحه، منو قابلیت «چندپنجره» را باز کنید."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"می‌توانید صفحه را تقسیم کنید و دو برنامه را با هم مشاهده کنید. برنامه‌هایی را که در بالا و پایین نمایش داده می‌شود، انتخاب کنید.
+برای بازکردن منوی چندپنجره، انگشت خود را به سمت لبه بالای صفحه بکشید."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">چندپنجره</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 چندپنجره</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"حسگرهای موجود در کنار صفحه‌نمایش استفاده از دستگاه را با یک دست آسان می‌کند.
+این کار به روش‌های بسیاری انجام می‌شود؛ مثل دوبار ضربه زدن برای مشاهده منوی حسگر جانبی، کشیدن انگشت به سمت پایین برای بازگشت به صفحه‌ قبلی یا کشیدن انگشت به سمت بالا برای مشاهده منوی چند پنجره."</string>
+    <string name="ss_strings_welcome_summary_txt">"برای نمایش برنامه‌های پیش‌بینی‌شده بر اساس نحوه استفاده‌تان از دستگاه، دوبار روی حسگر موجود در کنار صفحه‌نمایش ضربه بزنید.
+
+برای بازگشت به صفحه قبلی، انگشتتان را به بالا یا پایین بکشید."</string>
+    <string name="ss_strings_welcome_title_txt">حسگر جانبی</string>
+    <string name="ss_strings_window_manager_launcher_txt">مدیر پنجره</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s، %2$s</string>
+    <string name="v7_preference_off">خاموش</string>
+    <string name="v7_preference_on">روشن</string>
+</resources>

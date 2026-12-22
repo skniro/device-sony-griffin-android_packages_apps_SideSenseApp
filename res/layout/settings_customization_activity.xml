@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/settings_sidesense_app_bar_item" />
+    <androidx.core.widget.NestedScrollView android:scrollbarStyle="outsideOverlay" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/header_side_sense_properties1" layout="@layout/settings_item_category_header" />
+            <include android:id="@id/side_sense_menu" layout="@layout/settings_item_text" />
+            <include android:id="@id/multi_window_menu" layout="@layout/settings_item_text" />
+            <include android:id="@id/hpc_widget" layout="@layout/settings_item_switch" />
+            <include android:id="@id/header_side_sense_properties2" layout="@layout/settings_item_category_header" />
+            <include android:id="@id/black_list" layout="@layout/settings_item_text" />
+            <include android:id="@id/side_sense_side_and_display_touch" layout="@layout/settings_item_text" />
+            <include android:id="@id/side_sense_display_touch" layout="@layout/settings_item_text" />
+            <include android:id="@id/nav_bar" layout="@layout/nav_bar_space" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

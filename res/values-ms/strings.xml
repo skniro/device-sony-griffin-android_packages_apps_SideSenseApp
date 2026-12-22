@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Navigasi laman utama</string>
+    <string name="abc_action_bar_up_description">Navigasi ke atas</string>
+    <string name="abc_action_menu_overflow_description">Lagi pilihan</string>
+    <string name="abc_action_mode_done">Selesai</string>
+    <string name="abc_activity_chooser_view_see_all">Lihat semua</string>
+    <string name="abc_activitychooserview_choose_application">Pilih apl</string>
+    <string name="abc_capital_off">MATI</string>
+    <string name="abc_capital_on">HIDUP</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fungsi+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">ruang</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Cari…</string>
+    <string name="abc_searchview_description_clear">Kosongkan pertanyaan</string>
+    <string name="abc_searchview_description_query">Pertanyaan carian</string>
+    <string name="abc_searchview_description_search">Cari</string>
+    <string name="abc_searchview_description_submit">Serah pertanyaan</string>
+    <string name="abc_searchview_description_voice">Carian suara</string>
+    <string name="abc_shareactionprovider_share_with">Kongsi dengan</string>
+    <string name="abc_shareactionprovider_share_with_application">Kongsi dengan %s</string>
+    <string name="abc_toolbar_collapse_description">Runtuhkan</string>
+    <string name="accessibility_work_profile_app_description">Kerja %s</string>
+    <string name="bottomsheet_action_collapse">Kuncupkan</string>
+    <string name="bottomsheet_action_collapse_description">Kuncupkan helaian bawah</string>
+    <string name="bottomsheet_action_expand">Kembangkan</string>
+    <string name="bottomsheet_action_expand_description">Kembangkan helaian bawah</string>
+    <string name="bottomsheet_action_expand_halfway">Kembangkan helaian bawah</string>
+    <string name="bottomsheet_action_half_expand_description">Kembangkan separa helaian bawah</string>
+    <string name="bottomsheet_drag_handle_content_description">Pemegang seret</string>
+    <string name="bottomsheet_state_collapsed">Dikuncupkan</string>
+    <string name="bottomsheet_state_expanded">Dikembangkan</string>
+    <string name="bottomsheet_state_half_expanded">Dikembangkan separa</string>
+    <string name="call_notification_answer_action">Jawab</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Tolak</string>
+    <string name="call_notification_hang_up_action">Tamatkan Panggilan</string>
+    <string name="call_notification_incoming_text">Panggilan masuk</string>
+    <string name="call_notification_ongoing_text">Panggilan sedang berlangsung</string>
+    <string name="call_notification_screening_text">Menyaring panggilan masuk</string>
+    <string name="character_counter_content_description">Aksara dimasukkan %1$d daripada %2$d</string>
+    <string name="character_counter_overflowed_content_description">Melebihi had aksara %1$d daripada %2$d</string>
+    <string name="clear_text_end_icon_content_description">Kosongkan teks</string>
+    <string name="copy">Salin</string>
+    <string name="error_a11y_label">Ralat: tidak sah</string>
+    <string name="error_icon_content_description">Ralat</string>
+    <string name="expand_button_title">Terperinci</string>
+    <string name="exposed_dropdown_menu_content_description">Tunjukkan menu lungsur</string>
+    <string name="icon_content_description">Ikon Dialog</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_loading_indicator_content_description">Memuatkan</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menu limpahan</string>
+    <string name="material_clock_toggle_content_description">Pilih AM atau PM</string>
+    <string name="material_hour_24h_suffix">%1$s jam</string>
+    <string name="material_hour_selection">Pilih jam</string>
+    <string name="material_hour_suffix">Pukul %1$s</string>
+    <string name="material_minute_selection">Pilih minit</string>
+    <string name="material_minute_suffix">%1$s minit</string>
+    <string name="material_slider_range_end">Penghujung julat</string>
+    <string name="material_slider_range_start">Permulaan julat</string>
+    <string name="material_slider_value">Nilai</string>
+    <string name="material_timepicker_am">PG</string>
+    <string name="material_timepicker_clock_mode_description">Beralih ke mod jam untuk input masa.</string>
+    <string name="material_timepicker_hour">Jam</string>
+    <string name="material_timepicker_minute">Minit</string>
+    <string name="material_timepicker_pm">P/M</string>
+    <string name="material_timepicker_select_time">Pilih masa</string>
+    <string name="material_timepicker_text_input_mode_description">Beralih ke mod input teks untuk input masa.</string>
+    <string name="mtrl_badge_numberless_content_description">Pemberitahuan baharu</string>
+    <string name="mtrl_checkbox_state_description_checked">Ditandai</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Sebahagiannya ditandai</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Tidak ditandai</string>
+    <string name="mtrl_chip_close_icon_content_description">Alih keluar %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Lebih daripada %1$d pemberitahuan baharu</string>
+    <string name="mtrl_picker_a11y_next_month">Tukar kepada bulan seterusnya</string>
+    <string name="mtrl_picker_a11y_prev_month">Tukar kepada bulan sebelumnya</string>
+    <string name="mtrl_picker_announce_current_range_selection">Pilihan tarikh mula: %1$s – Pilihan tarikh tamat: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Pilihan semasa: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">tiada</string>
+    <string name="mtrl_picker_cancel">Batal</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Pilih Tarikh</string>
+    <string name="mtrl_picker_date_header_unselected">Tarikh dipilih</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Tarikh tamat %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format tidak sah.</string>
+    <string name="mtrl_picker_invalid_format_example">Contoh: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Gunakan: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Julat tidak sah.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigasi ke tahun semasa %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigasi ke tahun %1$d</string>
+    <string name="mtrl_picker_out_of_range">Di luar julat: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Paparan kalendar</string>
+    <string name="mtrl_picker_pane_title_year_view">Paparan tahun</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Tarikh mula – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Tarikh tamat</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Pilih Julat</string>
+    <string name="mtrl_picker_range_header_unselected">Tarikh mula – Tarikh tamat</string>
+    <string name="mtrl_picker_save">Simpan</string>
+    <string name="mtrl_picker_start_date_description">Tarikh mula %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tarikh</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Tarikh tamat</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Tarikh mula</string>
+    <string name="mtrl_picker_text_input_day_abbr">h</string>
+    <string name="mtrl_picker_text_input_month_abbr">b</string>
+    <string name="mtrl_picker_text_input_year_abbr">t</string>
+    <string name="mtrl_picker_today_description">Hari ini %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Beralih kepada mod input kalendar</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Beralih kepada paparan Kalendar</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Beralih kepada mod input teks</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Beralih kepada paparan tahun</string>
+    <string name="mtrl_timepicker_cancel">Batal</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Tidak ditetapkan</string>
+    <string name="password_toggle_content_description">Tunjukkan kata laluan</string>
+    <string name="preference_copied">\"%1$s\" disalin ke papan keratan.</string>
+    <string name="search_menu_title">Cari</string>
+    <string name="searchview_clear_text_content_description">Kosongkan teks</string>
+    <string name="searchview_navigation_content_description">Kembali</string>
+    <string name="settingslib_dismiss_button_content_description">Ketepikan</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">dikuncupkan</string>
+    <string name="settingslib_expressive_expanded_state_expanded">dikembangkan sepenuhnya</string>
+    <string name="settingslib_expressive_text_collapse">Kuncupkan</string>
+    <string name="settingslib_expressive_text_expand">Kembangkan</string>
+    <string name="settingslib_spinner_item_not_selected">tidak dipilih</string>
+    <string name="settingslib_spinner_item_selected">dipilih</string>
+    <string name="side_sheet_accessibility_pane_title">Helaian Sisi</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Luncurkan jari anda untuk kembali ke skrin sebelumnya</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Di sini anda boleh membuat pelarasan halus kedudukan, saiz dan kelegapan bar. Anda juga boleh menggerakkan bar secara langsung dengan menekan dan menahan bar.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfigurasikan bar Deria sisi</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Lihat menu atau fungsi menggunakan Bar deria sisi. Secara lalai, dengan mengetik dua kali akan menunjukkan Menu deria sisi, meluncur ke atas akan menunjukkan menu Berbilang tetingkap, dan meluncur ke bawah akan mengembalikan anda ke skrin sebelumnya. 
+Dengan menyentuh dan menahan bar, kemudian meleret bar, anda boleh menggerakkan bar ke atas dan ke bawah, atau mana-mana pada skrin, mengikut pilihan anda."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Akses fungsi yang berguna secara mudah dengan melakukan gerak isyarat di bawah Bar deria sisi di hujung skrin.
+- Ketik dua kali: Buka Menu deria sisi
+- Gelangsar ke atas: Buka Menu berbilang tetingkap
+- Gelangsar ke bawah: Skrin sebelumnya (Kembali)
+
+Menu deria sisi membolehkan anda membuka aplikasi dengan pantas, serta memaparkan aplikasi lain dalam tetingkap pop-timbul di atas skrin utama.
+Anda boleh memisahkan skrin dan memaparkan dua aplikasi pada satu masa dengan hanya satu atau dua ketik daripada Menu berbilang tetingkap."</string>
+    <string name="ss_sl_strings_guidance_txt">"Bar Deria sisi di tepi skrin menjadikannya mudah untuk menggunakan peranti anda dengan sebelah tangan. Ketik dua kali untuk menunjukkan aplikasi yang diramal berdasarkan penggunaan peranti anda.
+
+Luncurkan jari anda pada bar Deria sisi untuk kembali ke skrin sebelumnya."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Sembunyikan bar dan nyahdayakan Deria sisi untuk menghalang pengendalian yang tidak dijangka semasa berinteraksi dengan skrin sentuh</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Nyahdayakan sementara Deria sisi</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gerak Isyarat]
+Anda boleh menugaskan tindakan kepada mana-mana daripada tiga gerak isyarat Deria sisi (ketik dua kali, luncur ke atas dan luncur ke bawah). Untuk menukar fail, pergi ke skrin tetapan.
+
+[Berbilang Tetingkap]
+Menu baharu ini membolehkan anda memilih dua aplikasi untuk dipaparkan pada skrin pisah. Anda boleh menugaskan ciri ini ke gerak isyarat Deria sisi, atau menambah pintasan kepadanya pada skrin Laman Utama."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gerak Isyarat]
+Anda boleh menetapkan tindakan kepada mana-mana daripada tiga gerak isyarat Deria sisi (ketik dua kali, luncur ke atas dan luncur ke bawah). Untuk mengubah ini, pergi ke skrin tetapan.
+
+[21:9 Berbilang Tetingkap]
+Menu baharu ini membolehkan anda memilih dua aplikasi untuk dipaparkan pada skrin pisah. Anda boleh menetapkan ciri ini kepada gerak isyarat Deria sisi atau menambah pintasan kepadanya pada skrin Laman Utama."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Ciri baharu Deria sisi</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Ketik di sini untuk melihat butiran</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Ciri baharu ditambah</string>
+    <string name="ss_sl_strings_parameter_title_txt">Kepekaan gerak isyarat</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Panjang</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Pendek</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Panjang</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Tetapkan semula penggelongsor</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Tunjukkan bar Deria sisi</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Tinggi</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Rendah</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Kelutsinaran</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Tinggi</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Rendah</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Anda juga boleh melaraskan panduan kedudukan sentuhan dengan menyentuh dan menahannya, kemudian menyeret ke atas dan ke bawah, atau mengerakkan ke mana-mana pada skrin mengikut pilihan anda.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Kedudukan</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Lebar</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Sempit</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Lebar</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Cuba ketik dua kali bar ini</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Anda boleh memaparkan dua apl serentak dgn memisahkan skrin. Pilih apl yg ingin anda paparkan di bhgn separuh atas dan bawah skrin.
+Anda boleh membuka menu untuk Berbilang tetingkap menggunakan bar Deria sisi di tepi skrin."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Anda blh memaparkan dua apl secara serentak dgn memisahkan skrin. Pilih apl yg ingin anda paparkan di bhgn separuh atas dan bawah skrin. 
+Luncurkan jari anda ke atas bar Deria sisi utk membuka menu Berbilang Tetingkap."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Anda boleh mengakses fungsi berguna dengan mengetik dua kali atau menggelangsar ke atas/ke bawah Bar deria sisi di hujung skrin.
+
+Menu deria sisi yang terbuka apabila anda mengetik dua kali bar mengandungi senarai ikon aplikasi yang dicadangkan supaya anda boleh membuka aplikasi dengan pantas."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Ketik dua kali bar Deria sisi di tepi skrin untuk menunjukkan aplikasi yang diramal berdasarkan penggunaan peranti anda.
+
+Luncurkan jari anda pada bar Deria sisi untuk kembali ke skrin sebelumnya."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Bahagian bawah Berbilang Tetingkap. Sekarang anda boleh memilih aplikasi yang akan dipaparkan di bahagian bawah Berbilang Tetingkap.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Bahagian atas Berbilang Tetingkap. Sekarang anda boleh memilih aplikasi yang akan dipaparkan di bahagian atas Berbilang Tetingkap.</string>
+    <string name="ss_strings_active_side_subheader_txt">Sisi aktif</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Pilih aplikasi/jalan pintas</string>
+    <string name="ss_strings_add_app_txt">Tambah aplikasi</string>
+    <string name="ss_strings_add_widget_txt">Tambah widget</string>
+    <string name="ss_strings_already_launched_toast">Aplikasi sudah terbuka</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Tiada aplikasi/jalan pintas ditugaskan untuk gerak isyarat ini.
+
+Pilih aplikasi/jalan pintas untuk menugaskan gerak isyarat ini dalam skrin seterusnya."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikasi/jalan pintas tidak tersedia</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Menu Pelancar aplikasi</string>
+    <string name="ss_strings_app_launcher_menu_txt">Menu Pelancar aplikasi</string>
+    <string name="ss_strings_app_launcher_txt">Pelancar aplikasi</string>
+    <string name="ss_strings_app_name_txt">Deria sisi</string>
+    <string name="ss_strings_app_not_available_txt">Aplikasi ini tidak tersedia</string>
+    <string name="ss_strings_assist_entry_txt">Ketik di sini utk manfaatkan Xperia anda</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatik</string>
+    <string name="ss_strings_back_operation_summary_txt">Luncurkan jari anda sepanjang sensor di sisi skrin untuk kembali ke anak tetingkap sebelumnya</string>
+    <string name="ss_strings_back_operation_title_txt">Navigasi kembali</string>
+    <string name="ss_strings_button_activate_txt">Dayakan</string>
+    <string name="ss_strings_button_later_txt">Kemudian</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Deria sisi mengesan secara automatik kedudukan yang disentuh oleh pengguna</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Tetapkan kedudukan di mana Deria sisi berfungsi dan cara sentuhan anda dikesan</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurasikan kedudukan sentuh</string>
+    <string name="ss_strings_customization_settings_txt">Penyesuaian Deria sisi</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Autoputar</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Papan pemuka membolehkan anda menukar atau menyemak status tetapan yang paling kerap anda gunakan.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Amat malap</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Lampu Suluh</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Data mudah alih</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Tangkapan skrin</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Kuis ke bawah pada bar: Kembali</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Kuis ke atas pd bar: Buka menu pelancar Apl</string>
+    <string name="ss_strings_dashboard_txt">Papan pemuka</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Adakah anda mahu mematikan Deria sisi?
+
+Anda boleh menghidupkannya sekali lagi dalam tetapan kemudian."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Matikan</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Deria sisi telah mengesan ketikan dua kali yg berulang</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Guna Papan Pemuka</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Jika anda ingin menghidupkan atau mematikan rangkaian dengan pantas, anda boleh menguis Bar deria sisi ke dalam ke arah skrin untuk memaparkan Papan pemuka dengan mudah menggunakan satu tangan.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Anda boleh menukar peruntukan fungsi gerak isyarat daripada tetapan.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Papan pemuka tersedia</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Anda boleh menukarkan aksi yang ditugaskan kepada setiap gerak isyarat daripada tetapan.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">Anda boleh mengakses menu dan fungsi mudah pada bila-bila masa menggunakan tindakan tunggal dengan menjalankan gerak isyarat (Kuis ke dalam ke arah skrin/Kuis ke atas/Kuis ke bawah) pada Bar deria sisi di hujung skrin.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Bar deria sisi tersedia</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Deria sisi tidak boleh digunakan buat masa ini.
+Dayakan tetapan ini untuk menggunakan Deria sisi semula."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Kini anda boleh menggunakan Deria sisi</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Untuk menggunakan fungsi ini, dayakan \"Deria sisi\" > \"Papar atas aplikasi lain\" pada skrin yang seterusnya.</string>
+    <string name="ss_strings_do_not_show_again_txt">Jangan tunjukkan lagi</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Ketik dua kali pada bar menu untuk memaksimumkan atau memulihkan tetingkap pop-timbul kepada saiz asal tetingkap.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">Walaupun bar disembunyikan, anda boleh memaparkan menu daripada jalan pintas seperti Pelancar aplikasi pada skrin utama.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Walaupun bar disembunyikan, anda boleh memaparkan menu daripada jalan pintas seperti Pengurus Window pada skrin utama.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Guna Bar deria sisi</string>
+    <string name="ss_strings_enabled_app_summary_txt">Anda boleh memilih sama ada untuk memaparkan atau menyembunyikan Bar deria sisi untuk setiap aplikasi</string>
+    <string name="ss_strings_enabled_app_title_txt">Pilih aplikasi yang menggunakan Bar deria sisi</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Tutup tetingkap pop-timbul dan cuba sekali lagi</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Kedudukan sentuh</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Tiada apa dipilih</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Lancar aplikasi/jalan pintas</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Buka menu Pelancar aplikasi</string>
+    <string name="ss_strings_gesture_category_general_txt">Umum</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menu</string>
+    <string name="ss_strings_gesture_category_other_txt">Lain-lain</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Pintasan</string>
+    <string name="ss_strings_gesture_dashboard_txt">Buka Papan Pemuka</string>
+    <string name="ss_strings_gesture_double_tap_txt">Ketik dua kali</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Buka Suis berbilang tetingkap</string>
+    <string name="ss_strings_gesture_flick_down_txt">Kuis ke bawah</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Kuis ke dalam ke arah skrin</string>
+    <string name="ss_strings_gesture_flick_up_txt">Kuis ke atas</string>
+    <string name="ss_strings_gesture_home_txt">Pergi ke skrin laman utama</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Buka aplikasi kali terakhir digunakan</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Buka menu berbilang tetingkap</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Kembali ke skrin sebelumnya</string>
+    <string name="ss_strings_gesture_none_txt">Tidak berbuat apa-apa</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Buka panel pemberitahuan</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Dayakan mod Sebelah tangan</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Buka aplikasi digunakan baru-baru ini</string>
+    <string name="ss_strings_gesture_screenshot_txt">Ambil tangkapan skrin</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Buka menu Deria sisi</string>
+    <string name="ss_strings_gesture_slide_down_txt">Luncur ke bawah</string>
+    <string name="ss_strings_gesture_slide_up_txt">Luncur ke atas</string>
+    <string name="ss_strings_gesture_summary_txt">Sesuaikan fungsi berguna yang boleh diaktifkan dengan gerak isyarat. Sebagai contoh, anda boleh ambil tangkapan skrin atau buka aplikasi dengan satu tindakan.</string>
+    <string name="ss_strings_gesture_title_txt">Peruntukan fungsi gerak isyarat</string>
+    <string name="ss_strings_guidance_desc1_txt">Akses fungsi yang berguna secara mudah dengan melakukan gerak isyarat di bawah Bar deria sisi di hujung skrin.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Kuis ke dalam ke arah skrin: Buka Papan Pemuka</string>
+    <string name="ss_strings_guidance_desc3_txt">- Kuis ke atas: Buka menu pelancar Aplikasi</string>
+    <string name="ss_strings_guidance_desc4_txt">- Kuis ke bawah: Skrin sebelumnya (Kembali)</string>
+    <string name="ss_strings_guidance_desc5_txt">Anda boleh menukar atau menyemak status tetapan yang paling kerap anda gunakan dengan pantas daripada Papan pemuka.</string>
+    <string name="ss_strings_guidance_desc6_txt">Menu Pelancar aplikasi membolehkan anda membuka aplikasi dengan pantas, serta memaparkan aplikasi lain dalam tetingkap pop-timbul di atas skrin utama. Anda boleh membuka menu Berbilang tetingkap yang memisahkan skrin dan memaparkan dua aplikasi pada satu masa.</string>
+    <string name="ss_strings_guidance_desc_txt">Anda boleh melancarkan aplikasi, mengawal bar navigasi, dan lebih banyak lagi dengan menjalankan gerak isyarat pada Bar deria sisi di hujung skrin.</string>
+    <string name="ss_strings_guidance_entry_txt">Ketik di sini utk ketahui lbh lanjut ttg Deria sisi</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensor di tepi skrin menjadikannya mudah untuk menggunakan peranti anda dengan sebelah tangan. Secara lalai, ketikan dua kali menunjukkan aplikasi yang diramal berdasarkan penggunaan peranti anda, meluncur ke atas akan bertukar ke mod Berbilang Tetingkap dan meluncur ke bawah akan kembali ke skrin sebelumnya.</string>
+    <string name="ss_strings_guidance_txt">"Sensor di sisi skrin menjadikannya mudah untuk menggunakan peranti anda dengan sebelah tangan. Ketik dua kali untuk menunjukkan aplikasi yang diramal berdasarkan penggunaan peranti anda.
+
+Luncurkan jari anda ke atas atau ke bawah untuk kembali ke skrin sebelumnya."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Anda boleh melihat semula panduan ini pada bila-bila masa daripada Tetapan > Operasi dan Paparan > Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Anda boleh melihat semula panduan ini pada bila-bila masa daripada Tetapan > Penampilan > Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Lihat penerangan tentang fungsi skrin pisah dan Deria sisi</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Lihat penerangan tentang fungsi skrin pisah, tetingkap pop-timbul dan Deria sisi</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Panduan penggunaan multitugas</string>
+    <string name="ss_strings_guide_top_title_txt">Panduan multitugas</string>
+    <string name="ss_strings_hpc_desc_txt">Anda boleh mengawal tetapan fon kepala secara langsung daripada Papan pemuka</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Anda boleh mengawal tetapan fon kepada secara langsung daripada menu Deria sisi</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Tambah kawalan fon kepala</string>
+    <string name="ss_strings_hpc_notification_content_txt">Anda boleh mengawal tetapan fon kepada secara langsung daripada menu Deria sisi</string>
+    <string name="ss_strings_hpc_notification_title_txt">Laras tetapan fon kepala anda dgn mudah</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Hidupkan Deria sisi pada skrin berikutnya</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">TAMBAH</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Tambah panel kawalan fon kepala di sini?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Ini mendayakan operasi Deria sisi pada skrin untuk situasi seperti apabila tepi skrin ditutup dengan sarung</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Beroperasi pd bahagian dlm tepi skrin</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Ketik di sni utk tingkatkn ktepatn ramalan aplikasi</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Benarkan akses ke data lokasi untuk meningkatkan ketepatan ramalan aplikasi yang ditunjukkan pada menu Deria sisi</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Tingkatkan ketepatan ramalan</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Lancar daripada pemberitahuan</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Dayakan Deria sisi pada skrin kunci</string>
+    <string name="ss_strings_lockscreen_txt">Tunjukkan menu Deria sisi pada skrin kunci</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Perlahan</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Sangat perlahan</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Lalai</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Laju</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Pilih pilihan laju untuk mengurangkan masa yang diperlukan untuk menyentuh dan menahan sebelum mengalih bar atau ikon terapung.</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Kelajuan slaid</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Utama dan pop-timbul</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Sesuai untuk operasi pantas, sementara.
+Anda boleh melancarkan tetingkap pop-timbul yang dimaksimumkan daripada pemberitahuan, seperti keadaan di bawah:
+1. Semasa melihat pelayar pada skrin utama, anda menerima pemberitahuan e-mel.
+2. Anda melancarkan aplikasi e-mel pada tetingkap pop-timbul.
+3. Anda membaca dan menjawab e-mel.
+4. Anda menutup tetingkap pop-timbul, dan skrin utama kembali kepada keadaan asal.
+
+*Dalam langkah 1, Jika menggunakan dua aplikasi pada skrin pisah, seperti video dan pelayar, keadaan kedua-dua aplikasi akan dipelihara apabila anda kembali ke skrin utama dalam langkah 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maksimumkan</string>
+    <string name="ss_strings_menu_all_apps_txt">Semua apl</string>
+    <string name="ss_strings_menu_more_apps_txt">Lebih byk aplikasi</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Berbilang tetingkap</string>
+    <string name="ss_strings_menu_not_available_txt">Menu deria sisi tidak boleh digunakan sekarang</string>
+    <string name="ss_strings_menu_notification_txt">Pemberitahuan</string>
+    <string name="ss_strings_menu_onehand_txt">Mod sebelah tangan</string>
+    <string name="ss_strings_menu_screenshot_txt">Tangkap skrin</string>
+    <string name="ss_strings_menu_settings_txt">Terperinci</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Ketik butang minimumkan untuk meminimumkan saiz tetingkap pop-timbul. Paparkan tetingkap pop-timbul semula dengan mengetik tetingkap pada skrin Lancarkan daripada skrin aplikasi Baru.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimumkan</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Seret bar menu untuk mengalihkan tetingkap pop-timbul.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Pindah</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Tambah sepasang</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Tiada aplikasi yang dipilih</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Bahagian bawah</string>
+    <string name="ss_strings_multi_window_cancel_txt">Keluar Brblg Tetingkap</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">Tiga pasangan aplikasi akan dipaparkan dalam menu Berbilang Tetingkap. Anda sendiri boleh mencipta pasangan ini. Daripada ketiga-tiga aplikasi tersebut, pasangan yang anda tidak cipta akan disyorkan oleh berbilang tetingkap berdasarkan penggunaan aplikasi anda.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Anda boleh mencipta pintasan ke pasangan aplikasi yang anda kerap guna. Ia akan dipaparkan dalam menu Berbilang Tetingkap.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Tetapan Pasangan</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Ini ialah pintasan ke menu Berbilang tetingkap. Oleh sebab menu ini merupakan salah satu fungsi Deria sisi, Deria sisi mesti didayakan dalam tetapan untuk menggunakannya.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Pergi ke Tetapan</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 Berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_done_txt">Simpan</string>
+    <string name="ss_strings_multi_window_launcher_txt">Berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 Berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Tukar</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Pilih Aplikasi</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Anda boleh menetapkan dua aplikasi kegemaran anda sebagai pasangan supaya anda boleh membuka kedua-dua aplikasi dengan satu ketik</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menu berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_not_available_txt">Tidak boleh menggunakan fungsi ini semasa %s sedang digunakan</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Padamkan pasangan yang dipilih daripada menu Berbilang tetingkap?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Padamkan pasangan</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menu Deria sisi</string>
+    <string name="ss_strings_multi_window_summary1_txt">Anda blh memaparkan dua apl secara serentak dgn memisahkan skrin. Pilih apl yg ingin anda paparkan di bhgn separuh atas dan bawah skrin.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Anda juga boleh menukar menu kepada menu Berbilang tetingkap daripada menu Pelancar aplikasi.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Pilih apl yg akan dtunjuk dlm tetingkap bwh</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Pilih apl yg akan ditunjuk dlm tetingkap atas</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Tukar tetingkap</string>
+    <string name="ss_strings_multi_window_swap_txt">Tukar tetingkap</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 Berbilang tetingkap</string>
+    <string name="ss_strings_multi_window_top_app_txt">Bahagian atas</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Lihat panduan penggunaan multitugas</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Anda boleh memisahkan skrin untuk memaparkan dan mengawal dua aplikasi pada satu masa.
+Contohnya, anda boleh memanfaatkan skrin tinggi dengan menonton video secara mendatar pada bahagian atas skrin, sementara menatal laman web bersaiz penuh di bahagian bawah skrin.
+
+*Sesetengah aplikasi mungkin tidak menyokong skrin pisah"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Lebih lanjut tentang skrin pisah (Berbilang tetingkap)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Manfaatkan skrin tinggi dengan memaparkan dua aplikasi pada satu-satu masa</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Skrin pisah (berbilang tetingkap)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Aplikasi yang disyorkan dipaparkan sama seperti menu Pelancar aplikasi, supaya anda boleh melancar dua aplikasi pada skrin pisah dengan pantas.
+Dengan mengetik kotak di sebelah menu dan kemudian mengetik ikon aplikasi, anda boleh menetapkan aplikasi yang anda ingin paparkan pada bahagian atas atau bawah."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Aplikasi yang dicadangkan dipaparkan sama seperti menu Deria sisi, supaya anda boleh melancar dua aplikasi pada skrin pisah dengan pantas.
+Dengan mengetik kotak di sebelah menu dan kemudian mengetik ikon aplikasi, anda boleh menetapkan aplikasi yang anda ingin paparkan pada bahagian atas atau bawah."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Lebih lanjut tentang menu Deria sisi dan Berbilang tetingkap</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menu berbilang tetingkap</string>
+    <string name="ss_strings_mute_dialog_title_txt">Bisukan Bar deria sisi</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Anda boleh memilih sama ada menyembunyikan bar Deria sisi dalam sesetengah aplikasi untuk memudahkan fokus atau navigasi aplikasi.
+
+Untuk menyembunyikan Deria sisi apabila menggunakan aplikasi, matikan suis aplikasi daripada senarai pada skrin seterusnya."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Anda boleh menukar tetapan ini pada bila-bila masa daripada Tetapan > Sistem > Gerak isyarat > Deria sisi > Penyesuaian Deria sisi > Pilih aplikasi yang menggunakan Bar deria sisi</string>
+    <string name="ss_strings_mute_title_txt">Bisukan deria sisi</string>
+    <string name="ss_strings_not_available_landscape_txt">Lancarkan dulu Mod potret untuk guna fungsi ini dalam Mod landskap</string>
+    <string name="ss_strings_notification_content_txt">Ketik di sini untuk mengetahui lebih lanjut</string>
+    <string name="ss_strings_notification_entry_txt">Cara menggunakan Deria sisi</string>
+    <string name="ss_strings_notification_title_txt">Gunakan peranti anda dgn sebelah tangan</string>
+    <string name="ss_strings_onehand_not_available_txt">Mod sebelah tangan tidak tersedia sekarang</string>
+    <string name="ss_strings_onehand_off_toast_txt">Mod sebelah tangan boleh digunakan dengan menghidupkan mod ini dalam Paparan</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Lalai</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Perlahan</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Sangat perlahan</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Laraskan kelajuan ketik dua kali</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Kelajuan dua kali ketik</string>
+    <string name="ss_strings_parameter_slide_default_txt">Lalai</string>
+    <string name="ss_strings_parameter_slide_long_txt">Panjang</string>
+    <string name="ss_strings_parameter_slide_short_txt">Pendek</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Laraskan panjang gerak isyarat meluncur ke atas/bawah</string>
+    <string name="ss_strings_parameter_slide_title_txt">Panjang slaid</string>
+    <string name="ss_strings_parameter_summary_txt">Laraskan kelajuan input gerak isyarat dan panjang slaid</string>
+    <string name="ss_strings_parameter_title_txt">Kepekaan</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">Maklumat aplikasi</string>
+    <string name="ss_strings_permission_dialog_message1_txt">Aplikasi memerlukan kebenaran berikut untuk melaksanakan tindakan ini.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Untuk memberikan kebenaran, pergi ke Maklumat aplikasi > Kebenaran.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Tidak dapat teruskan</string>
+    <string name="ss_strings_permission_rationale_location_txt">Untuk mengawal fungsi Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Skrin ini telah berubah dalam Android 17. Anda boleh melancarkan aplikasi dalam tetingkap pop-timbul daripada skrin aplikasi Baru.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Anda boleh memaparkan dan menggunakan aplikasi lain pada tetingkap yang bertindih pada bahagian atas skrin utama.
+Dengan menggabungkan skrin pisah, anda boleh memaparkan berbilang aplikasi pada masa yang sama.
+Tetingkap pop-timbul boleh dilancarkan sama ada dalam bentuk dimaksimumkan atau boleh disaiz semula.
+
+*Tetingkap pop-timbul mungkin tidak tersedia kepada sesetengah aplikasi.
+*Tetingkap pop-timbul mungkin tidak tersedia bergantung pada syarat yang ditetapkan oleh aplikasi pada skrin utama."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Lebih lanjut tentang tetingkap pop-timbul</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Anda boleh memaparkan dan menggunakan aplikasi lain pada tetingkap yang bertindih pada bahagian atas skrin utama</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Tetingkap pop-timbul</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (tidak dipasang)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Padam aplikasi yang dipilih daripada menu Deria sisi?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Padam aplikasi</string>
+    <string name="ss_strings_remove_txt">Padam</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Padam widget yang dipilih daripada menu %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Padam widget</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Saiz semula tetingkap pop-timbul dengan menyeret satu daripada empat sudut.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Saiz semula</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"8 aplikasi/jalan pintas teratas yang diramalkan berdasarkan penggunaan peranti anda dipaparkan dalam menu Pelancar aplikasi (Utama dan pop-timbul).
+Jika anda ingin memaparkan aplikasi/jalan pintas keutamaan anda, anda boleh menambahkan ini kepada senarai di bawah secara manual. Maksimum item ialah 12, tetapi lebih banyak item boleh ditambah menggunakan fungsi Disyorkan."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"Sebanyak 8 aplikasi/jalan pintas diramalkan berdasarkan penggunaan peranti anda seperti yang ditunjukkan dalam menu Deria sisi.
+Jika anda ingin menunjuk aplikasi/jalan pintas keutamaan anda, anda boleh menambahkan ini kepada senarai di bawah secara manual. Maksimum item ialah 12, tetapi lebih banyak item boleh ditambah menggunakan fungsi Disyorkan."</string>
+    <string name="ss_strings_select_app_description_txt">Menu deria sisi secara automatik memaparkan 8 ramalan aplikasi berdasarkan penggunaan peranti. Anda juga boleh memilih aplikasi pilihan anda sendiri. Jika bilangan aplikasi yang dipilih kurang daripada 8, Deria sisi akan mencadangkan bakinya.</string>
+    <string name="ss_strings_select_app_txt">Pilih aplikasi yang akan ditunjukkan</string>
+    <string name="ss_strings_select_widget_description_txt">Anda boleh menambah, memadam atau mengubah susunan semua widget yang anda mahu tunjukkan pada menu Deria sisi.</string>
+    <string name="ss_strings_select_widget_txt">Pilih widget</string>
+    <string name="ss_strings_settings_off_txt">Matikan</string>
+    <string name="ss_strings_settings_on_txt">Hidupkan</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Pilih jalan pintas untuk menunjukkan menu Deria sisi</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Disyorkan</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Ini pintasan ke menu Deria sisi. Deria sisi mesti didayakan dalam tetapan untuk menggunakannya.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Deria sisi</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Deria sisi</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Sesuaikan aplikasi untuk dipaparkan pada tetingkap utama (skrin penuh)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menu deria sisi</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s tidak boleh digunakan dengan Berbilang Tetingkap</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ciri ini tidak boleh digunakan sekarang</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Ketik kotak utk pilih apl dilancarkan</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Plh apl utk lancarkan dlm tetingkap pop-timbul</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Deria sisi telah dimatikan</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Akses menu dan fungsi dengan menguis ke dalam ke arah skrin atau menguis ke atas atau ke bawah pada bar di sisi skrin.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">Walaupun semasa menggunakan aplikasi, anda boleh menjalankan gerak isyarat ini menggunakan satu tangan dengan mudah dan pantas, tanpa kembali kepada Skrin utama.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Anda boleh menyesuaikan aksi yang ditugaskan kepada setiap gerak isyarat.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Akses menu dan fungsi dengan menguis ke dalam ke arah skrin atau menguis ke atas atau ke bawah pada bar di sisi skrin</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Akses menu dan fungsi dengan mengetik dua kali atau menggelangsar ke atas atau ke bawah bar pada tepi skrin.
+Walaupun semasa menggunakan aplikasi, anda boleh menjalankan gerak isyarat ini menggunakan satu tangan dengan mudah dan pantas, tanpa kembali kepada Skrin utama.
+
+- Ketik dua kali: Buka menu Deria sisi
+- Gelangsar ke atas: Buka menu Berbilang tetingkap
+- Gelangsar ke bawah: Skrin sebelumnya (Kembali)
+Anda boleh menyesuaikan aksi yang ditugaskan kepada setiap gerak isyarat."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Akses menu dan fungsi dengan mengetik dua kali atau menggelangsar ke atas atau ke bawah bar pada sisi skrin.
+Walaupun semasa menggunakan aplikasi, anda boleh menjalankan gerak isyarat ini menggunakan satu tangan dengan mudah dan pantas, tanpa kembali kepada Skrin utama.
+
+- Ketik dua kali: Buka menu Deria sisi
+- Gelangsar ke atas: Buka menu Berbilang tetingkap
+- Gelangsar ke bawah: Skrin sebelumnya (Kembali)
+Anda boleh menyesuaikan tindakan yang diuntukkan kepada setiap gerak isyarat.
+
+*Tukar kedudukan bar dengan menekan serta menahan dan kemudian gerakkan bar. Selain itu, jika anda menggerakkan bar ke tengah skrin, bar akan bertukar menjadi bulatan, yang anda boleh letakkan di mana sahaja yang anda mahu. Anda boleh berinteraksi dengan bulatan itu menggunakan gerak isyarat di atas, yang masih mempunyai tindakan yang telah anda untukkan."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Lihat panduan penggunaan Deria sisi</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Lebih lanjut tentang Deria sisi</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Akses menu dan fungsi dengan mengetik dua kali atau menggelangsar ke atas atau ke bawah bar pada tepi skrin</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Akses menu dan fungsi dengan mengetik dua kali atau menggelangsar ke atas atau ke bawah bar pada sisi skrin</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Aplikasi yang dicadangkan dipaparkan berdasarkan sejarah penggunaan anda supaya anda boleh melancarkan aplikasi dengan pantas. Anda juga boleh memaparkan pemberitahuan dan membuka ciri seperti Mod sebelah tangan.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Aplikasi yang dicadangkan dipaparkan berdasarkan sejarah penggunaan anda supaya anda boleh melancarkan aplikasi dengan pantas.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Tukar tetapan Deria sisi</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Anda boleh mengakses menu dan fungsi mudah pada bila-bila masa dengan satu tindakan</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Penyesuaian menu</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Pengurus Window (menu)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Tetapan menu</string>
+    <string name="ss_strings_subheader_settings_txt">Tetapan</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Tetapan Bar deria sisi</string>
+    <string name="ss_strings_subheader_txt">Gerak isyarat</string>
+    <string name="ss_strings_toucharea_height_max_txt">Panjang</string>
+    <string name="ss_strings_toucharea_height_min_txt">Pendek</string>
+    <string name="ss_strings_toucharea_height_txt">Panjang</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Tetapkan semula penggelongsor</string>
+    <string name="ss_strings_toucharea_summary_both_txt">di kedua-dua bahagian</string>
+    <string name="ss_strings_toucharea_summary_left_txt">di bahagian kiri</string>
+    <string name="ss_strings_toucharea_summary_right_txt">di bahagian kanan</string>
+    <string name="ss_strings_toucharea_title_txt">Sisi didayakan</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Tinggi</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Rendah</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Laraskan kelutsinaran panduan yang menunjukkan kedudukan sentuhan Deria sisi</string>
+    <string name="ss_strings_toucharea_transparency_txt">Kelutsinaran</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Tinggi</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Rendah</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Kedudukan</string>
+    <string name="ss_strings_transform_popup_title_txt">Tetingkap pop-timbul</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Ketik dua kali perlahan sedikit</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Ketik dua kali lebih laju</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Ketik dua kali di tempat yang sama</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Cuba ketik dua kali</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Pada halaman berikutnya, anda boleh berlatih ketikan dua kali.
+Anda blh mbuka menu Deria sisi drpd mana-mana skrin dgn mengetik dua kali tepi skrin, membolehkan anda menukar aplikasi tanpa kembali ke skrin Laman Utama dan byk lagi."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Ketik dua kali</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Keluar tutorial</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Anda juga boleh mengubah kelajuan ketikan dua kali dan panjang luncuran dalam tetapan.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Anda telah melengkapkan semua pelajaran</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Anda boleh berlatih menggunakan Deria sisi dengan mengetik dua kali atau meluncurkan jari anda di sepanjang tepi kiri atau kanan skrin.
+Nota: Ini ialah tutorial dan menu Deria sisi dan ciri-ciri lain tidak akan diaktifkan."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Mari cuba menggunakan Deria sisi</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Tamatkan pelajaran</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Sentuh tepi skrin, bukan tepi peranti.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Sentuh lebih dekat dengan tepi skrin</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Untuk berlatih sekali lagi, tutup kemudian buka semula skrin ini.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Berjaya!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Pelajaran seterusnya</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Anda akan melihat Deria sisi telah mengesan sentuhan anda.
+Gunakan tepi skrin."</string>
+    <string name="ss_strings_tutorial_next_txt">Seterusnya</string>
+    <string name="ss_strings_tutorial_previous_txt">Sebelumnya</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Berlatih ketikan dua kali dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Berlatih meluncur ke bawah dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Berlatih meluncur ke atas dalam pelajaran ini</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Cuba luncur ke bawah</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Akhir sekali, cuba meluncur ke bawah.
+Dengan berbuat demikian, anda boleh kembali ke skrin sebelumnya dengan mudah menggunakan Deria sisi, walaupun apabila jari anda tidak boleh mencapai butang kembali."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Luncur ke bawah</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Luncurkan jari anda jauh sedikit</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Luncurkan jari anda perlahan sedikit</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Cuba luncur ke atas</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Pada halaman berikutnya, anda boleh berlatih meluncur ke atas.
+Fungsi ini memaparkan menu Berbilang tetingkap, yang boleh dibuka daripada mana-mana skrin menggunakan Deria sisi."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Luncur ke atas</string>
+    <string name="ss_strings_tutorial_start_txt">CUBA TUTORIAL DERIA SISI</string>
+    <string name="ss_strings_tutorial_try_now_txt">Cuba sekarang</string>
+    <string name="ss_strings_usage_guides_txt">Anda boleh menyemak ciri mudah Deria sisi, skrin pisah, dan tetingkap pop-timbul.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Anda boleh melancarkan aplikasi dalam tetingkap pop-timbul yang boleh disaiz semula daripada menu Pelancar aplikasi.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Lancarkan daripada menu Pelancar aplikasi</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Anda boleh bersembang dengan rakan atau menyemak media sosial semasa dalam permainan dengan melancarkan tetingkap pop-timbul daripada menu Peningkat permainan. Ciri unik kepada Peningkat permainan akan tersedia.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Lancarkan daripada Peningkat permainan</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Dalam menu Berbilang tetingkap yang dipaparkan semasa anda memilih tab pada menu Pelancar aplikasi, anda boleh melancarkan dua aplikasi dengan pantas dalam skrin pisah dengan hanya dua ketik.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Dalam menu Berbilang tetingkap yang dipaparkan semasa anda menggelangsar ke atas pada tepi skrin, anda boleh melancarkan dua aplikasi dengan pantas dalam skrin pisah dengan hanya dua ketik.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Dalam menu Berbilang tetingkap yang dipaparkan semasa anda menggelangsar ke atas bar Deria sisi, anda boleh melancarkan dua aplikasi pada skrin pisah dengan hanya dua ketik dengan pantas.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktifkan skrin pisah daripada menu Berbilang tetingkap</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Anda boleh memilih mengikut gerak hati aplikasi untuk tetingkap atas dan bawah daripada kad aplikasi yang dicadangkan. Aplikasi yang dipaparkan dicadangkan berdasarkan sejarah penggunaan anda.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Ketik ikon suis Berbilang tetingkap pada bahagian bawah skrin Aplikasi baru untuk memaparkan Suis berbilang tetingkap.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Anda boleh memilih mengikut gerak hati aplikasi untuk tetingkap atas dan bawah daripada kad aplikasi yang dicadangkan. Aplikasi yang dipaparkan dicadangkan berdasarkan sejarah penggunaan anda.
+
+Gunakan kaedah berikut untuk memaparkan Suis berbilang tetingkap:
+- Ketik ikon Suis berbilang tetingkap pada bahagian bawah skrin Aplikasi baru
+- Ketik ikon Suis berbilang tetingkap yang muncul selepas anda ketik pada sempadan di antara atas dan bawah tetingkap pada skrin pisah"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktifkan skrin pisah daripada Suis berbilang tetingkap</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Anda boleh menetapkan aplikasi pada skrin aplikasi Baru untuk melancarkan dalam tetingkap pop timbul boleh disaiz semula.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Lancarkan daripada skrin aplikasi Baru</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Anda boleh melancarkan aplikasi dalam tetingkap pop-timbul yang boleh disaiz semula daripada menu Deria sisi.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Lancarkan daripada menu Deria sisi</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Menu Pelancar aplikasi yang terbuka apabila anda menguis ke atas pada bar Deria sisi di pinggir skrin mengandungi senarai ikon aplikasi yang disyorkan supaya anda boleh membuka aplikasi dengan pantas.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Anda juga boleh melancarkan aplikasi daripada sini apabila anda ingin menggunakan aplikasi dalam tetingkap pop-timbul yang bertindih pada atas skrin utama.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Pelancar aplikasi</string>
+    <string name="ss_strings_welcome_button_txt">Mula</string>
+    <string name="ss_strings_welcome_intro_txt">Cuba menguis bar ke dalam ke arah skrin</string>
+    <string name="ss_strings_welcome_introduction_txt">Cuba klik dua kali sensor di sisi skrin</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Anda boleh memisahkan skrin untuk melihat dua aplikasi serentak. Pilih aplikasi yang akan dipaparkan di bahagian atas dan bawah.
+Anda juga boleh membuka menu untuk Berbilang tetingkap menggunakan Deria sisi di tepi skrin."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Anda boleh memisahkan skrin dan melihat dua aplikasi serentak. Pilih aplikasi yang akan dipaparkan di bahagian atas dan bawah.
+Luncurkan jari anda ke atas di tepi skrin untuk membuka menu Berbilang tetingkap."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Berbilang tetingkap</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 Berbilang tetingkap</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensor di tepi skrn memudahkan anda guna peranti anda dgn sblh tgn.
+Ini brfungsi dgn byk cara, spt ketik dua kali utk lihat menu Deria sisi, luncur ke bwh utk kembali ke skrin sblmnya atau luncur ke atas utk lihat menu Brbilang tetingkap."</string>
+    <string name="ss_strings_welcome_summary_txt">"Ketik dua kali sensor di sisi skrin untuk menunjukkan aplikasi yang diramal berdasarkan penggunaan peranti anda.
+
+Luncurkan jari anda ke ats atau ke bwh utk kembali ke skrin sblmnya."</string>
+    <string name="ss_strings_welcome_title_txt">Deria sisi</string>
+    <string name="ss_strings_window_manager_launcher_txt">Pengurus Window</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">MATI</string>
+    <string name="v7_preference_on">HIDUP</string>
+</resources>

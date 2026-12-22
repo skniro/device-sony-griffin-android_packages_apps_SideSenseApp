@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Přejít na plochu</string>
+    <string name="abc_action_bar_up_description">Přejít nahoru</string>
+    <string name="abc_action_menu_overflow_description">Další možnosti</string>
+    <string name="abc_action_mode_done">Hotovo</string>
+    <string name="abc_activity_chooser_view_see_all">Zobrazit vše</string>
+    <string name="abc_activitychooserview_choose_application">Vybrat aplikaci</string>
+    <string name="abc_capital_off">VYP</string>
+    <string name="abc_capital_on">ZAP</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Fn+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">mezerník</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Vyhledat…</string>
+    <string name="abc_searchview_description_clear">Smazat dotaz</string>
+    <string name="abc_searchview_description_query">Dotaz pro vyhledávání</string>
+    <string name="abc_searchview_description_search">Hledat</string>
+    <string name="abc_searchview_description_submit">Odeslat dotaz</string>
+    <string name="abc_searchview_description_voice">Hlasové vyhledávání</string>
+    <string name="abc_shareactionprovider_share_with">Sdílet s</string>
+    <string name="abc_shareactionprovider_share_with_application">Sdílet s aplikací %s</string>
+    <string name="abc_toolbar_collapse_description">Sbalit</string>
+    <string name="accessibility_work_profile_app_description">Pracovní aplikace %s</string>
+    <string name="bottomsheet_action_collapse">Sbalit</string>
+    <string name="bottomsheet_action_collapse_description">Sbalit spodní panel</string>
+    <string name="bottomsheet_action_expand">Rozbalit</string>
+    <string name="bottomsheet_action_expand_description">Rozbalit spodní panel</string>
+    <string name="bottomsheet_action_expand_halfway">Rozbalit napůl</string>
+    <string name="bottomsheet_action_half_expand_description">Rozbalit spodní panel na polovinu</string>
+    <string name="bottomsheet_drag_handle_content_description">Úchyt pro přetažení</string>
+    <string name="bottomsheet_state_collapsed">Sbaleno</string>
+    <string name="bottomsheet_state_expanded">Rozbaleno</string>
+    <string name="bottomsheet_state_half_expanded">Rozbaleno na polovinu</string>
+    <string name="call_notification_answer_action">Přijmout</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Odmítnout</string>
+    <string name="call_notification_hang_up_action">Zavěsit</string>
+    <string name="call_notification_incoming_text">Příchozí hovor</string>
+    <string name="call_notification_ongoing_text">Probíhající hovor</string>
+    <string name="call_notification_screening_text">Prověřování příchozího hovoru</string>
+    <string name="character_counter_content_description">Zadané znaky: %1$d z %2$d</string>
+    <string name="character_counter_overflowed_content_description">Byl překročen povolený počet znaků (%1$d z %2$d)</string>
+    <string name="clear_text_end_icon_content_description">Vymazat text</string>
+    <string name="copy">Kopírovat</string>
+    <string name="error_a11y_label">Chyba: neplatné</string>
+    <string name="error_icon_content_description">Chyba</string>
+    <string name="expand_button_title">Rozšířená nastavení</string>
+    <string name="exposed_dropdown_menu_content_description">Zobrazit rozbalovací nabídku</string>
+    <string name="icon_content_description">Ikona dialogového okna</string>
+    <string name="item_view_role_description">Karta</string>
+    <string name="m3_loading_indicator_content_description">Načítání</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Rozbalovací nabídka</string>
+    <string name="material_clock_toggle_content_description">Vyberte AM nebo PM</string>
+    <string name="material_hour_24h_suffix">%1$s hodin</string>
+    <string name="material_hour_selection">Vyberte hodinu</string>
+    <string name="material_hour_suffix">%1$s</string>
+    <string name="material_minute_selection">Zvolte minuty</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Konec rozsahu</string>
+    <string name="material_slider_range_start">Začátek rozsahu</string>
+    <string name="material_slider_value">Hodnota</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Chcete-li zadat čas, přepněte na režim hodin.</string>
+    <string name="material_timepicker_hour">Hodina</string>
+    <string name="material_timepicker_minute">Minuta</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Vyberte čas</string>
+    <string name="material_timepicker_text_input_mode_description">Chcete-li zadat čas, přepněte na režim textu.</string>
+    <string name="mtrl_badge_numberless_content_description">Nové oznámení</string>
+    <string name="mtrl_checkbox_state_description_checked">Zaškrtnuto</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Částečně zaškrtnuto</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nezaškrtnuto</string>
+    <string name="mtrl_chip_close_icon_content_description">Odstranit položku %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Více než %1$d nových oznámení</string>
+    <string name="mtrl_picker_a11y_next_month">Přejít na další měsíc</string>
+    <string name="mtrl_picker_a11y_prev_month">Přejít na předchozí měsíc</string>
+    <string name="mtrl_picker_announce_current_range_selection">Výběr data zahájení: %1$s – Výběr data ukončení: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuální výběr: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">prázdné</string>
+    <string name="mtrl_picker_cancel">Zrušit</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Vyberte datum</string>
+    <string name="mtrl_picker_date_header_unselected">Vybrané datum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Datum ukončení %1$s</string>
+    <string name="mtrl_picker_invalid_format">Neplatný formát.</string>
+    <string name="mtrl_picker_invalid_format_example">Příklad: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Použijte: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Neplatný rozsah.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Přejít na aktuální rok %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Přejít na rok %1$d</string>
+    <string name="mtrl_picker_out_of_range">Mimo rozsah: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Zobrazení kalendáře</string>
+    <string name="mtrl_picker_pane_title_year_view">Zobrazení roku</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Datum zahájení – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Datum ukončení</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Vyberte rozsah</string>
+    <string name="mtrl_picker_range_header_unselected">Datum zahájení – Datum ukončení</string>
+    <string name="mtrl_picker_save">Uložit</string>
+    <string name="mtrl_picker_start_date_description">Datum zahájení %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Datum ukončení</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Datum zahájení</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">r</string>
+    <string name="mtrl_picker_today_description">Dnes %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Přepnout na režim zadávání do kalendáře</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Přepnout na zobrazení kalendáře</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Přepnout na režim zadávání textu</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Přepnout na zobrazení roku</string>
+    <string name="mtrl_timepicker_cancel">Zrušit</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="not_set">Nenastaveno</string>
+    <string name="password_toggle_content_description">Zobrazit heslo</string>
+    <string name="preference_copied">Položka %1$s byla zkopírována do schránky.</string>
+    <string name="search_menu_title">Hledat</string>
+    <string name="searchview_clear_text_content_description">Vymazat text</string>
+    <string name="searchview_navigation_content_description">Zpět</string>
+    <string name="settingslib_dismiss_button_content_description">Zavřít</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">sbaleno</string>
+    <string name="settingslib_expressive_expanded_state_expanded">plně rozbaleno</string>
+    <string name="settingslib_expressive_text_collapse">Sbalit</string>
+    <string name="settingslib_expressive_text_expand">Rozbalit</string>
+    <string name="settingslib_spinner_item_not_selected">nevybráno</string>
+    <string name="settingslib_spinner_item_selected">vybráno</string>
+    <string name="side_sheet_accessibility_pane_title">Postranní list</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">Přejetím prstem se vrátíte na předchozí obrazovku</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Zde můžete doladit polohu, velikost a krytí panelu. Panel lze také přesunout přímo stisknutím a přidržením.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konfig. panelu Boční snímač</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Pomocí panelu funkce Boční snímač můžete prohlížet nabídky a funkce. Ve výchozím nastavení se panel funkce Boční snímač zobrazí dvojitým ťuknutím. Přejetím prstem nahoru se zobrazí nabídka s více okny. Přejetím prstem dolů se vrátíte na předchozí obrazovku. 
+Když se panelu dotknete a podržíte jej, můžete jej přesunout nahoru a dolů nebo na požadované místo na obrazovce."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"K užitečným funkcím můžete snadno přistupovat pomocí níže uvedených gest na panelu funkce Boční snímač na okraji obrazovky.
+- Dvojité ťuknutí: otevře nabídku funkce Boční snímač
+- Potažení nahoru: otevře Nabídku s více okny
+- Potažení dolů: předchozí obrazovka (Zpět)
+
+Nabídka funkce Boční snímač umožňuje rychlé otevření aplikace nebo zobrazení další aplikace v místním okně nad hlavní obrazovkou.
+Jedním nebo dvěma ťuknutími v Nabídce s více okny můžete rozdělit obrazovku a zobrazit současně dvě aplikace."</string>
+    <string name="ss_sl_strings_guidance_txt">"Panel funkce Boční snímač na boku zařízení usnadňuje používání zařízení jednou rukou. Dvojitým ťuknutím zobrazíte aplikace navržené na základě používání zařízení.
+
+Posunutím prstu po panelu funkce Boční snímač se vrátíte na předchozí obrazovku."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Skrytím panelu a zakázáním bočního snímače zabráníte neočekávaným operacím při používání dotykové obrazovky</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Dočasně zakázat funkci Boční snímač</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gesta]
+Všem třem gestům funkce Boční snímač (dvojité ťuknutí, přejetí nahoru a přejetí dolů) můžete přiřadit akce. Chcete-li přiřazení změnit, přejděte na obrazovku nastavení.
+
+[Režim více oken]
+V této nové nabídce můžete vybrat dvě aplikace, které se zobrazí na rozdělené obrazovce. Tuto funkci můžete přiřadit ke gestu nabídky Boční snímač nebo pro ni přidat zkratku na obrazovku Plocha."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gesta]
+Všem třem gestům funkce Boční snímač (dvojité ťuknutí, přejetí nahoru a přejetí dolů) můžete přiřadit akce. Chcete-li přiřazení změnit, přejděte na obrazovku nastavení.
+
+[21:9 režim více oken]
+V této nové nabídce můžete vybrat dvě aplikace, které se zobrazí na rozdělené obrazovce. Tuto funkci můžete přiřadit ke gestu nabídky Boční snímač nebo pro ni přidat zkratku na obrazovku Plocha."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Nové funkce nabídky Boční snímač</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Ťuknutím zobrazíte detaily</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Přidány nové funkce</string>
+    <string name="ss_sl_strings_parameter_title_txt">Citlivost gesta</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">Dlouhé</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">Krátké</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Délka</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Resetovat jezdce</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Zobrazit panel funkce Boční snímač</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">Horní</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">Dolní</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Průhlednost</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">Horní</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">Dolní</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Podržením a přetažením nahoru a dolů můžete také upravit vodítko pozice dotyku nebo jej přemístit na libovolné místo na obrazovce.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Poloha</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">Šířka</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">Úzké</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Šířka</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Zkuste dvakrát ťuknout na tento pruh</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Můžete rozdělit obrazovku a zobrazit dvě aplikace najednou. Vyberte aplikace, které se mají zobrazit v horní a dolní části obrazovky.
+Pomocí panelu funkce Boční snímač na straně obrazovky můžete otevřít nabídku Více oken."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Rozdělením obrazovky můžete zobrazit dvě aplikace současně. Vyberte aplikace, které chcete zobrazit v horní a dolní polovině obrazovky. 
+Přejetím prstem nahoru po panelu funkce Boční snímač otevřete nabídku Více oken."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"K užitečným funkcím můžete snadno přistupovat dvojitým ťuknutím nebo potažením nahoru nebo dolů na panelu funkce Boční snímač na okraji obrazovky.
+
+Nabídka funkce Boční snímač, kterou můžete otevřít dvojitým ťuknutím na panel, obsahuje seznam ikon doporučených aplikací, prostřednictvím kterého můžete aplikace rychle spustit."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Dvojitým ťuknutím na panel funkce Boční snímač na boku obrazovky zobrazíte aplikace navržené podle používání zařízení.
+
+Přejetím po panelu funkce se vrátíte na předchozí obrazovku."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Dolní část obrazovky režimu Více oken. Nyní můžete vybrat aplikaci, která se zobrazí v dolní části obrazovky režimu.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Horní část obrazovky režimu Více oken. Nyní můžete vybrat aplikaci, která se zobrazí v horní části obrazovky režimu.</string>
+    <string name="ss_strings_active_side_subheader_txt">Aktivní strana</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Vybrat aplikaci/zástupce</string>
+    <string name="ss_strings_add_app_txt">Přidat aplikaci</string>
+    <string name="ss_strings_add_widget_txt">Přidat widget</string>
+    <string name="ss_strings_already_launched_toast">Aplikace je již spuštěna</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Tomuto gestu není přiřazena žádná aplikace/zástupce.
+
+Na další obrazovce vyberte aplikaci/zástupce, které chcete přiřadit tomuto gestu."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikace/zástupce není k dispozici.</string>
+    <string name="ss_strings_app_launcher_menu_title_txt">Nabídka Spouštěč aplikací</string>
+    <string name="ss_strings_app_launcher_menu_txt">Nabídka Spouštěč aplikací</string>
+    <string name="ss_strings_app_launcher_txt">Spouštěč aplikací</string>
+    <string name="ss_strings_app_name_txt">Boční snímač</string>
+    <string name="ss_strings_app_not_available_txt">Tato aplikace není k dispozici</string>
+    <string name="ss_strings_assist_entry_txt">Ťuknutím sem využijete zař. Xperia na maximum</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automaticky</string>
+    <string name="ss_strings_back_operation_summary_txt">Přejetím prstem podél snímače na boku obrazovky se vrátíte na předchozí okno</string>
+    <string name="ss_strings_back_operation_title_txt">Přejít zpět</string>
+    <string name="ss_strings_button_activate_txt">Povolit</string>
+    <string name="ss_strings_button_later_txt">Později</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Boční snímač automaticky zjistí pozice, kterých se uživatel dotkne.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Nastavte pozici, ve které boční snímač funguje, a způsob detekce dotyku</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfigurace pozice dotyku</string>
+    <string name="ss_strings_customization_settings_txt">Přizpůsobení bočního snímače</string>
+    <string name="ss_strings_dashboard_auto_rotate_txt">Automatické otáčení</string>
+    <string name="ss_strings_dashboard_bluetooth_txt">Bluetooth</string>
+    <string name="ss_strings_dashboard_desc_txt">Tabule umožňuje rychle změnit nebo zkontrolovat stav nejčastěji používaných nastavení.</string>
+    <string name="ss_strings_dashboard_extra_dim_txt">Velmi tmavé</string>
+    <string name="ss_strings_dashboard_flashlight_txt">Svítilna</string>
+    <string name="ss_strings_dashboard_mobile_data_txt">Mobilní data</string>
+    <string name="ss_strings_dashboard_screenshot_txt">Snímek obrazovky</string>
+    <string name="ss_strings_dashboard_tips_flick_down_txt">Listovat dolů na panelu: Zpět</string>
+    <string name="ss_strings_dashboard_tips_flick_up_txt">Listovat nahoru na panelu: otevřít Spouštěč apl.</string>
+    <string name="ss_strings_dashboard_txt">Tabule</string>
+    <string name="ss_strings_dashboard_wifi_txt">Wi-Fi</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Chcete funkci Boční snímač vypnout?
+
+Zapnout ji můžete později v nastavení."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Vypnout</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Funkce Boční snímač zjistila opakované dvojité ťuknutí</string>
+    <string name="ss_strings_dialog_button_use_dashboard_txt">Použít tabuli</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc1_txt">Chcete-li rychle zapnout nebo vypnout síť, můžete listováním panelu funkce Boční snímač dovnitř směrem k obrazovce jednoduše zobrazit tabuli jednou rukou.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_desc2_txt">Přiřazení funkcí gest můžete změnit v nastaveních.</string>
+    <string name="ss_strings_dialog_recommend_dashboard_title_txt">Tabule je k dispozici</string>
+    <string name="ss_strings_dialog_show_ss_bar_assign_txt">Přiřazení akcí ke gestům můžete změnit v nastaveních.</string>
+    <string name="ss_strings_dialog_show_ss_bar_desc_txt">K nabídkám a pohodlným funkcím můžete kdykoli přistupovat jedinou akcí založenou na provedení gest (Listovat dovnitř směrem k obrazovce/Listovat nahoru/Listovat dolů) na panelu funkce Boční snímač na okraji obrazovky.</string>
+    <string name="ss_strings_dialog_show_ss_bar_title_txt">Panel funkce Boční snímač je k dispozici</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Boční snímač aktuálně není k dispozici.
+Chcete-li boční snímač znovu používat, zapněte tuto možnost."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Nyní můžete boční snímač používat</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Pokud chcete tuto funkci používat, povolte na další obrazovce „Boční snímač“ > „Zobrazit přes ostatní aplikace“.</string>
+    <string name="ss_strings_do_not_show_again_txt">Již nezobrazovat</string>
+    <string name="ss_strings_double_tap_popupwindow_guide_description_txt">Dvojitým ťuknutím na panel nabídek místní okno maximalizujete nebo obnovíte jeho původní velikost.</string>
+    <string name="ss_strings_enable_show_sidebar_summary2_txt">I když je panel skrytý, můžete si nabídku zobrazit pomocí zkratek na ploše, např. Spouštěč aplikací.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">I když je panel skrytý, můžete si nabídku zobrazit pomocí zkratek na ploše, např. Správce oken.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Použít panel funkce Boční snímač</string>
+    <string name="ss_strings_enabled_app_summary_txt">Můžete zvolit, zda chcete zobrazit nebo skrýt panel funkce Boční snímač pro jednotlivé aplikace</string>
+    <string name="ss_strings_enabled_app_title_txt">Vyberte aplikace pro panel Boční snímač</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Zavřete místní okno a zkuste to znovu</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Pozice dotyku</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Ruční</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Nic není vybráno</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Spustit aplikaci/zástupce</string>
+    <string name="ss_strings_gesture_app_launcher_menu_txt">Otevřít nabídku Spouštěč aplikací</string>
+    <string name="ss_strings_gesture_category_general_txt">Obecné</string>
+    <string name="ss_strings_gesture_category_menu_txt">Nabídka</string>
+    <string name="ss_strings_gesture_category_other_txt">Jiný</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Zkratka</string>
+    <string name="ss_strings_gesture_dashboard_txt">Otevřít tabuli</string>
+    <string name="ss_strings_gesture_double_tap_txt">Dvakrát ťuknout</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Otevřít přepínač režimu více oken</string>
+    <string name="ss_strings_gesture_flick_down_txt">Listovat dolů</string>
+    <string name="ss_strings_gesture_flick_inside_txt">Listovat dovnitř směrem k obrazovce</string>
+    <string name="ss_strings_gesture_flick_up_txt">Listovat nahoru</string>
+    <string name="ss_strings_gesture_home_txt">Přejít na domovskou stránku</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Otevřít naposledy použitou aplikaci</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Otevřít nabídku režimu více oken</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Zpět na předchozí obrazovku</string>
+    <string name="ss_strings_gesture_none_txt">Žádná akce</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Otevřít panel oznámení</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktivovat režim ovládání jednou rukou</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Otevřít naposledy použité aplikace</string>
+    <string name="ss_strings_gesture_screenshot_txt">Pořídit snímek obrazovky</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Otevřít nabídku Boční snímač</string>
+    <string name="ss_strings_gesture_slide_down_txt">Přejetí dolů</string>
+    <string name="ss_strings_gesture_slide_up_txt">Přejetí nahoru</string>
+    <string name="ss_strings_gesture_summary_txt">Upravte si užitečné funkce, které lze aktivovat pomocí gest. Jedinou akcí lze například pořizovat snímky obrazovky nebo spouštět aplikace.</string>
+    <string name="ss_strings_gesture_title_txt">Přiřazení funkcí gest</string>
+    <string name="ss_strings_guidance_desc1_txt">K užitečným funkcím můžete snadno přistupovat pomocí níže uvedených gest na panelu funkce Boční snímač na okraji obrazovky.</string>
+    <string name="ss_strings_guidance_desc2_txt">- Listovat dovnitř směrem k obrazovce: otevřít tabuli</string>
+    <string name="ss_strings_guidance_desc3_txt">- Listovat nahoru: otevřít nabídku Spouštěč aplikací</string>
+    <string name="ss_strings_guidance_desc4_txt">- Listovat dolů: předchozí obrazovka (Zpět)</string>
+    <string name="ss_strings_guidance_desc5_txt">Na tabuli můžete rychle změnit nebo zkontrolovat stav nejčastěji používaných nastavení.</string>
+    <string name="ss_strings_guidance_desc6_txt">Nabídka Spouštěč aplikací umožňuje rychlé otevření aplikace nebo zobrazení další aplikace v místním okně nad hlavní obrazovkou. Můžete otevřít nabídku s více okny, která rozdělí obrazovku a zobrazí dvě aplikace najednou.</string>
+    <string name="ss_strings_guidance_desc_txt">Provedením gest na panelu funkce Boční snímač na okraji obrazovky můžete spouštět aplikace, ovládat navigační panel a další.</string>
+    <string name="ss_strings_guidance_entry_txt">Ťuknutím zobr. infor. o bočním snímači</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Snímače na boku obrazovky usnadňují používání zařízení jednou rukou. Ve výchozím nastavení zobrazíte dvojitým ťuknutím navržené aplikace podle využití zařízení, přejetím prstem nahoru přejdete do režimu Více oken a přejetím prstem dolů se vrátíte na předchozí obrazovku.</string>
+    <string name="ss_strings_guidance_txt">"Snímače na boku obrazovky usnadňují používání zařízení jednou rukou. Dvojitým ťuknutím zobrazíte aplikace navržené na základě používání zařízení.
+
+Posunutím prstu nahoru nebo dolů se vrátíte na předchozí obrazovku."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">K tomuto průvodci se můžete kdykoli vrátit v části Nastavení > Operace a zobrazení > Průvodci používáním multitaskingu</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">K tomuto průvodci se můžete kdykoli vrátit v části Nastavení > Vzhled > Průvodci používáním multitaskingu</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Seznamte se s popisy rozdělené obrazovky a funkcemi bočního snímače</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Seznamte se s popisy rozdělené obrazovky, místního okna a funkcemi bočního snímače</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Průvodci používáním multitaskingu</string>
+    <string name="ss_strings_guide_top_title_txt">Průvodci multitaskingu</string>
+    <string name="ss_strings_hpc_desc_txt">Nastavení sluchátek můžete ovládat přímo z tabule</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">Nastavení sluchátek můžete ovládat přímo v nabídce funkce Boční snímač</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Přidat ovládání sluchátek</string>
+    <string name="ss_strings_hpc_notification_content_txt">Nastavení sluchátek můžete ovládat přímo v nabídce funkce Boční snímač</string>
+    <string name="ss_strings_hpc_notification_title_txt">Snadné úpravy nastavení sluchátek</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Zapněte Boční snímač na další obrazovce</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">PŘIDAT</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Chcete sem přidat panel ovládání sluchátek?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Tato možnost povoluje ovládání funkce Boční snímač na obrazovce v případech, kdy je hrana zařízení zakryta pouzdrem.</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Ovládat na vnitřním okraji obrazovky</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Ťuknutím sem zvýšíte přesnost návrhů aplikace</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Povolit přístup k údajům o poloze ke zvýšení přesnosti návrhů aplikací, které se zobrazí v nabídce Boční snímač</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Zvýšit přesnost návrhů</string>
+    <string name="ss_strings_launch_from_notification_popupwindow_guide_title_txt">Spustit z oznámení</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Povolit Boční snímač na zamykací obrazovce</string>
+    <string name="ss_strings_lockscreen_txt">Zobrazit nabídku Boční snímač na zamykací obrazovce</string>
+    <string name="ss_strings_longtouch_timer_long_txt">Pomalé</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Velmi pomalé</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">Výchozí</string>
+    <string name="ss_strings_longtouch_timer_short_txt">Rychle</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Vyberte rychlejší možnost, chcete-li zkrátit délku podržení tlačítka, aby bylo možné přemístit panel nebo plovoucí ikonu</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Rychlost posunutí</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Hlavní a vyskakovací</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"Vhodné pro rychlé, dočasné operace.
+Můžete spustit maximalizované místní okno z oznámení, jako v následujícím příkladu:
+1. Během používání prohlížeče na hlavní obrazovce obdržíte e-mailové oznámení.
+2. Spustíte e-mailovou aplikaci v místním okně.
+3. Přečtete si e-mail a odpovíte na něj.
+4. Zavřete místní okno a hlavní obrazovka se obnoví do původního stavu.
+
+*V kroku 1 užíváte-li dvě aplikace na rozdělené obrazovce, například video a prohlížeč, stav těchto dvou aplikací bude zachován, když se vrátíte na hlavní obrazovku v kroku 4."</string>
+    <string name="ss_strings_maximize_popupwindow_guide_title_txt">Maximalizovat</string>
+    <string name="ss_strings_menu_all_apps_txt">Všechny aplikace</string>
+    <string name="ss_strings_menu_more_apps_txt">Další aplikace</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Více oken</string>
+    <string name="ss_strings_menu_not_available_txt">Nabídku Boční snímač momentálně nelze použít</string>
+    <string name="ss_strings_menu_notification_txt">Oznámení</string>
+    <string name="ss_strings_menu_onehand_txt">Režim jedné ruky</string>
+    <string name="ss_strings_menu_screenshot_txt">Snímek obrazovky</string>
+    <string name="ss_strings_menu_settings_txt">Rozšířená nastavení</string>
+    <string name="ss_strings_minimize_popupwindow_guide_description_txt">Ťuknutím na tlačítko Minimalizovat místní okno minimalizujete. Chcete-li místní okno znovu zobrazit, ťukněte na něj na obrazovce Nedávné aplikace.</string>
+    <string name="ss_strings_minimize_popupwindow_guide_title_txt">Minimalizovat</string>
+    <string name="ss_strings_move_popupwindow_guide_description_txt">Místní okno můžete přesunout přetažením panelu nabídek.</string>
+    <string name="ss_strings_move_popupwindow_guide_title_txt">Přesunout</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Přidat dvojici</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Nebyla vybrána žádná aplikace</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">Dolní</string>
+    <string name="ss_strings_multi_window_cancel_txt">Ukončit Více oken</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">V nabídce Více oken se zobrazí tři páry aplikací. Tyto páry si můžete vytvořit sami. Páry, které nevytvoříte, vám budou doporučeny režimem Více oken na základě vašeho používání aplikací.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Můžete vytvořit zkratky pro páry aplikací, které často používáte. Tyto páry se zobrazí v nabídce Více oken.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Nastavení párování</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Toto je zkratka do nabídky Více oken. Protože se jedná o jednu z funkcí bočního snímače, musíte v nastavení funkci Boční snímač povolit.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Přejít do Nastavení</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Více oken</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 více oken</string>
+    <string name="ss_strings_multi_window_done_txt">Uložit</string>
+    <string name="ss_strings_multi_window_launcher_txt">Více oken</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 režim více oken</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Změnit</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Vybrat aplikaci</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">Dvě oblíbené aplikace můžete nastavit jako dvojici a ty spouštět jediným ťuknutím</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Nabídka s více okny</string>
+    <string name="ss_strings_multi_window_not_available_txt">Tuto funkci nelze použít, pokud se používá %s.</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Odstranit vybrané dvojice z nabídky s rozdělenými okny?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Odstranit dvojice</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Nabídka Boční sním.</string>
+    <string name="ss_strings_multi_window_summary1_txt">Rozdělením obrazovky můžete zobrazit dvě aplikace současně. Vyberte aplikace, které chcete zobrazit v horní a dolní polovině obrazovky.</string>
+    <string name="ss_strings_multi_window_summary2_txt">Do nabídky s více okny se můžete také přepnout z nabídky Spouštěč aplikací.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Vyberte aplikaci, která se zobrazí v dolním okně</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Vyberte aplikaci, která se zobrazí v horním okně</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Přepnout okna</string>
+    <string name="ss_strings_multi_window_swap_txt">Přepnout okna</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 režim více oken</string>
+    <string name="ss_strings_multi_window_top_app_txt">Horní</string>
+    <string name="ss_strings_multitasking_guides_link_button_txt">Zobr. prův. používáním multitaskingu</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Můžete rozdělit obrazovku tak, aby zobrazovala dvě aplikace současně.
+Můžete například využít vysokou obrazovku sledováním vodorovného videa v horní části a zároveň můžete posouvat webovou stránku plné velikosti v dolní části.
+
+*Některé aplikace nemusí rozdělenou obrazovku podporovat."</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Další informace o rozdělené obrazovce (Více oken)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Využívejte vysokou obrazovku pro zobrazení dvou aplikací najednou</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Rozdělená obrazovka (více oken)</string>
+    <string name="ss_strings_multiwindow_menu_guide_desc_txt">"Doporučené aplikace se zobrazují podobně, jako v nabídce Spouštěč aplikací, takže můžete rychle spustit dvě aplikace na rozdělené obrazovce.
+Když ťuknete na políčko vedle nabídky a potom na ikonu aplikace, můžete specifikovat aplikace, které se mají zobrazit nahoře a dole."</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Doporučené aplikace se zobrazují podobně, jako v nabídce funkce Boční snímač, takže můžete rychle spustit dvě aplikace na rozdělené obrazovce.
+Když klepněte na políčko vedle nabídky a potom na ikonu aplikace, můžete specifikovat aplikace, které se mají zobrazit nahoře a dole."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Další informace o funkci Boční snímač a nabídce Více oken</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Nabídka s více okny</string>
+    <string name="ss_strings_mute_dialog_title_txt">Ztišit panel Boční snímač</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Můžete zvolit, zda skrýt panel funkce Boční snímač v některých aplikacích pro snazší zaostřování a navigaci v těchto aplikacích.
+
+Pro skrytí Bočního snímače během používání aplikací vypněte přepínač pro tuto aplikaci v seznamu na další obrazovce."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">Tato nastavení můžete kdykoli změnit v části Nastavení > Systém > Gesta > Boční snímač > Přizpůsobení bočního snímače > Vyberte aplikace pro panel Boční snímač</string>
+    <string name="ss_strings_mute_title_txt">Ztišit Boční snímač</string>
+    <string name="ss_strings_not_available_landscape_txt">K použití této funkce v režimu na šířku ji nejprve spusťte v režimu na výšku</string>
+    <string name="ss_strings_notification_content_txt">Ťuknutím sem zobrazíte další informace</string>
+    <string name="ss_strings_notification_entry_txt">Jak používat Boční snímač</string>
+    <string name="ss_strings_notification_title_txt">Používejte zařízení jednou rukou</string>
+    <string name="ss_strings_onehand_not_available_txt">Režim jedné ruky nyní není k dispozici</string>
+    <string name="ss_strings_onehand_off_toast_txt">Režim jedné ruky lze použít po jeho zapnutí na Displeji</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">Výchozí</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">Pomalé</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Velmi pomalé</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Úprava rychlosti dvojitého ťuknutí</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Rychlost dvojitého ťuknutí</string>
+    <string name="ss_strings_parameter_slide_default_txt">Výchozí</string>
+    <string name="ss_strings_parameter_slide_long_txt">Dlouhé</string>
+    <string name="ss_strings_parameter_slide_short_txt">Krátké</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Úprava délky gesta posunutí nahoru/dolů</string>
+    <string name="ss_strings_parameter_slide_title_txt">Délka posunutí</string>
+    <string name="ss_strings_parameter_summary_txt">Úprava rychlosti zadávání gesty a délky posunutí</string>
+    <string name="ss_strings_parameter_title_txt">Citlivost</string>
+    <string name="ss_strings_permission_dialog_button_go_to_app_info_txt">O aplikaci</string>
+    <string name="ss_strings_permission_dialog_message1_txt">K provedení této akce vyžaduje aplikace následující oprávnění.</string>
+    <string name="ss_strings_permission_dialog_message_go_to_settings_txt">Chcete-li oprávnění udělit, přejděte do nabídky Informace o aplikaci > Oprávnění.</string>
+    <string name="ss_strings_permission_dialog_title_txt">Nebylo možné pokračovat</string>
+    <string name="ss_strings_permission_rationale_location_txt">Řídit funkce Bluetooth</string>
+    <string name="ss_strings_popup_app_launch_from_recents_txt">Tato obrazovka se změnila v systému Android 17. Aplikaci můžete spustit v místním okně z obrazovky Nedávné aplikace.</string>
+    <string name="ss_strings_popupwindow_guide_description_txt">"Můžete rovněž zobrazit a používat jiné aplikace v oknech, která překrývají horní část hlavní obrazovky.
+Kombinací s rozdělenou obrazovkou můžete zobrazit více aplikací najednou.
+Místní okno lze spustit jako maximalizované nebo s možností úpravy velikosti.
+
+*Místní okno nemusí být u některých aplikací k dispozici.
+*Místní okno nemusí být k dispozici v závislosti na podmínkách stanovených aplikacemi na hlavní obrazovce."</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Další informace o místních oknech</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Můžete rovněž zobrazit a používat další aplikaci v okně, které překrývá horní část hlavní obrazovky</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Místní okno</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nenainstalováno)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">Chcete z nabídky Boční snímač odstranit vybrané aplikace?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Vymazání aplikací</string>
+    <string name="ss_strings_remove_txt">Smazat</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Chcete z nabídky %s odstranit vybrané widgety?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Vymazat widgety</string>
+    <string name="ss_strings_resizable_popupwindow_guide_description_txt">Velikost místního okna změníte přetažením jednoho ze čtyř rohů.</string>
+    <string name="ss_strings_resizable_popupwindow_guide_title_txt">Změnit velikost</string>
+    <string name="ss_strings_select_app_and_shortcut_description_for_app_launcher_txt">"V nabídce Spouštěč aplikací (hlavní a místní okno) se zobrazí 8 aplikací/zkratek navržených na základě používání zařízení.
+Pokud chcete zobrazit preferované aplikace/zkratky, můžete je manuálně přidat do níže uvedeného seznamu. Maximální počet položek je 12, ale je možné přidat více položek pomocí funkce Doporučeno."</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"V nabídce Boční snímač se zobrazí 8 aplikací/zástupců navržených na základě používání zařízení.
+Pokud chcete zobrazit preferované aplikace/zástupce, můžete je manuálně přidat do níže uvedeného seznamu. Maximální počet položek je 12, ale je možné přidat více položek pomocí funkce Doporučeno."</string>
+    <string name="ss_strings_select_app_description_txt">Nabídka Boční snímač automaticky zobrazí 8 aplikací navržených na základě používání zařízení. Můžete si také vybrat aplikace, které chcete. Pokud jste vybrali méně než 8 aplikací, funkce Boční snímač navrhne zbytek.</string>
+    <string name="ss_strings_select_app_txt">Vybrat aplikace, které se zobrazí</string>
+    <string name="ss_strings_select_widget_description_txt">Můžete přidat, mazat nebo měnit pořadí všech widgetů, které se zobrazí v nabídce Boční snímač.</string>
+    <string name="ss_strings_select_widget_txt">Vybrat widgety</string>
+    <string name="ss_strings_settings_off_txt">Vypnuto</string>
+    <string name="ss_strings_settings_on_txt">Zapnuto</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Vyberte zástupce, který se má zobrazit v nabídce Boční snímač</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Doporučeno</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Toto je zástupce nabídky Boční snímač. Chcete-li jej použít, musíte v nastavení povolit funkci Boční snímač.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Boční snímač</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Boční snímač</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Které aplikace se zobrazí v hlavním okně (na celou obrazovku) můžete nastavit</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Nabídka funkce Boční snímač</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">Aplikaci %s nelze použít v režimu Více oken</string>
+    <string name="ss_strings_side_sense_not_available_txt">Tuto funkci teď nelze použít</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Ťuknutím vyberte aplikaci ke spuštění</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Vyberte aplikaci, která se spustí v místním okně</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Funkce Boční snímač byla vypnuta</string>
+    <string name="ss_strings_sidesense_guide_desc1_txt">Procházejte nabídky a funkce listováním dovnitř směrem k obrazovce nebo listováním nahoru nebo dolů na panelu na straně obrazovky.</string>
+    <string name="ss_strings_sidesense_guide_desc2_txt">I při používání aplikace můžete rychle a snadno provádět tato gesta jednou rukou, aniž by bylo nutné se vracet na plochu.</string>
+    <string name="ss_strings_sidesense_guide_desc3_txt">Je možné přizpůsobit akci přiřazenou k jednotlivým gestům.</string>
+    <string name="ss_strings_sidesense_guide_desc_txt">Procházejte nabídky a funkce listováním dovnitř směrem k obrazovce nebo listováním nahoru nebo dolů na panelu na straně obrazovky</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Procházejte nabídky a funkce klepnutím dvakrát nebo potažením posuvníku na horní straně obrazovky nahoru nebo dolů.
+I při používání aplikace můžete rychle a snadno provádět tato gesta jednou rukou, aniž by bylo nutné se vracet na hlavní obrazovku.
+
+- Dvojité ťuknutí: otevře nabídku Boční snímač
+- Potažení nahoru: otevře nabídku Více oken
+- Potažení dolů: předchozí obrazovka (Zpět)
+Je možné přizpůsobit akci přiřazenou k jednotlivým gestům."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Procházejte nabídky a funkce klepnutím dvakrát nebo potažením posuvníku na boční straně obrazovky nahoru nebo dolů.
+I při používání aplikace můžete rychle a snadno provádět tato gesta jednou rukou, aniž by bylo nutné se vracet na hlavní obrazovku.
+
+- Dvojité ťuknutí: otevře nabídku Boční snímač
+- Potažení nahoru: otevře nabídku Více oken
+- Potažení dolů: předchozí obrazovka (Zpět)
+Můžete přizpůsobit akci přiřazenou jednotlivým gestům.
+
+*Chcete-li změnit polohu panelu, stiskněte jej, podržte a poté přemístěte. Kromě toho pokud přemístíte panel ke středu obrazovky, změní se v kruh, který lze umístit na libovolné místo. Tento kruh můžete ovládat výše uvedenými gesty, která budou mít stále stejné akce, které jste jim přiřadili."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Zobrazit pokyny pro boční snímač</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Další informace o funkci Boční snímač</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Procházejte nabídky a funkce klepnutím dvakrát nebo potažením posuvníku na horní straně obrazovky nahoru nebo dolů</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Procházejte nabídky a funkce klepnutím dvakrát nebo potažením posuvníku na boční straně obrazovky nahoru nebo dolů</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Doporučené aplikace jsou zobrazeny podle vaší historie používání, takže můžete rychle spustit požadovanou aplikaci. Můžete také zobrazit oznámení a otevřít funkce, jako je například Režim jedné ruky.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">Doporučené aplikace jsou zobrazeny podle vaší historie používání, takže můžete rychle spustit požadovanou aplikaci.</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Změnit nastavení bočního snímače</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Jediným úkonem můžete kdykoli přistupovat k nabídkám a pohodlným funkcím</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Přizpůsobení nabídky</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Správce oken (nabídky)</string>
+    <string name="ss_strings_subheader_menu_settings_txt">Nastavení nabídky</string>
+    <string name="ss_strings_subheader_settings_txt">Nastavení</string>
+    <string name="ss_strings_subheader_sidebar_settings_txt">Nastavení panelu funkce Boční snímač</string>
+    <string name="ss_strings_subheader_txt">Gesta</string>
+    <string name="ss_strings_toucharea_height_max_txt">Dlouhé</string>
+    <string name="ss_strings_toucharea_height_min_txt">Krátké</string>
+    <string name="ss_strings_toucharea_height_txt">Délka</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Resetovat jezdce</string>
+    <string name="ss_strings_toucharea_summary_both_txt">na obou stranách</string>
+    <string name="ss_strings_toucharea_summary_left_txt">na levé straně</string>
+    <string name="ss_strings_toucharea_summary_right_txt">na pravé straně</string>
+    <string name="ss_strings_toucharea_title_txt">Aktivní strana</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">Horní</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">Dolní</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Upravte průhlednost vodítka, které udává pozici pro dotyk funkce Boční snímač.</string>
+    <string name="ss_strings_toucharea_transparency_txt">Průhlednost</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">Horní</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">Dolní</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Poloha</string>
+    <string name="ss_strings_transform_popup_title_txt">Místní okno</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Ťukněte dvakrát trochu pomaleji</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Ťukněte dvakrát trochu rychleji</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Dvakrát ťukněte na stejné místo</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Zkuste dvakrát ťuknout</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Na další stránce si můžete zkusit dvojité ťuknutí.
+Nabídku Boční snímač můžete otevřít z libovolné obrazovky dvojitým ťuknutím na hranu obrazovky, což umožňuje přepínat aplikace bez návratu na plochu a další funkce."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Dvakrát ťuknout</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Ukončit průvodce</string>
+    <string name="ss_strings_tutorial_finish_text_txt">V nastavení můžete také změnit rychlost dvojitého ťuknutí a délku přejetí.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">Dokončili jste všechny lekce.</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Používání funkce Boční snímač si můžete procvičit dvojitým ťuknutím nebo posunutím prstu podél levého či pravého okraje obrazovky.
+Poznámka: Toto je výukový program a Boční snímač a další funkce se neaktivují."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Zkusíme vyzkoušet boční snímač</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Ukončit lekci</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Dotkněte se okraje obrazovky, ne okraje zařízení.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Dotkněte se blíže hrany zařízení</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">Chcete-li si to zkusit znovu, obrazovku zavřete a znovu otevřete.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Povedlo se!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Další lekce</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Uvidíte, kde funkce Boční snímač zjistila váš dotyk.
+Použijte okraj obrazovky."</string>
+    <string name="ss_strings_tutorial_next_txt">Další</string>
+    <string name="ss_strings_tutorial_previous_txt">Předchozí</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">V této lekci si vyzkoušíte dvojité ťuknutí</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">V této lekci si vyzkoušíte posunutí prstem dolů</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">V této lekci si vyzkoušíte posunutí prstem nahoru</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Zkuste přejet prstem dolů</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Nakonec si zkuste přejetí prstem dolů.
+Tím se můžete snadno vrátit pomocí bočního snímače na předchozí obrazovku, i když prstem nedosáhnete na tlačítko Zpět."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Přejetí dolů</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Přejeďte prstem trochu dále</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Přejeďte prstem trochu pomaleji</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Zkuste přejet prstem nahoru</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Na další stránce si můžete zkusit přejetí prstem nahoru.
+Tato funkce zobrazí nabídku Více oken, kterou lze otevřít z libovolné obrazovky pomocí bočního snímače."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Přejetí nahoru</string>
+    <string name="ss_strings_tutorial_start_txt">ZKOUŠKA BOČNÍHO SNÍMAČE</string>
+    <string name="ss_strings_tutorial_try_now_txt">Zkuste to</string>
+    <string name="ss_strings_usage_guides_txt">Můžete zkontrolovat pohodlné funkce Bočního snímače, rozdělené obrazovky a místního okno.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_desc_txt">Můžete spustit aplikaci v místním okně s možností změny velikosti z nabídky Spouštěč aplikací.</string>
+    <string name="ss_strings_via_app_launcher_menu_guide_title_txt">Spustit z nabídky Spouštěč aplikací</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Chcete-li během hraní konverzovat s přáteli nebo sledovat sociální sítě, spusťte místní okno z nabídky funkce Vylepšení her. Budou k dispozici jedinečné funkce pro Vylepšení her.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Spuštění z funkce Vylepšení her</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_desc_txt">Když v zobrazené nabídce Více oken vyberete kartu v nabídce Spouštěč aplikací, stačí dvakrát ťuknout a můžete rychle spustit dvě aplikace na rozdělené obrazovce.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Když v zobrazené nabídce Více oken potáhnete po okraji obrazovky směrem nahoru, stačí dvakrát klepnout a můžete rychle spustit dvě aplikace na rozdělené obrazovce.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Když v zobrazené nabídce Více oken potáhnete panel funkce Boční snímač nahoru, stačí dvakrát klepnout a můžete rychle spustit dvě aplikace na rozdělené obrazovce.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivace rozdělené obrazovky z nabídky Více oken</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc1_txt">Můžete intuitivně vybírat aplikace pro horní a dolní okno z karet doporučených aplikací. Zobrazené aplikace jsou doporučeny na základě vaší historie používání.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_desc2_txt">Ťuknutím na ikonu přepínače režimu více oken v dolní části obrazovky Nedávné aplikace zobrazíte přepínač Více oken.</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Můžete intuitivně vybírat aplikace pro horní a dolní okno z karet doporučených aplikací. Zobrazené aplikace jsou doporučeny na základě vaší historie používání.
+
+Přepínač režimu více oken lze zobrazit následujícími způsoby:
+- Klepnutím na ikonu přepínače režimu více oken v dolní části obrazovky Nedávné aplikace
+- Klepnutím na ikonu přepínače více oken, která se zobrazí, když klepnete na hranici mezi horním a dolním oknem na rozdělené obrazovce"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivace rozdělené obrazovky přepínačem režimu více oken</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Můžete specifikovat aplikaci na obrazovce Nedávné aplikace, která se má spustit v místním okně s možností změny velikosti.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Spuštění z obrazovky Nedávné aplikace</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Můžete spustit aplikaci v místním okně s možností změny velikosti z nabídky funkce Boční snímač.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Spuštění z nabídky funkce Boční snímač</string>
+    <string name="ss_strings_welcome_app_launcher_disc1_txt">Nabídka Spouštěč aplikací, kterou můžete otevřít listováním nahoru na panelu funkce Boční snímač na okraji obrazovky, obsahuje seznam ikon doporučených aplikací, prostřednictvím kterých můžete aplikace rychle spustit.</string>
+    <string name="ss_strings_welcome_app_launcher_disc2_txt">Odtud můžete také spouštět aplikace, pokud je chcete používat v místním okně, které překrývá horní část hlavní obrazovky.</string>
+    <string name="ss_strings_welcome_app_launcher_title_txt">Spouštěč aplikací</string>
+    <string name="ss_strings_welcome_button_txt">Spustit</string>
+    <string name="ss_strings_welcome_intro_txt">Zkuste listovat panelem dovnitř směrem k obrazovce</string>
+    <string name="ss_strings_welcome_introduction_txt">Zkuste dvakrát ťuknout na snímač na boku obrazovky</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Můžete rozdělit obrazovku a sledovat dvě aplikace najednou. Vyberte aplikace, které se mají zobrazit nahoře a dole.
+Nabídku režimu Více oken můžete také otevřít pomocí funkce Boční snímač podél hrany obrazovky."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Můžete rozdělit obrazovku a sledovat dvě aplikace najednou. Vyberte aplikace, které se mají zobrazit nahoře a dole.
+Přejetím prstem podél hrany obrazovky otevřete nabídku Více oken."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Více oken</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 režim více oken</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Snímače na boku obrazovky usnadňují používání zařízení jednou rukou.
+Lze je použít různě, například jako dvojité ťuknutí k zobrazení nabídky Boční snímač, přejetí dolů k návratu na před. obrazovku nebo přejetí nahoru k zobrazení nabídky Více oken."</string>
+    <string name="ss_strings_welcome_summary_txt">"Dvojitým ťuknutím na snímač na boku obrazovky zobrazíte aplikace navržené na základě používání zařízení.
+
+Přejetím prstu nahoru nebo dolů se vrátíte na předchozí obrazovku."</string>
+    <string name="ss_strings_welcome_title_txt">Boční snímač</string>
+    <string name="ss_strings_window_manager_launcher_txt">Správce oken</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">Vypnuto</string>
+    <string name="v7_preference_on">Zapnuto</string>
+</resources>

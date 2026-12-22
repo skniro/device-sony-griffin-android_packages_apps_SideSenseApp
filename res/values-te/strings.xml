@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">హోమ్‌కు నావిగేట్ చేస్తుంది</string>
+    <string name="abc_action_bar_up_description">పైకి నావిగేట్ చేస్తుంది</string>
+    <string name="abc_action_menu_overflow_description">మరిన్ని ఆప్షన్‌లు</string>
+    <string name="abc_action_mode_done">పూర్తయింది</string>
+    <string name="abc_activity_chooser_view_see_all">అన్నీ చూడండి</string>
+    <string name="abc_activitychooserview_choose_application">యాప్‌ను ఎంచుకోండి</string>
+    <string name="abc_capital_off">ఆఫ్</string>
+    <string name="abc_capital_on">ఆన్</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">స్పేస్</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">సెర్చ్ చేయండి…</string>
+    <string name="abc_searchview_description_clear">ప్రశ్నను తీసివేస్తుంది</string>
+    <string name="abc_searchview_description_query">సెర్చ్ క్వెరీ</string>
+    <string name="abc_searchview_description_search">సెర్చ్</string>
+    <string name="abc_searchview_description_submit">ప్రశ్నని సమర్పిస్తుంది</string>
+    <string name="abc_searchview_description_voice">వాయిస్ సెర్చ్</string>
+    <string name="abc_shareactionprovider_share_with">వీరితో షేర్ చేస్తుంది</string>
+    <string name="abc_shareactionprovider_share_with_application">%sతో షేర్ చేస్తుంది</string>
+    <string name="abc_toolbar_collapse_description">కుదిస్తుంది</string>
+    <string name="accessibility_work_profile_app_description">ఆఫీస్ %s</string>
+    <string name="bottomsheet_action_collapse">కుదించండి</string>
+    <string name="bottomsheet_action_collapse_description">దిగువున ఉన్న షీట్‌ను కుదిస్తుంది</string>
+    <string name="bottomsheet_action_expand">విస్తరించండి</string>
+    <string name="bottomsheet_action_expand_description">దిగువున ఉన్న షీట్‌ను విస్తరిస్తుంది</string>
+    <string name="bottomsheet_action_expand_halfway">సగాన్ని విస్తరింపజేయండి</string>
+    <string name="bottomsheet_action_half_expand_description">దిగువున ఉన్న షీట్‌ను సగం విస్తరిస్తుంది</string>
+    <string name="bottomsheet_drag_handle_content_description">లాగే హ్యాండిల్</string>
+    <string name="bottomsheet_state_collapsed">కుదించబడింది</string>
+    <string name="bottomsheet_state_expanded">విస్తరించబడింది</string>
+    <string name="bottomsheet_state_half_expanded">సగం విస్తరించబడింది</string>
+    <string name="call_notification_answer_action">పికప్ చేయండి</string>
+    <string name="call_notification_answer_video_action">వీడియో కాల్</string>
+    <string name="call_notification_decline_action">కట్ చేయండి</string>
+    <string name="call_notification_hang_up_action">ముగించండి</string>
+    <string name="call_notification_incoming_text">ఇన్‌కమింగ్ కాల్</string>
+    <string name="call_notification_ongoing_text">కాల్ కొనసాగుతోంది</string>
+    <string name="call_notification_screening_text">ఇన్‌కమింగ్ కాల్‌ను స్క్రీన్ చేయండి</string>
+    <string name="character_counter_content_description">%2$dలో %1$d అక్షరాలు నమోదు చేయబడ్డాయి</string>
+    <string name="character_counter_overflowed_content_description">అక్షర పరిధి %2$dలో %1$dను అధిగమించింది</string>
+    <string name="clear_text_end_icon_content_description">రాసినదాన్ని తీసివేయండి</string>
+    <string name="copy">కాపీ చేయండి</string>
+    <string name="error_a11y_label">ఎర్రర్: చెల్లదు</string>
+    <string name="error_icon_content_description">ఎర్రర్</string>
+    <string name="expand_button_title">అధునాతన సెట్టింగ్‌లు</string>
+    <string name="exposed_dropdown_menu_content_description">డ్రాప్‌డౌన్ మెనూను చూపు</string>
+    <string name="icon_content_description">డైలాగ్ చిహ్నం</string>
+    <string name="item_view_role_description">ట్యాబ్</string>
+    <string name="m3_loading_indicator_content_description">లోడ్ అవుతోంది</string>
+    <string name="m3_overflow_linear_layout_button_content_description">ఓవర్ ఫ్లో మెనూ</string>
+    <string name="material_clock_toggle_content_description">AM లేదా PMను ఎంచుకోండి</string>
+    <string name="material_hour_24h_suffix">%1$s గంటలు</string>
+    <string name="material_hour_selection">గంటను ఎంచుకోండి</string>
+    <string name="material_hour_suffix">%1$s అవుతుంది</string>
+    <string name="material_minute_selection">నిమిషాలను ఎంచుకోండి</string>
+    <string name="material_minute_suffix">%1$s నిమిషాలు</string>
+    <string name="material_slider_range_end">పరిధి ముగింపు విలువ</string>
+    <string name="material_slider_range_start">పరిధి ప్రారంభ విలువ</string>
+    <string name="material_slider_value">విలువ</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">సమయాన్ని నమోదు చేయడం కోసం గడియారం మోడ్‌కు మారండి.</string>
+    <string name="material_timepicker_hour">గంట</string>
+    <string name="material_timepicker_minute">నిమిషం</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">సమయాన్ని ఎంచుకోండి</string>
+    <string name="material_timepicker_text_input_mode_description">సమయాన్ని నమోదు చేయడం కోసం వచన నమోదు మోడ్‌కి మారండి.</string>
+    <string name="mtrl_badge_numberless_content_description">కొత్త నోటిఫికేషన్</string>
+    <string name="mtrl_checkbox_state_description_checked">ఎంచుకోబడింది</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">పాక్షికంగా ఎంచుకోబడింది</string>
+    <string name="mtrl_checkbox_state_description_unchecked">ఎంచుకోబడలేదు</string>
+    <string name="mtrl_chip_close_icon_content_description">(%1$s)ని తీసివేస్తుంది</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">%1$d కంటే ఎక్కువ కొత్త నోటిఫికేషన్‌లు</string>
+    <string name="mtrl_picker_a11y_next_month">వచ్చే నెలకు మార్చుతుంది</string>
+    <string name="mtrl_picker_a11y_prev_month">మునుపటి నెలకు మార్చుతుంది</string>
+    <string name="mtrl_picker_announce_current_range_selection">ప్రారంభ తేదీ ఎంపిక: %1$s – ముగింపు తేదీ ఎంపిక: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">ప్రస్తుత ఎంపిక: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ఏదీ వద్దు</string>
+    <string name="mtrl_picker_cancel">రద్దు చేయండి</string>
+    <string name="mtrl_picker_confirm">సరే</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">తేదీని ఎంచుకోండి</string>
+    <string name="mtrl_picker_date_header_unselected">ఎంచుకున్న తేది</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">ముగింపు తేదీ %1$s</string>
+    <string name="mtrl_picker_invalid_format">ఫార్మాట్ చెల్లదు.</string>
+    <string name="mtrl_picker_invalid_format_example">ఉదాహరణ: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">ఇలా ఉపయోగించండి: %1$s</string>
+    <string name="mtrl_picker_invalid_range">చెల్లని పరిధి.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">ప్రస్తుత సంవత్సరానికి %1$d నావిగేట్ చేయండి</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$dసంవత్సరానికి నావిగేట్ చేస్తుంది</string>
+    <string name="mtrl_picker_out_of_range">పరిధి వెలుపల ఉంది: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">క్యాలెండర్ వీక్షణ</string>
+    <string name="mtrl_picker_pane_title_year_view">సంవత్సర వీక్షణ</string>
+    <string name="mtrl_picker_range_header_only_end_selected">ప్రారంభ తేదీ – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – ముగింపు తేదీ</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">పరిధిని ఎంచుకోండి</string>
+    <string name="mtrl_picker_range_header_unselected">ప్రారంభ తేదీ - ముగింపు తేదీ</string>
+    <string name="mtrl_picker_save">సేవ్ చేయండి</string>
+    <string name="mtrl_picker_start_date_description">ప్రారంభ తేదీ %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">తేదీ</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">ముగింపు తేదీ</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">ప్రారంభ తేదీ</string>
+    <string name="mtrl_picker_text_input_day_abbr">రో</string>
+    <string name="mtrl_picker_text_input_month_abbr">నె</string>
+    <string name="mtrl_picker_text_input_year_abbr">సం</string>
+    <string name="mtrl_picker_today_description">ఈరోజు %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">క్యాలెండర్ ఇన్‌పుట్ మోడ్‌కు మారుస్తుంది</string>
+    <string name="mtrl_picker_toggle_to_day_selection">క్యాలెండర్ వీక్షణకు మారండి</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">వచన ఇన్‌పుట్ మోడ్‌కు మారుస్తుంది</string>
+    <string name="mtrl_picker_toggle_to_year_selection">సంవత్సరం వీక్షణకు మారండి</string>
+    <string name="mtrl_timepicker_cancel">రద్దు చేయండి</string>
+    <string name="mtrl_timepicker_confirm">సరే</string>
+    <string name="not_set">సెట్ చేయలేదు</string>
+    <string name="password_toggle_content_description">పాస్‌వర్డ్‌ను చూపు</string>
+    <string name="preference_copied">\"%1$s\" క్లిప్‌బోర్డ్‌కి కాపీ చేయబడింది.</string>
+    <string name="search_menu_title">సెర్చ్</string>
+    <string name="searchview_clear_text_content_description">టెక్స్ట్‌ను క్లియర్ చేయండి</string>
+    <string name="searchview_navigation_content_description">వెనుకకు</string>
+    <string name="settingslib_dismiss_button_content_description">విస్మరించండి</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">కుదించబడింది</string>
+    <string name="settingslib_expressive_expanded_state_expanded">పూర్తిగా విస్తరించబడింది</string>
+    <string name="settingslib_expressive_text_collapse">కుదించండి</string>
+    <string name="settingslib_expressive_text_expand">విస్తరించండి</string>
+    <string name="settingslib_spinner_item_not_selected">ఎంచుకోబడలేదు</string>
+    <string name="settingslib_spinner_item_selected">ఎంచుకోబడింది</string>
+    <string name="side_sheet_accessibility_pane_title">సైడ్ షీట్</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని స్లైడ్ చేయండి</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">ఇక్కడ మీరు బార్ స్థానం, పరిమాణం మరియు అపారదర్శకతను ఫైన్ ట్యూన్ చేయవచ్చు. మీరు బార్‌ను నొక్కి, పట్టుకోవడం ద్వారా దానిని నేరుగా తరలించవచ్చు కూడా.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">సైడ్ సెన్స్ బార్‌‌ని కాన్ఫిగర్ చేయం.</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"సైడ్ సెన్స్ బార్‌ను ఉపయోగించి మెనులు లేదా విధులను చూడండి. డిఫాల్ట్‌గా, రెండుసార్లు నొక్కడం వలన సైడ్ సెన్స్ మెను కనిపిస్తుంది, పైకి స్లైడ్ చేయడం వలన బహుళ-విండో మెను కనిపిస్తుంది మరియు కిందికి స్లైడ్ చేయడం వలన మీరు మునుపటి స్క్రీన్‌కు తిరిగి వెళతారు. 
+బార్‌ను నొక్కి, ఉంచి, లాగడం ద్వారా మీరు దానిని పైకి మరియు కిందికి లేదా మీకు నచ్చినట్లు స్క్రీన్‌పై ఎక్కడికైనా తరలించవచ్చు."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"స్క్రీన్ అంచున సైడ్ సెన్స్ బార్‌పై దిగువన సంజ్ఞలను అమలు చేయడం ద్వారా ఉపయోగకరమైన విధులను సులభంగా యాక్సెస్ చేయండి.
+- రెండుసార్లు తట్టండి: సైడ్ సెన్స్ మెనూని తెరుస్తుంది
+- పైకి స్లైడ్ చేయడం: బహుళ-విండో మెనుని తెరుస్తుంది
+- కిందికి స్లైడ్ చేయడం: మునుపటి స్క్రీన్ (వెనుకకు వెళుతుంది)
+
+సైడ్ సెన్స్ మెను అనేది మీరు వేగంగా అప్లికేషన్‌లను తెరవడానికి అలాగే ప్రధాన స్క్రీన్ ఎగువన పాప్-అప్ విండోలో మరొక అప్లికేషన్‌ను ప్రదర్శించడానికి అనుమతిస్తుంది.
+మీరు బహుళ-విండో మెను నుండి ఒకటి లేదా రెండు సార్లు ట్యాప్ చేసి స్క్రీన్‌ను స్ల్పిట్ చేసి, ఒకేసారి రెండు అప్లికేషన్‌లను ప్రదర్శించవచ్చు."</string>
+    <string name="ss_sl_strings_guidance_txt">"స్క్రీన్ సైడ్‌ భాగంలో ఉన్న సైడ్ సెన్స్ బార్ మీ పరికరాన్ని ఒకే చేతితో ఉపయోగించడాన్ని సులభతరం చేస్తుంది. మీ పరికర వినియోగం ఆధారంగా అంచనా వేసిన అప్లికేషన్‌లను చూపడానికి రెండుసార్లు ట్యాప్ చేయండి.
+
+మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని సైడ్ సెన్స్ బార్‌పై స్లైడ్ చేయండి."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">టచ్ స్క్రీన్‌తో పరస్పర చర్య జరుగుతున్నప్పుడు ఊహించని చర్యలను నివారించేందుకు బార్‌ను దాచి, సైడ్ సెన్స్‌ను డిసేబుల్ చేయండి</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">సైడ్ సెన్స్‌‌ను తాత్కాలికంగా డిసేబుల్ చేయి</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[సంజ్ఞలు]
+మీరు ఏదైనా మూడు సెన్స్ సంజ్ఞలలో దేనికైనా చర్యలను కేటాయించవచ్చు (రెండుసార్లు ట్యాప్ చేయండి, పైకి స్లయిడ్ చేయి మరియు కిందకి స్లయిడ్ చేయి). దీన్ని మార్చడానికి, సెట్టింగ్‌ల స్క్రీన్‌కి వెళ్లండి.
+
+[బహుళ-విండో]
+ఈ కొత్త మెను మిమ్మల్ని విభజన స్క్రీన్‌పై ప్రదర్శించడానికి రెండు అప్లికేషన్‌లను ఎంచుకోవడానికి అనుమతిస్తుంది. మీరు ఈ ఫీచర్‌ను సైడ్ సెన్స్ సంజ్ఞ‌కు కేటాయించవచ్చు లేదా హోమ్ స్క్రీన్‌పై దీనికి ఒక షార్ట్‌కట్‌ను చేర్చవచ్చు."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[సంజ్ఞలు]
+మీరు ఏదైనా మూడు సెన్స్ సంజ్ఞలలో దేనికైనా చర్యలను కేటాయించవచ్చు (రెండుసార్లు ట్యాప్ చేయండి, పైకి స్లయిడ్ చేయి మరియు కిందకి స్లయిడ్ చేయి). దీన్ని మార్చడానికి, సెట్టింగ్‌ల స్క్రీన్‌కి వెళ్లండి.
+
+[21:9 బహుళ-విండో]
+ఈ కొత్త మెను మిమ్మల్ని విభజన స్క్రీన్‌పై ప్రదర్శించడానికి రెండు అప్లికేషన్‌లను ఎంచుకోవడానికి అనుమతిస్తుంది. మీరు ఈ ఫీచర్‌ను సైడ్ సెన్స్ సంజ్ఞ‌కు కేటాయించవచ్చు లేదా హోమ్ స్క్రీన్‌పై దీనికి ఒక షార్ట్‌కట్‌ను చేర్చవచ్చు."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">సైడ్ సెన్స్ కొత్త ఫీచర్లు</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">వివరాలను చూడటానికి ఇక్కడ ట్యాప్ చేయండి</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">కొత్త ఫీచర్‌లు చేర్చబడ్డాయి</string>
+    <string name="ss_sl_strings_parameter_title_txt">సంజ్ఞ సున్నితత్వం</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">దీర్ఘ</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">తక్కువ</string>
+    <string name="ss_sl_strings_toucharea_height_txt">పొడవు</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">స్లయిడర్‌లను రీసెట్ చేయి</string>
+    <string name="ss_sl_strings_toucharea_title_txt">సైడ్ సెన్స్ బార్‌ను చూపు</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">గరిష్ట</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">కనిష్ట</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">పారదర్శకత</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">గరిష్ట</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">కనిష్ట</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">మీరు దాన్ని టచ్ చేసి, నొక్కి ఉంచడం ద్వారా టచ్ స్థానం గైడ్‌ను కూడా సర్దుబాటు చేయవచ్చు, ఆపై దాన్ని పైకి మరియు క్రిందకి డ్రాగ్ చేయవచ్చు లేదా మీకు నచ్చినట్లు స్క్రీన్‌పై ఎక్కడికైనా దానిని తరలించవచ్చు.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">స్థానం</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">విశాల</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">చిన్న</string>
+    <string name="ss_sl_strings_toucharea_width_txt">వెడల్పు</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">ఈ బార్‌ను రెండుసార్లు ట్యాప్ చేయడాన్ని ప్రయత్నించండి</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"స్క్రీన్‌ను విభజించడం ద్వారా మీరు రెండు అప్లికేషన్‌లను ఒకేసారి ప్రదర్శించవచ్చు. స్క్రీన్ ఎగువన, దిగువ సగం భాగంలో ప్రదర్శించాలనుకుంటున్న అప్లికేషన్‌లు ఎంచుకోండి.
+స్క్రీన్ సైడ్ భాగంలో సైడ్ సెన్సార్‌ ఉపయో. బహుళ-విండో మెను తెరవవచ్చు."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"స్క్రీన్‌ను విభజించడం ద్వారా మీరు రెండు అప్లికేషన్‌లను ఏకకాలంలో ప్రదర్శించవచ్చు. స్క్రీన్ ఎగువన, దిగువ సగం భాగంలో డిస్‌ప్లే చేయాలనుకుంటున్న అప్లికేషన్‌లను ఎంచుకోండి. 
+బహుళ-విండో మెను తెరవడానికి సైడ్ సెన్స్ బార్‌పై మీ వేలిని స్లయిడ్ చేయండి."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"స్క్రీన్ అంచులోని సైడ్ సెన్స్ బార్‌పై రెండుసార్లు ట్యాప్ చేయడం లేదా పైకి/కిందికి స్లైడ్ చేయడం ద్వారా సులభంగా ఉపయోగకరమైన విధులను యాక్సెస్ చేయవచ్చు.
+
+మీరు రెండుసార్లు తట్టినప్పుడు తెరుచుకునే సైడ్ సెన్స్ మెనులో సిఫార్సు చేయబడిన అప్లికేషన్ ఐకాన్‌ల జాబితా ఉంటుంది, దీని ద్వారా మీరు వేగంగా అప్లికేషన్‌లను తెరవగలరు."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"మీ పరికర వినియోగం ఆధారంగా అంచనా వేసిన అప్లికేషన్‌లను చూపడానికి స్క్రీన్ సైడ్‌ భాగంలో సైడ్ సెన్స్ బార్‌పై రెండుసార్లు ట్యాప్ చేయండి.
+
+మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని సైడ్ సెన్స్ బార్‌పై స్లైడ్ చేయండి."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">బహుళ-విండో దిగువ భాగం. ఇప్పుడు మీరు బహుళ-విండో దిగువ భాగంలో ప్రదర్శించాలనుకునే అప్లికేషన్‌ను ఎంచుకోవచ్చు.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">బహుళ-విండో ఎగువ భాగం. ఇప్పుడు మీరు బహుళ-విండో ఎగువ భాగంలో ప్రదర్శించాలనుకునే అప్లికేషన్‌ను ఎంచుకోవచ్చు.</string>
+    <string name="ss_strings_active_side_subheader_txt">సక్రియ సైడ్</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">అప్లికేషన్/షార్ట్‌కట్‌ను ఎంచు.</string>
+    <string name="ss_strings_add_app_txt">అప్లికేషన్‌ను చేర్చు</string>
+    <string name="ss_strings_add_widget_txt">విడ్గెట్‌ని చేర్చు</string>
+    <string name="ss_strings_already_launched_toast">అప్లికేషన్ ఇప్పటికే తెరవబడి ఉంది</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"ఈ సంజ్ఞకు ఏ అప్లికేషన్/షార్ట్‌కట్ కేటాయించబడలేదు.
+
+తదుపరి స్క్రీన్‌లో ఈ సంజ్ఞకు కేటాయించడానికి అప్లికేషన్/షార్ట్‌కట్‌ను ఎంచుకోండి."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">అప్లికేషన్/షార్ట్‌కట్ అందుబాటులో లేదు</string>
+    <string name="ss_strings_app_name_txt">సైడ్ సెన్స్</string>
+    <string name="ss_strings_app_not_available_txt">ఈ అప్లికేషన్ అందుబాటులో లేదు</string>
+    <string name="ss_strings_assist_entry_txt">మీ Xperia నుండి మరింత చేయ. ఇక్కడ ట్యాప్ చే.</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">ఆటోమేటిక్</string>
+    <string name="ss_strings_back_operation_summary_txt">మునుపటి పేన్‌కు తిరిగి వెళ్లడానికి స్క్రీన్ సైడ్‌ భాగంలో మీ వేలిని సెన్సార్‌తోపాటు స్లైడ్ చేయండి</string>
+    <string name="ss_strings_back_operation_title_txt">వెనుకకు నావిగేట్ చేస్తుంది</string>
+    <string name="ss_strings_button_activate_txt">ప్రారంభించు</string>
+    <string name="ss_strings_configure_toucharea_description_txt">వినియోగదారు టచ్ చేసిన స్థానాలను సైడ్ సెన్స్ ఆటోమేటిక్‌గా గుర్తిస్తుంది.</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">సైడ్ సెన్స్ పని చేసే మరియు మీ టచ్‌ను గుర్తించే స్థానాన్ని సెట్ చేయండి</string>
+    <string name="ss_strings_configure_toucharea_title_txt">టచ్ స్థానాన్ని కాన్ఫిగర్ చేయండి</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"మీరు సైడ్ సెన్స్‌ను ఆఫ్ చెయ్యాలనుకుంటున్నారా?
+
+మీరు దీన్ని సెట్టింగ్‌లలో తర్వాత మళ్లీ ఆన్ చేయవచ్చు."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">ఆపివేయి</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">సైడ్ సెన్స్ పదేపదే వచ్చే రెండుసార్లు నొక్కడం గుర్తించం.</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"సైడ్ సెన్స్ ప్రస్తుతం అందుబాటులో లేదు.
+తిరిగి సైడ్ సెన్స్‌ను ఉపయోగించడానికి ఈ సెట్టింగును ప్రారంభించు."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">మీరు ఇప్పుడు సైడ్ సెన్స్‌ను ఉపయోగించవచ్చు</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">ఈ విధిని ఉపయోగించడానికి, తరువాతి స్క్రీన్‌లో ఇతర అప్లికేషన్‌ల పైన \"సైడ్ సెన్స్‌\" > డిస్‌ప్లేని ప్రారంభించండి.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">బార్ దాచబడిన తర్వాత, మీరు హోమ్ స్క్రీన్‌లోని విండో మేనేజర్ వంటి షార్ట్‌కట్‌ల నుండి మెనును ప్రదర్శించవచ్చు.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">సైడ్ సెన్స్ బార్‌ను ఉపయోగించండి</string>
+    <string name="ss_strings_enabled_app_summary_txt">మీరు ప్రతి అప్లికేషన్ కోసం సైడ్ సెన్స్ బార్‌ను చూపాలో లేదా దాచాలో ఎంచుకోవచ్చు</string>
+    <string name="ss_strings_enabled_app_title_txt">సైడ్ సెన్స్ బార్‌ను ఉపయోగించే యాప్ ఎంచుకోండి</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">పాప్-అప్ విండోను మూసివేసి, మళ్లీ ప్రయత్నించండి</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">టచ్ స్థానం</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">మాన్యువల్</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">ఏదీ ఎంచుకోలేదు</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">అప్లికేషన్/షార్ట్‌కట్‌ను లాంచ్ చేయండి</string>
+    <string name="ss_strings_gesture_category_general_txt">సాధారణం</string>
+    <string name="ss_strings_gesture_category_menu_txt">మెను</string>
+    <string name="ss_strings_gesture_category_other_txt">ఇతర</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">షార్ట్‌కట్</string>
+    <string name="ss_strings_gesture_double_tap_txt">రెండుసార్లు టాప్ చేయండి</string>
+    <string name="ss_strings_gesture_dualdrive_txt">బహుళ-విండో మార్పును తెరువు</string>
+    <string name="ss_strings_gesture_home_txt">హోమ్ స్క్రీన్‌కు వెళ్లు</string>
+    <string name="ss_strings_gesture_last_used_app_txt">చివరిగా ఉపయోగించబడిన అప్లికేషన్‌ను తెరువు</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">బహుళ-విండో మెనుని తెరువు</string>
+    <string name="ss_strings_gesture_navigate_back_txt">మునుపటి స్క్రీన్‌కు తిరిగి వెళ్లు</string>
+    <string name="ss_strings_gesture_none_txt">ఏమీ చేయవద్దు</string>
+    <string name="ss_strings_gesture_notification_panel_txt">నోటిఫికేషన్ ప్యానెల్‌ను తెరువు</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">ఒక-చేతి మోడ్‌ను ఎనేబుల్ చేయి</string>
+    <string name="ss_strings_gesture_recent_apps_txt">ఇటీవల ఉపయోగించబడిన అప్లికేషన్‌లను తెరువు</string>
+    <string name="ss_strings_gesture_screenshot_txt">స్క్రీన్‌షాట్ తీసుకోండి</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">సైడ్ సెన్స్ మెనుని తెరువు</string>
+    <string name="ss_strings_gesture_slide_down_txt">కిందకి స్లయిడ్ చేయి</string>
+    <string name="ss_strings_gesture_slide_up_txt">పైకి స్లయిడ్ చేయి</string>
+    <string name="ss_strings_gesture_summary_txt">సంజ్ఞలతో యాక్టివేట్ చేయగల ఉపయోగకరమైన విధులను అనుకూలీకరించండి. ఉదాహరణకు, మీరు ఒక చర్యలో స్క్రీన్‌షాట్‌లను తీయగలరు లేదా అప్లికేషన్‌లను తెరవగలరు.</string>
+    <string name="ss_strings_gesture_title_txt">సంజ్ఞ విధి కేటాయింపులు</string>
+    <string name="ss_strings_guidance_entry_txt">సైడ్ సెన్స్ గురించి మరింత తెలుసుకు. ఇక్కడ ట్యా. చే.</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">స్క్రీన్ సైడ్‌ భాగంలో ఉన్న సెన్సార్‌లు మీ పరికరాన్ని ఒకే చేతితో ఉపయోగించడాన్ని సులభతరం చేస్తాయి. డిఫాల్ట్‌గా, మీ పరికర వినియోగం ఆధారంగా అంచనా వేసిన అప్లికేషన్‌లను చూపడానికి రెండుసార్లు ట్యాప్ చేయండి, స్విచ్‌లను బహుళ-విండో విధానానికి స్లయిడ్ చేయండి మరియు మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని పైకి లేదా కిందికి స్లయిడ్ చేయండి.</string>
+    <string name="ss_strings_guidance_txt">"స్క్రీన్ సైడ్‌ భాగంలో ఉన్న సెన్సార్‌లు మీ పరికరాన్ని ఒకే చేతితో ఉపయోగించడాన్ని సులభతరం చేస్తాయి. మీ పరికర వినియోగం ఆధారంగా అంచనా వేసిన అప్లికేషన్‌లను చూపడానికి రెండుసార్లు ట్యాప్ చేయండి.
+
+మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని పైకి లేదా కిందికి స్లయిడ్ చేయండి."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">మీరు సెట్టింగ్‌లు > ఆపరేషన్‌ &amp; వీక్షణ > మల్టీటాస్కింగ్ వినియోగ గైడ్‌ల నుండి ఏ సమయంలోనైనా ఈ గైడ్‌ను మీరు మళ్లీ సందర్శించవచ్చు</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">మీరు సెట్టింగ్‌లు > కనిపించే తీరు > మల్టీటాస్కింగ్ వినియోగ గైడ్‌ల నుండి ఏ సమయంలోనైనా ఈ గైడ్‌ను మీరు మళ్లీ సందర్శించవచ్చు</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">స్క్రీన్‌ని విభజించు మరియు సైడ్ సెన్స్ విధుల వివరణలను చూడండి</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">స్క్రీన్‌ని విభజించు, పాప్-అప్ విండో మరియు సైడ్ సెన్స్ ఫంక్షన్‌ల వివరణలను చూడండి</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">మల్టీటాస్కింగ్ వినియోగ గైడ్స్</string>
+    <string name="ss_strings_guide_top_title_txt">మల్టీటాస్కింగ్ గైడ్స్</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">మీరు Side సెన్స్ మెను నుండి నేరుగా హెడ్‌ఫోన్ సెట్టింగ్‌లను నియంత్రించవచ్చు</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">హెడ్‌. కంట్రోల్‌లను జోడిం.</string>
+    <string name="ss_strings_hpc_notification_content_txt">మీరు Side సెన్స్ మెను నుండి నేరుగా హెడ్‌ఫోన్ సెట్టింగ్‌లను నియంత్రించవచ్చు</string>
+    <string name="ss_strings_hpc_notification_title_txt">మీ హెడ్‌ఫోన్ సెట్టి. సులభంగా సర్దుబా. చే.</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">తదుపరి స్క్రీన్‌లో Side సెన్స్‌ను ఆన్ చేయండి</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">జోడించు</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">ఇక్కడ హెడ్‌ఫోన్ కంట్రోల్ ప్యానల్‌ను జోడించాలా?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">పరికరం అంచు కేసు ద్వారా కవర్ అయ్యే వంటి సందర్భాల్లో ఇది సైడ్ సెన్స్ ఆపరేషన్‌ను ఎనేబుల్ చేస్తుంది</string>
+    <string name="ss_strings_inside_toucharea_title_txt">స్క్రీన్ లోపలి అంచుపై ఆపరేట్ చేయి</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">అప్లి. అంచనా ఖచ్చితత్వ. మెరుగు. ఇక్కడ ట్యాప్ చే.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">సైడ్ సెన్స్ మెనులో చూపబడిన అప్లికేషన్‌ల అంచనా ఖచ్చితత్వాన్ని మెరుగుపరచడానికి స్థాన డేటా యాక్సెస్‌ను అనుమతించు</string>
+    <string name="ss_strings_intelligence_engine_title_txt">అంచనా ఖచ్చితత్వాన్ని మెరుగుపరచండి</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">లాక్ స్క్రీన్‌పై సైడ్ సెన్స్‌ని ఎనేబుల్ చేయండి</string>
+    <string name="ss_strings_lockscreen_txt">సైడ్ సెన్స్ మెనుని లాక్ స్క్రీన్‌పై చూపు</string>
+    <string name="ss_strings_longtouch_timer_long_txt">నెమ్మది</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">చాలా నెమ్మది</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">డీఫాల్ట్</string>
+    <string name="ss_strings_longtouch_timer_short_txt">వేగవంతం</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">బార్ లేదా తేలియాడే ఐకాన్‌ను తరలించడానికి ముందు నొక్కి, ఉంచాల్సిన సమయం తగ్గించడానికి వేగవంతమైన ఎంపికను ఎంచుకోండి</string>
+    <string name="ss_strings_longtouch_timer_title_txt">స్లైడ్ వేగం</string>
+    <string name="ss_strings_main_and_popup_tab_txt">మెయిన్ మరియు పాప్-అప్</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"త్వరిత, తాత్కాలిక ఆపరేషన్‌లకు తగినది.
+మీరు దిగువ సందర్భం వంటి నోటిఫికేషన్ నుండి గరిష్టీకరించిన పాప్-అప్ విండోను లాంచ్ చేయవచ్చు:
+1. ప్రధాన స్క్రీన్‌లో బ్రౌజర్‌ను వీక్షిస్తున్నప్పుడు, మీరు ఇమెయిల్ నోటిఫికేషన్‌ను స్వీకరిస్తారు.
+2. మీరు పాప్-అప్ విండోలో ఇమెయిల్ అప్లికేషన్‌ను లాంచ్ చేయవచ్చు.
+3. మీరు ఇమెయిల్‌ను చదివి, ప్రత్యుత్తరం ఇచ్చారు.
+4. మీరు పాప్-అప్ విండోను మూసివేశారు మరియు ప్రధాన స్క్రీన్ దాని అసలు స్థితికి తిరిగి మారుతుంది.
+
+*1వ దశలో, వీడియో మరియు బ్రౌజర్ వంటి స్క్రీన్‌ని విభజించులో రెండు అప్లికేషన్‌లను ఉపయోగిస్తున్నట్లయితే, మీరు 4వ దశలో ప్రధాన స్క్రీన్‌‌కు తిరిగి వచ్చినప్పుడు ఆ రెండు అప్లికేషన్‌ల స్థితి అలానే ఉంటుంది."</string>
+    <string name="ss_strings_menu_all_apps_txt">అన్ని అప్లికేషన్‌లు</string>
+    <string name="ss_strings_menu_more_apps_txt">మరిన్ని అప్లికేషన్‌లు</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">బహుళ-విండో</string>
+    <string name="ss_strings_menu_not_available_txt">ఇప్పుడు సైడ్ సెన్స్ మెనుని ఉపయోగించలేరు</string>
+    <string name="ss_strings_menu_notification_txt">నోటిఫికేషన్</string>
+    <string name="ss_strings_menu_onehand_txt">ఒకే చేతితో నిర్వ. విధా.</string>
+    <string name="ss_strings_menu_screenshot_txt">స్క్రీన్‌షాట్ తీసుకోండి</string>
+    <string name="ss_strings_menu_settings_txt">అధునాతనం</string>
+    <string name="ss_strings_multi_window_add_pair_txt">జతను జోడించు</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">అప్లికేషన్‌లు ఏవీ ఎంచుకోబడలేదు</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">దిగువ</string>
+    <string name="ss_strings_multi_window_cancel_txt">బహుళ-విండో నుంచి నిష్క్ర.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">బహుళ-విండో మెనులో అప్లికేషన్‌ల మూడు జతలు ప్రదర్శించబడుతుంది. మీరు ఈ జతలను సృష్టించవచ్చు. ఈ మూడింటిలో, మీరు సృష్టించని జతలు మీ అప్లికేషన్ వినియోగంపై ఆధారపడి బహుళ-విండో ద్వారా సిఫార్సు చేయబడతాయి.</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">మీరు అరుదుగా ఉపయోగించే అప్లికేషన్‌ల జతకు షార్ట్‌కట్‌లను సృష్టించవచ్చు. అవి బహుళ-విండో మెనులో ప్రదర్శించబడతాయి.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">జత చేసే సెట్టింగ్‌లు</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">ఇది బహుళ-విండో మెనుకు షార్ట్‌కట్. ఈ మెను సైడ్ సెన్స్ చర్యల్లో ఒకటిగా ఉంది, దీన్ని ఉపయోగించడానికి సెట్టింగ్‌లలో సైడ్ సెన్స్ తప్పనిసరిగా ఎనేబుల్ అయ్యి ఉండాలి.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">సెట్టింగులకు వెళ్లు</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">బహుళ-విండో</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 బహుళ-విండో</string>
+    <string name="ss_strings_multi_window_done_txt">సేవ్ చేయి</string>
+    <string name="ss_strings_multi_window_launcher_txt">బహుళ-విండో</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 బహుళ-విండో</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">మార్చు</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">అప్లికేషన్‌‌ను ఎంచుకోవడం</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">మీరు మీ ఇష్టమైన రెండు అప్లికేషన్‌లను జత వలె సెట్ చేయవచ్చు, తద్వారా ఒకేసారి తట్టడం ద్వారా ఆ రెండింటినీ తెరవగలరు</string>
+    <string name="ss_strings_multi_window_menu_title_txt">బహుళ-విండో మెను</string>
+    <string name="ss_strings_multi_window_not_available_txt">%s ఉపయోగంలో ఉన్నప్పుడు ఈ చర్యను ఉపయోగించలేరు</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">బహుళ-విండో మెను నుండి ఎంపిక చేసిన జత(ల)ను తొలగించాలా?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">జత(ల)ను తొలగించాలా</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">సైడ్ సెన్స్ మెను</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">తగ్గించబడిన విండోలో చూపించే అప్లి. ఎంపిక చే.</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">పెంచబడిన విండోలో చూపబడే అప్లి. ఎంపిక చే.</string>
+    <string name="ss_strings_multi_window_swap_land_txt">విండోలను మార్చు</string>
+    <string name="ss_strings_multi_window_swap_txt">విండోలను మార్చు</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 బహుళ-విండో</string>
+    <string name="ss_strings_multi_window_top_app_txt">ఎగువ</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"ఒకే సమయంలో రెండు అప్లికేషన్‌లను ప్రదర్శించి, నియంత్రించడానికి స్క్రీన్‌ను విభజించవచ్చు.
+ఉదాహరణకు, మీరు స్క్రీన్ ఎగువ భాగంలో సమాంతర వీడియోను చూస్తూ, దిగువ భాగంలో పూర్తి పరిమాణ వెబ్ పేజీని స్క్రోల్ చేయడం ద్వారా పొడవైన స్క్రీన్ యొక్క సదుపాయాన్ని వినియోగించుకోండి.
+
+*కొన్ని అప్లికేషన్‌లు స్క్రీన్‌ని విభజించు ఎంపికకు మద్దతు ఇవ్వవు"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">స్క్రీన్‌ని విభజించు గురించి మరింత (బహుళ-విండో)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">ఒకే సమయంలో రెండు అప్లికేషన్‌లను ప్రదర్శించడం ద్వారా పొడవైన స్క్రీన్ యొక్క సదుపాయాన్ని ఉపయోగించుకోండి</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">స్క్రీన్‌ని విభజించు (బహుళ-విండో)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"సిఫార్సు చేయబడిన అప్లికేషన్‌లు సైడ్ సెన్స్ మెనులోని వాటిని చూపుతాయి దీని వలన మీరు స్క్రీన్‌ని విభజించులో రెండు అప్లికేషన్‌లను వేగంగా లాంచ్ చేయగలరు.
+మెను పక్కన ఉన్న పెట్టెపై ట్యాప్ చేసి, ఆపై అప్లికేషన్ ఐకాన్‌ను ఎంచుకోవడం ద్వారా, మీరు ఎగువన మరియు దిగువన ప్రదర్శించాలనుకునే అప్లికేషన్‌లను పేర్కొనవచ్చు."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">సైడ్ సెన్స్ మరియు బహుళ-విండో మెను గురించి మరింత</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">బహుళ-విండో మెను</string>
+    <string name="ss_strings_mute_dialog_title_txt">సైడ్ సెన్స్ బార్‌ను మ్యూట్ చేయండి</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"ఆ అప్లికేషన్‌పై తేలికగా ఫోకసింగ్ చేయడానికి లేదా నావిగేట్ చేయడానికి నిర్ధిష్ట అప్లికేషన్‌ల్లో సైడ్ సెన్స్ బార్‌ని దాచిపెట్టాలా అని కూడా మీరు ఎంచుకోవచ్చు.
+
+అప్లికేషన్ ఉపయోగించేటప్పుడు సైడ్ సెన్స్ దాచిపెట్టడానికి, తరువాత స్క్రీన్ మీద జాబితా నుంచి అప్లికేషన్ స్విచ్ ఆఫ్ చేయండి."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">మీరు ఏ సమయంలోనైనా ఈ సెట్టింగ్‌లను సెట్టింగ్‌లు > డిస్‌ప్లే > సైడ్ సెన్స్ > సైడ్ సెన్స్ బార్‌ను ఉపయోగించే యాప్ ఎంచుకోండిలో ఈ సెట్టింగ్‌లను మార్చవచ్చు</string>
+    <string name="ss_strings_mute_title_txt">సైడ్ సెన్స్ మ్యూట్</string>
+    <string name="ss_strings_not_available_landscape_txt">ల్యాండ్. విధా.లో ఈ విధి వినియో., ముం. పోర్ట్రెయిట్ విధానంలో లాంచ్ చేయండి</string>
+    <string name="ss_strings_notification_content_txt">మరింత తెలుసుకోవడానికి ఇక్కడ ట్యాప్ చేయండి</string>
+    <string name="ss_strings_notification_entry_txt">సైడ్ సెన్స్‌ను ఎలా ఉపయోగించాలి</string>
+    <string name="ss_strings_notification_title_txt">మీ పరికరాన్ని ఒకే చేతితో ఉపయోగించండి</string>
+    <string name="ss_strings_onehand_not_available_txt">ఒకే చేతితో నిర్వహించే విధానం ఇప్పుడు అందుబాటులో లేదు</string>
+    <string name="ss_strings_onehand_off_toast_txt">డిస్ప్లేలో దీనిని ఆన్ చేయడం ద్వారా ఒకే చేతితో నిర్వహించే విధానాన్ని ఉపయోగించవచ్చు</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">డీఫాల్ట్</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">నెమ్మది</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">చాలా నెమ్మది</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">రెండుసార్లు-ట్యాప్ వేగాన్ని సర్దుబాటు చేయండి</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">రెండుసార్లు ట్యాప్ వేగం</string>
+    <string name="ss_strings_parameter_slide_default_txt">డీఫాల్ట్</string>
+    <string name="ss_strings_parameter_slide_long_txt">దీర్ఘ</string>
+    <string name="ss_strings_parameter_slide_short_txt">తక్కువ</string>
+    <string name="ss_strings_parameter_slide_summary_txt">పైకి/కిందకి సంజ్ఞ స్లయిడింగ్ పొడవుని సర్దుబాటు చేయండి</string>
+    <string name="ss_strings_parameter_slide_title_txt">పొడవును స్లైడ్ చేయండి</string>
+    <string name="ss_strings_parameter_summary_txt">సైగ ఇన్‌పుట్ వేగాన్ని మరియు స్లైడ్ పొడవుని సర్దుబాటు చేయండి</string>
+    <string name="ss_strings_parameter_title_txt">గ్రాహ్యత</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">పాప్-అప్ విండోల గురించి మరింత</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">మీరు ప్రధాన స్క్రీన్ పై భాగంలో ఒక విండోలో మరొక అప్లికేషన్‌ను ప్రదర్శించవచ్చు మరియు ఉపయోగించవచ్చు</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">పాప్-అప్ విండో</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (ఇన్‌స్టాల్ చేయబడలేదు)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">సైడ్ సెన్స్ మెను నుండి ఎంపిక చేసిన అప్లికేషన్(ల)ను తొలగించాలా?</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">అప్లికేషన్(ల)ను తొలగించు</string>
+    <string name="ss_strings_remove_txt">తొలగించు</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">%s మెను నుండి ఎంపిక చేసిన విడ్గెట్(ల)ను తొలగించాలా?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">విడ్గెట్(ల)ను తొలగించు</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"మీ పరికర వినియోగం ఆధారంగా ఊహించిన అగ్ర 8 అప్లికేషన్‌లు/షార్ట్‌కట్‌లు సైడ్ సెన్స్ మెనులో చూపబడతాయి.
+మీ ప్రాధాన్య అప్లికేషన్‌లు/షార్ట్‌కట్‌లను చూపాలనుకుంటే, మీరు మాన్యువల్‌గా వాటిని దిగువ జాబితాకు జోడించవచ్చు. గరిష్ట ఐటమ్‌ల సంఖ్య 12, కాని సిఫార్సు చేయబడిన విధిని ఉపయోగించి మరిన్ని ఐటమ్‌లను జోడించవచ్చు."</string>
+    <string name="ss_strings_select_app_description_txt">మీ పరికర వినియోగం ఆధారంగా 8 అప్లికేషన్‌ అంచనాలను సైడ్ సెన్స్ మెను స్వయంచాలకంగా ప్రదర్శిస్తుంది. మీరు మీకు నచ్చిన అప్లికేషన్‌లను కూడా ఎంపిక చేసుకోచ్చు. ఎంపిక చేసిన అప్లికేషన్‌ల సంఖ్య 8 కంటే తక్కువగా ఉంటే, మిగతా వాటిని సైడ్ సెన్స్ సూచిస్తుంది.</string>
+    <string name="ss_strings_select_app_txt">చూపాల్సిన అప్లికేషన్‌లను ఎంపిక చేయండి</string>
+    <string name="ss_strings_select_widget_description_txt">మీరు సైడ్ సెన్స్ మెనులో చూపాల్సిన అన్ని విడ్గెట్‌ల క్రమాన్ని చేర్చవచ్చు, తొలగించవచ్చు మరియు మార్చవచ్చు.</string>
+    <string name="ss_strings_select_widget_txt">విడ్గెట్‌లను ఎంపిక చేయండి</string>
+    <string name="ss_strings_settings_off_txt">ఆఫ్ చేయి</string>
+    <string name="ss_strings_settings_on_txt">ఆన్ చేయి</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">సైడ్ సెన్స్ మెనులో చూపడానికి షార్ట్‌కట్‌లను ఎంచుకోండి</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">సిఫార్సు చేయబడింది</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">ఇది సైడ్ సెన్స్ మెనుకి షార్ట్‌కట్. దీన్ని ఉపయోగించడానికి సెట్టింగ్‌లలో సైడ్ సెన్స్ ఎనేబుల్ చేయబడాలి.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">సైడ్ సెన్స్</string>
+    <string name="ss_strings_side_sense_menu_header_txt">సైడ్ సెన్స్</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">చూపిన విధంగా ప్రధాన విండో (పూర్తి స్క్రీన్) కోసం అప్లికేషన్‌లను అనుకూలీకరించండి</string>
+    <string name="ss_strings_side_sense_menu_title_txt">సైడ్ సెన్స్ మెను</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s బహుళ-విండో మోడ్‌తో ఉపయోగించలేరు</string>
+    <string name="ss_strings_side_sense_not_available_txt">ఈ ఫీచర్‌ను ఇప్పుడు ఉపయోగించలేరు</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">లాంచ్ చేయ. అప్లికే. ఎంచు. పెట్టెను ట్యాప్ చే.</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">పాప్-అప్ విండోను లాంచ్ చేయ. అప్లికే. ఎంచుకోండి</string>
+    <string name="ss_strings_side_sense_turned_off_txt">సైడ్ సెన్స్ ఆఫ్ చేయబడింది</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"స్క్రీన్ అంచుపై రెండుసార్లు ట్యాప్ చేయడం లేదా పైకి లేదా కిందికి స్వైప్ చేయడం ద్వారా మెనులు మరియు విధులను యాక్సెస్ చేయండి.
+అప్లికేషన్‌ను ఉపయోగిస్తున్నప్పుడు కూడా, మీరు హోమ్ స్క్రీన్‌కు తిరిగి వెళ్లాల్సిన అవసరం లేకుండా ఒక చేతితో ఈ సంజ్ఞలను వేగంగా మరియు సులభంగా అమలు చేయవచ్చు.
+
+- రెండుసార్లు ట్యాప్ చేయడం: సైడ్ సెన్స్ మెనుని తెరుస్తుంది
+- పైకి స్లైడ్ చేయడం: బహుళ-విండో మెనుని తెరుస్తుంది
+- కిందికి స్లైడ్ చేయడం: మునుపటి స్క్రీన్ (వెనుకకు వెళుతుంది)
+మీరు ప్రతి సంజ్ఞకు కేటాయించబడిన చర్యను అనుకూలీకరించవచ్చు."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"స్క్రీన్ పక్క భాగంలోని బార్‌పై రెండుసార్లు ట్యాప్ చేయడం లేదా పైకి లేదా కిందికి స్వైప్ చేయడం ద్వారా మెనులు మరియు విధులను యాక్సెస్ చేయండి.
+అప్లికేషన్‌ను ఉపయోగిస్తున్నప్పుడు కూడా, మీరు హోమ్ స్క్రీన్‌కు తిరిగి వెళ్లాల్సిన అవసరం లేకుండా ఒక చేతితో ఈ సంజ్ఞలను వేగంగా మరియు సులభంగా అమలు చేయవచ్చు.
+
+- రెండుసార్లు ట్యాప్ చేయడం: సైడ్ సెన్స్ మెనుని తెరుస్తుంది
+- పైకి స్లైడ్ చేయడం: బహుళ-విండో మెనుని తెరుస్తుంది
+- కిందికి స్లైడ్ చేయడం: మునుపటి స్క్రీన్ (వెనుకకు వెళుతుంది)
+మీరు ప్రతి సంజ్ఞకు కేటాయించబడిన చర్యను అనుకూలీకరించవచ్చు.
+
+*బార్‌ను నొక్కి, పట్టుకుని తరలించడం ద్వారా దాని స్థానాన్ని మార్చండి. ఇంకా, మీరు బార్‌ను స్క్రీన్ మధ్యలోకి తరలించినట్లయితే, ఇది సర్కిల్‌లోకి మారుతుంది, దీనిని మీకు ఇష్టమైన స్థానంలో ఉంచవచ్చు. మీరు ఎగువ సంజ్ఞలను ఉపయోగించి సర్కిల్‌తో ఇంటరాక్ట్ కాగలరు, ఇప్పటికీ మీరు కేటాయించిన అవే చర్యలు ఉంటాయి."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">సైడ్ సెన్స్ వినియోగ గైడ్ వీక్షించండి</string>
+    <string name="ss_strings_sidesense_guide_link_txt">సైడ్ సెన్స్ గురించి మరింత సమాచారం</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">స్క్రీన్ అంచుపై రెండుసార్లు ట్యాప్ చేయడం లేదా పైకి లేదా కిందికి స్లైడ్ చేయడం ద్వారా మెనులు మరియు విధులను యాక్సెస్ చేయండి</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">స్క్రీన్ పక్క భాగంలోని బార్‌పై రెండుసార్లు ట్యాప్ చేయడం లేదా పైకి లేదా కిందికి స్వైప్ చేయడం ద్వారా మెనులు మరియు విధులను యాక్సెస్ చేయండి</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">సిఫార్సు చేయబడిన అప్లికేషన్‌లు మీ వినియోగ చరిత్ర ఆధారంగా చూపబడతాయి, దీని వలన మీరు అప్లికేషన్‌ను వేగంగా లాంచ్ చేయగలరు. మీరు నోటిఫికేషన్‌లు మరియు ఒకే చేతితో నిర్వహించే విధానం వంటి ఓపెన్ ఫీచర్‌లను కూడా ప్రదర్శించవచ్చు.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"సిఫార్సు చేయబడిన అప్లికేషన్‌లు మీ వినియోగ చరిత్ర ఆధారంగా చూపబడతాయి, దీని వలన మీరు అప్లికేషన్‌ను వేగంగా లాంచ్ చేయగలరు.
+పూర్తి స్క్రీన్ అప్లికేషన్‌లను లాంచ్ చేయడానికి అదనంగా, మీరు మరొక అప్లికేషన్ ఎగువన ఉన్న చిన్న పాప్-అప్ విండోలో వేరొక అప్లికేషన్‌ను కూడా లాంచ్ చేయగలరు."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">సైడ్ సెన్స్ సెట్టింగ్‌లను మార్చండి</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">మీరు ఒక్క చర్యతో ఏ సమయంలోనైనా మెనులు మరియు అనువైన విధులను యాక్సెస్‌ చేయవచ్చు</string>
+    <string name="ss_strings_subheader_custom_menus_txt">మెను అనుకూలీకరణ</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">విండో మేనేజర్ (మెనూలు)</string>
+    <string name="ss_strings_subheader_txt">సంజ్ఞలు</string>
+    <string name="ss_strings_toucharea_height_max_txt">దీర్ఘ</string>
+    <string name="ss_strings_toucharea_height_min_txt">తక్కువ</string>
+    <string name="ss_strings_toucharea_height_txt">పొడవు</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">స్లయిడర్‌లను రీసెట్ చేయి</string>
+    <string name="ss_strings_toucharea_summary_both_txt">రెండు వైపులా</string>
+    <string name="ss_strings_toucharea_summary_left_txt">ఎడమవైపున</string>
+    <string name="ss_strings_toucharea_summary_right_txt">కుడివైపున</string>
+    <string name="ss_strings_toucharea_title_txt">ఎనేబుల్ చేసిన సైడ్</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">గరిష్ట</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">కనిష్ట</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">సైడ్ సెన్స్ టచ్ స్థానాన్ని సూచించబడే గైడ్ పారదర్శకతను సర్దుబాటు చేయండి</string>
+    <string name="ss_strings_toucharea_transparency_txt">పారదర్శకత</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">గరిష్ట</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">కనిష్ట</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">స్థానం</string>
+    <string name="ss_strings_transform_popup_title_txt">పాప్-అప్ విండో</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">కొంచెం నెమ్మదిగా రెండుసార్లు ట్యాప్ చేయండి</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">కొంచెం వేగంగా రెండుసార్లు ట్యాప్ చేయండి</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">ఒకే చోట రెండుసార్లు ట్యాప్ చేయండి</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">రెండుసార్లు ట్యాప్ చేయడం ప్రయత్నించండి</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"తదుపరి పేజీలో మీరు రెండుసార్లు ట్యాప్ చేయడం అభ్యసించవచ్చు.
+మీరు స్క్రీన్ అంచుపై రెండుసార్లు ట్యాప్ చేసి, ఏదైనా స్క్రీన్ నుండి సైడ్ సెన్స్ మెను తెరవవచ్చు, హోమ్ స్క్రీన్ తిరిగి వెళ్లకుండా అప్లి.లో మారటానికి మిమ్మల్ని అనుమతిస్తుంది మరియు మరెన్నో."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">రెండుసార్లు టాప్ చేయండి</string>
+    <string name="ss_strings_tutorial_finish_button_txt">ట్యుటోరియల్‌‌ నుండి నిష్క్రమించు</string>
+    <string name="ss_strings_tutorial_finish_text_txt">మీరు సెట్టింగ్‌లలో రెండుసార్లు ట్యాప్ వేగాన్ని మరియు స్లయిడ్ పొడవును కూడా మార్చవచ్చు.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">మీరు అన్ని పాఠాలను పూర్తి చేసారు</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"మీరు స్క్రీన్ అంచుపై రెండుసార్లు ట్యాప్ చేయడం లేదా మీ వేలిని ఎడమకు లేదా కుడికి స్లయిడ్ చేయడం ద్వారా సైడ్ సెన్స్‌‌ను అభ్యసించవచ్చు.
+గమనిక: ఇది ఒక ట్యుటోరియల్‌ మరియు సైడ్ సెన్స్ మెను అలాగే ఇతర ఫీచర్లు సక్రియంగా ఉండవు."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">సైడ్ సెన్స్‌ను ఉపయోగించి ప్రయత్నించండి</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">పాఠం ముగిసింది</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">స్క్రీన్ అంచును టచ్ చేయండి, పరికరం అంచును కాదు.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">పరికరం అంచు దగ్గర టచ్ చేయండి</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">మళ్లీ ప్రయత్నించడానికి, ఈ స్క్రీన్‌ను మూసివేసి ఆపై మళ్లీ తెరవండి.</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">విజయవంతం అయ్యింది!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">తదుపరి పాఠం</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"సైడ్ సెన్స్ మీ టచ్‌ను ఎక్కడ గుర్తించిందో మీరు చూస్తారు.
+స్క్రీన్ అంచును ఉపయోగించండి."</string>
+    <string name="ss_strings_tutorial_next_txt">తదుపరి</string>
+    <string name="ss_strings_tutorial_previous_txt">మునుపటి</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">దయచేసి ఈ పాఠంలో రెండుసార్లు ట్యాప్ చేయడం అభ్యసించండి</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">దయచేసి ఈ పాఠంలో కిందకి స్లయిడ్ చేయండి అభ్యసించండి</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">దయచేసి ఈ పాఠంలో పైకి స్లయిడ్ చేయడం అభ్యసించండి</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">కిందకి స్లయిడ్ చేయడం ప్రయత్నించండి</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"చివరిగా, కిందకి స్లయిడ్ చేయడం ప్రయత్నించండి.
+ఇలా చేయడం ద్వారా, మీ వేలు వెనుకకు బటన్‌ను చేరకున్నప్పటికీ మీరు సైడ్ సెన్స్‌ను ఉపయోగించి మునుపటి స్క్రీన్‌కు సులభంగా తిరిగి వెళ్లవచ్చు."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">కిందకి స్లయిడ్ చేయి</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">మీ వేలిని మరింత వేగంగా స్లయిడ్ చేయండి</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">మీ వేలిని మరింత నెమ్మదిగా స్లయిడ్ చేయండి</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">పైకి స్లయిడ్ చేయడం ప్రయత్నించండి</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"తదుపరి పేజీలో మీరు స్లయిడ్ పైకి చేయడం అభ్యసించవచ్చు.
+ఈ చర్య బహుళ-విండో మెనును ప్రదర్శిస్తుంది,సైడ్ సెన్స్‌ను ఉపయోగించి ఏదైనా స్క్రీన్ నుండి తెరవవచ్చు."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">పైకి స్లయిడ్ చేయి</string>
+    <string name="ss_strings_tutorial_start_txt">సైడ్ సెన్స్ ట్యుటోరి. ప్రయత్నిం.</string>
+    <string name="ss_strings_tutorial_try_now_txt">ఇప్పుడే ప్రయత్నించండి</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">గేమ్ మెరుగుదల మెను నుండి పాప్-అప్ విండోను లాంచ్ చేయడం ద్వారా గేమ్ ఆడుతున్నప్పుడు స్నేహితులతో మీరు చాట్ చేయవచ్చు లేదా సోషల్ మీడియాను తనిఖీ చేయవచ్చు. గేమ్ మెరుగుదలకు ప్రత్యేకమైన ఫీచర్‌లు అందుబాటులో ఉంటాయి.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">గేమ్ మెరుగుదల నుండి లాంచ్ చేయండి</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">మీరు స్క్రీన్ అంచుపై పైకి స్లైడ్ చేసినప్పుడు ప్రదర్శించబడే బహుళ-విండో మెనులో, మీరు కేవలం రెండు ట్యాప్‌లతో స్క్రీన్‌ని విభజించులో రెండు అప్లికేషన్‌లను వేగంగా లాంచ్ చేయవచ్చు.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">మీరు సైడ్ సెన్స్ బార్‌పై పైకి స్లైడ్ చేసినప్పుడు ప్రదర్శించబడే బహుళ-విండో మెనులో, మీరు కేవలం రెండు ట్యాప్‌లతో స్క్రీన్‌ని విభజించులో రెండు అప్లికేషన్‌లను వేగంగా లాంచ్ చేయవచ్చు.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">బహుళ-విండో మెను నుండి స్క్రీన్‌ని విభజించును యాక్టివేట్ చేయండి</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"మీరు సిఫార్సు చేయబడిన అప్లికేషన్ కార్డ్‌ల నుండి ఎగువ మరియు దిగువ విండోల కోసం వేగంగా అప్లికేషన్‌లను ఎంచుకోవచ్చు. చూపబడిన అప్లికేషన్‌లు మీ వినియోగ చరిత్ర ఆధారంగా సిఫార్సు చేయబడ్డాయి.
+
+బహుళ-విండో స్విచ్‌ను ప్రదర్శించడానికి కింది పద్ధతులను ఉపయోగించండి
+- ఇటీవలి అప్లికేషన్‌ల స్క్రీన్ దిగువన బహుళ-విండో స్విచ్ ఐకాన్‌ను ట్యాప్ చేయండి
+- స్క్రీన్‌ని విభజించు ఎంపికలో ఎగువ మరియు దిగువ విండోల మధ్య అంచుపై మీరు ట్యాప్ చేసిన తర్వాత కనిపించే బహుళ-విండో స్విచ్ ఐకాన్‌పై ట్యాప్ చేయండి"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">బహుళ-విండో స్విచ్ నుండి స్క్రీన్‌ని విభజించును యాక్టివేట్ చేయండి</string>
+    <string name="ss_strings_via_recents_guide_description_txt">మీరు పరిమాణాన్ని సర్దుబాటు చేయగల పాప్-అప్ విండోలో లాంచ్ చేయడానికి ఇటీవలి అప్లికేషన్‌ల స్క్రీన్‌లో ఒక అప్లికేషన్‌ను పేర్కొనవచ్చు.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">ఇటీవలి అప్లికేషన్‌ల స్క్రీన్ నుండి లాంచ్ చేయండి</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">మీరు సైడ్ సెన్స్ మెను నుండి పరిమాణాన్ని సర్దుబాటు చేయగల పాప్-అప్ విండోలో అప్లికేషన్‌ను లాంచ్ చేయవచ్చు.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">సైడ్ సెన్స్ మెను నుండి లాంచ్ చేయండి</string>
+    <string name="ss_strings_welcome_button_txt">ప్రారంభించు</string>
+    <string name="ss_strings_welcome_introduction_txt">స్క్రీన్ సైడ్‌ భాగంలో సెన్సార్‌ రెండుసార్లు ట్యాప్ చేసి ప్రయత్నించండి</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"మీరు ఒకేసారి రెండు అప్లికేషన్‌లను చూడటానికి స్క్రీన్‌ను విభజించవచ్చు. ఎగువ మరియు దిగువ ప్రదర్శించడానికి అప్లికేషన్‌ను ఎంచుకోండి.
+మీరు స్క్రీన్ అంచులోని సైడ్ సెన్స్ ఉపయోగించి బహుళ-విండో కోసం మెను కూడా తెరవవచ్చు."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"మీరు స్క్రీన్‌ను విభజించి, రెండు అప్లికేషన్‌లను ఒకేసారి వీక్షించవచ్చు. ఎగువన మరియు దిగువన ప్రదర్శించబడే అప్లికేషన్‌లను ఎంచుకోండి.
+బహుళ-విండో మెనును తెరవటానికి స్క్రీన్ అంచుపై మీ వేలిని పైకి స్లయిడ్ చేయండి."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">బహుళ-విండో</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 బహుళ-విండో</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"స్క్రీన్ సైడ్‌ భాగంలో ఉన్న సెన్సార్‌లు మీ పరికరాన్ని ఒకే చేతితో ఉపయోగించడాన్ని సులభతరం చేస్తాయి.
+అనేక విధా. పని చేస్తుంది, సైడ్ సెన్స్ మెను వీక్షిం. రెండుసార్లు ట్యా. చే., మును. స్క్రీన్‌. తిరిగి వెళ్ల. కిందకి స్లయిడ్ చే., బ.-విండో మెను వీక్షిం. పైకి స్లయిడ్ చే."</string>
+    <string name="ss_strings_welcome_summary_txt">"మీ పరికర వినియోగం ఆధారంగా అంచనా వేసిన అప్లికేషన్‌లను చూపడానికి స్క్రీన్ సైడ్ భాగంలో సెన్సార్‌‌ను రెండుసార్లు ట్యాప్ చేయండి.
+
+మునుపటి స్క్రీన్‌కి తిరిగి వెళ్లడానికి మీ వేలిని పైకి లేదా కిందికి స్లయిడ్ చేయండి."</string>
+    <string name="ss_strings_welcome_title_txt">సైడ్ సెన్స్</string>
+    <string name="ss_strings_window_manager_launcher_txt">విండో మేనేజర్</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">ఆఫ్ చేయండి</string>
+    <string name="v7_preference_on">ఆన్ చేయండి</string>
+</resources>

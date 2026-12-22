@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">Orientohu për në shtëpi</string>
+    <string name="abc_action_bar_up_description">Ngjitu lart</string>
+    <string name="abc_action_menu_overflow_description">Opsione të tjera</string>
+    <string name="abc_action_mode_done">U krye</string>
+    <string name="abc_activity_chooser_view_see_all">Shfaq çdo gjë</string>
+    <string name="abc_activitychooserview_choose_application">Zgjidh një aplikacion</string>
+    <string name="abc_capital_off">JOAKTIV</string>
+    <string name="abc_capital_on">AKTIV</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Funksioni+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">hapësirë</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menyja+</string>
+    <string name="abc_search_hint">Kërko…</string>
+    <string name="abc_searchview_description_clear">Pastro pyetjen</string>
+    <string name="abc_searchview_description_query">Kërko pyetjen</string>
+    <string name="abc_searchview_description_search">Kërko</string>
+    <string name="abc_searchview_description_submit">Dërgo pyetjen</string>
+    <string name="abc_searchview_description_voice">Kërkim me zë</string>
+    <string name="abc_shareactionprovider_share_with">Ndaje me</string>
+    <string name="abc_shareactionprovider_share_with_application">Ndaje me %s</string>
+    <string name="abc_toolbar_collapse_description">Palos</string>
+    <string name="accessibility_work_profile_app_description">%s për punën</string>
+    <string name="bottomsheet_action_collapse">Palos</string>
+    <string name="bottomsheet_action_collapse_description">Palos fletën e poshtme</string>
+    <string name="bottomsheet_action_expand">Zgjero</string>
+    <string name="bottomsheet_action_expand_description">Zgjero fletën e poshtme</string>
+    <string name="bottomsheet_action_expand_halfway">Zgjeroje deri në gjysmë</string>
+    <string name="bottomsheet_action_half_expand_description">Zgjero në gjysmë fletën e poshtme</string>
+    <string name="bottomsheet_drag_handle_content_description">Doreza e zvarritjes</string>
+    <string name="bottomsheet_state_collapsed">Palosur</string>
+    <string name="bottomsheet_state_expanded">Zgjeruar</string>
+    <string name="bottomsheet_state_half_expanded">Zgjeruar në gjysmë</string>
+    <string name="call_notification_answer_action">Përgjigju</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Refuzo</string>
+    <string name="call_notification_hang_up_action">Mbyll</string>
+    <string name="call_notification_incoming_text">Telefonatë hyrëse</string>
+    <string name="call_notification_ongoing_text">Telefonatë në vazhdim</string>
+    <string name="call_notification_screening_text">Po filtron një telefonatë hyrëse</string>
+    <string name="character_counter_content_description">Karakteret e futura: %1$d nga %2$d</string>
+    <string name="character_counter_overflowed_content_description">Kufiri i karaktereve është kaluar: %1$d nga %2$d</string>
+    <string name="clear_text_end_icon_content_description">Pastro tekstin</string>
+    <string name="copy">Kopjo</string>
+    <string name="error_a11y_label">Gabim: E pavlefshme</string>
+    <string name="error_icon_content_description">Gabim</string>
+    <string name="expand_button_title">Të përparuara</string>
+    <string name="exposed_dropdown_menu_content_description">Shfaq menynë me lëshim poshtë</string>
+    <string name="icon_content_description">Ikona e dialogut</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="m3_loading_indicator_content_description">Po ngarkohet</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Menyja e tejkalimit</string>
+    <string name="material_clock_toggle_content_description">Zgjidh paradite ose pasdite</string>
+    <string name="material_hour_24h_suffix">%1$s orë</string>
+    <string name="material_hour_selection">Zgjidh orën</string>
+    <string name="material_hour_suffix">%1$s fiks</string>
+    <string name="material_minute_selection">Përzgjidh minutat</string>
+    <string name="material_minute_suffix">%1$s minuta</string>
+    <string name="material_slider_range_end">Fundi i diapazonit</string>
+    <string name="material_slider_range_start">Fillimi i diapazonit</string>
+    <string name="material_slider_value">Vlera</string>
+    <string name="material_timepicker_am">PD</string>
+    <string name="material_timepicker_clock_mode_description">Kalo te modaliteti i orës për hyrjen e kohës.</string>
+    <string name="material_timepicker_hour">Ora</string>
+    <string name="material_timepicker_minute">Minuta</string>
+    <string name="material_timepicker_pm">PD</string>
+    <string name="material_timepicker_select_time">Zgjidh orën</string>
+    <string name="material_timepicker_text_input_mode_description">Kalo te modaliteti i hyrjes së tekstit për hyrjen e kohës.</string>
+    <string name="mtrl_badge_numberless_content_description">Njoftim i ri</string>
+    <string name="mtrl_checkbox_state_description_checked">E zgjedhur</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Pjesërisht e zgjedhur</string>
+    <string name="mtrl_checkbox_state_description_unchecked">E pazgjedhur</string>
+    <string name="mtrl_chip_close_icon_content_description">Hiq %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Më shumë se %1$d njoftime të reja</string>
+    <string name="mtrl_picker_a11y_next_month">Ndrysho te muaji i ardhshëm</string>
+    <string name="mtrl_picker_a11y_prev_month">Ndrysho te muaji i kaluar</string>
+    <string name="mtrl_picker_announce_current_range_selection">Zgjedhja e datës së fillimit: %1$s - Zgjedhja e datës së përfundimit: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Zgjedhja aktuale: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">asnjë</string>
+    <string name="mtrl_picker_cancel">Anulo</string>
+    <string name="mtrl_picker_confirm">Në rregull</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Zgjidh datën</string>
+    <string name="mtrl_picker_date_header_unselected">Data e zgjedhur</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Data e mbarimit: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format i pavlefshëm.</string>
+    <string name="mtrl_picker_invalid_format_example">Shembull: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Përdor: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Gamë e pavlefshme.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigo te viti aktual %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigo te viti %1$d</string>
+    <string name="mtrl_picker_out_of_range">Jashtë gamës: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Calendar view</string>
+    <string name="mtrl_picker_pane_title_year_view">Year view</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Data e fillimit – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Data e përfundimit</string>
+    <string name="mtrl_picker_range_header_selected">%1$s - %2$s</string>
+    <string name="mtrl_picker_range_header_title">Zgjidh gamën</string>
+    <string name="mtrl_picker_range_header_unselected">Data e fillimit - Data e përfundimit</string>
+    <string name="mtrl_picker_save">Ruaj</string>
+    <string name="mtrl_picker_start_date_description">Data e fillimit: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Data</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Data e përfundimit</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Data e fillimit</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">v</string>
+    <string name="mtrl_picker_today_description">Sot %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Kalo te modaliteti i \"Hyrjes së kalendarit\"</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Kalo te pamja e kalendarit</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Kalo te modaliteti i \"Hyrjes së tekstit\"</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Kalo te pamja e vitit</string>
+    <string name="mtrl_timepicker_cancel">Anulo</string>
+    <string name="mtrl_timepicker_confirm">Në rregull</string>
+    <string name="not_set">Nuk është caktuar</string>
+    <string name="password_toggle_content_description">Shfaq fjalëkalimin</string>
+    <string name="preference_copied">\"%1$s\" u kopjua në kujtesën e fragmenteve</string>
+    <string name="search_menu_title">Kërko</string>
+    <string name="searchview_clear_text_content_description">Pastro tekstin</string>
+    <string name="searchview_navigation_content_description">Pas</string>
+    <string name="settingslib_dismiss_button_content_description">Hiq</string>
+    <string name="settingslib_expressive_expanded_state_collapsed">u palos</string>
+    <string name="settingslib_expressive_expanded_state_expanded">u zgjerua plotësisht</string>
+    <string name="settingslib_expressive_text_collapse">Palos</string>
+    <string name="settingslib_expressive_text_expand">Zgjero</string>
+    <string name="settingslib_spinner_item_not_selected">nuk është zgjedhur</string>
+    <string name="settingslib_spinner_item_selected">zgjedhur</string>
+    <string name="side_sheet_accessibility_pane_title">Fleta anësore</string>
+    <string name="ss_sl_strings_back_operation_summary_txt">"Rrëshqitni gishtin për t'u kthyer tek ekrani i mëparshëm"</string>
+    <string name="ss_sl_strings_configure_toucharea_summary_txt">Këtu mund të sintonizoni me saktësi pozicionin, madhësinë dhe tejdukshmërinë e shiritit. Mund ta lëvizni gjithashtu shiritin drejtpërdrejt duke e shtypur dhe duke e mbajtur.</string>
+    <string name="ss_sl_strings_configure_toucharea_title_txt">Konf. shiritin Sensori anësor</string>
+    <string name="ss_sl_strings_guidance_gesture_assign_txt">"Shikoni menytë ose funksionet duke përdorur Shiritin e sensorit anësor. Si paracaktim, trokitja e lehtë dy herë do të shfaqë menynë e Sensorit anësor, rrëshqitja lart do të shfaqë Menynë me shumë dritare dhe rrëshqitja poshtë do t'ju kthejë tek ekrani i mëparshëm. 
+Duke e prekur dhe mbajtur shiritin dhe duke e zvarritur më pas, mund ta zhvendosni atë lart dhe poshtë ose ku të dëshironi në ekran."</string>
+    <string name="ss_sl_strings_guidance_plus_popup_txt">"Qasuni me lehtësi te funksionet e dobishme duke kryer gjestet më poshtë në shiritin e Sensorit anësor në skajin e ekranit.
+- Trokitni dy herë: Hapni menynë e Sensorit anësor
+- Rrëshqitni lart: Hap menynë Me shumë dritare
+- Rrëshqitni poshtë: Ekrani i mëparshëm (kthehuni pas)
+
+Menyja e Sensorit anësor ju lejon të hapni shpejt aplikacionet, si dhe të shfaqni një aplikacion tjetër në një dritare kërcyese mbi ekranin kryesor.
+Mund të ndani ekranin dhe të shfaqni dy aplikacione njëherësh me vetëm një ose dy trokitje nga Menyja me shumë dritare."</string>
+    <string name="ss_sl_strings_guidance_txt">"Shiriti i Sensorit anësor në anë të ekranit e bën të lehtë ta përdorni pajisjen me një dorë. Trokitni lehtë dy herë për të shfaqur aplikacionet e parashikuara bazuar në përdorimin e pajisjes suaj.
+
+Rrëshqitni gishtin mbi shiritin e Sensorit anësor për t'u kthyer tek ekrani i mëparshëm."</string>
+    <string name="ss_sl_strings_hide_toucharea_summary_txt">Fshihni shiritin dhe çaktivizoni Sensorin anësor për të parandaluar veprimet e papritura kur ndërveproni me ekranin me prekje</string>
+    <string name="ss_sl_strings_hide_toucharea_title_txt">Çaktiv. përkohësisht Sensorin anësor</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_not_21_9_txt">"[Gjestet]
+Mund të caktoni veprime për secilin nga tre gjestet e Sensorit anësor (trokitni lehtë dy herë, rrëshqitni lart dhe rrëshqitni poshtë). Për ta ndryshuar këtë, shkoni tek ekrani i cilësimeve.
+
+[Me shumë dritare]
+Kjo meny e re ju lejon të përzgjidhni dy aplikacione që të shfaqen në ekranin e ndarë. Këtë tipar mund ta caktoni te një gjest i Sensorit anësor ose të shtoni një shkurtore për të në Ekranin bazë."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_body_txt">"[Gjestet]
+Mund të caktoni veprime për secilin nga tre gjestet e Sensorit anësor (trokitni lehtë dy herë, rrëshqitni lart dhe rrëshqitni poshtë). Për ta ndryshuar këtë, shkoni tek ekrani i cilësimeve.
+
+[21:9 me shumë dritare]
+Kjo meny e re ju lejon të përzgjidhni dy aplikacione që të shfaqen në ekranin e ndarë. Këtë tipar mund ta caktoni te një gjest i Sensorit anësor ose të shtoni një shkurtore për të në Ekranin bazë."</string>
+    <string name="ss_sl_strings_introduce_feature_dialog_title_txt">Tiparet e reja të Sensorit anësor</string>
+    <string name="ss_sl_strings_notification_content_mr_txt">Trokitni lehtë këtu për të shikuar detajet</string>
+    <string name="ss_sl_strings_notification_title_mr_txt">Janë shtuar tipare të reja</string>
+    <string name="ss_sl_strings_parameter_title_txt">Ndjeshmëria ndaj gjesteve</string>
+    <string name="ss_sl_strings_toucharea_height_max_txt">E gjatë</string>
+    <string name="ss_sl_strings_toucharea_height_min_txt">E shkurtër</string>
+    <string name="ss_sl_strings_toucharea_height_txt">Gjatësia</string>
+    <string name="ss_sl_strings_toucharea_reset_settings_txt">Ricilësoni rrëshqitësit</string>
+    <string name="ss_sl_strings_toucharea_title_txt">Shfaqni shiritin e Sensorit anësor</string>
+    <string name="ss_sl_strings_toucharea_transparency_max_txt">E lartë</string>
+    <string name="ss_sl_strings_toucharea_transparency_min_txt">E ulët</string>
+    <string name="ss_sl_strings_toucharea_transparency_txt">Tejdukshmëria</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_max_txt">I lartë</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_min_txt">I ulët</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_summary_txt">Mund ta rregulloni po ashtu treguesin e pozicionit të prekjes duke e prekur dhe mbajtur dhe duke e zvarritur më pas lart dhe poshtë, ose duke e zhvendosur ku të dëshironi në ekran.</string>
+    <string name="ss_sl_strings_toucharea_vertical_pos_txt">Pozicioni</string>
+    <string name="ss_sl_strings_toucharea_width_max_txt">I gjerë</string>
+    <string name="ss_sl_strings_toucharea_width_min_txt">E ngushtë</string>
+    <string name="ss_sl_strings_toucharea_width_txt">Gjerësia</string>
+    <string name="ss_sl_strings_welcome_introduction_txt">Provoni të trokitni lehtë dy herë te ky shirit</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_osv_txt">"Mund të shfaqni dy aplikacione në të njëjtën kohë duke e ndarë ekranin. Zgjidhni apl. që do të shfaqen në gjysmën sipër dhe poshtë të ekranit.
+Mund të hapni një meny për regjimin Me shumë dritare me anë të shiritit të Sensorit anësor në anë të ekranit."</string>
+    <string name="ss_sl_strings_welcome_multi_window_summary_txt">"Mund të shfaqni dy aplikacione në të njëjtën kohë duke e ndarë ekranin. Zgjidhni apl. që dëshironi të shfaqen në gjysmën sipër e poshtë të ekranit. 
+Rrëshqitni gishtin lart nga shiriti i Sensorit anësor për të hapur menynë e regjimit Me shumë dritare."</string>
+    <string name="ss_sl_strings_welcome_summary_gesture_assign_txt">"Mund të qaseni me lehtësi te funksionet e dobishme duke trokitur dy herë ose duke rrëshqitur lart/poshtë në shiritin e Sensorit anësor në skajin e ekranit.
+
+Menyja e Sensorit anësor e cila hapet kur trokitni dy herë te shiriti përmban një listë të ikonave të aplikacioneve të rekomanduara në mënyrë që të mund t'i hapni shpejt aplikacionet."</string>
+    <string name="ss_sl_strings_welcome_summary_txt">"Trokitni dy herë te shiriti i Sensorit anësor në anë të ekranit për apl. e parashikuara bazuar te përd. i pajisjes.
+
+Rrëshqitni gishtin mbi shiritin e Sensorit anësor për t'u kthyer tek ekrani i mëparshëm."</string>
+    <string name="ss_strings_accessibility_multi_window_lower_box_txt">Pjesa e poshtme e regjimit Me shumë dritare. Tani mund të përzgjidhni një aplikacion që të shfaqet në pjesën e poshtme të regjimit Me shumë dritare.</string>
+    <string name="ss_strings_accessibility_multi_window_upper_box_txt">Pjesa e sipërme e regjimit Me shumë dritare. Tani mund të përzgjidhni një aplikacion që të shfaqet në pjesën e sipërme të regjimit Me shumë dritare.</string>
+    <string name="ss_strings_active_side_subheader_txt">Ana aktive</string>
+    <string name="ss_strings_add_app_and_shortcut_txt">Zgjidhni apl./shkurtoren</string>
+    <string name="ss_strings_add_app_txt">Shtoni një aplikacion</string>
+    <string name="ss_strings_add_widget_txt">Shtoni një widget</string>
+    <string name="ss_strings_already_launched_toast">Aplikacioni është hapur tashmë</string>
+    <string name="ss_strings_app_and_shortcut_not_available_dialog_body_txt">"Nuk ka asnjë aplikacion/shkurtore të caktuar për këtë gjest.
+
+Zgjidhni një aplikacion/shkurtore për të caktuar këtë gjest në ekranin tjetër."</string>
+    <string name="ss_strings_app_and_shortcut_not_available_toast_txt">Aplikacioni/shkurtorja nuk është i disponueshëm</string>
+    <string name="ss_strings_app_name_txt">Sensori anësor</string>
+    <string name="ss_strings_app_not_available_txt">Ky aplikacion nuk është i disponueshëm</string>
+    <string name="ss_strings_assist_entry_txt">Trokitni për të përfituar sa më shumë nga Xperia</string>
+    <string name="ss_strings_automatic_toucharea_title_txt">Automatik</string>
+    <string name="ss_strings_back_operation_summary_txt">"Rrëshqitni gishtin përgjatë sensorit në anë të ekranit për t'u kthyer te paneli i mëparshëm"</string>
+    <string name="ss_strings_back_operation_title_txt">Kthehu prapa</string>
+    <string name="ss_strings_button_activate_txt">Aktivizo</string>
+    <string name="ss_strings_configure_toucharea_description_txt">Sensori anësor zbulon automatikisht pozicionet që preken nga përdoruesi</string>
+    <string name="ss_strings_configure_toucharea_summary_txt">Caktoni një pozicion ku funksionon Sensori anësor dhe se si zbulohet prekja</string>
+    <string name="ss_strings_configure_toucharea_title_txt">Konfiguroni pozicionin e prekjes</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_body_txt">"Dëshironi që ta çaktivizoni Sensorin anësor?
+
+Mund ta aktivizoni përsëri te cilësimet më vonë."</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_button_turn_off_txt">Çaktivizo</string>
+    <string name="ss_strings_decline_side_sense_oobe_dialog_title_txt">Sensori anësor ka zbuluar trokitje të dyfishta të përsër.</string>
+    <string name="ss_strings_dialog_sidesense_autodisabled_txt">"Sensori anësor është aktualisht i padisponueshëm.
+Aktivizo këtë cilësim për të përdorur Sensorin anësor sërish."</string>
+    <string name="ss_strings_dialog_sidesense_autoenabled_txt">Tani mund ta përdorësh Sensorin anësor</string>
+    <string name="ss_strings_dialog_sidesense_deactivated_txt">Për të përdorur këtë funksion, aktivizo \"Sensorin anësor\" > \"Shfaqni mbi aplikacionet e tjera\" në ekranin tjetër.</string>
+    <string name="ss_strings_enable_show_sidebar_summary_txt">Edhe kur shiriti është i fshehur, mund të shfaqni menynë nga shkurtoret, si p.sh. Menaxheri i dritareve në ekranin bazë.</string>
+    <string name="ss_strings_enable_show_sidebar_title_txt">Përdorni shiritin e Sensorit anësor</string>
+    <string name="ss_strings_enabled_app_summary_txt">Mund të zgjidhni nëse do të shfaqni ose fshihni shiritin e Sensorit anësor për çdo aplikacion</string>
+    <string name="ss_strings_enabled_app_title_txt">Zgjidhni apl. që përdorin Sensorin anësor</string>
+    <string name="ss_strings_error_toast_cannot_open_multi_window_from_popup_window_txt">Mbyllni dritaren kërcyese dhe provoni përsëri</string>
+    <string name="ss_strings_fixed_toucharea_subheader_txt">Pozicioni i prekjes</string>
+    <string name="ss_strings_fixed_toucharea_title_txt">Manual</string>
+    <string name="ss_strings_gesture_app_and_shortcut_no_assign_txt">Asnjë i zgjedhur</string>
+    <string name="ss_strings_gesture_app_and_shortcut_txt">Hapni aplikacionin/shkurtoren</string>
+    <string name="ss_strings_gesture_category_general_txt">Të përgjithshme</string>
+    <string name="ss_strings_gesture_category_menu_txt">Menyja</string>
+    <string name="ss_strings_gesture_category_other_txt">Të tjera</string>
+    <string name="ss_strings_gesture_category_shortcut_txt">Shkurtore</string>
+    <string name="ss_strings_gesture_double_tap_txt">Trokas lehtë dy herë</string>
+    <string name="ss_strings_gesture_dualdrive_txt">Hapni Çelësin për shumë dritare</string>
+    <string name="ss_strings_gesture_home_txt">Shkoni tek ekrani bazë</string>
+    <string name="ss_strings_gesture_last_used_app_txt">Hapni aplikacionin e fundit të përdorur</string>
+    <string name="ss_strings_gesture_multi_window_menu_txt">Hapni menynë me shumë dritare</string>
+    <string name="ss_strings_gesture_navigate_back_txt">Kthehuni tek ekrani i mëparshëm</string>
+    <string name="ss_strings_gesture_none_txt">Mos bëni asgjë</string>
+    <string name="ss_strings_gesture_notification_panel_txt">Hapni panelin e njoftimeve</string>
+    <string name="ss_strings_gesture_onehanded_mode_txt">Aktivizoni regjimin me një dorë</string>
+    <string name="ss_strings_gesture_recent_apps_txt">Hapni aplikacionet e përdorura së fundi</string>
+    <string name="ss_strings_gesture_screenshot_txt">Nxirrni pamjen e çastit</string>
+    <string name="ss_strings_gesture_side_sense_menu_txt">Hapni menynë e Sensorit anësor</string>
+    <string name="ss_strings_gesture_slide_down_txt">Rrëshqitni poshtë</string>
+    <string name="ss_strings_gesture_slide_up_txt">Rrëshqitni lart</string>
+    <string name="ss_strings_gesture_summary_txt">Personalizoni funksione të dobishme që mund të aktivizohen me gjeste. Për shembull, mund të nxirrni pamje ekrani ose të hapni aplikacione me një veprim të vetëm.</string>
+    <string name="ss_strings_gesture_title_txt">Caktimet e funksionit të gjesteve</string>
+    <string name="ss_strings_guidance_entry_txt">Trokitni për më​ shumë për Sensorin anësor</string>
+    <string name="ss_strings_guidance_gesture_assign_txt">Sensorët në anë të ekranit e bëjnë të lehtë ta përdorni pajisjen me një dorë. Si paracaktim, trokitja e lehtë dy herë shfaq aplikacionet e parashikuara në bazë të përdorimit të pajisjes suaj, rrëshqitja lart ju kalon te regjimi Me shumë dritare dhe rrëshqitja poshtë ju kthen tek ekrani i mëparshëm.</string>
+    <string name="ss_strings_guidance_txt">"Sensorët në anë të ekranit e bëjnë të lehtë ta përdorni pajisjen me një dorë. Trokitni lehtë dy herë për të shfaqur aplikacionet e parashikuara bazuar në përdorimin e pajisjes suaj.
+
+Rrëshqitni gishtin lart ose poshtë për t'u kthyer tek ekrani i mëparshëm."</string>
+    <string name="ss_strings_guide_route23_dialog_body_txt">Mund ta vizitosh përsëri këtë udhëzues në çdo kohë nga Cilësimet > Operacioni &amp; Pamja > Udhëzuesit për shumë detyra</string>
+    <string name="ss_strings_guide_route_dialog_body_txt">Mund ta vizitoni përsëri këtë udhëzues në çdo kohë nga Cilësimet > Paraqitja > Udhëzuesit e përdorimit për kryerjen e shumë detyrave</string>
+    <string name="ss_strings_guide_summary_in_appearaces_nopopup_txt">Shikoni shpjegimet për funksionet e ekranit e ndarë dhe Sensorit anësor</string>
+    <string name="ss_strings_guide_summary_in_appearaces_txt">Shikoni shpjegimet për funksionet e ekranit e ndarë, dritares kërcyese dhe Sensorit anësor</string>
+    <string name="ss_strings_guide_title_in_appearaces_txt">Udhëzuesit për shumë detyra</string>
+    <string name="ss_strings_guide_top_title_txt">Udhëzuesit për shumë detyra</string>
+    <string name="ss_strings_hpc_enable_widget_summary_txt">"Mund t'i kontrolloni cilësimet e kufjeve drejtpërdrejt nga menyja e Sensorit anësor"</string>
+    <string name="ss_strings_hpc_enable_widget_title_txt">Shtoni kontrollet e kufjeve</string>
+    <string name="ss_strings_hpc_notification_content_txt">"Mund t'i kontrolloni cilësimet e kufjeve drejtpërdrejt nga menyja e Sensorit anësor"</string>
+    <string name="ss_strings_hpc_notification_title_txt">Rregulloni me lehtësi cilësimet e kufjeve</string>
+    <string name="ss_strings_hpc_pls_on_sidesense_dialog_body_txt">Aktivizoni Sensorin anësor në ekranin tjetër</string>
+    <string name="ss_strings_hpc_widget_info_button_ok_txt">SHTONI</string>
+    <string name="ss_strings_hpc_widget_info_content_txt">Do të shtoni një panel kontrolli të kufjeve këtu?</string>
+    <string name="ss_strings_inside_toucharea_summary_txt">Kjo aktivizon përdorimin e Sensorit anësor në ekran për situatat si p.sh. kur ana e pajisjes është e mbuluar nga një kasë</string>
+    <string name="ss_strings_inside_toucharea_title_txt">Përdoreni në anën e brend. të ekranit</string>
+    <string name="ss_strings_intelligence_engine_entry_txt">Trokit këtu për të përmir. saktësi parashikimi apl.</string>
+    <string name="ss_strings_intelligence_engine_summary_txt">Lejoni qasjen te të dhënat e vendndodhjes për të përmirësuar saktësinë e parashikimit të aplikacioneve që shfaqen në menynë e Sensorit anësor</string>
+    <string name="ss_strings_intelligence_engine_title_txt">Përmirësoni cilësinë e parashikimit</string>
+    <string name="ss_strings_lockscreen_sidesense_txt">Aktivizoni Sensorin anësor në ekranin e kyçjes</string>
+    <string name="ss_strings_lockscreen_txt">Shfaqni menynë e Sensorit anësor në ekranin e kyçjes</string>
+    <string name="ss_strings_longtouch_timer_long_txt">E ngadaltë</string>
+    <string name="ss_strings_longtouch_timer_longest_txt">Shumë e ngadaltë</string>
+    <string name="ss_strings_longtouch_timer_normal_txt">E paracaktuar</string>
+    <string name="ss_strings_longtouch_timer_short_txt">E shpejtë</string>
+    <string name="ss_strings_longtouch_timer_summary_txt">Zgjidhni një opsion më të shpejtë për të zvogëluar kohën e nevojshme për të prekur dhe mbajtur të shtypur para se të mund të zhvendosni shiritin ose ikonën pluskuese</string>
+    <string name="ss_strings_longtouch_timer_title_txt">Shpejtësia e rrëshqitjes</string>
+    <string name="ss_strings_main_and_popup_tab_txt">Ekrani kryesor dhe dritaret kërcyese</string>
+    <string name="ss_strings_max_popupwindow_guide_description_txt">"E përshtatshme për veprime të shpejta dhe të përkohshme.
+Mund të hapni një dritare kërcyese të maksimizuar nga një njoftim, si p.sh. në rastin më poshtë:
+1. Kur shikoni një shfletues në ekranin kryesor, ju merrni një njoftim me email.
+2. Hapni një aplikacion të emailit në një dritare kërcyese.
+3. lexoni dhe përgjigjeni për një email.
+4. Mbyllni dritaren kërcyese dhe ekrani kryesor kthehet në gjendjen origjinale.
+
+*Në hapin 1, nëse përdorni dy aplikacione në ekranin e ndarë si p.sh. një video dhe një shfletues, gjendja e atyre dy aplikacioneve do të ruhet kur të ktheheni tek ekrani kryesor në hapin 4."</string>
+    <string name="ss_strings_menu_all_apps_txt">Të gjitha aplikacionet</string>
+    <string name="ss_strings_menu_more_apps_txt">Më shumë aplikacione</string>
+    <string name="ss_strings_menu_munti_window_setting_txt">Me shumë dritare</string>
+    <string name="ss_strings_menu_not_available_txt">Menyja e sensorit anësor nuk mund të përdoret tani</string>
+    <string name="ss_strings_menu_notification_txt">Njoftim</string>
+    <string name="ss_strings_menu_onehand_txt">Regjimi me një dorë</string>
+    <string name="ss_strings_menu_screenshot_txt">Pamja e ekranit</string>
+    <string name="ss_strings_menu_settings_txt">Të përparuara</string>
+    <string name="ss_strings_multi_window_add_pair_txt">Shtoni një çift</string>
+    <string name="ss_strings_multi_window_app_not_set_txt">Asnjë aplikacion i përzgjedhur</string>
+    <string name="ss_strings_multi_window_bottom_app_txt">E poshtme</string>
+    <string name="ss_strings_multi_window_cancel_txt">Dil nga Me shumë drit.</string>
+    <string name="ss_strings_multi_window_create_pair_description_txt">"Tre çifte aplikacionesh do të shfaqen në menynë e regjimit Me shumë dritare. Mund t'i krijoni vetë këto çifte. Nga ato të tria, çiftet që nuk i krijoni do të rekomandohen nga regjimi Me shumë dritare bazuar në përdorimin e aplikacioneve nga ana juaj."</string>
+    <string name="ss_strings_multi_window_create_pair_summary_txt">Mund të krijoni shkurtore për çifte aplikacionesh që i përdorni shpesh. Ato do të shfaqen në menynë e regjimit Me shumë dritare.</string>
+    <string name="ss_strings_multi_window_create_pair_title_txt">Cilësimet e çiftit</string>
+    <string name="ss_strings_multi_window_dialog_body_txt">Kjo është një shkurtore për te menyja Me shumë dritare. Duke qenë se kjo meny është një nga funksionet e Sensorit anësor, duhet ta aktivizoni Sensorin anësor te cilësimet për ta përdorur atë.</string>
+    <string name="ss_strings_multi_window_dialog_button_enable_txt">Shko te Cilësimet</string>
+    <string name="ss_strings_multi_window_dialog_title_txt">Me shumë dritare</string>
+    <string name="ss_strings_multi_window_dialog_title_wide_screen_txt">21:9 me shumë dritare</string>
+    <string name="ss_strings_multi_window_done_txt">Ruaj</string>
+    <string name="ss_strings_multi_window_launcher_txt">Me shumë dritare</string>
+    <string name="ss_strings_multi_window_launcher_wide_screen_txt">21:9 me shumë dritare</string>
+    <string name="ss_strings_multi_window_menu_change_app_txt">Ndrysho</string>
+    <string name="ss_strings_multi_window_menu_select_app_txt">Përzgjidhni aplikacionin</string>
+    <string name="ss_strings_multi_window_menu_summary_txt">"Mund t'i caktoni dy nga aplikacionet tuaja të preferuara si çift, në mënyrë që të mund t'i hapni të dyja me një trokitje të vetme"</string>
+    <string name="ss_strings_multi_window_menu_title_txt">Menyja me shumë dritare</string>
+    <string name="ss_strings_multi_window_not_available_txt">Ky funksion nuk mund të përdoret kur %s është në përdorim</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_body_txt">Do ta fshini çiftin(et) e përzgjedhur nga menyja me shumë dritare?</string>
+    <string name="ss_strings_multi_window_remove_pair_dialog_title_txt">Fshini çiftin(et)</string>
+    <string name="ss_strings_multi_window_side_sense_menu_txt">Menyja e Sens. anës.</string>
+    <string name="ss_strings_multi_window_summary_select_bottom_txt">Zgjidhni apl. që shfaqet në dritaren e poshtme</string>
+    <string name="ss_strings_multi_window_summary_select_top_txt">Zgjidhni apl. që shfaqet në dritaren e sipërme</string>
+    <string name="ss_strings_multi_window_swap_land_txt">Ndërroni dritaret</string>
+    <string name="ss_strings_multi_window_swap_txt">Ndërroni dritaret</string>
+    <string name="ss_strings_multi_window_title_wide_screen_txt">21:9 me shumë dritare</string>
+    <string name="ss_strings_multi_window_top_app_txt">E sipërme</string>
+    <string name="ss_strings_multiwindow_guide_description_txt">"Mund ta ndan i ekranin për të shfaqur dhe për të kontrolluar dy aplikacione në të njëjtën kohë.
+Për shembull, mund të shfrytëzoni ekranin e gjatë duke shikuar një video horizontale në pjesën e sipërme të ekranit, ndërkohë që lëvizni në një faqe uebi me madhësi të plotë në pjesën e poshtë.
+
+*Disa aplikacione mund të mos e mbështesin ekranin e ndarë"</string>
+    <string name="ss_strings_multiwindow_guide_link_txt">Më shumë për ekranin e ndarë (me shumë dritare)</string>
+    <string name="ss_strings_multiwindow_guide_summary_txt">Shfrytëzoni ekranin e gjatë duke shfaqur dy aplikacione në të njëjtën kohë</string>
+    <string name="ss_strings_multiwindow_guide_title_txt">Ekrani i ndarë (me shumë dritare)</string>
+    <string name="ss_strings_multiwindow_menu_guide_description_txt">"Aplikacionet e rekomanduara shfaqen në një mënyrë të ngjashme në menynë e Sensorit anësor, kështu që mund të hapni me shpejtësi dy aplikacione në ekranin e ndarë.
+Duke trokitur te kutia pranë menysë dhe duke trokitur më pas një ikonë të aplikacionit, mund të specifikoni se cilat aplikacione dëshironi të shfaqen në lart dhe poshtë."</string>
+    <string name="ss_strings_multiwindow_menu_guide_link_txt">Më shumë rreth Sensorit anësor dhe menysë Me shumë dritare</string>
+    <string name="ss_strings_multiwindow_menu_guide_title_txt">Menyja me shumë dritare</string>
+    <string name="ss_strings_mute_dialog_title_txt">Çaktivizoni shiritin e Sensorit anësor</string>
+    <string name="ss_strings_mute_instruction_dialog_body_txt">"Mund të zgjidhni nëse do ta fshihni shiritin e Sensorit anësor në aplikacione të caktuara për ta bërë më të lehtë fokusimin ose navigimin në atë aplikacion.
+
+Për ta fshehur Sensorin anësor kur përdorni një aplikacion, çaktivizoni çelësin e atij aplikacioni nga lista në ekranin tjetër."</string>
+    <string name="ss_strings_mute_route_dialog_body_txt">"Mund t'i ndryshoni këto cilësime në çdo kohë nga Cilësimet > Ekrani > Sensori anësor > Zgjidhni apl. që përdorin shiritin e Sensorit anësor"</string>
+    <string name="ss_strings_mute_title_txt">Çakt. sensor anë.</string>
+    <string name="ss_strings_not_available_landscape_txt">Për ta përdorur këtë funksion në Regjim peizazhi, në fillim hape në Regjim portreti</string>
+    <string name="ss_strings_notification_content_txt">Trokitni lehtë këtu për të mësuar më shumë</string>
+    <string name="ss_strings_notification_entry_txt">Si të përdorni Sensorin anësor</string>
+    <string name="ss_strings_notification_title_txt">Përdoreni pajisjen tuaj me një dorë</string>
+    <string name="ss_strings_onehand_not_available_txt">Regjimi me një dorë nuk është në dispozicion tani</string>
+    <string name="ss_strings_onehand_off_toast_txt">Regjimi me një dorë mund të përdoret duke e aktivizuar atë në ekran</string>
+    <string name="ss_strings_parameter_double_tap_default_txt">E paracaktuar</string>
+    <string name="ss_strings_parameter_double_tap_slow_txt">E ngadaltë</string>
+    <string name="ss_strings_parameter_double_tap_slowest_txt">Shumë e ngadaltë</string>
+    <string name="ss_strings_parameter_double_tap_summary_txt">Rregulloni shpejtësinë e trokitjes së lehtë dy herë</string>
+    <string name="ss_strings_parameter_double_tap_title_txt">Shpejtësia e trokitjes së lehtë dy herë</string>
+    <string name="ss_strings_parameter_slide_default_txt">E paracaktuar</string>
+    <string name="ss_strings_parameter_slide_long_txt">E gjatë</string>
+    <string name="ss_strings_parameter_slide_short_txt">E shkurtër</string>
+    <string name="ss_strings_parameter_slide_summary_txt">Rregulloni gjatësinë e gjestit të rrëshqitjes lart/poshtë</string>
+    <string name="ss_strings_parameter_slide_title_txt">Gjatësia e rrëshqitjes</string>
+    <string name="ss_strings_parameter_summary_txt">Rregulloni shpejtësinë e futjes me gjeste dhe gjatësinë e rrëshqitjes</string>
+    <string name="ss_strings_parameter_title_txt">Ndjeshmëria</string>
+    <string name="ss_strings_popupwindow_guide_link_txt">Më shumë për dritaret kërcyese</string>
+    <string name="ss_strings_popupwindow_guide_summary_txt">Mund të shfaqni dhe të përdorni një aplikacion tjetër në një dritare të mbivendosur mbi ekranin kryesor</string>
+    <string name="ss_strings_popupwindow_guide_title_txt">Dritarja kërcyese</string>
+    <string name="ss_strings_registered_app_aupay_not_installed_txt">au PAY (nuk është instaluar)</string>
+    <string name="ss_strings_remove_app_dialog_body_txt">"Do t'i fshini aplikacionet e përzgjedhura nga menyja e Sensorit anësor?"</string>
+    <string name="ss_strings_remove_app_dialog_title_txt">Fshini aplikacionet</string>
+    <string name="ss_strings_remove_txt">Fshi</string>
+    <string name="ss_strings_remove_widget_dialog_body_txt">Fshini widget-et e përzgjedhura nga menyja e %s?</string>
+    <string name="ss_strings_remove_widget_dialog_title_txt">Fshini widget-et</string>
+    <string name="ss_strings_select_app_and_shortcut_description_txt">"8 aplikacionet/shkurtoret kryesore të parashikuara në bazë të përdorimit të pajisjes shfaqen në menynë e Sensorit anësor.
+Nëse dëshironi të shfaqni aplikacionet/shkurtoret tuaja të preferuara, mund t'i shtoni ato manualisht te lista më poshtë. Numri maksimal i artikujve është 12, por mund të shtohen më shumë artikuj duke përdorur funksionin Të rekomanduara."</string>
+    <string name="ss_strings_select_app_description_txt">Menyja e Sensorit anësor shfaq automatikisht 8 parashikime aplikacionesh bazuar në përdorimin e pajisjes. Mund të përzgjidhni po ashtu aplikacionet që dëshironi. Nëse numri i aplikacioneve të përzgjedhura është më i vogël se 8, Sensori anësor do të sugjerojë pjesën tjetër.</string>
+    <string name="ss_strings_select_app_txt">"Përzgjidhni aplikacionet për t'i shfaqur"</string>
+    <string name="ss_strings_select_widget_description_txt">Mund të shtoni, të fshini ose të ndryshoni radhitjen e të gjitha widget-eve që dëshironi të shfaqen në menynë e Sensori anësor.</string>
+    <string name="ss_strings_select_widget_txt">Përzgjidhni widget-et</string>
+    <string name="ss_strings_settings_off_txt">Joaktiv</string>
+    <string name="ss_strings_settings_on_txt">Aktiv</string>
+    <string name="ss_strings_shortcut_offer_dialog_body_txt">Zgjidhni shkurtoret që do të shfaqen në menynë e Sensorit anësor</string>
+    <string name="ss_strings_shortcut_offer_dialog_title_txt">Rekomandohet</string>
+    <string name="ss_strings_side_sense_dialog_body_txt">Kjo është një shkurtore për te menyja e Sensorit anësor. Sensori anësor duhet të jetë aktivizuar te cilësimet për ta përdorur atë.</string>
+    <string name="ss_strings_side_sense_dialog_title_txt">Sensori anësor</string>
+    <string name="ss_strings_side_sense_menu_header_txt">Sensori anësor</string>
+    <string name="ss_strings_side_sense_menu_summary_txt">Personalizoni se cilat aplikacione shfaqen për dritaren kryesore (ekrani i plotë)</string>
+    <string name="ss_strings_side_sense_menu_title_txt">Menyja e Sensorit anësor</string>
+    <string name="ss_strings_side_sense_multi_window_not_available_txt">%s nuk mund të përdoret me regjimin Me shumë dritare</string>
+    <string name="ss_strings_side_sense_not_available_txt">Ky tipar nuk mund të përdoret tani</string>
+    <string name="ss_strings_side_sense_summary_select_main_txt">Trokitni te kutia për një aplikacion për ta hapur</string>
+    <string name="ss_strings_side_sense_summary_select_popup_window_txt">Zgjidh apl. për ta hapur në dritare kërcyese</string>
+    <string name="ss_strings_side_sense_turned_off_txt">Sensori anësor është çaktivizuar</string>
+    <string name="ss_strings_sidesense_guide_description_touch_txt">"Qasuni te menytë dhe funksionet duke trokitur dy herë ose duke rrëshqitur lart ose poshtë në skajin e ekranit.
+Edhe kur jeni duke përdorur një aplikacion, mund t'i kryeni me shpejtësi dhe lehtësi këto gjeste me një dorë, pa qenë e nevojshme të ktheheni në ekranin kryesor.
+
+- Trokitni dy herë: Hapni menynë e Sensorit anësor
+- Rrëshqitni lart: Hap menynë Me shumë dritare
+- Rrëshqitni poshtë: Ekrani i mëparshëm (kthehuni prapa)
+Mund të përshtatni veprimin e caktuar për çdo gjest."</string>
+    <string name="ss_strings_sidesense_guide_description_txt">"Qasuni te menytë dhe funksionet duke trokitur dy herë ose duke rrëshqitur lart ose poshtë në shiritin në anë të ekranit.
+Edhe kur jeni duke përdorur një aplikacion, mund t'i kryeni me shpejtësi dhe lehtësi këto gjeste me një dorë, pa qenë e nevojshme të ktheheni në ekranin kryesor.
+
+- Trokitni dy herë: Hapni menynë e Sensorit anësor
+- Rrëshqitni lart: Hap menynë Me shumë dritare
+- Rrëshqitni poshtë: Ekrani i mëparshëm (kthehuni prapa)
+Mund ta personalizoni veprimin e caktuar për çdo gjest.
+
+*Ndryshoni pozicionin e shiritit duke e mbajtur shtypur dhe duke e zhvendosur më pas. Për më tepër, nëse e zhvendosni shiritin drejt mesit të ekranit, ai do të shndërrohet në një rreth që mund të vendoset kudo ku dëshironi. Mund të ndërveproni me rrethin duke përdorur gjestet më sipër, të cilat do të kenë përsëri të njëjtat veprime që u keni caktuar."</string>
+    <string name="ss_strings_sidesense_guide_link_button_txt">Shikoni udhëzuesin e sensorit anësor</string>
+    <string name="ss_strings_sidesense_guide_link_txt">Më shumë informacione rreth Sensorit anësor</string>
+    <string name="ss_strings_sidesense_guide_summary_touch_txt">Qasuni te menytë dhe funksionet duke trokitur dy herë ose duke rrëshqitur lart ose poshtë në skajin e ekranit</string>
+    <string name="ss_strings_sidesense_guide_summary_txt">Qasuni te menytë dhe funksionet duke trokitur dy herë ose duke rrëshqitur lart ose poshtë në shiritin në anë të ekranit</string>
+    <string name="ss_strings_sidesense_menu_guide_description_nopopup_txt">Aplikacionet e rekomanduara shfaqen në bazë të historisë së përdorimit, kështu që mund të hapni me shpejtësi një aplikacion. Gjithashtu, mund të shfaqni njoftimet dhe të hapni veçoritë, si p.sh. Regjimi me një dorë.</string>
+    <string name="ss_strings_sidesense_menu_guide_description_txt">"Aplikacionet e rekomanduara shfaqen në bazë të historisë së përdorimit, kështu që mund të hapni me shpejtësi një aplikacion.
+Përveç hapjes së aplikacioneve në ekran të plotë, mund të hapni edhe një aplikacion të veçantë në një dritare më të vogël kërcyese të mbivendosur mbi një aplikacion tjetër."</string>
+    <string name="ss_strings_sidesense_settings_link_txt">Ndryshoni cilësimet e Sensorit anësor</string>
+    <string name="ss_strings_sidesense_settings_summary_txt">Mund të aksesosh menytë dhe funksionet e përshtatshme në çdo kohë me një veprim të vetëm</string>
+    <string name="ss_strings_subheader_custom_menus_txt">Personalizimi i menysë</string>
+    <string name="ss_strings_subheader_custom_window_manager_menus_txt">Menaxheri i dritareve (menytë)</string>
+    <string name="ss_strings_subheader_txt">Gjestet</string>
+    <string name="ss_strings_toucharea_height_max_txt">E gjatë</string>
+    <string name="ss_strings_toucharea_height_min_txt">E shkurtër</string>
+    <string name="ss_strings_toucharea_height_txt">Gjatësia</string>
+    <string name="ss_strings_toucharea_reset_settings_txt">Ricilësoni rrëshqitësit</string>
+    <string name="ss_strings_toucharea_summary_both_txt">në të dyja anët</string>
+    <string name="ss_strings_toucharea_summary_left_txt">në anën e majtë</string>
+    <string name="ss_strings_toucharea_summary_right_txt">në anën e djathtë</string>
+    <string name="ss_strings_toucharea_title_txt">Ana e aktivizuar</string>
+    <string name="ss_strings_toucharea_transparency_max_txt">E lartë</string>
+    <string name="ss_strings_toucharea_transparency_min_txt">E ulët</string>
+    <string name="ss_strings_toucharea_transparency_summary_txt">Rregulloni transparencën e një udhëzuesi që tregon pozicionin e prekjes së Sensorit anësor</string>
+    <string name="ss_strings_toucharea_transparency_txt">Tejdukshmëria</string>
+    <string name="ss_strings_toucharea_vertical_pos_max_txt">E lartë</string>
+    <string name="ss_strings_toucharea_vertical_pos_min_txt">E ulët</string>
+    <string name="ss_strings_toucharea_vertical_pos_txt">Pozicioni</string>
+    <string name="ss_strings_transform_popup_title_txt">Dritarja kërcyese</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_1_txt">Trokitni lehtë dy herë pak më ngadalë</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_2_txt">Trokitni lehtë dy herë pak më shpejt</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_error_3_txt">Trokitni lehtë në të njëjtin vend dy herë</string>
+    <string name="ss_strings_tutorial_double_tap_lesson_ongong_title_txt">Provoni të trokitni lehtë dy herë</string>
+    <string name="ss_strings_tutorial_double_tap_text_txt">"Në faqen tjetër mund të praktikoni trokitjen e lehtë dy herë.
+Mund të hapni menynë e Sensorit anësor nga çdo ekran duke trokitur lehtë dy herë në skajin e ekranit, duke ju lejuar të ndërroni apl. pa u kthyer tek ekrani bazë dhe më shumë."</string>
+    <string name="ss_strings_tutorial_double_tap_title_txt">Trokas lehtë dy herë</string>
+    <string name="ss_strings_tutorial_finish_button_txt">Dilni nga udhëzuesi</string>
+    <string name="ss_strings_tutorial_finish_text_txt">Mund të ndryshoni po ashtu shpejtësinë e trokitjes së lehtë dy herë dhe gjatësinë e rrëshqitjes te cilësimet.</string>
+    <string name="ss_strings_tutorial_finish_title_txt">I keni përfunduar të gjitha mësimet</string>
+    <string name="ss_strings_tutorial_learn_text_txt">"Mund të praktikoni përdorimin e Sensorit anësor duke trokitur dy herë ose rrëshqitur gishtin në anën majtas/djathtas të ekranit.
+Shënim: Ky është një udhëzues dhe menyja e Sensorit anësor dhe tiparet e tjera nuk do të aktivizohen."</string>
+    <string name="ss_strings_tutorial_learn_title_txt">Le të provojmë të përdorim Sensorin anësor</string>
+    <string name="ss_strings_tutorial_lesson_end_lesson_txt">Mbylleni mësimin</string>
+    <string name="ss_strings_tutorial_lesson_error_1_txt">Prekni në skajin e ekranit, jo në skajin e pajisjes.</string>
+    <string name="ss_strings_tutorial_lesson_error_2_txt">Prekni pak më afër me skajin e pajisjes</string>
+    <string name="ss_strings_tutorial_lesson_finish_text_txt">"Për t'u praktikuar përsëri, mbylleni dhe më pas hapeni përsëri këtë ekran."</string>
+    <string name="ss_strings_tutorial_lesson_finish_title_txt">Me sukses!</string>
+    <string name="ss_strings_tutorial_lesson_next_lesson_txt">Mësimi tjetër</string>
+    <string name="ss_strings_tutorial_lesson_ongong_text_txt">"Do të shikoni se ku e ka zbuluar prekjen tuaj Sensori anësor.
+Përdorni anën e ekranit."</string>
+    <string name="ss_strings_tutorial_next_txt">Tjetër</string>
+    <string name="ss_strings_tutorial_previous_txt">Paraardhës</string>
+    <string name="ss_strings_tutorial_request_double_tap_txt">Praktikoni trokitjen e lehtë dy herë në këtë mësim</string>
+    <string name="ss_strings_tutorial_request_slide_down_txt">Praktikoni rrëshqitjen poshtë në këtë mësim</string>
+    <string name="ss_strings_tutorial_request_slide_up_txt">Praktikoni rrëshqitjen lart në këtë mësim</string>
+    <string name="ss_strings_tutorial_slide_down_lesson_ongong_title_txt">Provoni të rrëshqitni poshtë</string>
+    <string name="ss_strings_tutorial_slide_down_text_txt">"Dhe e fundit, provoni të rrëshqitni poshtë.
+Duke bërë këtë, mund të ktheheni me lehtësi tek ekrani i mëparshëm duke përdorur Sensorin anësor, edhe kur gishti juaj nuk mund të arrijë te butoni prapa."</string>
+    <string name="ss_strings_tutorial_slide_down_title_txt">Rrëshqitni poshtë</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_1_txt">Rrëshqiteni gishtin pak më larg</string>
+    <string name="ss_strings_tutorial_slide_lesson_error_2_txt">Rrëshqiteni gishtin pak më ngadalë</string>
+    <string name="ss_strings_tutorial_slide_up_lesson_ongong_title_txt">Provoni të rrëshqitni lart</string>
+    <string name="ss_strings_tutorial_slide_up_text_txt">"Në faqen tjetër mund të praktikoni rrëshqitjen lart.
+Ky funksion shfaq menynë Me shumë dritare, e cila mund të hapet nga çdo ekran duke përdorur Sensorin anësor."</string>
+    <string name="ss_strings_tutorial_slide_up_title_txt">Rrëshqitni lart</string>
+    <string name="ss_strings_tutorial_start_txt">PROV. UDHËZ. SENSOR. ANË.</string>
+    <string name="ss_strings_tutorial_try_now_txt">Provoni tani</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_description_txt">Mund të bisedoni me shokët ose të kontrolloni në median sociale kur jeni në një lojë duke hapur një dritare kërcyese nga menyja e Përmirësuesit të lojërave. Do të jenë të disponueshme tipare unike për Përmirësuesin e lojërave.</string>
+    <string name="ss_strings_via_gameenhancer_menu_guide_title_txt">Hapni nga Përmirësuesi i lojërave</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_touch_txt">Në menynë Me shumë dritare që shfaqet kur rrëshqitni lart në skajin e ekranit, mund të hapni me shpejtësi dy aplikacione në ekranin e ndarë me vetëm dy trokitje.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_description_txt">Në menynë Me shumë dritare që shfaqet kur rrëshqitni lart në shiritin e Sensorit anësor, mund të hapni me shpejtësi dy aplikacione në ekranin e ndarë me vetëm dy trokitje.</string>
+    <string name="ss_strings_via_multiwindow_menu_guide_title_txt">Aktivizo ekranin e ndarë nga menyja Me shumë dritare</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_description_txt">"Mund të zgjidhni në mënyrë intuitive aplikacionet nga dritaret e sipërme dhe të poshtme nga kartat e aplikacioneve të rekomanduara. Aplikacionet e shfaqura rekomandohen në bazë të historisë së përdorimit.
+
+Përdorni metodat e mëposhtme për të shfaqur çelësin për shumë dritare:
+- Trokitni tek ikona e çelësit për shumë dritare në fund të ekranit Aplikacionet e fundit
+- Trokitni tek ikona e çelësit për shumë dritare që shfaqet pasi trokitni te bordura mes dritares së sipërme dhe të poshtme në ekranin e ndarë"</string>
+    <string name="ss_strings_via_multiwindow_switch_guide_title_txt">Aktivizoni ekranin e ndarë nga çelësi për shumë dritare</string>
+    <string name="ss_strings_via_recents_guide_description_txt">Mund të specifikoni një aplikacion në ekranin Aplikacionet e fundit që të hapet në një dritare kërcyese me madhësi të ndryshueshme.</string>
+    <string name="ss_strings_via_recents_guide_title_txt">Hapni nga ekrani Aplikacionet e fundit</string>
+    <string name="ss_strings_via_sidesense_menu_guide_description_txt">Mund ta hapni një aplikacion në një dritare kërcyese me madhësi të ndryshueshme nga menyja e Sensorit anësor.</string>
+    <string name="ss_strings_via_sidesense_menu_guide_title_txt">Hapni nga menyja e Sensorit anësor</string>
+    <string name="ss_strings_welcome_button_txt">Nisni</string>
+    <string name="ss_strings_welcome_introduction_txt">Provoni të trokitni lehtë dy herë në sensorin në anë të ekranit</string>
+    <string name="ss_strings_welcome_multi_window_summary_osv_txt">"Mund ta ndani ekranin për të shikuar dy aplikacione në të njëjtën kohë. Zgjidhni një aplikacion për ta shfaqur në pjesën e sipërme dhe të poshtme.
+Mund të hapni edhe një meny për regj. Me shumë dritare duke përdorur Sensorin anësor në skajin e ekranit."</string>
+    <string name="ss_strings_welcome_multi_window_summary_txt">"Mund ta ndani ekranin dhe të shikoni dy aplikacione në të njëjtën kohë. Zgjidhni apl. që do të shfaqen në pjesën e sipërme dhe të poshtme.
+Rrëshqitni gishtin lart përgjatë skajit të ekranit për të hapur menynë Me shumë dritare."</string>
+    <string name="ss_strings_welcome_multi_window_title_txt">Me shumë dritare</string>
+    <string name="ss_strings_welcome_multi_window_title_wide_screen_txt">21:9 me shumë dritare</string>
+    <string name="ss_strings_welcome_summary_gesture_assign_txt">"Sensorët në anë të ekranit e bëjnë të lehtë ta përdorni pajisjen me një dorë.
+Kjo funksionon në shumë mënyra, si p.sh. trokitni dy herë për menynë e Sensorit anësor, rrëshqitni poshtë për ekrani e mëparshëm ose rrëshqitni lart për menynë Me shumë dritare."</string>
+    <string name="ss_strings_welcome_summary_txt">"Trokitni lehtë dy herë te sensori në anë të ekranit për të shfaqur aplikacionet e parashikuara bazuar në përdorimin e pajisjes suaj.
+
+Rrëshqitni gishtin lart ose poshtë për t'u kthyer tek ekrani i mëparshëm."</string>
+    <string name="ss_strings_welcome_title_txt">Sensori anësor</string>
+    <string name="ss_strings_window_manager_launcher_txt">Menaxheri i dritareve</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="v7_preference_off">JOAKTIV</string>
+    <string name="v7_preference_on">AKTIV</string>
+</resources>
